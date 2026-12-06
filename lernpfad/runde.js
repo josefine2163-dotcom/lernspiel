@@ -243,7 +243,7 @@ export function spieleRunde(wurzel, def) {
     erledigt++;
     if (!item.nachFehler) ersteQuoten.push(quote);
     if (gewinn) xpPopup(gewinn);
-    await merkeAntwort({ form: form.id, quote, modus: def.art, lauf: laufId, xp: gewinn, combo, mitInfo: infoGezeigt.has(item.wissen) });
+    await merkeAntwort({ form: form.id, quote, modus: def.art, lauf: laufId, ziel: def.ziel, xp: gewinn, combo, mitInfo: infoGezeigt.has(item.wissen) });
 
     if (def.art === "boss") {
       if (quote < 0.5) { herzen--; herzVerlust = true; } else schaden += quote;

@@ -39,6 +39,8 @@ Lernkarten gibt es nur für Neues und für das, was noch nicht sitzt (unter 67 %
 
 Mit **📖** oben schaltest du die Lernkarten aus. Dann ist der Lernpfad wie das Lernspiel: nur Fragen.
 
+**„Hier weiter“** steht immer auf dem Feld **nach** dem, an dem du auf diesem Gerät zuletzt gearbeitet hast. Hast du Themen schon am anderen Gerät gelernt, tippe auf der Karte einfach das Level an, mit dem du weitermachen willst. Danach geht „Hier weiter“ von dort aus. Hast du eine Runde abgebrochen oder einen Boss verloren, bleibt „Hier weiter“ dort stehen. „▶ Weiterspielen“ auf der Startseite führt zu der Vorlesung, an der du zuletzt gearbeitet hast.
+
 **Tastatur am Laptop:** `Enter` heißt Weiter oder Prüfen, die Tasten `1`–`9` wählen eine Antwort.
 
 ## 4. Frage melden

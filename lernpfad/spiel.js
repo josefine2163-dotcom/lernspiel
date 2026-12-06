@@ -34,7 +34,8 @@ export const RAENGE = [
 
 // ---------- Spielstand ----------
 export const S = {
-  wissen: new Map(), formen: new Map(), xp: 0, tageXp: {}, antworten: 0, volle: 0, laeufe: [], bestCombo: 0
+  wissen: new Map(), formen: new Map(), xp: 0, tageXp: {}, antworten: 0, volle: 0, laeufe: [], bestCombo: 0,
+  zielZuletzt: new Map() // Level-/Boss-ID -> Zeitpunkt der letzten Antwort dort (auch abgebrochene Runden)
 };
 
 export const tagKey = ts => {
@@ -51,6 +52,7 @@ function wende(e) {
   const tag = tagKey(e.ts);
   S.tageXp[tag] = (S.tageXp[tag] || 0) + (e.xp || 0);
   if (e.combo > S.bestCombo) S.bestCombo = e.combo;
+  if (e.ziel && (e.modus === "level" || e.modus === "boss")) S.zielZuletzt.set(e.ziel, Math.max(S.zielZuletzt.get(e.ziel) || 0, e.ts));
 
   const fs = S.formen.get(e.form) || { n: 0, letzte: 0, ts: 0 };
   fs.n++; fs.letzte = e.quote; fs.ts = e.ts;
@@ -83,7 +85,7 @@ function wende(e) {
 }
 
 export async function ladeSpielstand() {
-  Object.assign(S, { wissen: new Map(), formen: new Map(), xp: 0, tageXp: {}, antworten: 0, volle: 0, bestCombo: 0 });
+  Object.assign(S, { wissen: new Map(), formen: new Map(), xp: 0, tageXp: {}, antworten: 0, volle: 0, bestCombo: 0, zielZuletzt: new Map() });
   const antworten = await speicher.ladeAntworten();
   antworten.sort((a, b) => a.ts - b.ts).forEach(wende);
   S.laeufe = (await speicher.ladeLaeufe()).sort((a, b) => a.ts - b.ts);
@@ -95,8 +97,8 @@ export async function ladeSpielstand() {
   }
 }
 
-export async function merkeAntwort({ form, quote, modus, lauf, xp = 0, combo = 0, mitInfo = false }) {
-  const e = { uid: neueId(), ts: Date.now(), form, quote, modus, lauf, xp, combo, wissen: K.formen.get(form)?.wissen || [] };
+export async function merkeAntwort({ form, quote, modus, lauf, ziel, xp = 0, combo = 0, mitInfo = false }) {
+  const e = { uid: neueId(), ts: Date.now(), form, quote, modus, lauf, ziel, xp, combo, wissen: K.formen.get(form)?.wissen || [] };
   if (mitInfo) e.mitInfo = true;
   wende(e);
   await speicher.speichereAntwort(e);
@@ -488,18 +490,51 @@ export function pfadVon(doc) {
   return stationen;
 }
 
-// Erste Station ohne geschafften Durchgang: noch nie gespielt, abgebrochen oder Boss verloren.
-// Durchgespielte Level bleiben auch mit nur einem Stern oder gelber Farbe nicht stehen.
+// Wo auf der Karte zuletzt gearbeitet wurde (Level oder Boss, auf diesem Gerät).
+// Quelle: abgeschlossene Runden und einzelne Antworten (auch aus abgebrochenen Runden).
+// Im Kurz-Modus werden kleine Level auf das große Level abgebildet und umgekehrt.
+function letzteStation(doc, pfad = pfadVon(doc)) {
+  const index = id => {
+    let i = pfad.findIndex(s => s.id === id);
+    if (i < 0) i = pfad.findIndex(s => s.level?.teile?.includes(id));
+    if (i < 0) {
+      const teile = K.level.get(id)?.level.teile || [];
+      i = Math.max(-1, ...teile.map(t => pfad.findIndex(s => s.id === t)));
+    }
+    return i;
+  };
+  let beste = null;
+  for (const l of S.laeufe) {
+    if (l.art !== "level" && l.art !== "boss") continue;
+    const i = index(l.ziel);
+    if (i >= 0 && (!beste || l.ts > beste.ts)) beste = { ts: l.ts, i, fertig: l.geschafft !== false };
+  }
+  for (const [ziel, ts] of S.zielZuletzt) {
+    const i = index(ziel);
+    if (i >= 0 && (!beste || ts > beste.ts)) beste = { ts, i, fertig: false };
+  }
+  return beste;
+}
+
+// „Hier weiter“: die Station nach der, an der zuletzt gearbeitet wurde – so lässt sich überspringen,
+// was auf einem anderen Gerät schon gelernt wurde. Abgebrochene Runde oder verlorener Boss: dieselbe Station.
+// Noch nichts gespielt: die erste Station ohne Stern. Nach der letzten Station: null (dann Arbeitsblatt/Klausur).
 export function hierWeiter(doc) {
-  return pfadVon(doc).find(s => sterneVon(s.id) < 1) || null;
+  const pfad = pfadVon(doc);
+  const letzte = letzteStation(doc, pfad);
+  if (letzte) return pfad[letzte.fertig ? letzte.i + 1 : letzte.i] || null;
+  return pfad.find(s => sterneVon(s.id) < 1) || null;
 }
 
 export function naechsterSchritt() {
-  for (const doc of K.docs) {
+  // Die Vorlesung, an der zuletzt gearbeitet wurde, zuerst; sonst die Reihenfolge der Daten
+  const zuletzt = doc => letzteStation(doc)?.ts || 0;
+  const docs = [...K.docs].sort((a, b) => zuletzt(b) - zuletzt(a));
+  for (const doc of docs) {
     const faellig = wissenIn("d:" + doc.id).filter(istFaellig).length;
     if (faellig >= 5) return { text: `Tagesmission: ${faellig} Wissenspunkte auffrischen`, link: `#/spiel/mission/d:${doc.id}` };
     const s = hierWeiter(doc);
-    if (s) return { text: s.art === "boss" ? `Boss: ${s.welt.titel}` : `Level: ${s.level.titel}`, link: `#/spiel/${s.art}/${s.id}` };
+    if (s) return { text: `${doc.fach} · ${doc.kurztitel} · ` + (s.art === "boss" ? `Boss: ${s.welt.titel}` : `Level: ${s.level.titel}`), link: `#/spiel/${s.art}/${s.id}` };
     const ab = abBeherrscht(doc);
     if (ab.gesamt && ab.ok < ab.gesamt) return { text: "Arbeitsblatt-Boss", link: `#/spiel/arbeitsblatt/${doc.id}` };
     if (doc.probeklausur && !S.laeufe.some(l => l.art === "klausur" && l.ziel === doc.id && l.geschafft)) return { text: "Probeklausur", link: `#/klausur/${doc.id}` };
