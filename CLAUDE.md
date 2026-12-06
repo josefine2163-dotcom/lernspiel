@@ -9,6 +9,7 @@ Lern-App im Spielstil: **nur Fragen und Aufgaben, keine Lerninhalte vorab**. Die
 - `meldungen/` – `gemeldet.json` (schreibt die App über den Server) und `antworten.json` (schreibt Claude Code), siehe unten.
 - App: `index.html`, `app.js` (Seiten), `spiel.js` (Spiellogik), `runde.js` (Spielrunde), `klausur.js`, `aufgaben.js` (Aufgabentypen), `katalog.js`, `speicher.js`, `meldungen.js` (Fragen melden), `rechnen.js` (Extra-Übungsaufgaben), `zeichen.js` (Zeichenleiste Ω ∩ ≤ … unter Textfeldern in Mathe-Fächern, `MATHE_FAECHER`; `norm()` in `util.js` liest diese Zeichen als Wörter, z. B. „∅“ = „leere Menge“), `pruefen.js`, `util.js`, `style.css`, `sw.js`.
 - Start: `App-starten.bat` (PowerShell-Server auf http://localhost:8093). Vorschau in Claude Code: launch-Konfiguration `lernspiel`.
+- `lernpfad/` – eine **zweite App** (Lern-Variante mit Lernkarten vor den Fragen), die denselben Lernstoff aus `daten/` liest. Eigene Regeln in `lernpfad/CLAUDE.md`. Änderungen an `daten/` wirken in beiden Apps. Am PC startet sie über `Neu/lernpfad/Server-starten.bat`, online unter `…/lernspiel/lernpfad/`.
 
 ## Auftrag „Verarbeite die neuen Dokumente“
 

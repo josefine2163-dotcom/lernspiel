@@ -22,6 +22,8 @@ Das Lernspiel liegt auf GitHub und ist als Internetseite erreichbar:
 
 **Neue Inhalte:** Claude Code lädt jede Änderung selbst auf GitHub hoch. Nach 1–2 Minuten ist sie auf dem Handy; lade die App dafür einmal neu.
 
+**Lernpfad:** Zum selben Lernstoff gibt es den **Lernpfad**, der dir den Stoff mit kurzen Lernkarten erst beibringt und dann sofort abfragt. Auf dem Handy: **https://josefine2163-dotcom.github.io/lernspiel/lernpfad/** (genauso zum Startbildschirm hinzufügen). Anleitung: `lernpfad/ANLEITUNG.md`.
+
 **Fragen melden am Handy:** Melden geht genauso. Damit Claude die Meldungen sieht: ⚙️ → **Gemeldete Fragen** → **📋 Auftrag für Claude kopieren**, dann in der Claude-App **Claude Code** mit dem GitHub-Projekt `lernspiel` öffnen und den Text einfügen. Du kannst den kopierten Text auch am Laptop bei Claude Code einfügen; dein Spielstand bleibt dabei getrennt.
 
 ## 2. So funktioniert das Spiel

@@ -3,3 +3,5 @@ dokumente/
 # schreibt die App am PC laufend neu (persönlich)
 meldungen/gemeldet.json
 dokumente*/
+# Meldungen aus dem Lernpfad (persönlich)
+lernpfad/meldungen/gemeldet.json
