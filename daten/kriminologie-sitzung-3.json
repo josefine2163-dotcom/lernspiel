@@ -176,14 +176,15 @@
             "id": "krim-s3-pk9",
             "kernpunkte": [
                "PKS ist kein getreues Abbild (Anzeigeverhalten, Kontrollstrategien, Erfassung, Strafrecht)",
-               "mehr Obduktionen → mehr nicht natürliche Tode aufgedeckt",
-               "Tatzeit-Problem: Fälle werden bei Ermittlungsende gezählt, Taten können aus Vorjahren stammen"
+               "Tatzeit-Problem: Fälle werden bei Ermittlungsende gezählt, Taten können aus Vorjahren stammen",
+               "Überbewertungstendenz: versuchter Totschlag später oft nur Körperverletzung"
             ],
-            "musterloesung": "Die Aussage ist nicht haltbar. Die PKS ist kein getreues Abbild der Kriminalität. Werden in einem Jahr mehr Obduktionen durchgeführt, werden mehr nicht natürliche Tode erkannt und als Totschlag registriert. Zudem zählt die PKS Fälle erst bei Ermittlungsende, sodass Taten aus früheren Jahren stammen können (wie 2016 bei der Tatserie eines Krankenpflegers).",
+            "musterloesung": "Die Aussage ist nicht haltbar. Die PKS ist kein getreues Abbild der Kriminalität. Sie zählt Fälle erst bei Ermittlungsende, sodass Taten aus früheren Jahren stammen können (wie 2016 bei der Tatserie eines Krankenpflegers). Außerdem werden schwere Straftaten überbewertet: Ein als versuchter Totschlag erfasster Fall stellt sich später oft nur als Körperverletzung heraus.",
             "typ": "fall",
             "wissen": [
-               "krim-s3-C5-w2",
-               "krim-s3-C4-w1"
+               "krim-s3-C5-w3",
+               "krim-s3-C4-w1",
+               "krim-s3-B5-w1"
             ]
          },
          {
@@ -241,7 +242,7 @@
                "Kinder (8–13) mit 1.679",
                "Erwachsene (ab 21) mit 6.555"
             ],
-            "frage": "Welche Altersgruppe hat 2025 die höchste TVBZ?",
+            "frage": "Welche Altersgruppe hat laut PKS die höchste TVBZ?",
             "id": "krim-s3-pk11",
             "richtig": [
                "Jugendliche (14–17) mit 4.692"
@@ -405,20 +406,6 @@
             ]
          },
          {
-            "frage": "Nenne drei Wege, wie die Polizei die Entdeckungswahrscheinlichkeit erhöhen kann.",
-            "id": "krim-s3-pk19",
-            "kernpunkte": [
-               "Ressourceneinsatz: Personal, Kontrolltätigkeit",
-               "Schwerpunkte auf Deliktsbereiche/Tätergruppen (z. B. proaktiv im Drogenbereich)",
-               "qualitative Verbesserung: Spurensicherung, -auswertung, Vernehmung"
-            ],
-            "musterloesung": "Erstens durch mehr Personal und Kontrolltätigkeit. Zweitens durch Schwerpunkte auf bestimmte Deliktsbereiche und Tätergruppen, z. B. proaktives Vorgehen im Drogenbereich. Drittens durch qualitative Verbesserung der Polizeiarbeit (Spurensicherung, Spurenauswertung, Vernehmung).",
-            "typ": "offen",
-            "wissen": [
-               "krim-s3-G1-w1"
-            ]
-         },
-         {
             "akzeptiert": [
                "Arbeitsnachweis",
                "Arbeitsnachweis der Institutionen",
@@ -430,8 +417,7 @@
             "musterloesung": "Als Arbeitsnachweis der Institutionen der formellen Sozialkontrolle.",
             "typ": "kurzfrage",
             "wissen": [
-               "krim-s3-G4-w1",
-               "krim-s3-G2-w1"
+               "krim-s3-G4-w1"
             ]
          },
          {
@@ -439,17 +425,69 @@
                "Wohnungseinbruchdiebstahl",
                "Kfz-Diebstahl"
             ],
-            "frage": "Was ist kein blinder Fleck des Hellfelds?",
+            "frage": "Was fehlt NICHT in der PKS?",
             "gehoert": [
-               "absolutes Dunkelfeld",
                "Staatsschutzdelikte",
-               "Verkehrsdelikte",
-               "Finanz- und Steuerdelikte"
+               "die meisten Verkehrsdelikte",
+               "Finanz- und Steuerdelikte",
+               "Ordnungswidrigkeiten"
             ],
             "id": "krim-s3-pk21",
             "typ": "wasPasstNicht",
             "wissen": [
-               "krim-s3-G3-w2"
+               "krim-s3-B2-w2"
+            ]
+         },
+         {
+            "frage": "Wie entwickelte sich die Gewalt junger Menschen während und nach der Corona-Pandemie, und warum?",
+            "id": "krim-s3-pk22",
+            "kernpunkte": [
+               "während der Pandemie sank die Delinquenz weiter",
+               "kontaktreduzierende Maßnahmen: Freizeitaktivitäten und unbeaufsichtigtes Ansammeln im öffentlichen Raum sanktioniert",
+               "nach der Pandemie Anstieg der Kinder- und Jugendgewalt"
+            ],
+            "musterloesung": "Während der Corona-Pandemie sank die Delinquenz junger Menschen weiter, weil kontaktreduzierende Maßnahmen Freizeitaktivitäten und das unbeaufsichtigte Ansammeln von Jugendlichen im öffentlichen Raum sanktionierten. Nach der Pandemie ist die Kinder- und Jugendgewalt angestiegen.",
+            "typ": "offen",
+            "wissen": [
+               "krim-s3-D9-w2"
+            ]
+         },
+         {
+            "falsch": [
+               "Jugendliche (14–17) mit 876,4",
+               "Erwachsene (ab 21) mit 475,8",
+               "Jugendliche (14–17) mit 4.692"
+            ],
+            "frage": "Welche Altersgruppe hat 2022 die höchste Verurteiltenziffer?",
+            "id": "krim-s3-pk23",
+            "richtig": [
+               "Heranwachsende (18–20) mit 876,4"
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s3-C8-w1"
+            ]
+         },
+         {
+            "frage": "Ordne jeder Statistik ihre Deliktszuordnung zu.",
+            "id": "krim-s3-pk24",
+            "paare": [
+               {
+                  "links": "PKS",
+                  "rechts": "Schlüsselzahl (kriminologisch)"
+               },
+               {
+                  "links": "Staatsanwaltschaftsstatistik",
+                  "rechts": "nur Sachgebiete"
+               },
+               {
+                  "links": "Strafvollzugsstatistik",
+                  "rechts": "Paragraf mit der schwersten Straftat"
+               }
+            ],
+            "typ": "zuordnung",
+            "wissen": [
+               "krim-s3-B9-w2"
             ]
          }
       ],
@@ -457,11 +495,11 @@
       "titel": "Probeklausur Kriminologie I, Sitzung 3"
    },
    "quelle": [
-      "Kriminologie/3. Mitschrift + alte Vorlesung.pdf"
+      "Kriminologie/Vorlesungen Krimi 2627/3_KrimI_Hell- und Dunkelfeld_WS26_27.pdf"
    ],
    "sprache": "de",
    "titel": "Messung von Kriminalität: Hell- und Dunkelfeld",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-08",
    "welten": [
       {
          "farbe": 210,
@@ -1976,7 +2014,8 @@
                            ],
                            "id": "krim-s3-B8-w1-a1",
                            "richtig": [
-                              "die Strafvollzugsstatistik"
+                              "die Strafvollzugsstatistik",
+                              "die Bewährungshilfestatistik"
                            ],
                            "typ": "single"
                         },
@@ -1991,6 +2030,10 @@
                               {
                                  "kategorie": "Aggregatdaten",
                                  "text": "Staatsanwaltschaftsstatistik"
+                              },
+                              {
+                                 "kategorie": "Aggregatdaten",
+                                 "text": "Bewährungshilfestatistik"
                               },
                               {
                                  "kategorie": "Einzeldatensätze",
@@ -2024,7 +2067,7 @@
                         }
                      ],
                      "id": "krim-s3-B8-w1",
-                     "merke": "**PKS** und Staatsanwaltschaftsstatistik liefern **Aggregatdaten**; die **Strafverfolgungs-** und **Strafvollzugsstatistik** beruhen auf **Einzeldatensätzen** (zugeordnet nach dem **Paragrafen mit der schwersten Straftat**). Die **Strafvollzugsstatistik** ist eine **Stichtagsstatistik**, die anderen sind **Verlaufsstatistiken**.",
+                     "merke": "**PKS**, Staatsanwaltschafts- und **Bewährungshilfestatistik** liefern **Aggregatdaten**; die **Strafverfolgungs-** und **Strafvollzugsstatistik** beruhen auf **Einzeldatensätzen**. **Strafvollzugs-** und **Bewährungshilfestatistik** sind **Stichtagsstatistiken**, PKS, Staatsanwaltschafts- und Strafverfolgungsstatistik **Verlaufsstatistiken**.",
                      "titel": "Aggregat- und Einzeldaten"
                   },
                   {
@@ -2085,11 +2128,228 @@
                ]
             },
             {
+               "id": "krim-s3-B9",
+               "titel": "Was in den Statistiken steht",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Welche Statistik enthält was?",
+                           "id": "krim-s3-B9-w1-a1",
+                           "paare": [
+                              {
+                                 "links": "PKS",
+                                 "rechts": "Fall-, Tatverdächtigen- und Opferdaten"
+                              },
+                              {
+                                 "links": "Staatsanwaltschaftsstatistik",
+                                 "rechts": "Art der Erledigung: Einstellung, Anklage, Sonstiges"
+                              },
+                              {
+                                 "links": "Strafverfolgungsstatistik",
+                                 "rechts": "Abgeurteilte, Verurteilte und Art der Strafe"
+                              },
+                              {
+                                 "links": "Strafvollzugsstatistik",
+                                 "rechts": "Belegung nach Art des Vollzugs"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "falsch": [
+                              "die PKS",
+                              "die Strafvollzugsstatistik",
+                              "die Bewährungshilfestatistik",
+                              "SKiD"
+                           ],
+                           "fragen": [
+                              "Aus welcher Statistik geht hervor, wie viele Verfahren eingestellt oder angeklagt wurden?",
+                              "Welche Statistik erfasst die Art der Erledigung eines Ermittlungsverfahrens?"
+                           ],
+                           "id": "krim-s3-B9-w1-a2",
+                           "richtig": [
+                              "die Staatsanwaltschaftsstatistik"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, Abgeurteilte und Verurteilte nach Paragraf und Art der Strafe.",
+                                 "richtig": true,
+                                 "text": "Die Strafverfolgungsstatistik zeigt, wie viele Personen abgeurteilt und verurteilt wurden und welche Strafe sie erhielten."
+                              },
+                              {
+                                 "begruendung": "Ja, seit 2001 auch Personen.",
+                                 "richtig": true,
+                                 "text": "Die Staatsanwaltschaftsstatistik zählt seit 2001 neben Verfahren auch Personen."
+                              },
+                              {
+                                 "begruendung": "Nein, Opferdaten stehen in der PKS; die Strafvollzugsstatistik zeigt die Belegung der Anstalten.",
+                                 "richtig": false,
+                                 "text": "Die Strafvollzugsstatistik enthält die Opferdaten der PKS."
+                              },
+                              {
+                                 "begruendung": "Nein, Freispruch oder Verurteilung steht erst in der Strafverfolgungsstatistik.",
+                                 "richtig": false,
+                                 "text": "Die PKS enthält auch Angaben zu Freisprüchen."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-B9-w1-a3",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Strafvollzugsstatistik",
+                              "Strafvollzugstatistik",
+                              "StVollzStat"
+                           ],
+                           "frage": "Welche Statistik zeigt die Belegung der Justizvollzugsanstalten?",
+                           "id": "krim-s3-B9-w1-a4",
+                           "musterloesung": "Die Strafvollzugsstatistik.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "krim-s3-B9-w1",
+                     "merke": "**PKS:** Fall-, Tatverdächtigen- und Opferdaten. **Staatsanwaltschaftsstatistik:** ermittelte Verfahren (seit 2001 auch Personen) und die **Art der Erledigung** (Einstellung, Anklage, Sonstiges). **Strafverfolgungsstatistik:** **Abgeurteilte und Verurteilte** nach Paragraf, Freispruch oder Verurteilung und **Art der Strafe**. **Strafvollzugsstatistik:** **Belegung** der Anstalten nach Art des Vollzugs.",
+                     "titel": "Inhalte der einzelnen Statistiken"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Wie ordnet die Statistik die Delikte zu?",
+                           "id": "krim-s3-B9-w2-a1",
+                           "paare": [
+                              {
+                                 "links": "PKS",
+                                 "rechts": "Schlüsselzahl (kriminologisch)"
+                              },
+                              {
+                                 "links": "Staatsanwaltschaftsstatistik",
+                                 "rechts": "nur Sachgebiete"
+                              },
+                              {
+                                 "links": "Strafverfolgungsstatistik",
+                                 "rechts": "Paragraf mit der schwersten Straftat"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "falsch": [
+                              "nur Verfahren",
+                              "nur Verurteilte",
+                              "Gefangene am Stichtag",
+                              "Sachgebiete"
+                           ],
+                           "fragen": [
+                              "Was ist die Erhebungseinheit der PKS?",
+                              "Was zählt die PKS?"
+                           ],
+                           "id": "krim-s3-B9-w2-a2",
+                           "richtig": [
+                              "Fälle (mit Echttäterzählung)"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-B9-w2-a3",
+                           "luecken": [
+                              [
+                                 "Schlüsselzahl",
+                                 "Schluesselzahl"
+                              ],
+                              [
+                                 "Sachgebieten",
+                                 "Sachgebiete"
+                              ],
+                              [
+                                 "Verfahren"
+                              ]
+                           ],
+                           "text": "Die PKS ordnet Delikte über eine {} zu, die Staatsanwaltschaftsstatistik nur nach {}. Die Staatsanwaltschaftsstatistik zählt {} und Personen.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Ergänze die Tabelle.",
+                           "id": "krim-s3-B9-w2-a4",
+                           "kopf": [
+                              "Statistik",
+                              "Deliktszuordnung",
+                              "Erhebungseinheit"
+                           ],
+                           "typ": "tabelle",
+                           "zeigen": 3,
+                           "zeilen": [
+                              [
+                                 "PKS",
+                                 {
+                                    "akzeptiert": [
+                                       "Schlüsselzahl",
+                                       "Schluesselzahl",
+                                       "kriminologische Schlüsselzahl"
+                                    ]
+                                 },
+                                 {
+                                    "akzeptiert": [
+                                       "Fälle",
+                                       "Fälle/Echttäterzählung",
+                                       "Faelle"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "Staatsanwaltschaftsstatistik",
+                                 {
+                                    "akzeptiert": [
+                                       "nur Sachgebiete",
+                                       "Sachgebiete"
+                                    ]
+                                 },
+                                 {
+                                    "akzeptiert": [
+                                       "Verfahren/Personen",
+                                       "Verfahren",
+                                       "Verfahren und Personen"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "Strafverfolgungsstatistik",
+                                 {
+                                    "akzeptiert": [
+                                       "Paragraf mit schwerster Straftat",
+                                       "Paragraph mit schwerster Straftat",
+                                       "schwerste Straftat",
+                                       "Paragraf",
+                                       "Paragraph"
+                                    ]
+                                 },
+                                 {
+                                    "akzeptiert": [
+                                       "Personen"
+                                    ]
+                                 }
+                              ]
+                           ]
+                        }
+                     ],
+                     "id": "krim-s3-B9-w2",
+                     "merke": "**Deliktszuordnung:** Die **PKS** ordnet alle Delikte über eine **Schlüsselzahl** (kriminologisch) zu, die **Staatsanwaltschaftsstatistik** nur nach **Sachgebieten**, die übrigen Statistiken nach dem **Paragrafen mit der schwersten Straftat**. **Erhebungseinheit:** PKS **Fälle/Echttäterzählung**, Staatsanwaltschaftsstatistik **Verfahren/Personen**, die übrigen **Personen**.",
+                     "titel": "Deliktszuordnung und Erhebungseinheit"
+                  }
+               ]
+            },
+            {
                "id": "krim-s3-B-mix2",
                "mix": [
                   "krim-s3-B6",
                   "krim-s3-B7",
                   "krim-s3-B8",
+                  "krim-s3-B9",
                   "krim-s3-B3",
                   "krim-s3-B4"
                ],
@@ -2714,29 +2974,12 @@
                            "typ": "single"
                         },
                         {
-                           "falsch": [
-                              "Es gab mehr Verurteilungen wegen Mordes.",
-                              "Die Polizei hat weniger Personal.",
-                              "Das Strafrecht wurde abgeschwächt.",
-                              "Mehr Opfer haben Anzeige erstattet."
-                           ],
-                           "fragen": [
-                              "In einem Jahr enthält die PKS mehr Totschlagsfälle. Welche Erklärung nennt die Vorlesung?",
-                              "Warum kann die Zahl registrierter Totschlagsdelikte steigen, ohne dass mehr getötet wird?"
-                           ],
-                           "id": "krim-s3-C5-w2-a2",
-                           "richtig": [
-                              "Es wurden mehr Obduktionen durchgeführt und so mehr nicht natürliche Tode aufgedeckt."
-                           ],
-                           "typ": "single"
-                        },
-                        {
                            "frage": "Welche Erklärung passt zur (fiktiven) Aussage?",
                            "id": "krim-s3-C5-w2-a3",
                            "paare": [
                               {
                                  "links": "mehr Sexualdelikte über Jahre",
-                                 "rechts": "mehr Aufmerksamkeit und Kontrollen"
+                                 "rechts": "mehr Aufmerksamkeit, Anzeigen und Gesetzesänderung 2016"
                               },
                               {
                                  "links": "BtMG-Unterschiede zwischen Bundesländern",
@@ -2744,28 +2987,132 @@
                               },
                               {
                                  "links": "mehr Totschlag in einem Jahr",
-                                 "rechts": "mehr Obduktionen"
+                                 "rechts": "Erfassung erst bei Ermittlungsende (Tatzeit-Problem)"
                               }
                            ],
                            "typ": "zuordnung"
                         },
                         {
-                           "erklaerung": "Die Vorlesung nennt als Beispiel für polizeiliche Schwerpunkte das proaktive Vorgehen im Drogenbereich.",
                            "fall": "Ein Landesinnenminister sagt: „Unsere PKS zeigt doppelt so viele BtMG-Verstöße wie im Nachbarland – bei uns wird also viel mehr gekifft.“",
                            "frage": "Bewerte die Aussage kriminologisch.",
                            "id": "krim-s3-C5-w2-a4",
                            "kernpunkte": [
-                              "Drogendelikte werden v. a. durch proaktive polizeiliche Kontrollen bekannt",
-                              "Unterschiede zeigen v. a. unterschiedliche Kontrollintensität/-strategien",
+                              "Drogendelikte sind opferlose Delikte und kommen v. a. durch polizeiliche Kontrollen ins Hellfeld",
+                              "Unterschiede zeigen v. a. unterschiedliche Kontrollintensität/Schwerpunktsetzung",
                               "PKS ist kein getreues Abbild; Konsum lässt sich nur über Dunkelfeldbefragungen schätzen"
                            ],
-                           "musterloesung": "Die Aussage ist nicht haltbar. Drogendelikte werden kaum angezeigt, sie werden durch polizeiliche Kontrollen bekannt. Mehr registrierte BtMG-Verstöße zeigen daher vor allem, dass im Land intensiver kontrolliert wird. Die PKS bildet die Registrierungstätigkeit ab, nicht den tatsächlichen Konsum; dafür bräuchte man Dunkelfelddaten.",
+                           "musterloesung": "Die Aussage ist nicht haltbar. Drogendelikte haben kein Opfer, das anzeigt; sie werden vor allem durch polizeiliche Kontrollen bekannt. Mehr registrierte BtMG-Verstöße zeigen daher vor allem, dass im Land intensiver kontrolliert wird bzw. die Polizei dort Schwerpunkte setzt. Die PKS bildet die Registrierungstätigkeit ab, nicht den tatsächlichen Konsum; dafür bräuchte man Dunkelfelddaten.",
                            "typ": "fall"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Nein, sie zeigen v. a. eine höhere polizeiliche Kontrollintensität.",
+                                 "richtig": false,
+                                 "text": "Mehr BtMG-Verstöße in einem Bundesland beweisen, dass dort mehr Drogen konsumiert werden."
+                              },
+                              {
+                                 "begruendung": "Ja, Verzerrungsfaktor Ermittlungsressourcen.",
+                                 "richtig": true,
+                                 "text": "Wo die Polizei Schwerpunkte setzt, wird das Hellfeld größer."
+                              },
+                              {
+                                 "begruendung": "Ja, neben Anzeigeverhalten, statistischer Erfassung und Änderung des Strafrechts.",
+                                 "richtig": true,
+                                 "text": "Kontrollstrategien gehören zu den vier Einflussfaktoren, die die Polizei selbst nennt."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-C5-w2-a5",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-C5-w2",
-                     "merke": "**BtMG-Unterschiede zwischen Bundesländern** zeigen nicht, dass dort mehr konsumiert wird, sondern v. a. **unterschiedliche Kontrollintensität** (proaktives Vorgehen der Polizei im Drogenbereich). **Mehr Totschlag in der PKS** eines Jahres kann z. B. an **mehr Obduktionen** liegen: Dann werden mehr nicht natürliche Tode aufgeklärt.",
-                     "titel": "BtMG und Totschlag"
+                     "merke": "**BtMG-Unterschiede zwischen Bundesländern** zeigen nicht, dass dort mehr konsumiert wird, sondern v. a. eine **unterschiedliche polizeiliche Kontrollintensität**: Wo die Polizei **Schwerpunkte** setzt und gezielt kontrolliert, wird mehr registriert (Hellfeld wächst).",
+                     "titel": "BtMG-Unterschiede"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "erklaerung": "Die Folie stellt die Aussage nur zur Diskussion; die Antwort ist aus den folgenden Folien (Tatzeit, Überbewertungstendenz) abgeleitet.",
+                           "falsch": [
+                              "Es gab mehr Verurteilungen wegen Mordes.",
+                              "Das Strafrecht wurde abgeschwächt.",
+                              "Die Polizei hat weniger Personal.",
+                              "Mehr Täter:innen wurden freigesprochen."
+                           ],
+                           "fragen": [
+                              "In einem Jahr enthält die PKS mehr Totschlagsfälle. Welche Erklärung lässt sich aus den Folien ableiten?",
+                              "Warum kann die Zahl registrierter Totschlagsdelikte steigen, ohne dass in dem Jahr mehr getötet wurde?"
+                           ],
+                           "id": "krim-s3-C5-w3-a1",
+                           "pruefen": true,
+                           "richtig": [
+                              "Die Fälle werden erst bei Ermittlungsende gezählt; die Taten können aus früheren Jahren stammen."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, Überbewertungstendenz bei schweren Straftaten.",
+                                 "richtig": true,
+                                 "text": "Ein versuchter Totschlag kann in der PKS stehen, obwohl später nur eine Körperverletzung festgestellt wird."
+                              },
+                              {
+                                 "begruendung": "Nein, erst bei Abschluss der polizeilichen Ermittlungen (PKS 2016: 24 % der Taten nicht im Jahr 2016).",
+                                 "richtig": false,
+                                 "text": "Die PKS zählt Fälle im Jahr der Tat."
+                              },
+                              {
+                                 "begruendung": "Nein, die PKS ist kein getreues Abbild; Erfassungszeitpunkt und Bewertung verzerren.",
+                                 "richtig": false,
+                                 "text": "Mehr Totschlagsfälle in der PKS beweisen, dass mehr getötet wurde."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-C5-w3-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "erklaerung": "Die Folie stellt die Aussage nur zur Diskussion; die Musterlösung stützt sich auf die Folien zu Tatzeit und Überbewertungstendenz.",
+                           "fall": "Eine Zeitung meldet: „Laut PKS gab es dieses Jahr 15 % mehr Totschlagsfälle – es wird also mehr getötet.“",
+                           "frage": "Bewerte die Meldung kriminologisch.",
+                           "id": "krim-s3-C5-w3-a3",
+                           "kernpunkte": [
+                              "PKS ist kein getreues Abbild der Kriminalität",
+                              "Tatzeit-Problem: Fälle zählen bei Ermittlungsende, Taten können aus Vorjahren stammen",
+                              "Überbewertungstendenz: versuchter Totschlag wird später oft nur Körperverletzung",
+                              "PKS zählt Tatverdacht, keine Verurteilungen"
+                           ],
+                           "musterloesung": "Die Meldung ist nicht haltbar. Die PKS ist kein getreues Abbild der Kriminalität. Fälle gehen erst bei Abschluss der Ermittlungen ein, sodass Taten aus früheren Jahren stammen können (PKS 2016: 24 % der Taten nicht im Berichtsjahr). Schwere Straftaten werden zudem überbewertet: Ein versuchter Totschlag stellt sich später oft nur als Körperverletzung heraus. Die PKS zählt nur den polizeilichen Tatverdacht.",
+                           "pruefen": true,
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-C5-w3-a4",
+                           "luecken": [
+                              [
+                                 "Ermittlungsende",
+                                 "Abschluss der Ermittlungen"
+                              ],
+                              [
+                                 "überbewertet",
+                                 "ueberbewertet"
+                              ],
+                              [
+                                 "Körperverletzung",
+                                 "KV"
+                              ]
+                           ],
+                           "text": "Mehr Totschlag in der PKS heißt nicht mehr Taten: Fälle zählen erst bei {}, und schwere Straftaten werden {}, z. B. versuchter Totschlag, der sich später als {} herausstellt.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "krim-s3-C5-w3",
+                     "merke": "„Mehr Totschlag in der PKS eines Jahres = mehr Taten“ stimmt so **nicht**: Fälle gehen erst bei **Ermittlungsende** in die PKS ein (**Tatzeit-Problem**, PKS 2016: 24 % der Taten nicht im Berichtsjahr), schwere Straftaten werden **überbewertet** (versuchter Totschlag, später nur Körperverletzung), und gezählt wird nur der **Tatverdacht**.",
+                     "titel": "Mehr Totschlag in der PKS"
                   }
                ]
             },
@@ -3116,6 +3463,87 @@
                ]
             },
             {
+               "id": "krim-s3-C8",
+               "titel": "Verurteilte nach Alter",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "elemente": [
+                              "Heranwachsende (18–20)",
+                              "Jugendliche (14–17)",
+                              "Erwachsene (ab 21)"
+                           ],
+                           "frage": "Ordne die Altersgruppen nach ihrer Verurteiltenziffer 2022, von der höchsten zur niedrigsten.",
+                           "id": "krim-s3-C8-w1-a1",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "falsch": [
+                              "Jugendliche (14–17) mit 876,4",
+                              "Erwachsene (ab 21) mit 876,4",
+                              "Jugendliche (14–17) mit 4.692",
+                              "Kinder (8–13) mit 475,8"
+                           ],
+                           "fragen": [
+                              "Welche Altersgruppe hat 2022 die höchste Verurteiltenziffer (VUZ)?",
+                              "Bei welcher Altersgruppe ist die VUZ deutscher Verurteilter am höchsten?"
+                           ],
+                           "id": "krim-s3-C8-w1-a2",
+                           "richtig": [
+                              "Heranwachsende (18–20) mit 876,4"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Ordne die VUZ 2022 zu.",
+                           "id": "krim-s3-C8-w1-a3",
+                           "paare": [
+                              {
+                                 "links": "Heranwachsende (18–20)",
+                                 "rechts": "876,4"
+                              },
+                              {
+                                 "links": "Jugendliche (14–17)",
+                                 "rechts": "475,8"
+                              },
+                              {
+                                 "links": "Erwachsene (ab 21)",
+                                 "rechts": "394,9"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, TVBZ Jugendliche 4.692, VUZ Heranwachsende 876,4.",
+                                 "richtig": true,
+                                 "text": "Bei der TVBZ liegen die Jugendlichen vorn, bei der VUZ die Heranwachsenden."
+                              },
+                              {
+                                 "begruendung": "Nein, Erwachsene liegen mit 394,9 am niedrigsten.",
+                                 "richtig": false,
+                                 "text": "Erwachsene haben die höchste Verurteiltenziffer."
+                              },
+                              {
+                                 "begruendung": "Ja, so ist die Verurteiltenziffer definiert.",
+                                 "richtig": true,
+                                 "text": "Die VUZ bezieht altersgleiche Verurteilte auf 100.000 altersgleiche Einwohner."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-C8-w1-a4",
+                           "typ": "richtigfalsch"
+                        }
+                     ],
+                     "id": "krim-s3-C8-w1",
+                     "merke": "**VUZ** der deutschen Verurteilten 2022 (Strafverfolgung, ohne Straßenverkehr): **Heranwachsende (18–20): 876,4** – am höchsten –, **Jugendliche (14–17): 475,8**, **Erwachsene (ab 21): 394,9**. Anders als bei der TVBZ (Jugendliche vorn) sind bei den Verurteilten die **Heranwachsenden** am höchsten belastet.",
+                     "titel": "VUZ 2022 nach Altersgruppen"
+                  }
+               ]
+            },
+            {
                "id": "krim-s3-C-mix2",
                "mix": [
                   "krim-s3-C1",
@@ -3123,7 +3551,8 @@
                   "krim-s3-C4",
                   "krim-s3-C5",
                   "krim-s3-C6",
-                  "krim-s3-C7"
+                  "krim-s3-C7",
+                  "krim-s3-C8"
                ],
                "titel": "🔀 Gemischt: Verzerrungen und Kennzahlen"
             }
@@ -4134,6 +4563,288 @@
                ]
             },
             {
+               "id": "krim-s3-D8",
+               "titel": "Verläufe einzelner Delikte",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Im Westen lag sie immer deutlich höher als im Osten.",
+                              "Ost und West lagen immer gleichauf.",
+                              "Im Osten stieg sie seit 2000 stetig an, im Westen fiel sie."
+                           ],
+                           "fragen": [
+                              "Wie verlief die HZ im Osten im Vergleich zum Westen seit 1982?",
+                              "Was zeigt der Ost-West-Vergleich der HZ (1982–2024)?"
+                           ],
+                           "id": "krim-s3-D8-w1-a1",
+                           "richtig": [
+                              "Im Osten lag sie lange deutlich höher (Spitze Mitte der 1990er), danach Annäherung."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, in Ost und West.",
+                                 "richtig": true,
+                                 "text": "Der schwere Diebstahl ist seit den 1990ern stark zurückgegangen."
+                              },
+                              {
+                                 "begruendung": "Nein, Gewalt bleibt auf niedrigem Niveau und fast gleich.",
+                                 "richtig": false,
+                                 "text": "Die HZ der Gewaltkriminalität ist seit 1982 stark angestiegen."
+                              },
+                              {
+                                 "begruendung": "Ja, nach der Spitze im Osten Mitte der 1990er.",
+                                 "richtig": true,
+                                 "text": "Die HZ in Ost und West hat sich angenähert."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-D8-w1-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "ablenker": [
+                              "Westen",
+                              "Betrug"
+                           ],
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-D8-w1-a3",
+                           "luecken": [
+                              [
+                                 "Osten"
+                              ],
+                              [
+                                 "Diebstahl"
+                              ],
+                              [
+                                 "Gewalt",
+                                 "Gewaltkriminalität"
+                              ]
+                           ],
+                           "text": "Die HZ lag im {} lange höher als im Westen. Der schwere {} ist seit den 1990ern stark gesunken, die {} bleibt auf niedrigem Niveau.",
+                           "typ": "lueckentext",
+                           "wortbank": true
+                        }
+                     ],
+                     "id": "krim-s3-D8-w1",
+                     "merke": "Die **HZ** (1982–2024) lag im **Osten** lange **deutlich höher** als im Westen, mit einer Spitze **Mitte der 1990er**; danach haben sich Ost und West **angenähert**. Der **schwere Diebstahl** ist seit den 1990ern **stark gesunken**, die **Gewalt** bleibt auf **niedrigem Niveau** und fast gleich.",
+                     "titel": "Ost und West seit 1982"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "stetiger Rückgang seit 2006",
+                              "gleichbleibend",
+                              "Rückgang bis 2015, danach starker Anstieg"
+                           ],
+                           "fragen": [
+                              "Wie entwickelte sich der Wohnungseinbruchdiebstahl seit 2006?",
+                              "Was zeigt die HZ des Wohnungseinbruchdiebstahls seit 2006?"
+                           ],
+                           "id": "krim-s3-D8-w2-a1",
+                           "richtig": [
+                              "starker Anstieg bis 2015, danach deutlicher Rückgang"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Ordne den Verlauf seit 2006 zu.",
+                           "id": "krim-s3-D8-w2-a2",
+                           "paare": [
+                              {
+                                 "links": "Wohnungseinbruchdiebstahl",
+                                 "rechts": "Anstieg bis 2015, dann Rückgang"
+                              },
+                              {
+                                 "links": "Rauschgiftkriminalität",
+                                 "rechts": "Anstieg bis etwa 2020, 2024 starker Rückgang"
+                              },
+                              {
+                                 "links": "Diebstahl aus Kfz",
+                                 "rechts": "Rückgang"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, nach einem Anstieg bis etwa 2020.",
+                                 "richtig": true,
+                                 "text": "Die Rauschgiftkriminalität ist 2024 stark zurückgegangen."
+                              },
+                              {
+                                 "begruendung": "Nein, er stieg bis 2015 stark an.",
+                                 "richtig": false,
+                                 "text": "Der Wohnungseinbruchdiebstahl hatte seinen Höchststand 2006."
+                              },
+                              {
+                                 "begruendung": "Nein, er ging zurück.",
+                                 "richtig": false,
+                                 "text": "Der Diebstahl aus Kfz ist seit 2006 gestiegen."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-D8-w2-a3",
+                           "typ": "richtigfalsch"
+                        }
+                     ],
+                     "id": "krim-s3-D8-w2",
+                     "merke": "Entwicklung der HZ ausgewählter Delikte **seit 2006** (2006 = 100): Der **Wohnungseinbruchdiebstahl** stieg bis **2015** stark an und ging danach deutlich zurück; die **Rauschgiftkriminalität** stieg bis etwa **2020** und fiel **2024** stark; der **Diebstahl aus Kfz** ging zurück.",
+                     "titel": "Einzelne Delikte seit 2006"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s3-D9",
+               "titel": "Junge Tatverdächtige im Zeitverlauf",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "um 2007/08",
+                              "2015",
+                              "nach der Corona-Pandemie",
+                              "Ende der 1980er"
+                           ],
+                           "fragen": [
+                              "Wann erreichte die TVBZ junger Deutscher beim schweren Diebstahl ihren Höhepunkt?",
+                              "In welcher Zeit war die TVBZ beim schweren Diebstahl junger Tatverdächtiger am höchsten?"
+                           ],
+                           "id": "krim-s3-D9-w1-a1",
+                           "richtig": [
+                              "Mitte der 1990er"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Wann lag der Höhepunkt der TVBZ junger Deutscher?",
+                           "id": "krim-s3-D9-w1-a2",
+                           "paare": [
+                              {
+                                 "links": "schwerer Diebstahl",
+                                 "rechts": "Mitte der 1990er"
+                              },
+                              {
+                                 "links": "Gewaltkriminalität",
+                                 "rechts": "um 2007/08"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, ihre Kurve liegt am höchsten.",
+                                 "richtig": true,
+                                 "text": "Beim schweren Diebstahl haben die 16- bis 17-Jährigen die höchste TVBZ."
+                              },
+                              {
+                                 "begruendung": "Nein, sie sinkt seit dem Höhepunkt Mitte der 1990er stark.",
+                                 "richtig": false,
+                                 "text": "Die TVBZ beim schweren Diebstahl steigt seit den 1990ern stetig."
+                              },
+                              {
+                                 "begruendung": "Ja, danach Rückgang bis etwa 2015.",
+                                 "richtig": true,
+                                 "text": "Bei der Gewaltkriminalität lag der Höhepunkt um 2007/08."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-D9-w1-a3",
+                           "typ": "richtigfalsch"
+                        }
+                     ],
+                     "id": "krim-s3-D9-w1",
+                     "merke": "**TVBZ** junger deutscher Tatverdächtiger: Beim **schweren Diebstahl** lag der Höhepunkt **Mitte der 1990er** (16- bis 17-Jährige am höchsten), seitdem sank sie **stark**. Bei der **Gewaltkriminalität** lag der Höhepunkt **um 2007/08**, danach ging sie bis etwa 2015 zurück.",
+                     "titel": "Schwerer Diebstahl und Gewalt"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Die Polizei hat mehr kontrolliert.",
+                              "Das Jugendstrafrecht wurde verschärft.",
+                              "Es wurden mehr Anzeigen erstattet."
+                           ],
+                           "fragen": [
+                              "Warum sank die Delinquenz junger Menschen während der Corona-Pandemie?",
+                              "Womit erklärt die Vorlesung den Rückgang der Jugenddelinquenz in der Corona-Zeit?"
+                           ],
+                           "id": "krim-s3-D9-w2-a1",
+                           "richtig": [
+                              "Kontaktreduzierende Maßnahmen sanktionierten Freizeitaktivitäten und das unbeaufsichtigte Ansammeln im öffentlichen Raum."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, das zeigt die TVBZ Gewaltkriminalität.",
+                                 "richtig": true,
+                                 "text": "Nach der Corona-Pandemie ist die Kinder- und Jugendgewalt angestiegen."
+                              },
+                              {
+                                 "begruendung": "Nein, sie sank wegen der kontaktreduzierenden Maßnahmen.",
+                                 "richtig": false,
+                                 "text": "Während der Pandemie stieg die Jugenddelinquenz stark an."
+                              },
+                              {
+                                 "begruendung": "Ja, bei Kindern gab es dagegen noch einen Zuwachs von 3,3 %.",
+                                 "richtig": true,
+                                 "text": "2025 ist die Zahl gewalttätiger Jugendlicher um 7,4 % gesunken."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-D9-w2-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-D9-w2-a3",
+                           "luecken": [
+                              [
+                                 "sank",
+                                 "sinkt",
+                                 "fiel"
+                              ],
+                              [
+                                 "kontaktreduzierende",
+                                 "kontaktreduzierenden"
+                              ],
+                              [
+                                 "angestiegen",
+                                 "gestiegen"
+                              ]
+                           ],
+                           "text": "Während der Corona-Pandemie {} die Delinquenz junger Menschen, weil {} Maßnahmen Treffen im öffentlichen Raum sanktionierten. Danach ist die Kinder- und Jugendgewalt {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Beschreibe die Entwicklung der Jugendgewalt rund um die Corona-Pandemie und erkläre sie.",
+                           "id": "krim-s3-D9-w2-a4",
+                           "kernpunkte": [
+                              "während Corona sank die Delinquenz weiter",
+                              "Grund: kontaktreduzierende Maßnahmen, Freizeitaktivitäten und unbeaufsichtigtes Ansammeln im öffentlichen Raum sanktioniert",
+                              "nach der Pandemie Anstieg der Kinder- und Jugendgewalt"
+                           ],
+                           "musterloesung": "Während der Corona-Pandemie sank die Delinquenz junger Menschen weiter. Grund waren die kontaktreduzierenden Maßnahmen: Freizeitaktivitäten und das unbeaufsichtigte Ansammeln von Jugendlichen im öffentlichen Raum wurden sanktioniert, es gab also weniger Tatgelegenheiten. Nach der Pandemie ist die Kinder- und Jugendgewalt wieder angestiegen.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s3-D9-w2",
+                     "merke": "**Während der Corona-Pandemie** sank die Delinquenz junger Menschen weiter, weil **kontaktreduzierende Maßnahmen** Freizeitaktivitäten und das **unbeaufsichtigte Ansammeln** von Jugendlichen im öffentlichen Raum sanktionierten. **Nach der Pandemie** ist die **Kinder- und Jugendgewalt angestiegen**; 2025 wuchs die Zahl gewalttätiger Kinder nur noch um **3,3 %** (2024: +11,3 %), bei Jugendlichen gab es einen **Rückgang um 7,4 %**.",
+                     "titel": "Corona und danach"
+                  }
+               ]
+            },
+            {
                "id": "krim-s3-D-mix2",
                "mix": [
                   "krim-s3-D1",
@@ -4141,7 +4852,9 @@
                   "krim-s3-D3",
                   "krim-s3-D5",
                   "krim-s3-D6",
-                  "krim-s3-D7"
+                  "krim-s3-D7",
+                  "krim-s3-D8",
+                  "krim-s3-D9"
                ],
                "titel": "🔀 Gemischt: Hellfeld gesamt"
             }
@@ -4202,10 +4915,21 @@
                            ],
                            "musterloesung": "Die PKS zeigt nur das Hellfeld und ist als Indikator für Veränderungen und für die Wirkung von Handlungskonzepten unzureichend; Befragungen erlauben es, Opfererlebnisse mit dem Anzeigeverhalten zu vergleichen. Offizielle Statistiken sagen nichts über die Ursachen von Veränderungen; Befragungen erheben Einstellungen, Normen, Werte und Lebensbedingungen. Weichere Formen von Gewalt, etwa in der Schule, fehlen in den Statistiken. Außerdem decken Befragungen Fehlentwicklungen, Stigmatisierungen und Medienklischees auf und ermöglichen gezielte Prävention sowie die Analyse von Risiko- und Schutzfaktoren.",
                            "typ": "offen"
+                        },
+                        {
+                           "akzeptiert": [
+                              "multimodale Kontrastierung",
+                              "Kontrastierung",
+                              "multimodale Kontrastierung über Befragungsdaten"
+                           ],
+                           "frage": "Wie nennt die Vorlesung den Vergleich von Opfererlebnissen mit dem Anzeigeverhalten bzw. von Tathandeln mit Polizeikontakten über Befragungsdaten?",
+                           "id": "krim-s3-E1-w1-a4",
+                           "musterloesung": "Multimodale Kontrastierung.",
+                           "typ": "begriff"
                         }
                      ],
                      "id": "krim-s3-E1-w1",
-                     "merke": "Die **PKS** ist als **Indikator für Veränderungen** und für die **Wirkung von Handlungskonzepten unzureichend**. Offizielle Statistiken sagen nichts über die **Prozesse hinter Veränderungen** und kaum etwas über **weichere Formen von Gewalt** (z. B. in der Schule). Befragungen erheben **Einstellungen, Normen, Werte und Lebensbedingungen** direkt.",
+                     "merke": "Die **PKS** ist als **Indikator für Veränderungen** und für die **Wirkung von Handlungskonzepten unzureichend**; Befragungen erlauben eine **multimodale Kontrastierung** (Opfererlebnisse ↔ Anzeigeverhalten, Tathandeln ↔ Polizeikontakte). Offizielle Statistiken sagen nichts über die **Prozesse hinter Veränderungen** und kaum etwas über **weichere Formen von Gewalt** (z. B. in der Schule). Befragungen erheben **Einstellungen, Normen, Werte und Lebensbedingungen** direkt.",
                      "titel": "Was Statistiken nicht leisten"
                   },
                   {
@@ -5236,6 +5960,77 @@
                ]
             },
             {
+               "id": "krim-s3-F3b",
+               "titel": "Niedersachsensurvey: Eigentumsdelikte",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "Kfz-Diebstahl",
+                              "Raub",
+                              "Einbruch"
+                           ],
+                           "frage": "Welche Eigentumsdelikte geben Neuntklässler:innen im Niedersachsensurvey 2024 am häufigsten an?",
+                           "id": "krim-s3-F3b-w1-a1",
+                           "richtig": [
+                              "Fahren ohne gültigen Fahrschein im ÖPNV",
+                              "illegales Downloaden"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, 35,3 % gegenüber 27,0 %.",
+                                 "richtig": true,
+                                 "text": "Illegales Downloaden war 2013 häufiger als 2024."
+                              },
+                              {
+                                 "begruendung": "Ja, 27,2 %.",
+                                 "richtig": true,
+                                 "text": "Rund ein Viertel der Neuntklässler:innen ist 2024 ohne Fahrschein gefahren."
+                              },
+                              {
+                                 "begruendung": "Nein, alle 2 bis 3 Jahre (2013, 2015, 2017, 2019, 2022, 2024).",
+                                 "richtig": false,
+                                 "text": "Der Niedersachsensurvey wird jedes Jahr durchgeführt."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-F3b-w1-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-F3b-w1-a3",
+                           "luecken": [
+                              [
+                                 "27,2",
+                                 "27.2"
+                              ],
+                              [
+                                 "Downloaden",
+                                 "Herunterladen"
+                              ],
+                              [
+                                 "35,3",
+                                 "35.3"
+                              ]
+                           ],
+                           "text": "Im Niedersachsensurvey 2024 gaben {} % an, ohne Fahrschein gefahren zu sein, und 27,0 % illegales {}. 2013 waren es beim Downloaden noch {} %.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "krim-s3-F3b-w1",
+                     "merke": "Im **Niedersachsensurvey 2024** (12-Monats-Prävalenz der Täter:innen) sind die häufigsten Eigentumsdelikte **Fahren ohne Fahrschein im ÖPNV (27,2 %)** und **illegales Downloaden (27,0 %**, 2013 noch 35,3 %). Erhoben wurde 2013, 2015, 2017, 2019, 2022 und 2024.",
+                     "titel": "Häufigste Eigentumsdelikte"
+                  }
+               ]
+            },
+            {
                "id": "krim-s3-F4",
                "titel": "Elterliche Gewalt und Delinquenz",
                "wissen": [
@@ -5552,6 +6347,7 @@
                   "krim-s3-F1",
                   "krim-s3-F2",
                   "krim-s3-F3",
+                  "krim-s3-F3b",
                   "krim-s3-F4",
                   "krim-s3-F5",
                   "krim-s3-F6"
@@ -5791,406 +6587,6 @@
          "id": "krim-s3-G",
          "level": [
             {
-               "id": "krim-s3-G1",
-               "titel": "Wie die Polizei Taten ins Hellfeld bringt",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "mildere Strafen",
-                              "Abschaffung der PKS",
-                              "weniger Kontrollen"
-                           ],
-                           "frage": "Wodurch kann die Polizei Taten ins Hellfeld bringen?",
-                           "id": "krim-s3-G1-w1-a1",
-                           "richtig": [
-                              "mehr Personal und Kontrolltätigkeit",
-                              "Schwerpunkte auf bestimmte Deliktsbereiche und Tätergruppen",
-                              "bessere Spurensicherung und -auswertung",
-                              "bessere Vernehmungen"
-                           ],
-                           "typ": "multi"
-                        },
-                        {
-                           "falsch": [
-                              "Ladendiebstahl in Kaufhäusern",
-                              "Fahrraddiebstahl an Bahnhöfen",
-                              "Beleidigungen im Internet",
-                              "Steuerhinterziehung"
-                           ],
-                           "fragen": [
-                              "Welches Beispiel nennt die Vorlesung für einen polizeilichen Schwerpunkt?",
-                              "In welchem Bereich geht die Polizei laut Vorlesung proaktiv vor?"
-                           ],
-                           "id": "krim-s3-G1-w1-a2",
-                           "richtig": [
-                              "proaktives Vorgehen im Drogenbereich"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja, so die Vorlesung.",
-                                 "richtig": true,
-                                 "text": "Der Einfluss der Online-Anzeige auf das Hellfeld ist bisher unbekannt."
-                              },
-                              {
-                                 "begruendung": "Nein, bessere Spurensicherung, Spurenauswertung und Vernehmung bringen mehr Taten ins Hellfeld.",
-                                 "richtig": false,
-                                 "text": "Qualitative Verbesserungen der Polizeiarbeit haben keinen Einfluss auf das Hellfeld."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-G1-w1-a3",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "frage": "Wie kann die Polizei Einfluss auf die Entdeckungswahrscheinlichkeit nehmen und Taten ins Hellfeld bringen?",
-                           "id": "krim-s3-G1-w1-a4",
-                           "kernpunkte": [
-                              "Einsatz polizeilicher Ressourcen (Personal, Kontrolltätigkeit)",
-                              "Schwerpunkte auf Deliktsbereiche/Tätergruppen, z. B. proaktiv im Drogenbereich",
-                              "qualitative Verbesserung: Spurensicherung, Spurenauswertung, Vernehmung",
-                              "Einfluss der Online-Anzeige bisher unbekannt"
-                           ],
-                           "musterloesung": "Die Polizei kann mehr Personal einsetzen und mehr kontrollieren. Sie kann Schwerpunkte auf bestimmte Deliktsbereiche und Tätergruppen legen, etwa mit proaktivem Vorgehen im Drogenbereich. Und sie kann ihre Arbeit qualitativ verbessern (Spurensicherung, Spurenauswertung, Vernehmung). Wie sich die Online-Anzeige auswirkt, ist bisher unbekannt.",
-                           "typ": "offen"
-                        }
-                     ],
-                     "id": "krim-s3-G1-w1",
-                     "merke": "Die Polizei bringt Taten ins Hellfeld durch: **Änderungen im Einsatz von Ressourcen** (Personal, Kontrolltätigkeit), **Schwerpunkte** auf Deliktsbereiche und Tätergruppen (z. B. **proaktives Vorgehen im Drogenbereich**) und **qualitative Verbesserung** (Spurensicherung, Spurenauswertung, Vernehmung). Der **Einfluss der Online-Anzeige** ist **bisher unbekannt**.",
-                     "titel": "Ressourcen, Schwerpunkte, Qualität"
-                  }
-               ]
-            },
-            {
-               "id": "krim-s3-G2",
-               "titel": "Das Modell der Einflussfaktoren",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Wie wirkt welche Institution im Modell?",
-                           "id": "krim-s3-G2-w1-a1",
-                           "paare": [
-                              {
-                                 "links": "Polizei",
-                                 "rechts": "Abschreckung sowie Aufklärung/Ermittlung"
-                              },
-                              {
-                                 "links": "Staatsanwaltschaft",
-                                 "rechts": "Einstellungs- und Anklagepraxis"
-                              },
-                              {
-                                 "links": "Gericht",
-                                 "rechts": "Strafzumessungspraxis"
-                              },
-                              {
-                                 "links": "Gesellschaft",
-                                 "rechts": "Ökonomie, Sozialkapital, Erziehung, Anzeigeverhalten"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "falsch": [
-                              "allein aus dem Verhalten der Täter:innen",
-                              "allein aus den Entscheidungen der Gerichte",
-                              "aus den Ergebnissen der Opferbefragungen",
-                              "aus der Bevölkerungsgröße"
-                           ],
-                           "fragen": [
-                              "Woraus ergibt sich laut Modell die registrierte Kriminalität?",
-                              "Was bestimmt nach dem Modell der Vorlesung das Hellfeld?"
-                           ],
-                           "id": "krim-s3-G2-w1-a2",
-                           "richtig": [
-                              "aus Wechselwirkungen zwischen Gesellschaft und den Institutionen der formellen Sozialkontrolle"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-G2-w1-a3",
-                           "luecken": [
-                              [
-                                 "Wechselwirkungen",
-                                 "Wechselwirkung"
-                              ],
-                              [
-                                 "formellen"
-                              ]
-                           ],
-                           "text": "Die registrierte Kriminalität ergibt sich aus {} zwischen Gesellschaft und den Institutionen der {} Sozialkontrolle.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja, so im Modell.",
-                                 "richtig": true,
-                                 "text": "Verurteilten- und Haftquote wirken über Abschreckung und Inkapazitation zurück auf die Kriminalität."
-                              },
-                              {
-                                 "begruendung": "Ja, das ist ein weiterer Weg im System.",
-                                 "richtig": true,
-                                 "text": "Eine Geldstrafe kann über die Ersatzfreiheitsstrafe zur Inhaftierung führen."
-                              },
-                              {
-                                 "begruendung": "Nein, z. B. über Sensibilisierung und Anzeigeverhalten.",
-                                 "richtig": false,
-                                 "text": "Die Gesellschaft hat im Modell keinen Einfluss auf das Hellfeld."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-G2-w1-a4",
-                           "typ": "richtigfalsch"
-                        }
-                     ],
-                     "id": "krim-s3-G2-w1",
-                     "merke": "Die **Gesellschaft** (Ökonomie, soziale Bindung/Sozialkapital, Bildung und Erziehung, Sensibilisierung/Anzeigeverhalten) wirkt auf Kriminalität und Hellfeld. **Polizei** wirkt über **Abschreckung** auf die Kriminalität und über **Aufklärung/Ermittlung** auf das Hellfeld; **StA** über Einstellungs- und Anklagepraxis; **Gericht** über die **Strafzumessungspraxis**. → Die **registrierte Kriminalität** ergibt sich aus **Wechselwirkungen zwischen Gesellschaft und den Institutionen der formellen Sozialkontrolle**.",
-                     "titel": "Gesellschaft und Institutionen"
-                  }
-               ]
-            },
-            {
-               "id": "krim-s3-G3",
-               "titel": "Hellfeld und Dunkelfeld im Vergleich",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Hellfeld oder Dunkelfeld?",
-                           "id": "krim-s3-G3-w1-a1",
-                           "items": [
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "PKS"
-                              },
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "Strafverfolgungsstatistik"
-                              },
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "Arbeitsnachweis der Institutionen"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "SKiD"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "Niedersachsensurvey"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "Annäherung an das „wahre“ Ausmaß"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "selbstberichtete Taten und Opfererlebnisse"
-                              }
-                           ],
-                           "kategorien": [
-                              "Hellfeld",
-                              "Dunkelfeld"
-                           ],
-                           "typ": "beispiel"
-                        },
-                        {
-                           "falsch": [
-                              "genaues Bild der tatsächlichen Kriminalität",
-                              "Annäherung an das „wahre“ Ausmaß",
-                              "Infos über Einstellungen und Lebensbedingungen",
-                              "Messung der Opfererfahrungen"
-                           ],
-                           "fragen": [
-                              "Was ist die Aussagekraft der Kriminal- und Rechtspflegestatistiken?",
-                              "Wofür stehen die Hellfeldstatistiken vor allem?"
-                           ],
-                           "id": "krim-s3-G3-w1-a2",
-                           "richtig": [
-                              "Arbeitsnachweis bzw. Logbuch der Registrierungstätigkeit der Institutionen"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Ergänze den Vergleich.",
-                           "id": "krim-s3-G3-w1-a3",
-                           "kopf": [
-                              "Merkmal",
-                              "Hellfeld",
-                              "Dunkelfeld"
-                           ],
-                           "typ": "tabelle",
-                           "zeigen": 3,
-                           "zeilen": [
-                              [
-                                 "Was wird erfasst?",
-                                 {
-                                    "akzeptiert": [
-                                       "registrierte Kriminalität",
-                                       "Registrierte Kriminalität"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
-                                       "selbstberichtete Taten und Opfererlebnisse",
-                                       "Opfererlebnisse",
-                                       "selbstberichtete Taten"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Beispiele",
-                                 {
-                                    "akzeptiert": [
-                                       "PKS",
-                                       "Strafverfolgungsstatistik"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
-                                       "SKiD",
-                                       "Niedersachsensurvey"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Aussagekraft",
-                                 {
-                                    "akzeptiert": [
-                                       "Arbeitsnachweis",
-                                       "Logbuch",
-                                       "Arbeitsnachweis der Institutionen"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
-                                       "Annäherung an das wahre Ausmaß",
-                                       "Annäherung"
-                                    ]
-                                 }
-                              ]
-                           ]
-                        }
-                     ],
-                     "id": "krim-s3-G3-w1",
-                     "merke": "**Hellfeld** (Kriminal- und Rechtspflegestatistiken: PKS, StA-, Strafverfolgungs-, Strafvollzugsstatistik) erfasst **registrierte Kriminalität** und ist ein **Arbeitsnachweis bzw. Logbuch** der Institutionen. **Dunkelfeld** (Täter- und Opferbefragungen: SKiD, Niedersachsensurvey) erfasst **selbstberichtete Taten und Opfererlebnisse** und ist eine **Annäherung an das „wahre“ Ausmaß** mit Infos zu Anzeigeverhalten, Ursachen, Einstellungen und Lebensbedingungen.",
-                     "titel": "Was erfasst wird und was es aussagt"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Verzerrung im Hellfeld oder im Dunkelfeld?",
-                           "id": "krim-s3-G3-w2-a1",
-                           "items": [
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "Kontrollintensität"
-                              },
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "Erfassungsregeln"
-                              },
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "Tatzeit-Problematik"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "Teleskopieren"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "soziale Erwünschtheit"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "Verständlichkeit des Fragebogens"
-                              }
-                           ],
-                           "kategorien": [
-                              "Hellfeld",
-                              "Dunkelfeld"
-                           ],
-                           "typ": "beispiel"
-                        },
-                        {
-                           "frage": "Blinder Fleck des Hellfelds oder des Dunkelfelds?",
-                           "id": "krim-s3-G3-w2-a2",
-                           "items": [
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "absolutes Dunkelfeld"
-                              },
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "Staatsschutzdelikte"
-                              },
-                              {
-                                 "kategorie": "Hellfeld",
-                                 "text": "Steuerdelikte"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "opferlose Delikte"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "schwer erreichbare Gruppen"
-                              },
-                              {
-                                 "kategorie": "Dunkelfeld",
-                                 "text": "„Kriminalität der Mächtigen“"
-                              }
-                           ],
-                           "kategorien": [
-                              "Hellfeld",
-                              "Dunkelfeld"
-                           ],
-                           "typ": "beispiel"
-                        },
-                        {
-                           "falsch": [
-                              "laufend und jährlich als Vollerhebung",
-                              "nur einmal pro Jahrzehnt",
-                              "täglich durch die Polizei",
-                              "nur bei Gerichtsverfahren"
-                           ],
-                           "fragen": [
-                              "Wie werden Dunkelfelddaten erhoben?",
-                              "Was unterscheidet die Erhebung im Dunkelfeld von der im Hellfeld?"
-                           ],
-                           "id": "krim-s3-G3-w2-a3",
-                           "richtig": [
-                              "unregelmäßig bzw. alle 2–4 Jahre, mit Stichproben"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Vergleiche Hellfeld- und Dunkelfelddaten hinsichtlich ihrer zentralen Verzerrungen und blinden Flecken.",
-                           "id": "krim-s3-G3-w2-a4",
-                           "kernpunkte": [
-                              "Hellfeld-Verzerrungen: Anzeigeverhalten, Kontrollintensität, Erfassungsregeln, Gesetzesänderungen, Tatzeit-Problematik",
-                              "Dunkelfeld-Verzerrungen: Erinnerungslücken, Teleskopieren, soziale Erwünschtheit, Falschangaben, Verständlichkeit",
-                              "Hellfeld blind für absolutes Dunkelfeld und nicht erfasste Bereiche (Staatsschutz, Verkehr, Finanzen, Steuern)",
-                              "Dunkelfeld blind für opferlose Delikte, schwer erreichbare Gruppen, „Kriminalität der Mächtigen“"
-                           ],
-                           "musterloesung": "Hellfelddaten sind verzerrt durch Anzeigeverhalten, Kontrollintensität, Erfassungsregeln, Gesetzesänderungen und die Tatzeit-Problematik; sie sehen das absolute Dunkelfeld nicht und erfassen Staatsschutz-, Verkehrs-, Finanz- und Steuerdelikte nicht. Dunkelfelddaten sind verzerrt durch Erinnerungslücken, Teleskopieren, soziale Erwünschtheit, Falschangaben und Verständlichkeitsprobleme; sie erfassen opferlose Delikte, schwer erreichbare Gruppen und die „Kriminalität der Mächtigen“ kaum.",
-                           "typ": "offen"
-                        }
-                     ],
-                     "id": "krim-s3-G3-w2",
-                     "merke": "**Verzerrungen:** Hellfeld – **Anzeigeverhalten, Kontrollintensität, Erfassungsregeln, Gesetzesänderungen, Tatzeit-Problematik**; Dunkelfeld – **Erinnerungslücken, Teleskopieren, soziale Erwünschtheit, Falschangaben, Verständlichkeit**. **Blinde Flecken:** Hellfeld – **absolutes Dunkelfeld**, Staatsschutz-, Verkehrs-, Finanz- und Steuerdelikte; Dunkelfeld – **opferlose Delikte, schwer erreichbare Gruppen, „Kriminalität der Mächtigen“**. **Erhebung:** Hellfeld **laufend (jährlich)**, Dunkelfeld **unregelmäßig bzw. alle 2–4 Jahre, Stichproben**.",
-                     "titel": "Verzerrungen, blinde Flecken, Erhebung"
-                  }
-               ]
-            },
-            {
                "id": "krim-s3-G4",
                "titel": "Take Home Messages",
                "wissen": [
@@ -6324,17 +6720,137 @@
                ]
             },
             {
+               "id": "krim-s3-G5",
+               "titel": "Befragungen und Einflussfaktoren",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "die genaue Zahl der Verurteilten",
+                              "die Belegung der Gefängnisse",
+                              "die Aufklärungsquote der Polizei"
+                           ],
+                           "frage": "Welche Informationen können Befragungen laut Take Home Messages erheben?",
+                           "id": "krim-s3-G5-w1-a1",
+                           "richtig": [
+                              "Anzeigeverhalten und Polizeikontakte",
+                              "familiäres und soziales Umfeld",
+                              "Einstellungen, Norm- und Wertvorstellungen",
+                              "persönliche Kompetenzen"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "falsch": [
+                              "die PKS ersetzen",
+                              "Tatverdächtige ermitteln",
+                              "Strafen festlegen"
+                           ],
+                           "fragen": [
+                              "Wozu dienen die zusätzlichen Informationen aus Befragungen?",
+                              "Was ermöglichen Befragungsdaten zu Umfeld, Einstellungen und Kompetenzen?"
+                           ],
+                           "id": "krim-s3-G5-w1-a2",
+                           "richtig": [
+                              "Ursachen von Kriminalität erkennen und theoretische Annahmen überprüfen"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-G5-w1-a3",
+                           "luecken": [
+                              [
+                                 "Polizeikontakten",
+                                 "Polizeikontakte"
+                              ],
+                              [
+                                 "Umfeld"
+                              ],
+                              [
+                                 "Ursachen"
+                              ]
+                           ],
+                           "text": "Befragungen erheben Informationen zum Anzeigeverhalten und zu {}, zum familiären und sozialen {} sowie zu Einstellungen. So lassen sich {} von Kriminalität erkennen und theoretische Annahmen überprüfen.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "krim-s3-G5-w1",
+                     "merke": "Mit **Befragungen** lassen sich Informationen zum **Anzeigeverhalten** und zu **Polizeikontakten** erheben, außerdem zum **familiären und sozialen Umfeld**, zu **Einstellungen, Norm- und Wertvorstellungen** und **persönlichen Kompetenzen**. So gewinnt man Erkenntnisse über die **Ursachen von Kriminalität** und kann **theoretische Annahmen** zur Entwicklung devianten Verhaltens **überprüfen**.",
+                     "titel": "Was Befragungen zusätzlich liefern"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "nur vom Verhalten der Täter:innen",
+                              "nur von der Zahl der Einwohner",
+                              "allein von Dunkelfeldbefragungen"
+                           ],
+                           "fragen": [
+                              "Wovon hängt die registrierte Hellfeldkriminalität laut Take Home Messages zusätzlich ab?",
+                              "Was beeinflusst neben gesellschaftlichen Faktoren die registrierte Kriminalität?"
+                           ],
+                           "id": "krim-s3-G5-w2-a1",
+                           "richtig": [
+                              "von Wechselwirkungen zwischen den Institutionen der formellen Sozialkontrolle"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-G5-w2-a2",
+                           "luecken": [
+                              [
+                                 "individuelle"
+                              ],
+                              [
+                                 "Hellfeldkriminalität",
+                                 "Kriminalität"
+                              ],
+                              [
+                                 "formellen",
+                                 "formelle"
+                              ]
+                           ],
+                           "text": "Auf das „wahre“ Ausmaß der Kriminalität wirken gesellschaftliche und {} Einflussfaktoren. Die registrierte {} hängt zusätzlich von Wechselwirkungen zwischen den Institutionen der {} Sozialkontrolle ab.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Nein, von einem sehr breiten Spektrum gesellschaftlicher und individueller Faktoren.",
+                                 "richtig": false,
+                                 "text": "Das „wahre“ Ausmaß der Kriminalität hängt nur von einem einzigen Faktor ab."
+                              },
+                              {
+                                 "begruendung": "Ja, die registrierte Kriminalität hängt von Wechselwirkungen zwischen den Institutionen der formellen Sozialkontrolle ab.",
+                                 "richtig": true,
+                                 "text": "Polizei, Staatsanwaltschaft und Gerichte beeinflussen gemeinsam, was als Kriminalität registriert wird."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-G5-w2-a3",
+                           "typ": "richtigfalsch"
+                        }
+                     ],
+                     "id": "krim-s3-G5-w2",
+                     "merke": "Auf das **„wahre“ Ausmaß** der Kriminalität wirkt ein **sehr breites Spektrum gesellschaftlicher und individueller Einflussfaktoren**. Die **registrierte Hellfeldkriminalität** hängt zusätzlich von **Wechselwirkungen zwischen den Institutionen der formellen Sozialkontrolle** ab.",
+                     "titel": "Breites Spektrum und Wechselwirkungen"
+                  }
+               ]
+            },
+            {
                "id": "krim-s3-G-mix1",
                "mix": [
-                  "krim-s3-G1",
-                  "krim-s3-G2",
-                  "krim-s3-G3",
-                  "krim-s3-G4"
+                  "krim-s3-G4",
+                  "krim-s3-G5"
                ],
                "titel": "🔀 Gemischt: Bilanz"
             }
          ],
-         "titel": "Einflussfaktoren und Bilanz"
+         "titel": "Bilanz"
       }
    ]
 }
