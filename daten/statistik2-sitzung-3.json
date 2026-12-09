@@ -5,7 +5,9 @@
  "titel": "Laplace-Regel und diskrete Zufallsvariablen: Verteilung, Verteilungsfunktion, Erwartungswert, Varianz",
  "kurztitel": "Sitzung 3",
  "quelle": [
-  "Statistik 2/S2_Sitzung03_DiskreteZufallsvariablen.md"
+  "Statistik 2/S2_Sitzung03_DiskreteZufallsvariablen.md",
+  "Statistik 2/S2_Sitzung03_DiskreteZufallsvariable_Komplett.pdf",
+  "Statistik 2/Übungsaufgaben + Lösungen/Musterlösung 3.pdf"
  ],
  "verarbeitet": "2026-11-18",
  "sprache": "de",
@@ -132,7 +134,12 @@
          ],
          "zeigen": 3
         }
-       ]
+       ],
+       "seiten": [
+        2,
+        3
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -214,7 +221,12 @@
          ],
          "musterloesung": "1 − 5/10 = **0,5**."
         }
-       ]
+       ],
+       "seiten": [
+        2,
+        3
+       ],
+       "quelleNr": 2
       },
       {
        "id": "stat2-s3-A1b-w2",
@@ -272,7 +284,12 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        2,
+        3
+       ],
+       "quelleNr": 2
       }
      ]
     },
@@ -342,7 +359,12 @@
          ],
          "musterloesung": "Die Laplace-Regel setzt gleichwahrscheinliche Elementarereignisse voraus – die Farben sind es nicht. Elementarereignis ist jede einzelne Kugel: n(Ω) = 100, n(rot) = 20, also P(rot) = 20/100 = 0,2."
         }
-       ]
+       ],
+       "seiten": [
+        4,
+        5
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -416,7 +438,11 @@
          ],
          "musterloesung": "Die Laplace-Regel ist eine Regel zur Berechnung von Wahrscheinlichkeiten, die nur bei gleichwahrscheinlichen Elementarereignissen gilt. Das Konzept „Wahrscheinlichkeit“ steckt in dieser Voraussetzung schon drin („gleichwahrscheinlich“) – ein Zirkelschluss. Deshalb ist sie keine Definition."
         }
-       ]
+       ],
+       "seiten": [
+        6
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -568,7 +594,11 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        7
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -658,7 +688,11 @@
          ],
          "musterloesung": "Eine Zufallsvariable ist eine regelgeleitete Zuordnungsvorschrift, die jedem Element aus Ω nach einer eindeutig definierten Regel eine Zahl zuweist."
         }
-       ]
+       ],
+       "seiten": [
+        14
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-B2-w2",
@@ -739,7 +773,12 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        13,
+        14
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -859,7 +898,13 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        8,
+        9,
+        10
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-B3-w2",
@@ -949,7 +994,11 @@
          ],
          "musterloesung": "Die Zufallsvariable wird mit einem Großbuchstaben notiert (X, Y, Z), ihre Realisationen mit Kleinbuchstaben (x, y, z bzw. xᵢ). Beispiel: X = Augenzahl, x₃ = 3."
         }
-       ]
+       ],
+       "seiten": [
+        14
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1025,7 +1074,13 @@
          ],
          "loesung": 0
         }
-       ]
+       ],
+       "seiten": [
+        8,
+        9,
+        10
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1116,7 +1171,13 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        11,
+        12,
+        13
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1199,7 +1260,11 @@
          ],
          "musterloesung": "X = 1 gehört zu {1, 2} → 2/6 = **1/3**."
         }
-       ]
+       ],
+       "seiten": [
+        16
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-C1-w2",
@@ -1263,7 +1328,11 @@
          ],
          "musterloesung": "Summe = 1 → 1 − 0,2 − 0,5 = **0,3**."
         }
-       ]
+       ],
+       "seiten": [
+        17
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1392,7 +1461,12 @@
          ],
          "musterloesung": "Sie müssen **der Größe nach sortierbar** sein (endlich viele)."
         }
-       ]
+       ],
+       "seiten": [
+        18,
+        19
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-C2-w2",
@@ -1483,7 +1557,11 @@
          ],
          "musterloesung": "F ist eine monoton wachsende Treppenfunktion (keine Stufen nach unten, Stufenhöhe 0 möglich) mit Werten zwischen 0 und 1; beim größten Wert ist F = 1. Die Stufenhöhe an xᵢ ist P(X = xᵢ). Aufsummieren darf man wegen des 3. Axioms von Kolmogorov."
         }
-       ]
+       ],
+       "seiten": [
+        20
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1560,7 +1638,12 @@
          ],
          "loesung": 0
         }
-       ]
+       ],
+       "seiten": [
+        20,
+        21
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-C3-w2",
@@ -1771,7 +1854,11 @@
          ],
          "loesung": 0
         }
-       ]
+       ],
+       "seiten": [
+        21
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1857,7 +1944,11 @@
          ],
          "musterloesung": "Der **Schwerpunkt** der empirischen Häufigkeitsverteilung."
         }
-       ]
+       ],
+       "seiten": [
+        23
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1937,7 +2028,11 @@
          ],
          "musterloesung": "Der Erwartungswert μ = E(X) = Σ pᵢ · xᵢ ist der Schwerpunkt der Wahrscheinlichkeitsverteilung: die Summe der Realisationen, gewichtet mit ihrer Wahrscheinlichkeit – der Wert, den man auf lange Sicht im Mittel erwartet."
         }
-       ]
+       ],
+       "seiten": [
+        24
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-D2-w2",
@@ -2008,7 +2103,11 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        24
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -2155,7 +2254,12 @@
          ],
          "loesung": 0
         }
-       ]
+       ],
+       "seiten": [
+        24,
+        25
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-D3-w2",
@@ -2274,7 +2378,12 @@
           "Mitmachen lohnt sich."
          ]
         }
-       ]
+       ],
+       "seiten": [
+        4,
+        5
+       ],
+       "quelleNr": 2
       }
      ]
     },
@@ -2340,7 +2449,11 @@
          ],
          "musterloesung": "Die empirische Varianz ist die mittlere quadrierte Abweichung der Messwerte vom Mittelwert: s² = (1/n)·Σ hᵢ·(xᵢ − x̄)² = Σ (hᵢ/n)·(xᵢ − x̄)²."
         }
-       ]
+       ],
+       "seiten": [
+        26
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-D4-w2",
@@ -2405,7 +2518,11 @@
          ],
          "musterloesung": "Die Varianz σ² = Var(X) = Σ pᵢ · (xᵢ − μ)² ist die Summe der quadrierten Abweichungen der Realisationen vom Erwartungswert, gewichtet mit der jeweiligen Wahrscheinlichkeit – also die „erwartete“ quadrierte Abweichung vom Erwartungswert."
         }
-       ]
+       ],
+       "seiten": [
+        27
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -2565,7 +2682,12 @@
          ],
          "loesung": 0
         }
-       ]
+       ],
+       "seiten": [
+        27,
+        28
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s3-D5-w2",
@@ -2614,7 +2736,12 @@
           "für die Mengenlehre"
          ]
         }
-       ]
+       ],
+       "seiten": [
+        27,
+        28
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -2737,7 +2864,16 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+       ],
+       "quelleNr": 1
       }
      ]
     },

@@ -5,7 +5,9 @@
  "titel": "Grundbegriffe: Inferenzstatistik, Zufallsprozess, Mengenlehre, Ergebnismenge",
  "kurztitel": "Sitzung 1",
  "quelle": [
-  "Statistik 2/S2_Sitzung01_Grundbegriffe.md"
+  "Statistik 2/S2_Sitzung01_Grundbegriffe.md",
+  "Statistik 2/S2_Sitzung01_Grundbegriffe.pdf",
+  "Statistik 2/Übungsaufgaben + Lösungen/Musterlösung 1.pdf"
  ],
  "verarbeitet": "2026-11-18",
  "sprache": "de",
@@ -146,7 +148,11 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        2
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-A1-w2",
@@ -269,7 +275,11 @@
          ],
          "zeigen": 3
         }
-       ]
+       ],
+       "seiten": [
+        2
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -352,7 +362,11 @@
          ],
          "musterloesung": "Sie berechnet Stichprobenkennwerte und trifft Aussagen über die Stichprobe."
         }
-       ]
+       ],
+       "seiten": [
+        2
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-A2-w2",
@@ -437,7 +451,11 @@
          ],
          "musterloesung": "Aussage (1) beschreibt nur die 500 Befragten, also die Stichprobe – deskriptiv. Aussage (2) schließt auf alle Lehrkräfte in NRW, also auf die Grundgesamtheit – inferenzstatistisch."
         }
-       ]
+       ],
+       "seiten": [
+        2
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -506,7 +524,11 @@
          ],
          "musterloesung": "Aus der (wahren, unbekannten) Grundgesamtheit wird eine Stichprobe gezogen. Diese wird mit Stichprobenkennwerten beschrieben (Deskription). Mit Inferenzstatistik schließt man dann von der Stichprobe zurück auf die Grundgesamtheit."
         }
-       ]
+       ],
+       "seiten": [
+        2
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -612,7 +634,11 @@
           "auf Gesetzestexte"
          ]
         }
-       ]
+       ],
+       "seiten": [
+        3
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -687,7 +713,12 @@
          ],
          "musterloesung": "Schätzen (Kennwerte und ihre Genauigkeit) und Testen (Hypothesen)."
         }
-       ]
+       ],
+       "seiten": [
+        3,
+        4
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -778,7 +809,11 @@
          ],
          "musterloesung": "Eine **Veränderungshypothese**: Es geht um eine Veränderung über die Zeit (vor vs. nach der Einführung)."
         }
-       ]
+       ],
+       "seiten": [
+        3
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -917,7 +952,11 @@
           }
          ]
         }
-       ]
+       ],
+       "seiten": [
+        5
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1018,7 +1057,11 @@
          ],
          "musterloesung": "Z. B. Würfeln, Werfen einer Münze, Drehen eines Glücksrads, Ziehen eines Loses."
         }
-       ]
+       ],
+       "seiten": [
+        5
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1133,7 +1176,11 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        5
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1217,7 +1264,11 @@
          "anzahlRichtig": 3,
          "anzahlFalsch": 2
         }
-       ]
+       ],
+       "seiten": [
+        5
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1307,7 +1358,11 @@
          ],
          "musterloesung": "Eine Menge ist eine Zusammenfassung von unterscheidbaren „Dingen“, den Elementen. Sie wird dargestellt, indem man die Elemente in geschweiften Klammern auflistet."
         }
-       ]
+       ],
+       "seiten": [
+        6
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-C1-w2",
@@ -1394,7 +1449,11 @@
          ],
          "musterloesung": "a ∈ A"
         }
-       ]
+       ],
+       "seiten": [
+        6
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1474,7 +1533,11 @@
          ],
          "musterloesung": "Eine Teilmenge A ⊂ B ist eine Menge, die höchstens so viele Elemente hat wie die Ausgangsmenge und deren Elemente alle aus der Ausgangsmenge stammen. Auch die leere Menge und die Ausgangsmenge selbst sind Teilmengen."
         }
-       ]
+       ],
+       "seiten": [
+        7
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-C2-w2",
@@ -1579,7 +1642,11 @@
          ],
          "zeigen": 3
         }
-       ]
+       ],
+       "seiten": [
+        7
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1657,7 +1724,11 @@
          ],
          "musterloesung": "A ∩ B = {gelb}"
         }
-       ]
+       ],
+       "seiten": [
+        8
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-C3-w2",
@@ -1729,7 +1800,11 @@
          ],
          "musterloesung": "Die **leere Menge** { } = ∅."
         }
-       ]
+       ],
+       "seiten": [
+        8
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1844,7 +1919,11 @@
          ],
          "musterloesung": "A ∪ B = {1, 3, 5, 7} – die 3 nur einmal."
         }
-       ]
+       ],
+       "seiten": [
+        9
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -1911,7 +1990,11 @@
           "∅"
          ]
         }
-       ]
+       ],
+       "seiten": [
+        10
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-C5-w2",
@@ -2000,7 +2083,11 @@
          ],
          "musterloesung": "0 ≤ n(A ∩ B) ≤ min(5, 3) = 3 und 3 ≤ n(A ∪ B) ≤ 5 + 3 = 8. Die obere Grenze 8 wird erreicht, wenn A und B disjunkt sind."
         }
-       ]
+       ],
+       "seiten": [
+        10
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-C5-w3",
@@ -2166,7 +2253,14 @@
           "n(A ∪ B) = 5"
          ]
         }
-       ]
+       ],
+       "seiten": [
+        7,
+        8,
+        9,
+        10
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -2255,7 +2349,11 @@
          ],
          "musterloesung": "**Ω** (Groß-Omega)."
         }
-       ]
+       ],
+       "seiten": [
+        11
+       ],
+       "quelleNr": 1
       },
       {
        "id": "stat2-s1-D1-w2",
@@ -2342,7 +2440,11 @@
          ],
          "musterloesung": "Ω (Groß-Omega) ist die Ergebnismenge, also die Menge aller möglichen Ergebnisse, z. B. Ω = {1, 2, 3, 4, 5, 6} beim Würfel. ω bzw. ωᵢ (Klein-Omega) ist ein einzelnes Ergebnis, z. B. ω = 4."
         }
-       ]
+       ],
+       "seiten": [
+        11
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -2434,7 +2536,11 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        11
+       ],
+       "quelleNr": 1
       }
      ]
     },
@@ -2508,7 +2614,11 @@
           }
          ]
         }
-       ]
+       ],
+       "seiten": [
+        4
+       ],
+       "quelleNr": 2
       },
       {
        "id": "stat2-s1-D3-w2",
@@ -2571,7 +2681,11 @@
           ]
          ]
         }
-       ]
+       ],
+       "seiten": [
+        4
+       ],
+       "quelleNr": 2
       }
      ]
     },
@@ -2682,7 +2796,6 @@
     ],
     "musterloesung": "(1) Falsch: Ein Zufallsprozess braucht mindestens zwei mögliche, unterscheidbare Ergebnisse. (2) Falsch: Ω ist die Menge aller möglichen Ergebnisse (Ergebnismenge); ω steht für ein einzelnes Ergebnis. (3) Richtig. (4) Richtig. (5) Falsch: „eine gerade Zahl würfeln“ ist ein mögliches Ergebnis des Zufallsprozesses, nicht der Zufallsprozess selbst. (6) Richtig."
    }
-
   ]
  },
  "probeklausur": {
