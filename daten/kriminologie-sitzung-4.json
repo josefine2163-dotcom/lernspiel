@@ -261,11 +261,11 @@
             "frage": "Was zeigen Zwillings- und Adoptionsstudien, und welche Grenzen haben sie?",
             "id": "krim-s4-pk3",
             "kernpunkte": [
-               "eineiige Zwillinge 33 %, zweieiige 12,5 % Übereinstimmung",
-               "Adoptivsöhne: 20 % bei kriminellem, 13,5 % bei nichtkriminellem biologischem Vater, 24,5 % wenn auch Adoptivvater kriminell",
+               "eineiige Zwillinge stimmen häufiger überein als zweieiige",
+               "Adoptivsöhne krimineller biologischer Väter häufiger kriminell, am häufigsten wenn auch der Adoptivvater kriminell ist",
                "keine eindeutige genetische Verursachung; Umwelt nicht kontrolliert → Wechselwirkung Anlage/Umwelt"
             ],
-            "musterloesung": "Eineiige Zwillinge stimmen häufiger in Kriminalität überein (33 %) als zweieiige (12,5 %). Adoptivsöhne krimineller biologischer Väter sind häufiger kriminell (20 % gegenüber 13,5 %), am häufigsten, wenn auch der Adoptivvater kriminell ist (24,5 %). Eine eindeutige genetische Ursache lässt sich nicht nachweisen, weil Umwelteinflüsse und Adoptionskriterien nicht ausreichend kontrolliert sind; die Befunde sprechen für eine Wechselwirkung von Anlage und Umwelt.",
+            "musterloesung": "Eineiige Zwillinge stimmen häufiger in Kriminalität überein als zweieiige. Adoptivsöhne krimineller biologischer Väter sind häufiger kriminell als andere, am häufigsten, wenn auch der Adoptivvater kriminell ist. Eine eindeutige genetische Ursache lässt sich nicht nachweisen, weil Umwelteinflüsse und Adoptionskriterien nicht ausreichend kontrolliert sind; die Befunde sprechen für eine Wechselwirkung von Anlage und Umwelt.",
             "typ": "offen",
             "wissen": [
                "krim-s4-A3-w1",
@@ -847,25 +847,6 @@
                   {
                      "aufgaben": [
                         {
-                           "frage": "Ordne die Befunde der späteren Zwillingsstudien zu.",
-                           "id": "krim-s4-A3-w1-a1",
-                           "paare": [
-                              {
-                                 "links": "eineiige Zwillinge",
-                                 "rechts": "33 % Übereinstimmung"
-                              },
-                              {
-                                 "links": "zweieiige Zwillinge",
-                                 "rechts": "12,5 % Übereinstimmung"
-                              },
-                              {
-                                 "links": "Stichprobe",
-                                 "rechts": "über 3.000 Zwillingspaare"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
                            "falsch": [
                               "Es wurden nur zweieiige Zwillinge untersucht.",
                               "Sie fanden keine Unterschiede zwischen ein- und zweieiigen Zwillingen.",
@@ -890,18 +871,34 @@
                                  "text": "Die späteren Zwillingsstudien beweisen eine genetische Verursachung von Kriminalität."
                               },
                               {
-                                 "begruendung": "Ja, bei zweieiigen nur 2 von 17.",
+                                 "begruendung": "Ja, aber die Fallzahlen waren sehr klein.",
                                  "richtig": true,
-                                 "text": "In frühen Studien waren bei 10 von 13 eineiigen Paaren beide Zwillinge kriminell."
+                                 "text": "In frühen Studien waren bei eineiigen Paaren viel häufiger beide Zwillinge kriminell als bei zweieiigen."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
                            "id": "krim-s4-A3-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "gleich hohe Übereinstimmung bei ein- und zweieiigen Zwillingen",
+                              "höhere Übereinstimmung bei zweieiigen Zwillingen",
+                              "einen eindeutigen Beweis für eine genetische Verursachung"
+                           ],
+                           "fragen": [
+                              "Was fanden die späteren, großen Zwillingsstudien?",
+                              "Welcher Befund der späteren Zwillingsforschung stimmt?"
+                           ],
+                           "id": "krim-s4-A3-w1-a4",
+                           "richtig": [
+                              "höhere Übereinstimmung bei eineiigen als bei zweieiigen Zwillingen, aber keinen eindeutigen genetischen Beweis"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s4-A3-w1",
-                     "merke": "**Frühe Zwillingsstudien:** bei **10 von 13 eineiigen**, aber nur **2 von 17 zweieiigen** Paaren waren beide kriminell – methodisch unzureichend (**zu geringe Fallzahl**). **Spätere Studien** (über 3.000 Paare): **33 %** Übereinstimmung bei eineiigen, **12,5 %** bei zweieiigen Zwillingen; **keine eindeutige genetische Verursachung**, Umwelteinflüsse zu wenig berücksichtigt.",
+                     "merke": "**Frühe Zwillingsstudien** fanden bei **eineiigen** Paaren **viel häufiger** als bei zweieiigen, dass beide kriminell waren – methodisch unzureichend (**zu geringe Fallzahl**). **Spätere, große Studien**: Übereinstimmung bei eineiigen Zwillingen **höher** als bei zweieiigen, aber **keine eindeutige genetische Verursachung**; Umwelteinflüsse zu wenig berücksichtigt.",
                      "seiten": [
                         11
                      ],
@@ -909,25 +906,6 @@
                   },
                   {
                      "aufgaben": [
-                        {
-                           "frage": "Ordne die Kriminalitätsraten der Adoptivsöhne zu.",
-                           "id": "krim-s4-A3-w2-a1",
-                           "paare": [
-                              {
-                                 "links": "biologischer Vater kriminell",
-                                 "rechts": "20 %"
-                              },
-                              {
-                                 "links": "biologischer Vater nicht kriminell",
-                                 "rechts": "13,5 %"
-                              },
-                              {
-                                 "links": "zusätzlich Adoptivvater kriminell",
-                                 "rechts": "24,5 %"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
                         {
                            "falsch": [
                               "Kriminalität ist rein genetisch bedingt.",
@@ -949,17 +927,27 @@
                            "frage": "Was zeigen Zwillings- und Adoptionsstudien über biologische Ursachen von Kriminalität, und wo liegen ihre Grenzen?",
                            "id": "krim-s4-A3-w2-a3",
                            "kernpunkte": [
-                              "höhere Übereinstimmung bei eineiigen (33 %) als bei zweieiigen Zwillingen (12,5 %)",
-                              "Adoptivsöhne mit kriminellem biologischem Vater häufiger kriminell (20 % vs. 13,5 %), am höchsten bei zusätzlich kriminellem Adoptivvater (24,5 %)",
+                              "höhere Übereinstimmung bei eineiigen als bei zweieiigen Zwillingen",
+                              "Adoptivsöhne mit kriminellem biologischem Vater häufiger kriminell, am häufigsten bei zusätzlich kriminellem Adoptivvater",
                               "keine eindeutige genetische Verursachung; Umwelt nicht ausreichend kontrolliert, Adoptionskriterien verzerren",
                               "→ Wechselwirkung von Anlage und Umwelt"
                            ],
-                           "musterloesung": "Eineiige Zwillinge stimmen häufiger überein (33 %) als zweieiige (12,5 %), und Adoptivsöhne krimineller biologischer Väter sind häufiger kriminell (20 % gegenüber 13,5 %). Am höchsten ist die Rate aber, wenn zusätzlich der Adoptivvater kriminell ist (24,5 %). Eine eindeutige genetische Verursachung lässt sich nicht nachweisen: Umwelteinflüsse sind nicht ausreichend kontrolliert, Adoptionskriterien verzerren. Die Befunde sprechen für eine komplexe Wechselwirkung von Anlage und Umwelt.",
+                           "musterloesung": "Eineiige Zwillinge stimmen häufiger überein als zweieiige, und Adoptivsöhne krimineller biologischer Väter sind häufiger kriminell als andere. Am höchsten ist die Rate aber, wenn zusätzlich der Adoptivvater kriminell ist. Eine eindeutige genetische Verursachung lässt sich nicht nachweisen: Umwelteinflüsse sind nicht ausreichend kontrolliert, Adoptionskriterien verzerren. Die Befunde sprechen für eine komplexe Wechselwirkung von Anlage und Umwelt.",
                            "typ": "offen"
+                        },
+                        {
+                           "elemente": [
+                              "biologischer Vater und Adoptivvater kriminell",
+                              "nur biologischer Vater kriminell",
+                              "biologischer Vater nicht kriminell"
+                           ],
+                           "frage": "Ordne die Adoptivsöhne nach ihrer Kriminalitätsrate, von der höchsten zur niedrigsten.",
+                           "id": "krim-s4-A3-w2-a4",
+                           "typ": "reihenfolge"
                         }
                      ],
                      "id": "krim-s4-A3-w2",
-                     "merke": "**Adoptionsstudien:** **20 %** Kriminalität bei Adoptivsöhnen mit **kriminellem biologischem Vater**, **13,5 %** bei nichtkriminellem, **24,5 %**, wenn **zusätzlich der Adoptivvater kriminell** ist. Probleme: Verzerrung durch Adoptionskriterien, Umwelt nicht kontrolliert → **komplexe Wechselwirkung zwischen Anlage und Umwelt**.",
+                     "merke": "**Adoptionsstudien:** Adoptivsöhne mit **kriminellem biologischem Vater** sind **häufiger** kriminell als solche mit nichtkriminellem; am **häufigsten**, wenn **zusätzlich der Adoptivvater kriminell** ist. Probleme: Verzerrung durch Adoptionskriterien, Umwelt nicht kontrolliert → **komplexe Wechselwirkung zwischen Anlage und Umwelt**.",
                      "seiten": [
                         11
                      ],

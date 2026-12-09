@@ -8,11 +8,11 @@
             "id": "krim-s6-ab1",
             "kernpunkte": [
                "Zusammenhang von Alter und Kriminalität",
-               "Anstieg im Jugendalter; Jugendliche und Heranwachsende überproportional (6,7 % der Bevölkerung, 16,8 % der TV)",
+               "Anstieg im Jugendalter; Jugendliche und Heranwachsende überproportional (Anteil an den TV mehr als doppelt so hoch wie an der Bevölkerung)",
                "deutlicher Rückgang beim Übergang ins Erwachsenenalter (Spontanbewährung, Ageing-out)",
                "auch bei Intensivtäter:innen Abbruch die Regel, nur später"
             ],
-            "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt im Jugendalter an: Jugendliche und Heranwachsende sind 6,7 % der Bevölkerung, stellen aber 16,8 % aller Tatverdächtigen (PKS 2024). Beim Übergang ins Erwachsenenalter geht sie deutlich zurück (Spontanbewährung); in CrimoC sinken die Täterprävalenzraten ab dem 15. Lebensjahr. Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
+            "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt im Jugendalter an: Jugendliche und Heranwachsende sind unter den Tatverdächtigen deutlich überrepräsentiert (PKS 2024). Beim Übergang ins Erwachsenenalter geht sie deutlich zurück (Spontanbewährung); in CrimoC sinken die Täterprävalenzraten ab dem 15. Lebensjahr. Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
             "pruefen": true,
             "typ": "offen",
             "wissen": [
@@ -27,9 +27,9 @@
             "kernpunkte": [
                "statistische Normalität und Ubiquität: weite Verbreitung überwiegend leichter Delinquenz in allen Schichten/Milieus",
                "Spontanbewährung: deutlicher Rückgang beim Übergang ins Erwachsenenalter",
-               "Intensivtäterschaft: kleine Gruppe von 5–7 % begeht den Großteil der Delikte, vielfältiges Deliktsverhalten"
+               "Intensivtäterschaft: kleine Gruppe begeht den Großteil der Delikte, vielfältiges Deliktsverhalten"
             ],
-            "musterloesung": "1. Statistische Normalität und Ubiquität: Überwiegend leichte Delinquenz ist in allen Schichten und Milieus weit verbreitet. 2. Spontanbewährung: Beim Übergang ins Erwachsenenalter geht die Delinquenz deutlich zurück. 3. Intensivtäterschaft: Eine kleine Gruppe von 5–7 % begeht den Großteil der Delikte und zeigt vielfältiges Deliktsverhalten.",
+            "musterloesung": "1. Statistische Normalität und Ubiquität: Überwiegend leichte Delinquenz ist in allen Schichten und Milieus weit verbreitet. 2. Spontanbewährung: Beim Übergang ins Erwachsenenalter geht die Delinquenz deutlich zurück. 3. Intensivtäterschaft: Eine kleine Gruppe begeht den Großteil der Delikte und zeigt vielfältiges Deliktsverhalten.",
             "typ": "offen",
             "wissen": [
                "krim-s6-A6-w1",
@@ -41,12 +41,12 @@
             "frage": "Welche Delikte werden von Jugendlichen besonders häufig begangen?",
             "id": "krim-s6-ab3",
             "kernpunkte": [
-               "einfache Körperverletzung (24,9 %)",
-               "einfacher Diebstahl (23,4 %)",
-               "gefährliche Körperverletzung (11,4 %), Sachbeschädigung (11,0 %)",
-               "seltener: Beleidigung, Betrug, schwerer Diebstahl, BtM, Raub (3,3 %)"
+               "einfache Körperverletzung",
+               "einfacher Diebstahl",
+               "dann gefährliche Körperverletzung und Sachbeschädigung",
+               "seltener: Beleidigung, Betrug, schwerer Diebstahl, BtM, Raub"
             ],
-            "musterloesung": "Nach der PKS 2025 (deutsche Tatverdächtige) sind die häufigsten jugendtypischen Delikte die einfache Körperverletzung (24,9 %) und der einfache Diebstahl (23,4 %), gefolgt von gefährlicher Körperverletzung (11,4 %) und Sachbeschädigung (11,0 %). Seltener sind Beleidigung (8,6 %), Betrug (7,9 %), schwerer Diebstahl (4,9 %), BtM-Delikte (4,6 %) und Raub (3,3 %).",
+            "musterloesung": "Nach der PKS 2025 (deutsche Tatverdächtige) sind die häufigsten jugendtypischen Delikte die einfache Körperverletzung und der einfache Diebstahl (zusammen fast die Hälfte), gefolgt von gefährlicher Körperverletzung und Sachbeschädigung. Seltener sind Beleidigung, Betrug, schwerer Diebstahl, BtM-Delikte und Raub.",
             "typ": "offen",
             "wissen": [
                "krim-s6-A3-w2"
@@ -61,9 +61,9 @@
                "Gewaltkriminalität: 16–17-Jährige am stärksten belastet",
                "Rückgang während Corona (kontaktreduzierende Maßnahmen)",
                "Anstieg der Kinder- und Jugendgewalt nach der Pandemie",
-               "2025: Kinder +3,3 % auf 14.235 TV (2024: +11,3 %), Jugendliche −7,4 %"
+               "2025: bei Kindern nur noch leichter Zuwachs (geringer als im Vorjahr), bei Jugendlichen Rückgang"
             ],
-            "musterloesung": "Bei der Gewaltkriminalität (TVBZ 1987–2025) sind die 16–17-Jährigen am stärksten belastet. Während der Corona-Pandemie sank die Delinquenz weiter, weil kontaktreduzierende Maßnahmen Freizeitaktivitäten und das unbeaufsichtigte Ansammeln Jugendlicher im öffentlichen Raum sanktionierten. Nach der Pandemie stieg die Kinder- und Jugendgewalt an. 2025 wuchs sie bei Kindern nur noch um 3,3 % auf 14.235 TV (2024: +11,3 %), bei Jugendlichen ging sie um 7,4 % zurück.",
+            "musterloesung": "Bei der Gewaltkriminalität (TVBZ 1987–2025) sind die 16–17-Jährigen am stärksten belastet. Während der Corona-Pandemie sank die Delinquenz weiter, weil kontaktreduzierende Maßnahmen Freizeitaktivitäten und das unbeaufsichtigte Ansammeln Jugendlicher im öffentlichen Raum sanktionierten. Nach der Pandemie stieg die Kinder- und Jugendgewalt an. 2025 wuchs sie bei Kindern nur noch leicht, weniger als im Vorjahr, bei Jugendlichen ging sie zurück.",
             "pruefen": true,
             "typ": "offen",
             "wissen": [
@@ -245,12 +245,12 @@
             "id": "krim-s6-ab14",
             "kernpunkte": [
                "Definition z. B. Hamburg (unter 25; mind. 2 Taten in 12 Monaten + Negativprognose, mind. 5 Taten, oder 1 besonders rohe Gewalttat)",
-               "kleine Gruppe (5–7 %) begeht den Großteil der Delikte; 12,5 % der Täter → 78 % der Gewaltdelikte; vielfältiges Deliktsverhalten",
-               "Anteil steigt mit kumulierter Problembelastung (3,2 % → 45,7 %)",
+               "kleine Gruppe begeht den Großteil der Delikte; ein kleiner Teil der Täter begeht den Großteil der Gewaltdelikte; vielfältiges Deliktsverhalten",
+               "Anteil steigt mit kumulierter Problembelastung (deutlicher Anstieg)",
                "auch bei ihnen Abbruch die Regel (Sampson & Laub; CrimoC: Rückgang ab 16. Lj.)",
                "Prognose schwierig (mit 14 kaum Unterschiede zu Abbrechern)"
             ],
-            "musterloesung": "Intensivtäter:innen werden z. B. in Hamburg als unter 25-Jährige definiert, die im Verdacht stehen, an mindestens 2 festgelegten Taten in 12 Monaten (plus Negativprognose und Erklärung zum IT), an mindestens 5 Taten oder an einer besonders rohen, menschenverachtenden Gewalttat beteiligt zu sein. Sie sind eine kleine Gruppe von 5–7 %, die den Großteil der Delikte begeht und vielfältiges Deliktsverhalten zeigt; 12,5 % der Täter begehen 78 % der Gewaltdelikte. Ihr Anteil steigt mit der Zahl der Problemindikatoren von 3,2 % auf 45,7 %. Auch bei ihnen ist der Abbruch die Regel, nur später und nach höherer Frequenz (Sampson & Laub); in CrimoC gehen die Raten ab dem 16. Lebensjahr zurück. Mit 14 Jahren unterscheiden sie sich kaum von späteren Abbrechern, Prognosen sind daher schwierig.",
+            "musterloesung": "Intensivtäter:innen werden z. B. in Hamburg als unter 25-Jährige definiert, die im Verdacht stehen, an mindestens 2 festgelegten Taten in 12 Monaten (plus Negativprognose und Erklärung zum IT), an mindestens 5 Taten oder an einer besonders rohen, menschenverachtenden Gewalttat beteiligt zu sein. Sie sind eine kleine Gruppe, die den Großteil der Delikte begeht und vielfältiges Deliktsverhalten zeigt; ein kleiner Teil der Täter begeht den Großteil der Gewaltdelikte. Ihr Anteil steigt mit der Zahl der Problemindikatoren deutlich. Auch bei ihnen ist der Abbruch die Regel, nur später und nach höherer Frequenz (Sampson & Laub); in CrimoC gehen die Raten ab dem 16. Lebensjahr zurück. Mit 14 Jahren unterscheiden sie sich kaum von späteren Abbrechern, Prognosen sind daher schwierig.",
             "typ": "offen",
             "wissen": [
                "krim-s6-E4-w1",
@@ -290,15 +290,15 @@
             "id": "krim-s6-pk2",
             "luecken": [
                [
-                  "6,7",
-                  "6.7"
+                  "überrepräsentiert",
+                  "ueberrepraesentiert"
                ],
                [
-                  "16,8",
-                  "16.8"
+                  "doppelt",
+                  "zweimal"
                ]
             ],
-            "text": "Jugendliche und Heranwachsende sind {} % der Bevölkerung, stellen aber {} % aller Tatverdächtigen.",
+            "text": "Jugendliche und Heranwachsende sind unter den Tatverdächtigen {}: Ihr Anteil an den Tatverdächtigen ist mehr als {} so hoch wie ihr Anteil an der Bevölkerung.",
             "typ": "lueckentext",
             "wissen": [
                "krim-s6-A3-w1"
@@ -666,8 +666,8 @@
             "frage": "Welche Aussagen zu Intensivtäter:innen stimmen?",
             "id": "krim-s6-pk19",
             "richtig": [
-               "Sie sind eine kleine Gruppe von 5–7 %.",
-               "12,5 % der Täter begehen 78 % der Gewaltdelikte.",
+               "Sie sind eine kleine Gruppe.",
+               "Ein kleiner Teil der Täter begeht den Großteil der Gewaltdelikte.",
                "Nach der Hamburger Definition sind sie unter 25 Jahre.",
                "Sie zeigen vielfältiges Deliktsverhalten."
             ],
@@ -951,39 +951,6 @@
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "6,7 %",
-                              "2,9 %",
-                              "35,4 %",
-                              "78,3 %"
-                           ],
-                           "fragen": [
-                              "Wie hoch ist der Anteil der Jugendlichen und Heranwachsenden an allen Tatverdächtigen (PKS 2024)?",
-                              "Jugendliche und Heranwachsende sind 6,7 % der Bevölkerung. Welchen Anteil an allen Tatverdächtigen stellen sie?"
-                           ],
-                           "id": "krim-s6-A3-w1-a1",
-                           "richtig": [
-                              "16,8 %"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken (PKS 2024).",
-                           "id": "krim-s6-A3-w1-a2",
-                           "luecken": [
-                              [
-                                 "6,7",
-                                 "6.7"
-                              ],
-                              [
-                                 "16,8",
-                                 "16.8"
-                              ]
-                           ],
-                           "text": "Jugendliche und Heranwachsende stellen {} % der Bevölkerung, aber {} % aller Tatverdächtigen.",
-                           "typ": "lueckentext"
-                        },
-                        {
                            "frage": "Ordne die Altersgruppen ihren Altersgrenzen zu.",
                            "id": "krim-s6-A3-w1-a3",
                            "paare": [
@@ -1009,17 +976,17 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja: 6,7 % der Bevölkerung, 16,8 % der TV.",
+                                 "begruendung": "Ja: Ihr Anteil an den TV ist mehr als doppelt so hoch wie ihr Bevölkerungsanteil.",
                                  "richtig": true,
                                  "text": "Jugendliche und Heranwachsende sind unter den Tatverdächtigen überrepräsentiert."
                               },
                               {
-                                 "begruendung": "Ja, bei 3,8 % Bevölkerungsanteil.",
+                                 "begruendung": "Ja, auch einzeln ist ihr TV-Anteil deutlich höher als ihr Bevölkerungsanteil.",
                                  "richtig": true,
-                                 "text": "Jugendliche (14–17) stellen etwa 9,8 % der Tatverdächtigen."
+                                 "text": "Auch Heranwachsende allein sind unter den Tatverdächtigen überrepräsentiert."
                               },
                               {
-                                 "begruendung": "Nein: 13,0 % der Bevölkerung, aber nur 4,9 % der TV.",
+                                 "begruendung": "Nein, Kinder sind unterrepräsentiert: Ihr Anteil an den TV ist viel kleiner als an der Bevölkerung.",
                                  "richtig": false,
                                  "text": "Kinder sind unter den Tatverdächtigen überrepräsentiert."
                               }
@@ -1027,10 +994,42 @@
                            "frage": "Richtig oder falsch? (PKS 2024)",
                            "id": "krim-s6-A3-w1-a4",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "Er ist etwa genauso hoch.",
+                              "Er ist deutlich niedriger (unterrepräsentiert).",
+                              "Er ist rund zehnmal so hoch."
+                           ],
+                           "fragen": [
+                              "Wie verhält sich der Anteil der Jugendlichen und Heranwachsenden an den Tatverdächtigen zu ihrem Bevölkerungsanteil (PKS 2024)?",
+                              "Jugendliche und Heranwachsende im Vergleich: Anteil an den Tatverdächtigen gegenüber Anteil an der Bevölkerung?"
+                           ],
+                           "id": "krim-s6-A3-w1-a5",
+                           "richtig": [
+                              "Er ist mehr als doppelt so hoch (überrepräsentiert)."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken (PKS 2024).",
+                           "id": "krim-s6-A3-w1-a6",
+                           "luecken": [
+                              [
+                                 "überrepräsentiert",
+                                 "ueberrepraesentiert"
+                              ],
+                              [
+                                 "unterrepräsentiert",
+                                 "unterrepraesentiert"
+                              ]
+                           ],
+                           "text": "Jugendliche und Heranwachsende sind unter den Tatverdächtigen {}, Kinder dagegen {}.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s6-A3-w1",
-                     "merke": "**Jugendliche (14–17) und Heranwachsende (18–20)** stellen zusammen nur **6,7 % der Bevölkerung**, aber **16,8 % aller Tatverdächtigen** (PKS 2024). Einzeln: Jugendliche 3,8 % der Bevölkerung, aber 9,8 % der TV; Heranwachsende 2,9 % der Bevölkerung, aber 7,0 % der TV.",
+                     "merke": "**Jugendliche (14–17) und Heranwachsende (18–20)** sind unter den **Tatverdächtigen überrepräsentiert**: Ihr Anteil an den TV ist **mehr als doppelt so hoch** wie ihr Anteil an der Bevölkerung (PKS 2024). Das gilt für **beide Gruppen einzeln**. **Kinder** sind dagegen **unterrepräsentiert**.",
                      "seiten": [
                         13
                      ],
@@ -1067,13 +1066,15 @@
                            "typ": "reihenfolge"
                         },
                         {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
                            "falsch": [
                               "Raub",
                               "BtM-Delikte",
                               "schwerer Diebstahl",
                               "Betrug"
                            ],
-                           "frage": "Welche Delikte machten 2025 jeweils mehr als 10 % der jugendtypischen Delikte aus?",
+                           "frage": "Welche Delikte gehören 2025 zu den vier häufigsten jugendtypischen Delikten?",
                            "id": "krim-s6-A3-w2-a3",
                            "richtig": [
                               "einfache Körperverletzung",
@@ -1084,60 +1085,30 @@
                            "typ": "multi"
                         },
                         {
-                           "frage": "Ergänze die Anteile der jugendtypischen Delikte 2025 (deutsche TV).",
-                           "id": "krim-s6-A3-w2-a4",
-                           "kopf": [
-                              "Delikt",
-                              "Anteil"
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, zusammen fast die Hälfte.",
+                                 "richtig": true,
+                                 "text": "Einfache Körperverletzung und einfacher Diebstahl sind die häufigsten jugendtypischen Delikte."
+                              },
+                              {
+                                 "begruendung": "Nein, Raub ist unter den genannten Delikten am seltensten.",
+                                 "richtig": false,
+                                 "text": "Raub gehört zu den häufigsten jugendtypischen Delikten."
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Gefährliche Körperverletzung ist häufiger als Betrug."
+                              }
                            ],
-                           "typ": "tabelle",
-                           "zeigen": 2,
-                           "zeilen": [
-                              [
-                                 "einfache Körperverletzung",
-                                 {
-                                    "akzeptiert": [
-                                       "24,9 %",
-                                       "24,9",
-                                       "24.9"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "einfacher Diebstahl",
-                                 {
-                                    "akzeptiert": [
-                                       "23,4 %",
-                                       "23,4",
-                                       "23.4"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "gefährliche Körperverletzung",
-                                 {
-                                    "akzeptiert": [
-                                       "11,4 %",
-                                       "11,4",
-                                       "11.4"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Raub",
-                                 {
-                                    "akzeptiert": [
-                                       "3,3 %",
-                                       "3,3",
-                                       "3.3"
-                                    ]
-                                 }
-                              ]
-                           ]
+                           "frage": "Richtig oder falsch? (PKS 2025, deutsche TV)",
+                           "id": "krim-s6-A3-w2-a5",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s6-A3-w2",
-                     "merke": "**Jugendtypische Delikte 2025** (deutsche TV, PKS 2025): am häufigsten **einfache Körperverletzung (24,9 %)** und **einfacher Diebstahl (23,4 %)**, dann gefährliche Körperverletzung (11,4 %), Sachbeschädigung (11,0 %), Beleidigung (8,6 %), Betrug (7,9 %), schwerer Diebstahl (4,9 %), BtM (4,6 %) und Raub (3,3 %).",
+                     "merke": "**Jugendtypische Delikte 2025** (deutsche TV, PKS 2025): am häufigsten **einfache Körperverletzung** und **einfacher Diebstahl** (zusammen fast die Hälfte), dann **gefährliche Körperverletzung** und **Sachbeschädigung**; seltener Beleidigung, Betrug, schwerer Diebstahl, BtM und **Raub**.",
                      "seiten": [
                         11
                      ],
@@ -1394,7 +1365,7 @@
                               },
                               {
                                  "links": "Intensivtäterschaft",
-                                 "rechts": "kleine Gruppe von 5–7 %, die den Großteil der Delikte begeht"
+                                 "rechts": "kleine Gruppe, die den Großteil der Delikte begeht"
                               }
                            ],
                            "typ": "zuordnung"
@@ -1454,10 +1425,10 @@
                         },
                         {
                            "falsch": [
-                              "30–40 %",
+                              "etwa ein Drittel",
                               "etwa die Hälfte",
-                              "unter 1 %",
-                              "15–20 %"
+                              "die große Mehrheit",
+                              "fast alle Jugendlichen"
                            ],
                            "fragen": [
                               "Wie groß ist laut Take-Home-Message die Gruppe der Intensivtäter:innen?",
@@ -1465,7 +1436,7 @@
                            ],
                            "id": "krim-s6-A6-w1-a4",
                            "richtig": [
-                              "5–7 %"
+                              "eine kleine Gruppe (wenige Prozent)"
                            ],
                            "typ": "single"
                         },
@@ -1475,14 +1446,14 @@
                            "kernpunkte": [
                               "statistische Normalität und Ubiquität: weit verbreitet, überwiegend leicht, alle Schichten",
                               "Spontanbewährung: deutlicher Rückgang beim Übergang ins Erwachsenenalter",
-                              "Intensivtäterschaft: 5–7 % begehen den Großteil der Delikte, vielfältiges Deliktsverhalten"
+                              "Intensivtäterschaft: eine kleine Gruppe begeht den Großteil der Delikte, vielfältiges Deliktsverhalten"
                            ],
-                           "musterloesung": "1. Statistische Normalität und Ubiquität: Überwiegend leichte Delinquenz ist in allen Schichten und Milieus weit verbreitet. 2. Spontanbewährung: Die Delinquenz geht beim Übergang ins Erwachsenenalter deutlich zurück. 3. Intensivtäterschaft: Eine kleine Gruppe von 5–7 % begeht den Großteil der Delikte und zeigt vielfältiges Deliktsverhalten.",
+                           "musterloesung": "1. Statistische Normalität und Ubiquität: Überwiegend leichte Delinquenz ist in allen Schichten und Milieus weit verbreitet. 2. Spontanbewährung: Die Delinquenz geht beim Übergang ins Erwachsenenalter deutlich zurück. 3. Intensivtäterschaft: Eine kleine Gruppe begeht den Großteil der Delikte und zeigt vielfältiges Deliktsverhalten.",
                            "typ": "offen"
                         }
                      ],
                      "id": "krim-s6-A6-w1",
-                     "merke": "(Jugend-)Delinquenz ist durch **drei zentrale Phänomene** gekennzeichnet: **statistische Normalität und Ubiquität** (weite Verbreitung überwiegend leichter Delinquenz in allen Schichten/Milieus), **Spontanbewährung** (deutlicher Rückgang beim Übergang ins Erwachsenenalter) und **Intensivtäterschaft** (kleine Gruppe von **5–7 %**, die den Großteil der Delikte begeht und vielfältiges Deliktsverhalten zeigt).",
+                     "merke": "(Jugend-)Delinquenz ist durch **drei zentrale Phänomene** gekennzeichnet: **statistische Normalität und Ubiquität** (weite Verbreitung überwiegend leichter Delinquenz in allen Schichten/Milieus), **Spontanbewährung** (deutlicher Rückgang beim Übergang ins Erwachsenenalter) und **Intensivtäterschaft** (**kleine Gruppe**, die den Großteil der Delikte begeht und vielfältiges Deliktsverhalten zeigt).",
                      "seiten": [
                         51
                      ],
@@ -1518,7 +1489,7 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, 6,7 % der Bevölkerung, 16,8 % der TV.",
+                                 "begruendung": "Ja, ihr Anteil an den TV ist mehr als doppelt so hoch wie an der Bevölkerung.",
                                  "richtig": true,
                                  "text": "Jugendliche und Heranwachsende sind unter den Tatverdächtigen überrepräsentiert."
                               },
@@ -1561,11 +1532,11 @@
                            "id": "krim-s6-A7-w1-a4",
                            "kernpunkte": [
                               "Zusammenhang von Alter und Kriminalität",
-                              "Anstieg im Jugendalter, Jugendliche/Heranwachsende überproportional (6,7 % Bev., 16,8 % TV)",
+                              "Anstieg im Jugendalter, Jugendliche/Heranwachsende überproportional (TV-Anteil mehr als doppelt so hoch wie Bevölkerungsanteil)",
                               "deutlicher Rückgang beim Übergang ins Erwachsenenalter (Spontanbewährung)",
                               "auch Intensivtäter:innen brechen meist ab, aber später"
                            ],
-                           "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt im Jugendalter an; Jugendliche und Heranwachsende stellen 6,7 % der Bevölkerung, aber 16,8 % der Tatverdächtigen. Beim Übergang ins Erwachsenenalter geht Delinquenz deutlich zurück (Spontanbewährung). Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
+                           "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt im Jugendalter an; Jugendliche und Heranwachsende sind unter den Tatverdächtigen deutlich überrepräsentiert. Beim Übergang ins Erwachsenenalter geht Delinquenz deutlich zurück (Spontanbewährung). Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
                            "pruefen": true,
                            "typ": "offen"
                         }
@@ -1624,7 +1595,7 @@
                            "elemente": [
                               "Delinquenz sinkt während der Corona-Pandemie weiter",
                               "Kinder- und Jugendgewalt steigt nach der Pandemie an",
-                              "2025: Jugendliche Rückgang um 7,4 %, Kinder nur noch +3,3 %"
+                              "2025: Rückgang bei Jugendlichen, bei Kindern nur noch leichter Anstieg"
                            ],
                            "frage": "Bringe die Entwicklung der Kinder- und Jugendgewalt in die zeitliche Reihenfolge.",
                            "id": "krim-s6-A8-w1-a3",
@@ -1661,17 +1632,17 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, auf 14.235 TV.",
+                                 "begruendung": "Ja, aber weniger stark als 2024.",
                                  "richtig": true,
-                                 "text": "Bei Kindern stieg die Zahl der TV um 3,3 %."
+                                 "text": "Bei Kindern stieg die Zahl der Tatverdächtigen 2025 leicht."
                               },
                               {
-                                 "begruendung": "Nein, sie ging um 7,4 % zurück.",
+                                 "begruendung": "Nein, sie ging zurück.",
                                  "richtig": false,
-                                 "text": "Bei Jugendlichen stieg die Zahl der TV um 7,4 %."
+                                 "text": "Bei Jugendlichen stieg die Zahl der Tatverdächtigen 2025."
                               },
                               {
-                                 "begruendung": "Ja, 2024 waren es +11,3 %.",
+                                 "begruendung": "Ja, 2024 war der Zuwachs deutlich größer.",
                                  "richtig": true,
                                  "text": "Der Zuwachs bei Kindern war 2025 geringer als im Vorjahr."
                               }
@@ -1685,22 +1656,20 @@
                            "id": "krim-s6-A8-w2-a2",
                            "luecken": [
                               [
-                                 "3,3",
-                                 "3.3"
+                                 "Zuwachs",
+                                 "Anstieg"
                               ],
                               [
-                                 "7,4",
-                                 "7.4"
+                                 "Rückgang"
                               ]
                            ],
-                           "text": "Bei Kindern gab es einen Zuwachs um {} %, bei Jugendlichen einen Rückgang um {} %.",
+                           "text": "Bei Kindern gab es 2025 noch einen leichten {}, bei Jugendlichen einen {}.",
                            "typ": "lueckentext"
                         },
                         {
                            "falsch": [
-                              "Anstieg um 7,4 %",
-                              "Anstieg um 11,3 %",
-                              "Anstieg um 3,3 %",
+                              "deutlicher Anstieg",
+                              "leichter Anstieg",
                               "keine Veränderung"
                            ],
                            "fragen": [
@@ -1708,7 +1677,7 @@
                            ],
                            "id": "krim-s6-A8-w2-a3",
                            "richtig": [
-                              "Rückgang um 7,4 %"
+                              "Rückgang"
                            ],
                            "typ": "single"
                         },
@@ -1719,18 +1688,18 @@
                               "Gewaltkriminalität: 16–17-Jährige am stärksten belastet",
                               "Rückgang während Corona (kontaktreduzierende Maßnahmen)",
                               "Anstieg nach der Pandemie",
-                              "2025: Kinder +3,3 % (14.235 TV, Vorjahr +11,3 %), Jugendliche −7,4 %"
+                              "2025: bei Kindern nur noch leichter Zuwachs (geringer als im Vorjahr), bei Jugendlichen Rückgang"
                            ],
-                           "musterloesung": "Bei der Gewaltkriminalität sind die 16–17-Jährigen am stärksten belastet. Während der Corona-Pandemie sank die Delinquenz weiter, weil kontaktreduzierende Maßnahmen Freizeitaktivitäten und das Ansammeln Jugendlicher im öffentlichen Raum sanktionierten. Danach stieg die Kinder- und Jugendgewalt an. 2025 nahm sie bei Kindern nur noch um 3,3 % zu (2024: +11,3 %), bei Jugendlichen ging sie um 7,4 % zurück.",
+                           "musterloesung": "Bei der Gewaltkriminalität sind die 16–17-Jährigen am stärksten belastet. Während der Corona-Pandemie sank die Delinquenz weiter, weil kontaktreduzierende Maßnahmen Freizeitaktivitäten und das Ansammeln Jugendlicher im öffentlichen Raum sanktionierten. Danach stieg die Kinder- und Jugendgewalt an. 2025 nahm sie bei Kindern nur noch leicht zu, weniger als im Vorjahr, bei Jugendlichen ging sie zurück.",
                            "typ": "offen"
                         }
                      ],
                      "id": "krim-s6-A8-w2",
-                     "merke": "**PKS 2025, Gewaltkriminalität:** Bei **Kindern** (unter 14) gab es einen **Zuwachs um 3,3 % auf 14.235 TV** – geringer als im Vorjahr (2024: +11,3 %, 13.775 TV). Bei **Jugendlichen** gab es einen **Rückgang um 7,4 %**.",
+                     "merke": "**PKS 2025, Gewaltkriminalität:** Bei **Kindern** (unter 14) gab es noch einen **leichten Zuwachs**, aber **deutlich geringer als im Vorjahr**. Bei **Jugendlichen** gab es einen **Rückgang**.",
                      "seiten": [
                         14
                      ],
-                     "titel": "Zahlen 2025"
+                     "titel": "Entwicklung 2025"
                   }
                ]
             },
@@ -4441,7 +4410,7 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne die Zahl dem CrimoC-Befund zu.",
+                           "frage": "Ordne zu (CrimoC).",
                            "id": "krim-s6-E2-w1-a2",
                            "paare": [
                               {
@@ -4453,12 +4422,12 @@
                                  "rechts": "Rückgang auch bei Intensivtätern"
                               },
                               {
-                                 "links": "8 %",
-                                 "rechts": "Anteil der Persistenten"
+                                 "links": "Persistente",
+                                 "rechts": "kleine Gruppe mit sehr vielen Delikten im 16. Lj."
                               },
                               {
-                                 "links": "44",
-                                 "rechts": "Delikte pro Persistentem im 16. Lj."
+                                 "links": "sieben",
+                                 "rechts": "Zahl der Verlaufspfade"
                               }
                            ],
                            "typ": "zuordnung"
@@ -4486,21 +4455,18 @@
                            "id": "krim-s6-E2-w1-a4",
                            "luecken": [
                               [
-                                 "8"
+                                 "kleine"
                               ],
                               [
-                                 "44"
-                              ],
-                              [
-                                 "19"
+                                 "Rückgang"
                               ]
                            ],
-                           "text": "Die Persistenten machen {} % aus und begingen im 16. Lj. durchschnittlich {} Delikte pro Person, mit starkem Rückgang bis zum {}. Lj.",
+                           "text": "Die Persistenten sind eine {} Gruppe. Sie begingen im 16. Lj. sehr viele Delikte; danach gab es bis zum 19. Lj. einen starken {}.",
                            "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s6-E2-w1",
-                     "merke": "**CrimoC-Ergebnisse (13.–22. Lj.):** Die **Täterprävalenzraten gehen ab dem 15. Lj. zurück**, **auch bei Intensivtätern ab dem 16. Lj.** Es gibt **sieben unterschiedliche Verlaufspfade**. **Persistente (8 %)** begingen im 16. Lj. durchschnittlich **44 Delikte pro Person**, mit starkem Rückgang bis zum 19. Lj.",
+                     "merke": "**CrimoC-Ergebnisse (13.–22. Lj.):** Die **Täterprävalenzraten gehen ab dem 15. Lj. zurück**, **auch bei Intensivtätern ab dem 16. Lj.** Es gibt **sieben unterschiedliche Verlaufspfade**. Eine **kleine Gruppe Persistenter** beging im 16. Lj. **sehr viele Delikte**, mit **starkem Rückgang** bis zum 19. Lj.",
                      "seiten": [
                         42
                      ],
@@ -4892,18 +4858,17 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "50 % der Täter begehen 50 % der Gewaltdelikte.",
-                              "1 % der Täter begeht 99 % der Gewaltdelikte.",
-                              "78 % der Täter begehen 12,5 % der Gewaltdelikte.",
-                              "Alle Täter begehen gleich viele Gewaltdelikte."
+                              "Etwa die Hälfte der Täter begeht etwa die Hälfte der Gewaltdelikte.",
+                              "Die Gewaltdelikte verteilen sich gleichmäßig auf alle Täter.",
+                              "Die Mehrheit der Täter begeht den Großteil der Gewaltdelikte, eine kleine Gruppe kaum welche."
                            ],
                            "fragen": [
-                              "Welcher Anteil der Täter begeht laut Latent-Class-Analyse 78 % der Gewaltdelikte?",
-                              "12,5 % der Täter begehen welchen Anteil der Gewaltdelikte?"
+                              "Was zeigt die Latent-Class-Analyse zur Verteilung der Gewaltdelikte?",
+                              "Wie verteilen sich die Gewaltdelikte laut Latent-Class-Analyse auf die Täter?"
                            ],
                            "id": "krim-s6-E4-w2-a1",
                            "richtig": [
-                              "12,5 % der Täter begehen 78,0 % der Gewaltdelikte."
+                              "Ein kleiner Teil der Täter begeht den Großteil der Gewaltdelikte."
                            ],
                            "typ": "single"
                         },
@@ -4912,21 +4877,19 @@
                            "id": "krim-s6-E4-w2-a2",
                            "luecken": [
                               [
-                                 "5-7",
-                                 "5–7",
-                                 "5 bis 7"
+                                 "kleine"
                               ],
                               [
-                                 "12,5",
-                                 "12.5"
+                                 "Großteil",
+                                 "größten Teil",
+                                 "Hauptteil"
                               ],
                               [
-                                 "78",
-                                 "78,0",
-                                 "78.0"
+                                 "vielfältiges",
+                                 "vielseitiges"
                               ]
                            ],
-                           "text": "Intensivtäter:innen sind eine kleine Gruppe von {} %, die den Großteil der Delikte begeht. In der LCA begehen {} % der Täter {} % der Gewaltdelikte.",
+                           "text": "Intensivtäter:innen sind eine {} Gruppe, die den {} der Delikte begeht und ein {} Deliktsverhalten zeigt.",
                            "typ": "lueckentext"
                         },
                         {
@@ -4940,7 +4903,7 @@
                            "frage": "Was kennzeichnet Intensivtäterschaft?",
                            "id": "krim-s6-E4-w2-a3",
                            "richtig": [
-                              "kleine Gruppe von 5–7 %",
+                              "kleine Gruppe",
                               "begeht den Großteil der Delikte",
                               "vielfältiges Deliktsverhalten"
                            ],
@@ -4948,7 +4911,7 @@
                         }
                      ],
                      "id": "krim-s6-E4-w2",
-                     "merke": "**Intensivtäterschaft** ist eine **kleine Gruppe von 5–7 %**, die den **Großteil der Delikte** begeht und sich durch **vielfältiges Deliktsverhalten** auszeichnet. In der Latent-Class-Analyse begehen **12,5 % der Täter 78,0 % der Gewaltdelikte**.",
+                     "merke": "**Intensivtäterschaft** ist eine **kleine Gruppe**, die den **Großteil der Delikte** begeht und sich durch **vielfältiges Deliktsverhalten** auszeichnet. Auch in der Latent-Class-Analyse begeht ein **kleiner Teil der Täter** den **Großteil der Gewaltdelikte**.",
                      "seiten": [
                         47
                      ],
@@ -4966,8 +4929,7 @@
                            "falsch": [
                               "Er bleibt gleich.",
                               "Er sinkt mit mehr Problemindikatoren.",
-                              "Er steigt nur bis zu 2 Indikatoren.",
-                              "Er liegt immer unter 5 %."
+                              "Er steigt nur bis zu 2 Indikatoren, danach nicht mehr."
                            ],
                            "fragen": [
                               "Wie verändert sich der Anteil der Mehrfach- und Intensivtäter mit der Zahl der Problemindikatoren?",
@@ -4975,7 +4937,7 @@
                            ],
                            "id": "krim-s6-E5-w1-a1",
                            "richtig": [
-                              "Er steigt von 3,2 % (kein Indikator) auf 45,7 % (6 und mehr)."
+                              "Er steigt deutlich: ohne Indikator sehr klein, bei 6 und mehr fast die Hälfte."
                            ],
                            "typ": "single"
                         },
@@ -5005,16 +4967,16 @@
                            "id": "krim-s6-E5-w1-a3",
                            "kernpunkte": [
                               "sechs Problemindikatoren: Trennung, Sozialhilfe, Züchtigung, geringe Supervision, geringe Schulbindung, delinquente Freunde",
-                              "Anteil der Mehrfach-/Intensivtäter steigt mit Zahl der Indikatoren (3,2 % → 45,7 % bei 6+)",
+                              "Anteil der Mehrfach-/Intensivtäter steigt deutlich mit der Zahl der Indikatoren (bei 6 und mehr fast die Hälfte)",
                               "Kumulation von Risikofaktoren wirkt multiplikativ",
                               "nur Wahrscheinlichkeit, keine sichere Prognose"
                            ],
-                           "musterloesung": "Bei Niklas liegen sechs Problemindikatoren vor (Trennung der Eltern, Sozialhilfe, schwere Züchtigung, geringe elterliche Supervision, geringe Schulbindung, viele delinquente Freunde). Mit der Zahl der Indikatoren steigt der Anteil der Mehrfach- und Intensivtäter von 3,2 % auf 45,7 % bei sechs und mehr; Risiken kumulieren multiplikativ. Sein Risiko ist daher deutlich erhöht. Es bleibt aber eine Wahrscheinlichkeit: Prognosen sind schwierig, und auch Intensivtäter brechen meist ab.",
+                           "musterloesung": "Bei Niklas liegen sechs Problemindikatoren vor (Trennung der Eltern, Sozialhilfe, schwere Züchtigung, geringe elterliche Supervision, geringe Schulbindung, viele delinquente Freunde). Mit der Zahl der Indikatoren steigt der Anteil der Mehrfach- und Intensivtäter deutlich, bei sechs und mehr auf fast die Hälfte; Risiken kumulieren multiplikativ. Sein Risiko ist daher deutlich erhöht. Es bleibt aber eine Wahrscheinlichkeit: Prognosen sind schwierig, und auch Intensivtäter brechen meist ab.",
                            "typ": "fall"
                         }
                      ],
                      "id": "krim-s6-E5-w1",
-                     "merke": "Der **Anteil der Mehrfach- und Intensivtäter** steigt mit der **Zahl der Problemindikatoren**: von **3,2 % ohne Indikator** auf **45,7 % bei 6 und mehr**. Problemindikatoren sind z. B. **Arbeitslosigkeit/Sozialhilfe**, **Eltern ohne Schulabschluss**, **niedriges Bildungsniveau**, **schwere Züchtigung/Misshandlung** in Kindheit und Jugend, **Scheidung/Trennung der Eltern**, **geringe Selbstkontrolle**, **geringe elterliche Supervision**, **geringe Schulbindung** und **viele delinquente Freunde**.",
+                     "merke": "Der **Anteil der Mehrfach- und Intensivtäter** steigt **deutlich** mit der **Zahl der Problemindikatoren**: ohne Indikator sehr klein, bei **6 und mehr** fast die Hälfte. Problemindikatoren sind z. B. **Arbeitslosigkeit/Sozialhilfe**, **Eltern ohne Schulabschluss**, **niedriges Bildungsniveau**, **schwere Züchtigung/Misshandlung** in Kindheit und Jugend, **Scheidung/Trennung der Eltern**, **geringe Selbstkontrolle**, **geringe elterliche Supervision**, **geringe Schulbindung** und **viele delinquente Freunde**.",
                      "seiten": [
                         50
                      ],
@@ -5111,12 +5073,12 @@
                            "id": "krim-s6-E5-w3-a1",
                            "kernpunkte": [
                               "Definition z. B. Hamburg: unter 25, mind. 2 Taten in 12 Monaten + Negativprognose, mind. 5 Taten, oder 1 besonders rohe Gewalttat",
-                              "kleine Gruppe (5–7 %) begeht den Großteil der Delikte; 12,5 % der Täter begehen 78 % der Gewaltdelikte; vielfältiges Deliktsverhalten",
-                              "Anteil steigt mit kumulierter Problembelastung (3,2 % → 45,7 %)",
+                              "kleine Gruppe begeht den Großteil der Delikte; ein kleiner Teil der Täter begeht den Großteil der Gewaltdelikte; vielfältiges Deliktsverhalten",
+                              "Anteil steigt mit kumulierter Problembelastung (deutlicher Anstieg)",
                               "auch bei ihnen Abbruch die Regel: Sampson & Laub später, CrimoC Rückgang ab 16. Lj.",
                               "Prognose schwierig: mit 14 kaum Unterschiede zu Abbrechern"
                            ],
-                           "musterloesung": "Intensivtäter:innen werden z. B. in Hamburg definiert als unter 25-Jährige mit mindestens 2 festgelegten Taten in 12 Monaten (plus Negativprognose), mindestens 5 Taten oder einer besonders rohen Gewalttat. Sie sind eine kleine Gruppe von 5–7 %, die den Großteil der Delikte begeht und vielfältiges Deliktsverhalten zeigt; in der LCA begehen 12,5 % der Täter 78 % der Gewaltdelikte. Ihr Anteil steigt mit der Zahl der Problemindikatoren von 3,2 % auf 45,7 %. Auch bei ihnen ist der Abbruch die Regel, nur später (Sampson & Laub; CrimoC: Rückgang ab dem 16. Lj.). Mit 14 Jahren unterscheiden sie sich kaum von Abbrechern, Prognosen sind daher schwierig.",
+                           "musterloesung": "Intensivtäter:innen werden z. B. in Hamburg definiert als unter 25-Jährige mit mindestens 2 festgelegten Taten in 12 Monaten (plus Negativprognose), mindestens 5 Taten oder einer besonders rohen Gewalttat. Sie sind eine kleine Gruppe, die den Großteil der Delikte begeht und vielfältiges Deliktsverhalten zeigt; in der LCA begeht ein kleiner Teil der Täter den Großteil der Gewaltdelikte. Ihr Anteil steigt mit der Zahl der Problemindikatoren deutlich. Auch bei ihnen ist der Abbruch die Regel, nur später (Sampson & Laub; CrimoC: Rückgang ab dem 16. Lj.). Mit 14 Jahren unterscheiden sie sich kaum von Abbrechern, Prognosen sind daher schwierig.",
                            "typ": "offen"
                         },
                         {
@@ -5160,7 +5122,7 @@
                         }
                      ],
                      "id": "krim-s6-E5-w3",
-                     "merke": "**Intensivtäter:innen** sind eine **kleine Gruppe (5–7 %)** mit dem **Großteil der Delikte** und **vielfältigem Deliktsverhalten**, oft mit **kumulierter Problembelastung**. Trotzdem ist auch bei ihnen **der Abbruch die Regel**: bei Sampson & Laub später und nach höherer Frequenz, in CrimoC ein **Rückgang ab dem 16. Lj.**; zum 14. Lj. sind sie von Abbrechern kaum zu unterscheiden.",
+                     "merke": "**Intensivtäter:innen** sind eine **kleine Gruppe** mit dem **Großteil der Delikte** und **vielfältigem Deliktsverhalten**, oft mit **kumulierter Problembelastung**. Trotzdem ist auch bei ihnen **der Abbruch die Regel**: bei Sampson & Laub später und nach höherer Frequenz, in CrimoC ein **Rückgang ab dem 16. Lj.**; zum 14. Lj. sind sie von Abbrechern kaum zu unterscheiden.",
                      "seiten": [
                         47,
                         48,

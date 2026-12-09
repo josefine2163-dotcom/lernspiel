@@ -1953,16 +1953,21 @@
                            "id": "krim-s5-C1-w1-a2",
                            "luecken": [
                               [
-                                 "1840"
+                                 "1920",
+                                 "20"
                               ],
                               [
-                                 "1930"
+                                 "rasante",
+                                 "schnelle",
+                                 "starke"
                               ],
                               [
-                                 "1920"
+                                 "Millionenstadt",
+                                 "Großstadt",
+                                 "Metropole"
                               ]
                            ],
-                           "text": "Chicago wuchs von unter 5.000 Einwohnern ({}) auf 3,5 Millionen ({}). Die Chicago School entstand in den {}er Jahren.",
+                           "text": "Die Chicago School entstand in den {}er Jahren. Hintergrund war das {} Wachstum der Städte: Chicago wurde in rund 90 Jahren von einer Kleinstadt zur {}.",
                            "typ": "lueckentext"
                         },
                         {
@@ -1982,7 +1987,7 @@
                         }
                      ],
                      "id": "krim-s5-C1-w1",
-                     "merke": "Die **Chicago School of Sociology** wurde in den **1920er Jahren** an der University of Chicago begründet: ein **stadtsoziologischer Ansatz** mit **kleineren Analyseeinheiten** als die europäische Kriminalgeografie. Hintergrund: **rasantes Städtewachstum** (Chicago: **unter 5.000 Einwohner 1840 → 3,5 Mio. 1930**), **Einwanderungswellen**, rapider Wandel.",
+                     "merke": "Die **Chicago School of Sociology** wurde in den **1920er Jahren** an der University of Chicago begründet: ein **stadtsoziologischer Ansatz** mit **kleineren Analyseeinheiten** als die europäische Kriminalgeografie. Hintergrund: **rasantes Städtewachstum** (Chicago wuchs in rund 90 Jahren von einer **Kleinstadt zur Millionenstadt**), **Einwanderungswellen**, rapider Wandel.",
                      "seiten": [
                         27
                      ],
@@ -2739,7 +2744,7 @@
                               },
                               {
                                  "kategorie": "negativ",
-                                 "text": "27 Mio. $ Schadensersatz 1997"
+                                 "text": "hohe Schadensersatzzahlungen wegen Polizeiübergriffen"
                               },
                               {
                                  "kategorie": "negativ",
@@ -2758,23 +2763,6 @@
                         },
                         {
                            "falsch": [
-                              "2,7 Mio. $",
-                              "270.000 $",
-                              "270 Mio. $",
-                              "2,7 Mrd. $"
-                           ],
-                           "fragen": [
-                              "Wie viel Schadensersatz zahlte New York 1997 für unrechtmäßige Polizeimaßnahmen?",
-                              "Welche Summe steht für die Kosten von Polizeiübergriffen in New York 1997?"
-                           ],
-                           "id": "krim-s5-D4-w1-a2",
-                           "richtig": [
-                              "27 Mio. $"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "falsch": [
                               "Anstieg der Gewaltverbrechen",
                               "mehr No-go-Areas"
                            ],
@@ -2787,10 +2775,32 @@
                               "Beschwerden über Amtsmissbrauch"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, besonders die Gewaltverbrechen gingen zurück.",
+                                 "richtig": true,
+                                 "text": "Unter Bratton sank in New York besonders die Gewaltkriminalität."
+                              },
+                              {
+                                 "begruendung": "Nein, sie stiegen stark an; die Stadt musste hohe Schadensersatzsummen zahlen.",
+                                 "richtig": false,
+                                 "text": "Die Beschwerden über Polizeiübergriffe gingen unter Zero Tolerance zurück."
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Die Bürgerrechtsbewegung protestierte gegen die Strategie."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s5-D4-w1-a4",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s5-D4-w1",
-                     "merke": "**Positiv:** Die Kriminalitätsrate in **New York sank** unter **Bratton**, besonders die **Gewaltverbrechen**; vormals gemiedene Gebiete (U-Bahn, Central Park) waren **keine No-go-Areas** mehr. **Negativ:** **starker Anstieg der Beschwerden über Übergriffe und Amtsmissbrauch** (1997: **27 Mio. $ Schadensersatz**), **Proteste** der Bürgerrechtsbewegung, **rigide Managementmethoden** („hire and fire“). Kritisch: **übermäßige Polizeigewalt, Diskriminierung, soziale Ungerechtigkeit**.",
+                     "merke": "**Positiv:** Die Kriminalitätsrate in **New York sank** unter **Bratton**, besonders die **Gewaltverbrechen**; vormals gemiedene Gebiete (U-Bahn, Central Park) waren **keine No-go-Areas** mehr. **Negativ:** **starker Anstieg der Beschwerden über Übergriffe und Amtsmissbrauch** (hohe **Schadensersatzzahlungen**), **Proteste** der Bürgerrechtsbewegung, **rigide Managementmethoden** („hire and fire“). Kritisch: **übermäßige Polizeigewalt, Diskriminierung, soziale Ungerechtigkeit**.",
                      "seiten": [
                         44
                      ],

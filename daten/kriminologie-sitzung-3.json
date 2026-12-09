@@ -237,15 +237,14 @@
          },
          {
             "falsch": [
-               "Heranwachsende (18–20) mit 4.692",
-               "Erwachsene (ab 21) mit 4.285",
-               "Kinder (8–13) mit 1.679",
-               "Erwachsene (ab 21) mit 6.555"
+               "Heranwachsende (18–20)",
+               "Erwachsene (ab 21)",
+               "Kinder (8–13)"
             ],
             "frage": "Welche Altersgruppe hat laut PKS die höchste TVBZ?",
             "id": "krim-s3-pk11",
             "richtig": [
-               "Jugendliche (14–17) mit 4.692"
+               "Jugendliche (14–17)"
             ],
             "typ": "single",
             "wissen": [
@@ -256,11 +255,11 @@
             "frage": "Beschreibe die Deliktsstruktur der PKS 2025.",
             "id": "krim-s3-pk12",
             "kernpunkte": [
-               "Diebstahl ein Drittel (34,2 %): einfacher 20,4 %, schwerer 13,8 %",
-               "Betrug 12,8 %, Sachbeschädigung 10,3 %",
-               "schwere Gewalt sehr selten: Raub 0,8 %, Straftaten gegen das Leben 0,1 %"
+               "Diebstahl rund ein Drittel, einfacher Diebstahl ist das häufigste Delikt",
+               "danach Betrug und Sachbeschädigung",
+               "schwere Gewalt sehr selten: Raub, Straftaten gegen das Leben"
             ],
-            "musterloesung": "Rund ein Drittel aller Straftaten sind Diebstähle (34,2 %; einfacher Diebstahl 20,4 % ist das häufigste Delikt). Es folgen Betrug (12,8 %) und Sachbeschädigung (10,3 %). Schwere Gewaltdelikte sind sehr selten: Raub 0,8 %, Straftaten gegen das Leben 0,1 %.",
+            "musterloesung": "Rund ein Drittel aller Straftaten sind Diebstähle; einfacher Diebstahl ist das häufigste Delikt, vor schwerem Diebstahl. Es folgen Betrug und Sachbeschädigung. Schwere Gewaltdelikte wie Raub und Straftaten gegen das Leben sind sehr selten.",
             "typ": "offen",
             "wissen": [
                "krim-s3-D1-w1",
@@ -384,7 +383,7 @@
             "frage": "Bei welchem Delikt ist der Hellfeldanteil am kleinsten?",
             "id": "krim-s3-pk17",
             "richtig": [
-               "sexueller Missbrauch (1,5 %)"
+               "sexueller Missbrauch"
             ],
             "typ": "single",
             "wissen": [
@@ -454,14 +453,14 @@
          },
          {
             "falsch": [
-               "Jugendliche (14–17) mit 876,4",
-               "Erwachsene (ab 21) mit 475,8",
-               "Jugendliche (14–17) mit 4.692"
+               "Jugendliche (14–17)",
+               "Erwachsene (ab 21)",
+               "Kinder (8–13)"
             ],
             "frage": "Welche Altersgruppe hat 2022 die höchste Verurteiltenziffer?",
             "id": "krim-s3-pk23",
             "richtig": [
-               "Heranwachsende (18–20) mit 876,4"
+               "Heranwachsende (18–20)"
             ],
             "typ": "single",
             "wissen": [
@@ -1156,18 +1155,18 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "rund 550.000",
-                              "rund 2 Millionen",
-                              "rund 12 Millionen",
-                              "rund 55 Millionen"
+                              "rund 50.000",
+                              "rund 500.000",
+                              "rund 50 Millionen",
+                              "rund 500 Millionen"
                            ],
                            "fragen": [
-                              "Wie viele Straftaten weist die PKS 2025 aus (ohne ausländerrechtliche Verstöße)?",
+                              "In welcher Größenordnung liegt die Zahl der Straftaten in der PKS 2025?",
                               "Etwa wie viele Fälle zählt die PKS 2025?"
                            ],
                            "id": "krim-s3-B1-w2-a1",
                            "richtig": [
-                              "rund 5,5 Millionen"
+                              "gut 5 Millionen"
                            ],
                            "typ": "single"
                         },
@@ -1176,40 +1175,48 @@
                            "id": "krim-s3-B1-w2-a2",
                            "luecken": [
                               [
-                                 "5,5",
-                                 "5,55",
-                                 "5.5"
+                                 "Millionen",
+                                 "Mio",
+                                 "Mio."
                               ],
                               [
                                  "ausländerrechtliche",
                                  "ausländerrechtlichen"
                               ]
                            ],
-                           "text": "Die PKS 2025 weist rund {} Millionen Straftaten aus, ohne {} Verstöße.",
+                           "text": "Die PKS 2025 zählt gut 5 {} Straftaten; {} Verstöße sind dabei herausgerechnet.",
                            "typ": "lueckentext"
                         },
                         {
-                           "akzeptiert": [
-                              "5,5",
-                              "5,5 Millionen",
-                              "5,55",
-                              "5.5",
-                              "5,6",
-                              "5,55 Millionen"
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, gut 5 Millionen Fälle.",
+                                 "richtig": true,
+                                 "text": "Die PKS zählt pro Jahr mehrere Millionen Straftaten."
+                              },
+                              {
+                                 "begruendung": "Nein, sie werden herausgerechnet.",
+                                 "richtig": false,
+                                 "text": "Ausländerrechtliche Verstöße sind in der Gesamtzahl der PKS 2025 enthalten."
+                              },
+                              {
+                                 "begruendung": "Ja, die Zahl der Straftaten ist gesunken.",
+                                 "richtig": true,
+                                 "text": "Die PKS 2025 zählt weniger Straftaten als die PKS 2024."
+                              }
                            ],
-                           "frage": "Rund wie viele Millionen Straftaten registriert die PKS 2025?",
-                           "id": "krim-s3-B1-w2-a3",
-                           "musterloesung": "Rund 5,5 Millionen (5.550.106, ohne ausländerrechtliche Verstöße).",
-                           "typ": "kurzfrage"
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-B1-w2-a4",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-B1-w2",
-                     "merke": "Die **PKS 2025** weist **5.550.106 Straftaten** aus (ohne ausländerrechtliche Verstöße), also rund **5,5 Millionen**.",
+                     "merke": "Die **PKS 2025** zählt **gut 5 Millionen Straftaten**, also **mehrere Millionen** Fälle pro Jahr; **ausländerrechtliche Verstöße** sind dabei herausgerechnet. Gegenüber dem Vorjahr ist die Zahl **gesunken**.",
                      "seiten": [
                         27,
                         28
                      ],
-                     "titel": "PKS 2025: 5,55 Millionen"
+                     "titel": "Größenordnung der PKS"
                   }
                ]
             },
@@ -1672,10 +1679,13 @@
                                  "Entdeckungsjahr"
                               ],
                               [
-                                 "24"
+                                 "früheren",
+                                 "anderen",
+                                 "vorherigen",
+                                 "vergangenen"
                               ]
                            ],
-                           "text": "Tatjahr, {} und Ermittlungsende sind oft verschieden. In der PKS 2016 lag bei {} % der Fälle die Tat nicht im Jahr 2016.",
+                           "text": "Tatjahr, {} und Ermittlungsende sind oft verschieden. Bei einem erheblichen Teil der Fälle eines PKS-Jahrgangs liegt die Tat in einem {} Jahr.",
                            "typ": "lueckentext"
                         },
                         {
@@ -1691,7 +1701,7 @@
                         }
                      ],
                      "id": "krim-s3-B5-w1",
-                     "merke": "Fälle gehen erst bei **Abschluss der polizeilichen Ermittlungen** in die PKS ein. **Tatjahr ≠ Entdeckungsjahr ≠ Ermittlungsende** (PKS 2016: bei **24 %** lag die Tat nicht im Jahr 2016).",
+                     "merke": "Fälle gehen erst bei **Abschluss der polizeilichen Ermittlungen** in die PKS ein. **Tatjahr ≠ Entdeckungsjahr ≠ Ermittlungsende**: Bei einem **erheblichen Teil** der Fälle eines PKS-Jahrgangs liegt die Tat in einem **früheren Jahr**.",
                      "seiten": [
                         19
                      ],
@@ -1948,9 +1958,9 @@
                         {
                            "elemente": [
                               "Gesamtheit der Delinquenz (unbekannt)",
-                              "polizeilich registrierte Tatverdächtige (ca. 2,09 Mio.)",
-                              "Angeklagte (ca. 605.600)",
-                              "Verurteilte (ca. 491.000)"
+                              "polizeilich registrierte Tatverdächtige",
+                              "Angeklagte",
+                              "Verurteilte"
                            ],
                            "frage": "Ordne die Stufen von der größten zur kleinsten Zahl.",
                            "id": "krim-s3-B7-w1-a1",
@@ -1976,7 +1986,7 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, rund 2,09 Mio. Tatverdächtige, aber nur rund 605.600 Angeklagte.",
+                                 "begruendung": "Ja, viele Verfahren werden vorher eingestellt; es gibt deutlich weniger Angeklagte als Tatverdächtige.",
                                  "richtig": true,
                                  "text": "Nur ein Teil der registrierten Tatverdächtigen wird angeklagt."
                               },
@@ -1997,7 +2007,7 @@
                         }
                      ],
                      "id": "krim-s3-B7-w1",
-                     "merke": "Von **2,09 Mio.** registrierten **Tatverdächtigen** (2022) werden viele durch **Einstellungen** ausgefiltert (z. B. § 170 II, §§ 153, 153a StPO, § 45 JGG). Es bleiben rund **605.600 Angeklagte** und rund **491.000 Verurteilte** (2023).",
+                     "merke": "Von den registrierten **Tatverdächtigen** werden viele durch **Einstellungen** ausgefiltert (z. B. § 170 II, §§ 153, 153a StPO, § 45 JGG). Nur ein **Teil** wird **angeklagt**, und noch **weniger** werden **verurteilt**: Von Stufe zu Stufe wird die Zahl **kleiner**.",
                      "seiten": [
                         14
                      ],
@@ -2018,44 +2028,60 @@
                            ],
                            "id": "krim-s3-B7-w2-a1",
                            "richtig": [
-                              "Geldstrafe bzw. Erziehungsmaßregeln/Zuchtmittel (83 %)"
+                              "Geldstrafe bzw. Erziehungsmaßregeln/Zuchtmittel"
                            ],
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne die Anteile zu (Verurteilte 2023).",
-                           "id": "krim-s3-B7-w2-a2",
-                           "paare": [
-                              {
-                                 "links": "Geldstrafe, Erziehungsmaßregeln/Zuchtmittel",
-                                 "rechts": "83 %"
-                              },
-                              {
-                                 "links": "Freiheits-/Jugendstrafe mit Bewährung",
-                                 "rechts": "12 %"
-                              },
-                              {
-                                 "links": "Freiheits-/Jugendstrafe ohne Bewährung",
-                                 "rechts": "5 %"
-                              }
+                           "elemente": [
+                              "Geldstrafe bzw. Erziehungsmaßregeln/Zuchtmittel",
+                              "Freiheits-/Jugendstrafe mit Bewährung",
+                              "Freiheits-/Jugendstrafe ohne Bewährung"
                            ],
-                           "typ": "zuordnung"
+                           "frage": "Ordne die Sanktionen nach ihrer Häufigkeit bei den Verurteilten, von der häufigsten zur seltensten.",
+                           "id": "krim-s3-B7-w2-a4",
+                           "typ": "reihenfolge"
                         },
                         {
-                           "akzeptiert": [
-                              "5",
-                              "5 %",
-                              "5 Prozent",
-                              "fünf"
+                           "aussagen": [
+                              {
+                                 "begruendung": "Nein, nur ein kleiner Bruchteil erhält eine Freiheits-/Jugendstrafe ohne Bewährung; die allermeisten bekommen eine Geldstrafe bzw. Erziehungsmaßregeln/Zuchtmittel.",
+                                 "richtig": false,
+                                 "text": "Die meisten Verurteilten kommen ins Gefängnis."
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Freiheits-/Jugendstrafen mit Bewährung sind häufiger als solche ohne Bewährung."
+                              },
+                              {
+                                 "begruendung": "Ja, mit großem Abstand.",
+                                 "richtig": true,
+                                 "text": "Geldstrafen bzw. Erziehungsmaßregeln/Zuchtmittel sind die häufigste Sanktion."
+                              }
                            ],
-                           "frage": "Wie viel Prozent der Verurteilten erhielten 2023 eine Freiheits- oder Jugendstrafe ohne Bewährung?",
-                           "id": "krim-s3-B7-w2-a3",
-                           "musterloesung": "Nur etwa 5 %.",
-                           "typ": "kurzfrage"
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-B7-w2-a5",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-B7-w2-a6",
+                           "luecken": [
+                              [
+                                 "meisten",
+                                 "allermeisten"
+                              ],
+                              [
+                                 "ohne"
+                              ]
+                           ],
+                           "text": "Die {} Verurteilten erhalten eine Geldstrafe bzw. Erziehungsmaßregeln/Zuchtmittel. Eine Freiheits- oder Jugendstrafe {} Bewährung bekommt nur ein kleiner Bruchteil.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s3-B7-w2",
-                     "merke": "Von den Verurteilten 2023 erhielten **83 %** eine **Geldstrafe** bzw. Erziehungsmaßregeln/Zuchtmittel, **12 %** eine Freiheits-/Jugendstrafe **mit Bewährung** und nur **5 %** **ohne Bewährung**.",
+                     "merke": "Die **allermeisten Verurteilten** erhalten eine **Geldstrafe** bzw. Erziehungsmaßregeln/Zuchtmittel. Eine Freiheits-/Jugendstrafe **mit Bewährung** ist deutlich seltener, **ohne Bewährung** bekommt nur ein **kleiner Bruchteil**.",
                      "seiten": [
                         14
                      ],
@@ -2457,11 +2483,11 @@
                            ],
                            "fragen": [
                               "Wie erfährt die Polizei in den meisten Fällen von einer Straftat?",
-                              "Woher kennt die Polizei in rund 90 % der Fälle die Tat?"
+                              "Woher kennt die Polizei in den allermeisten Fällen die Tat?"
                            ],
                            "id": "krim-s3-C1-w1-a1",
                            "richtig": [
-                              "durch Anzeigen (rund 90 %)"
+                              "durch Anzeigen"
                            ],
                            "typ": "single"
                         },
@@ -2470,7 +2496,8 @@
                            "id": "krim-s3-C1-w1-a2",
                            "luecken": [
                               [
-                                 "90"
+                                 "Anzeigen",
+                                 "Anzeige"
                               ],
                               [
                                  "gate-keeper",
@@ -2478,7 +2505,7 @@
                                  "gate keeper"
                               ]
                            ],
-                           "text": "In {} % der Fälle erfährt die Polizei durch Anzeigen von der Tat. Man nennt das Opfer deshalb „victim as {} of the criminal justice system“.",
+                           "text": "In den allermeisten Fällen erfährt die Polizei durch {} von der Tat. Man nennt das Opfer deshalb „victim as {} of the criminal justice system“.",
                            "typ": "lueckentext"
                         },
                         {
@@ -2507,16 +2534,16 @@
                            ],
                            "frage": "Welcher Verzerrungsfaktor der PKS ist am wichtigsten, weil die Polizei meist durch Dritte von Taten erfährt?",
                            "id": "krim-s3-C1-w1-a4",
-                           "musterloesung": "Das Anzeigeverhalten (90 % der Fälle werden durch Anzeigen bekannt).",
+                           "musterloesung": "Das Anzeigeverhalten: Die allermeisten Fälle werden durch Anzeigen bekannt.",
                            "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s3-C1-w1",
-                     "merke": "In **90 %** der Fälle erfährt die Polizei **nicht durch eigene Tätigkeit**, sondern durch **Anzeigen** von der Tat: „**victim as gate-keeper** of the criminal justice system“. Das **Anzeigeverhalten** ist darum der wichtigste Verzerrungsfaktor der PKS.",
+                     "merke": "In den **allermeisten Fällen** erfährt die Polizei **nicht durch eigene Tätigkeit**, sondern durch **Anzeigen** von der Tat: „**victim as gate-keeper** of the criminal justice system“. Das **Anzeigeverhalten** ist darum der wichtigste Verzerrungsfaktor der PKS.",
                      "seiten": [
                         15
                      ],
-                     "titel": "90 % über Anzeigen"
+                     "titel": "Meist über Anzeigen"
                   },
                   {
                      "aufgaben": [
@@ -2798,7 +2825,7 @@
                               },
                               {
                                  "kategorie": "PKS eher zu hoch",
-                                 "text": "etwa ein Drittel Falscherfassungen"
+                                 "text": "viele Falscherfassungen"
                               },
                               {
                                  "kategorie": "PKS eher zu niedrig",
@@ -2820,42 +2847,6 @@
                            "typ": "beispiel"
                         },
                         {
-                           "frage": "Ordne die Zahlen zu.",
-                           "id": "krim-s3-C3-w2-a2",
-                           "paare": [
-                              {
-                                 "links": "geschätzter Anteil Falscherfassungen",
-                                 "rechts": "ein Drittel"
-                              },
-                              {
-                                 "links": "Beamt:innen, die die PKS-Richtlinien nicht kannten",
-                                 "rechts": "35 %"
-                              },
-                              {
-                                 "links": "Beamt:innen, die die Richtlinien falsch interpretierten",
-                                 "rechts": "29 %"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-C3-w2-a3",
-                           "luecken": [
-                              [
-                                 "Drittel"
-                              ],
-                              [
-                                 "35"
-                              ],
-                              [
-                                 "29"
-                              ]
-                           ],
-                           "text": "Man schätzt etwa ein {} Falscherfassungen. {} % der befragten Beamt:innen kannten die PKS-Richtlinien nicht, {} % interpretierten sie falsch.",
-                           "typ": "lueckentext"
-                        },
-                        {
                            "akzeptiert": [
                               "Überbewertungstendenz",
                               "Überbewertung",
@@ -2865,10 +2856,50 @@
                            "id": "krim-s3-C3-w2-a4",
                            "musterloesung": "Überbewertungstendenz bei schweren Straftaten.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-C3-w2-a5",
+                           "luecken": [
+                              [
+                                 "komplex",
+                                 "kompliziert"
+                              ],
+                              [
+                                 "nicht"
+                              ],
+                              [
+                                 "falsch"
+                              ]
+                           ],
+                           "text": "Die PKS-Erfassungsrichtlinien sind {}. Viele befragte Beamt:innen kannten sie {} oder interpretierten sie {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Nein, die Richtlinien sind komplex; man schätzt viele Falscherfassungen, und viele Beamt:innen kannten sie nicht oder legten sie falsch aus.",
+                                 "richtig": false,
+                                 "text": "Die PKS-Erfassungsrichtlinien sind einfach, Fehler kommen kaum vor."
+                              },
+                              {
+                                 "begruendung": "Ja, darum kann die PKS zu hoch sein.",
+                                 "richtig": true,
+                                 "text": "Freisprüche und Einstellungen werden in der PKS nicht berücksichtigt."
+                              },
+                              {
+                                 "begruendung": "Nein, sie werden eher überbewertet (z. B. versuchter Totschlag, später nur Körperverletzung).",
+                                 "richtig": false,
+                                 "text": "Schwere Straftaten werden in der PKS eher unterbewertet."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-C3-w2-a6",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-C3-w2",
-                     "merke": "Die PKS ist möglicherweise **zu hoch**: **Freispruch und Einstellung** werden nicht berücksichtigt, schwere Straftaten werden **überbewertet** (versuchter Totschlag, später Körperverletzung), und die Erfassungsrichtlinien sind komplex: Man schätzt **⅓ Falscherfassungen**. **35 %** der befragten Beamt:innen kannten die PKS-Richtlinien nicht, **29 %** interpretierten sie falsch.",
+                     "merke": "Die PKS ist möglicherweise **zu hoch**: **Freispruch und Einstellung** werden nicht berücksichtigt, schwere Straftaten werden **überbewertet** (versuchter Totschlag, später Körperverletzung), und die Erfassungsrichtlinien sind **komplex**: Man schätzt **viele Falscherfassungen**, und viele befragte Beamt:innen **kannten die Richtlinien nicht** oder **interpretierten sie falsch**.",
                      "seiten": [
                         20
                      ],
@@ -3170,7 +3201,7 @@
                                  "text": "Ein versuchter Totschlag kann in der PKS stehen, obwohl später nur eine Körperverletzung festgestellt wird."
                               },
                               {
-                                 "begruendung": "Nein, erst bei Abschluss der polizeilichen Ermittlungen (PKS 2016: 24 % der Taten nicht im Jahr 2016).",
+                                 "begruendung": "Nein, erst bei Abschluss der polizeilichen Ermittlungen; ein erheblicher Teil der Taten stammt aus früheren Jahren.",
                                  "richtig": false,
                                  "text": "Die PKS zählt Fälle im Jahr der Tat."
                               },
@@ -3186,7 +3217,7 @@
                         },
                         {
                            "erklaerung": "Die Folie stellt die Aussage nur zur Diskussion; die Musterlösung stützt sich auf die Folien zu Tatzeit und Überbewertungstendenz.",
-                           "fall": "Eine Zeitung meldet: „Laut PKS gab es dieses Jahr 15 % mehr Totschlagsfälle – es wird also mehr getötet.“",
+                           "fall": "Eine Zeitung meldet: „Laut PKS gab es dieses Jahr deutlich mehr Totschlagsfälle – es wird also mehr getötet.“",
                            "frage": "Bewerte die Meldung kriminologisch.",
                            "id": "krim-s3-C5-w3-a3",
                            "kernpunkte": [
@@ -3195,7 +3226,7 @@
                               "Überbewertungstendenz: versuchter Totschlag wird später oft nur Körperverletzung",
                               "PKS zählt Tatverdacht, keine Verurteilungen"
                            ],
-                           "musterloesung": "Die Meldung ist nicht haltbar. Die PKS ist kein getreues Abbild der Kriminalität. Fälle gehen erst bei Abschluss der Ermittlungen ein, sodass Taten aus früheren Jahren stammen können (PKS 2016: 24 % der Taten nicht im Berichtsjahr). Schwere Straftaten werden zudem überbewertet: Ein versuchter Totschlag stellt sich später oft nur als Körperverletzung heraus. Die PKS zählt nur den polizeilichen Tatverdacht.",
+                           "musterloesung": "Die Meldung ist nicht haltbar. Die PKS ist kein getreues Abbild der Kriminalität. Fälle gehen erst bei Abschluss der Ermittlungen ein, sodass ein erheblicher Teil der Taten aus früheren Jahren stammen kann. Schwere Straftaten werden zudem überbewertet: Ein versuchter Totschlag stellt sich später oft nur als Körperverletzung heraus. Die PKS zählt nur den polizeilichen Tatverdacht.",
                            "pruefen": true,
                            "typ": "fall"
                         },
@@ -3221,7 +3252,7 @@
                         }
                      ],
                      "id": "krim-s3-C5-w3",
-                     "merke": "„Mehr Totschlag in der PKS eines Jahres = mehr Taten“ stimmt so **nicht**: Fälle gehen erst bei **Ermittlungsende** in die PKS ein (**Tatzeit-Problem**, PKS 2016: 24 % der Taten nicht im Berichtsjahr), schwere Straftaten werden **überbewertet** (versuchter Totschlag, später nur Körperverletzung), und gezählt wird nur der **Tatverdacht**.",
+                     "merke": "„Mehr Totschlag in der PKS eines Jahres = mehr Taten“ stimmt so **nicht**: Fälle gehen erst bei **Ermittlungsende** in die PKS ein (**Tatzeit-Problem**: Taten können aus früheren Jahren stammen), schwere Straftaten werden **überbewertet** (versuchter Totschlag, später nur Körperverletzung), und gezählt wird nur der **Tatverdacht**.",
                      "seiten": [
                         18,
                         19,
@@ -3458,38 +3489,21 @@
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "655",
-                              "1.869",
-                              "4.692",
-                              "12.400"
-                           ],
-                           "fragen": [
-                              "Wie hoch ist die Häufigkeitszahl der PKS 2025 insgesamt?",
-                              "Welche HZ weist die PKS 2025 für Deutschland aus?"
-                           ],
-                           "id": "krim-s3-C7-w1-a1",
-                           "richtig": [
-                              "6.555"
-                           ],
-                           "typ": "single"
-                        },
-                        {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, 6.787 im Osten gegenüber 6.515 im Westen.",
+                                 "begruendung": "Ja (PKS 2025).",
                                  "richtig": true,
                                  "text": "Die HZ ist im Osten etwas höher als im Westen."
                               },
                               {
                                  "begruendung": "Ja, so ist die HZ definiert.",
                                  "richtig": true,
-                                 "text": "Die HZ 2025 bedeutet rund 6.555 Fälle je 100.000 Einwohner."
+                                 "text": "Die HZ gibt die Zahl der Fälle je 100.000 Einwohner an."
                               },
                               {
-                                 "begruendung": "Nein, sie liegt bei 6.555.",
+                                 "begruendung": "Nein, umgekehrt: Im Osten ist sie etwas höher.",
                                  "richtig": false,
-                                 "text": "Die HZ 2025 liegt unter 1.000."
+                                 "text": "Im Westen ist die HZ deutlich höher als im Osten."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
@@ -3497,26 +3511,45 @@
                            "typ": "richtigfalsch"
                         },
                         {
-                           "akzeptiert": [
-                              "6555",
-                              "6.555",
-                              "6600",
-                              "6.600",
-                              "6500",
-                              "6.500"
+                           "falsch": [
+                              "im Westen (deutlich höher als im Osten)",
+                              "im Westen (etwas höher als im Osten)",
+                              "in Ost und West genau gleich"
                            ],
-                           "frage": "Wie hoch ist die HZ 2025 (gerundet auf Hunderter)?",
-                           "id": "krim-s3-C7-w1-a3",
-                           "musterloesung": "6.555 Fälle je 100.000 Einwohner.",
-                           "typ": "kurzfrage"
+                           "fragen": [
+                              "Wo war die Häufigkeitszahl 2025 höher?",
+                              "Wie unterscheidet sich die HZ 2025 zwischen Ost und West?"
+                           ],
+                           "id": "krim-s3-C7-w1-a4",
+                           "richtig": [
+                              "im Osten (etwas höher als im Westen)"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-C7-w1-a5",
+                           "luecken": [
+                              [
+                                 "100.000",
+                                 "100000",
+                                 "100 000",
+                                 "hunderttausend"
+                              ],
+                              [
+                                 "Osten"
+                              ]
+                           ],
+                           "text": "Die HZ gibt die Zahl der Fälle je {} Einwohner an. 2025 war sie im {} etwas höher als im Westen.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s3-C7-w1",
-                     "merke": "Die **HZ 2025** liegt bei **6.555** (5.550.106 Straftaten, ohne ausländerrechtliche Verstöße); im **Osten** ist sie etwas höher (6.787) als im **Westen** (6.515).",
+                     "merke": "Die **HZ** rechnet die Fälle auf **100.000 Einwohner** um, damit Regionen vergleichbar sind. 2025 ist die HZ im **Osten etwas höher** als im **Westen**.",
                      "seiten": [
                         28
                      ],
-                     "titel": "HZ 2025"
+                     "titel": "HZ in Ost und West"
                   },
                   {
                      "aufgaben": [
@@ -3530,29 +3563,6 @@
                            "frage": "Ordne die Altersgruppen nach ihrer TVBZ, von der höchsten zur niedrigsten.",
                            "id": "krim-s3-C7-w2-a1",
                            "typ": "reihenfolge"
-                        },
-                        {
-                           "frage": "Ordne die TVBZ zu.",
-                           "id": "krim-s3-C7-w2-a2",
-                           "paare": [
-                              {
-                                 "links": "Jugendliche (14–17)",
-                                 "rechts": "4.692"
-                              },
-                              {
-                                 "links": "Heranwachsende (18–20)",
-                                 "rechts": "4.285"
-                              },
-                              {
-                                 "links": "Erwachsene (ab 21)",
-                                 "rechts": "1.679"
-                              },
-                              {
-                                 "links": "Kinder (8–13)",
-                                 "rechts": "1.498"
-                              }
-                           ],
-                           "typ": "zuordnung"
                         },
                         {
                            "falsch": [
@@ -3572,19 +3582,41 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Warum sagt die TVBZ mehr über die Belastung einer Altersgruppe aus als die absolute Zahl der Tatverdächtigen? Beziehe dich auf die Zahlen.",
+                           "frage": "Warum sagt die TVBZ mehr über die Belastung einer Altersgruppe aus als die absolute Zahl der Tatverdächtigen? Beziehe dich auf die Altersgruppen.",
                            "id": "krim-s3-C7-w2-a4",
                            "kernpunkte": [
                               "TVBZ bezieht Tatverdächtige auf 100.000 altersgleiche Einwohner",
                               "Gruppen sind unterschiedlich groß (Erwachsene sehr viele, Jugendliche wenige)",
-                              "relativ sind Jugendliche (4.692) und Heranwachsende (4.285) am höchsten belastet, Erwachsene 1.679"
+                              "relativ sind Jugendliche und Heranwachsende am höchsten belastet, Erwachsene deutlich niedriger"
                            ],
-                           "musterloesung": "Die TVBZ rechnet die Tatverdächtigen auf 100.000 Personen derselben Altersgruppe um. Weil es viel mehr Erwachsene als Jugendliche gibt, stellen Erwachsene absolut die meisten Tatverdächtigen. Relativ sind aber Jugendliche (4.692) und Heranwachsende (4.285) viel höher belastet als Erwachsene (1.679).",
+                           "musterloesung": "Die TVBZ rechnet die Tatverdächtigen auf 100.000 Personen derselben Altersgruppe um. Weil es viel mehr Erwachsene als Jugendliche gibt, stellen Erwachsene absolut die meisten Tatverdächtigen. Relativ sind aber Jugendliche und Heranwachsende viel höher belastet als Erwachsene.",
                            "typ": "offen"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, nur knapp hinter den Jugendlichen.",
+                                 "richtig": true,
+                                 "text": "Heranwachsende sind ähnlich hoch belastet wie Jugendliche."
+                              },
+                              {
+                                 "begruendung": "Nein: Absolut gibt es die meisten erwachsenen Tatverdächtigen, relativ (je 100.000 Altersgleiche) sind Erwachsene aber viel niedriger belastet.",
+                                 "richtig": false,
+                                 "text": "Erwachsene haben die höchste TVBZ, weil es die meisten erwachsenen Tatverdächtigen gibt."
+                              },
+                              {
+                                 "begruendung": "Ja, knapp hinter den Erwachsenen.",
+                                 "richtig": true,
+                                 "text": "Kinder haben die niedrigste TVBZ der vier Gruppen."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-C7-w2-a5",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-C7-w2",
-                     "merke": "**TVBZ** nach Altersgruppen: **Jugendliche (14–17): 4.692** – am höchsten –, **Heranwachsende (18–20): 4.285**, **Erwachsene (ab 21): 1.679**, **Kinder (8–13): 1.498**. Junge Menschen sind also deutlich höher belastet.",
+                     "merke": "**TVBZ** nach Altersgruppen: **Jugendliche (14–17)** am höchsten, **knapp dahinter Heranwachsende (18–20)**; **Erwachsene** und **Kinder** liegen **deutlich niedriger** (Kinder am niedrigsten). Junge Menschen sind also deutlich höher belastet.",
                      "seiten": [
                         29
                      ],
@@ -3610,10 +3642,9 @@
                         },
                         {
                            "falsch": [
-                              "Jugendliche (14–17) mit 876,4",
-                              "Erwachsene (ab 21) mit 876,4",
-                              "Jugendliche (14–17) mit 4.692",
-                              "Kinder (8–13) mit 475,8"
+                              "Jugendliche (14–17)",
+                              "Erwachsene (ab 21)",
+                              "Kinder (8–13)"
                            ],
                            "fragen": [
                               "Welche Altersgruppe hat 2022 die höchste Verurteiltenziffer (VUZ)?",
@@ -3621,38 +3652,19 @@
                            ],
                            "id": "krim-s3-C8-w1-a2",
                            "richtig": [
-                              "Heranwachsende (18–20) mit 876,4"
+                              "Heranwachsende (18–20)"
                            ],
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne die VUZ 2022 zu.",
-                           "id": "krim-s3-C8-w1-a3",
-                           "paare": [
-                              {
-                                 "links": "Heranwachsende (18–20)",
-                                 "rechts": "876,4"
-                              },
-                              {
-                                 "links": "Jugendliche (14–17)",
-                                 "rechts": "475,8"
-                              },
-                              {
-                                 "links": "Erwachsene (ab 21)",
-                                 "rechts": "394,9"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, TVBZ Jugendliche 4.692, VUZ Heranwachsende 876,4.",
+                                 "begruendung": "Ja, das ist der wichtige Unterschied zwischen Polizei- und Verurteiltenstatistik.",
                                  "richtig": true,
                                  "text": "Bei der TVBZ liegen die Jugendlichen vorn, bei der VUZ die Heranwachsenden."
                               },
                               {
-                                 "begruendung": "Nein, Erwachsene liegen mit 394,9 am niedrigsten.",
+                                 "begruendung": "Nein, Erwachsene liegen am niedrigsten.",
                                  "richtig": false,
                                  "text": "Erwachsene haben die höchste Verurteiltenziffer."
                               },
@@ -3665,14 +3677,30 @@
                            "frage": "Richtig oder falsch?",
                            "id": "krim-s3-C8-w1-a4",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s3-C8-w1-a5",
+                           "luecken": [
+                              [
+                                 "Jugendlichen",
+                                 "Jugendliche"
+                              ],
+                              [
+                                 "Heranwachsenden",
+                                 "Heranwachsende"
+                              ]
+                           ],
+                           "text": "Bei der Tatverdächtigenbelastungszahl liegen die {} vorn, bei der Verurteiltenziffer die {}.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s3-C8-w1",
-                     "merke": "**VUZ** der deutschen Verurteilten 2022 (Strafverfolgung, ohne Straßenverkehr): **Heranwachsende (18–20): 876,4** – am höchsten –, **Jugendliche (14–17): 475,8**, **Erwachsene (ab 21): 394,9**. Anders als bei der TVBZ (Jugendliche vorn) sind bei den Verurteilten die **Heranwachsenden** am höchsten belastet.",
+                     "merke": "**VUZ** der deutschen Verurteilten 2022: **Heranwachsende (18–20)** am höchsten, dann **Jugendliche (14–17)**, dann **Erwachsene (ab 21)**. Anders als bei der TVBZ (Jugendliche vorn) sind bei den Verurteilten die **Heranwachsenden** am höchsten belastet.",
                      "seiten": [
                         30
                      ],
-                     "titel": "VUZ 2022 nach Altersgruppen"
+                     "titel": "VUZ nach Altersgruppen"
                   }
                ]
             },
@@ -3715,7 +3743,7 @@
                            ],
                            "id": "krim-s3-D1-w1-a1",
                            "richtig": [
-                              "einfacher Diebstahl (20,4 %)"
+                              "einfacher Diebstahl"
                            ],
                            "typ": "single"
                         },
@@ -3739,43 +3767,37 @@
                                  "Drittel"
                               ],
                               [
-                                 "34,2",
-                                 "34"
+                                 "Betrug"
                               ]
                            ],
-                           "text": "Diebstahl (einfach und schwer) macht 2025 zusammen ein {} ({} %) aller registrierten Straftaten aus.",
+                           "text": "Diebstahl (einfach und schwer) macht 2025 zusammen rund ein {} aller registrierten Straftaten aus. Danach folgen {} und Sachbeschädigung.",
                            "typ": "lueckentext"
                         },
                         {
-                           "frage": "Ordne die Anteile 2025 zu.",
-                           "id": "krim-s3-D1-w1-a4",
-                           "paare": [
+                           "aussagen": [
                               {
-                                 "links": "einfacher Diebstahl",
-                                 "rechts": "20,4 %"
+                                 "begruendung": "Ja, rund ein Drittel aller Straftaten.",
+                                 "richtig": true,
+                                 "text": "Diebstahl ist die häufigste Deliktsgruppe der PKS."
                               },
                               {
-                                 "links": "schwerer Diebstahl",
-                                 "rechts": "13,8 %"
+                                 "begruendung": "Nein, Diebstahl ist klar am häufigsten; einfache Körperverletzung liegt deutlich dahinter.",
+                                 "richtig": false,
+                                 "text": "Körperverletzung ist häufiger als Diebstahl."
                               },
                               {
-                                 "links": "Betrug",
-                                 "rechts": "12,8 %"
-                              },
-                              {
-                                 "links": "Sachbeschädigung",
-                                 "rechts": "10,3 %"
-                              },
-                              {
-                                 "links": "einfache Körperverletzung",
-                                 "rechts": "8,1 %"
+                                 "begruendung": "Ja (PKS 2025).",
+                                 "richtig": true,
+                                 "text": "Betrug ist häufiger als Sachbeschädigung."
                               }
                            ],
-                           "typ": "zuordnung"
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-D1-w1-a5",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-D1-w1",
-                     "merke": "Am häufigsten ist laut PKS 2025 der **Diebstahl**: **einfacher Diebstahl 20,4 %**, schwerer 13,8 %, zusammen **ein Drittel (34,2 %)** aller Straftaten. Dahinter folgen **Betrug (12,8 %)** und **Sachbeschädigung (10,3 %)**.",
+                     "merke": "Am häufigsten ist laut PKS 2025 der **Diebstahl** (einfacher vor schwerem), zusammen **rund ein Drittel** aller Straftaten. Dahinter folgen **Betrug** und **Sachbeschädigung**.",
                      "seiten": [
                         26,
                         27
@@ -3785,50 +3807,33 @@
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "2,5 %",
-                              "5,8 %",
-                              "8,1 %",
-                              "12,8 %"
-                           ],
-                           "fragen": [
-                              "Welchen Anteil haben Straftaten gegen das Leben an allen Straftaten 2025?",
-                              "Wie groß ist der Anteil der Tötungsdelikte an der PKS 2025?"
-                           ],
-                           "id": "krim-s3-D1-w2-a1",
-                           "richtig": [
-                              "0,1 %"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Häufiges oder seltenes Delikt in der PKS 2025?",
+                           "frage": "Häufiges oder sehr seltenes Delikt in der PKS 2025?",
                            "id": "krim-s3-D1-w2-a2",
                            "items": [
                               {
-                                 "kategorie": "häufig (über 10 %)",
+                                 "kategorie": "häufig",
                                  "text": "einfacher Diebstahl"
                               },
                               {
-                                 "kategorie": "häufig (über 10 %)",
+                                 "kategorie": "häufig",
                                  "text": "Betrug"
                               },
                               {
-                                 "kategorie": "häufig (über 10 %)",
+                                 "kategorie": "häufig",
                                  "text": "Sachbeschädigung"
                               },
                               {
-                                 "kategorie": "selten (unter 1 %)",
+                                 "kategorie": "sehr selten",
                                  "text": "Raub"
                               },
                               {
-                                 "kategorie": "selten (unter 1 %)",
+                                 "kategorie": "sehr selten",
                                  "text": "Straftaten gegen das Leben"
                               }
                            ],
                            "kategorien": [
-                              "häufig (über 10 %)",
-                              "selten (unter 1 %)"
+                              "häufig",
+                              "sehr selten"
                            ],
                            "typ": "beispiel"
                         },
@@ -3836,16 +3841,33 @@
                            "frage": "Welche Delikte waren 2025 laut PKS am häufigsten vertreten, welche kamen eher selten vor?",
                            "id": "krim-s3-D1-w2-a3",
                            "kernpunkte": [
-                              "am häufigsten Diebstahl: einfach 20,4 %, schwer 13,8 %, zusammen 34,2 %",
-                              "dann Betrug 12,8 % und Sachbeschädigung 10,3 %",
-                              "selten schwere Gewalt: Raub 0,8 %, Straftaten gegen das Leben 0,1 %"
+                              "am häufigsten Diebstahl (einfacher vor schwerem), zusammen rund ein Drittel",
+                              "dann Betrug und Sachbeschädigung",
+                              "sehr selten schwere Gewalt: Raub, Straftaten gegen das Leben"
                            ],
-                           "musterloesung": "Am häufigsten ist der Diebstahl: einfacher Diebstahl 20,4 % und schwerer Diebstahl 13,8 %, zusammen ein Drittel (34,2 %). Es folgen Betrug (12,8 %) und Sachbeschädigung (10,3 %). Schwere Gewaltdelikte sind sehr selten: Raub 0,8 %, Straftaten gegen das Leben 0,1 %.",
+                           "musterloesung": "Am häufigsten ist der Diebstahl: einfacher vor schwerem Diebstahl, zusammen rund ein Drittel aller Straftaten. Es folgen Betrug und Sachbeschädigung. Schwere Gewaltdelikte wie Raub und Straftaten gegen das Leben sind sehr selten.",
                            "typ": "offen"
+                        },
+                        {
+                           "falsch": [
+                              "einfacher Diebstahl",
+                              "Betrug",
+                              "Sachbeschädigung",
+                              "einfache Körperverletzung"
+                           ],
+                           "fragen": [
+                              "Welche dieser Deliktsgruppen ist in der PKS 2025 am seltensten?",
+                              "Welches Delikt macht nur einen winzigen Bruchteil der PKS 2025 aus?"
+                           ],
+                           "id": "krim-s3-D1-w2-a4",
+                           "richtig": [
+                              "Straftaten gegen das Leben"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-D1-w2",
-                     "merke": "**Schwere Gewaltdelikte sind sehr selten**: **Raub 0,8 %**, **Straftaten gegen das Leben 0,1 %**. Auch Sexualdelikte (2,5 %) und gefährliche/schwere Körperverletzung (2,9 %) haben nur kleine Anteile.",
+                     "merke": "**Schwere Gewaltdelikte sind sehr selten**: **Raub** und vor allem **Straftaten gegen das Leben** machen nur einen **winzigen Bruchteil** aller Straftaten aus. Auch Sexualdelikte und gefährliche/schwere Körperverletzung haben nur **kleine Anteile**.",
                      "seiten": [
                         27
                      ],
@@ -3940,11 +3962,11 @@
                            "paare": [
                               {
                                  "links": "2005",
-                                 "rechts": "höchster Gipfel (rund 2.700)"
+                                 "rechts": "höchster Gipfel"
                               },
                               {
                                  "links": "2023",
-                                 "rechts": "so niedrig wie nie (rund 1.300)"
+                                 "rechts": "so niedrig wie nie"
                               },
                               {
                                  "links": "um 1900",
@@ -3955,36 +3977,45 @@
                         },
                         {
                            "falsch": [
-                              "1993",
-                              "1886/95",
-                              "2016",
-                              "2023"
+                              "Er ist stetig gestiegen.",
+                              "Er ist gleich geblieben.",
+                              "2023 lag er so hoch wie nie."
                            ],
                            "fragen": [
-                              "Wann lag der höchste Gipfel der Verurteiltenbelastung?",
-                              "In welchem Jahr war die age-crime curve am höchsten?"
+                              "Wie hat sich der Gipfel der Verurteiltenkurve seit 2005 entwickelt?",
+                              "Was zeigt die age-crime curve für 2023 im Vergleich zu 2005?"
                            ],
-                           "id": "krim-s3-D2-w2-a2",
+                           "id": "krim-s3-D2-w2-a4",
                            "richtig": [
-                              "2005"
+                              "Er ist gesunken; 2023 liegt die Kurve so niedrig wie nie."
                            ],
                            "typ": "single"
                         },
                         {
-                           "akzeptiert": [
-                              "1300",
-                              "1.300",
-                              "rund 1.300",
-                              "1 300"
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, im höheren Alter lagen die Werte um 1900 deutlich über den heutigen.",
+                                 "richtig": true,
+                                 "text": "Um 1900 waren Ältere (ab 40) stärker belastet als heute."
+                              },
+                              {
+                                 "begruendung": "Nein, so niedrig wie nie; der höchste Gipfel lag 2005.",
+                                 "richtig": false,
+                                 "text": "2023 liegt die Kurve so hoch wie nie."
+                              },
+                              {
+                                 "begruendung": "Ja, 2005 lag er bei etwa 25 Jahren.",
+                                 "richtig": true,
+                                 "text": "Der Gipfel liegt im jungen Erwachsenenalter."
+                              }
                            ],
-                           "frage": "Wie hoch war der Gipfel der Kurve 2023 ungefähr (Verurteilte pro 100.000)?",
-                           "id": "krim-s3-D2-w2-a3",
-                           "musterloesung": "Rund 1.300 – so niedrig wie nie.",
-                           "typ": "kurzfrage"
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-D2-w2-a5",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-D2-w2",
-                     "merke": "Der **höchste Gipfel** lag **2005** (rund **2.700** Verurteilte pro 100.000, ca. 25 Jahre). **2023** liegt die Kurve **so niedrig wie nie** (Gipfel rund **1.300**). Um 1900 lagen die Werte im höheren Alter (ab 40) deutlich über den heutigen.",
+                     "merke": "Der **höchste Gipfel** der Kurve lag **2005** (bei etwa 25 Jahren). Seitdem ist er **gesunken**: **2023** liegt die Kurve **so niedrig wie nie**. Um 1900 lagen die Werte im **höheren Alter** (ab 40) deutlich **über** den heutigen.",
                      "seiten": [
                         31
                      ],
@@ -4000,27 +4031,27 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "1963",
-                              "1971",
-                              "2005",
-                              "2015"
+                              "Mitte der 1960er Jahre",
+                              "Anfang der 1970er Jahre",
+                              "Mitte der 2000er Jahre",
+                              "um 2015"
                            ],
                            "fragen": [
                               "Wann erreichte die Häufigkeitszahl seit 1963 ihren Höchststand?",
-                              "In welchem Jahr war die HZ am höchsten?"
+                              "Wann war die HZ am höchsten?"
                            ],
                            "id": "krim-s3-D3-w1-a1",
                            "richtig": [
-                              "1993"
+                              "Anfang der 1990er Jahre"
                            ],
                            "typ": "single"
                         },
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, mit Höchststand Anfang der 1990er (1993).",
+                                 "begruendung": "Ja, bis zum Höchststand Anfang der 1990er; danach leichter Rückgang.",
                                  "richtig": true,
-                                 "text": "Die HZ stieg von knapp 3.000 (1963) auf über 8.000."
+                                 "text": "Die HZ ist seit 1963 deutlich gestiegen."
                               },
                               {
                                  "begruendung": "Nein, Betrug nimmt kontinuierlich zu.",
@@ -4033,7 +4064,7 @@
                                  "text": "Schwerer Diebstahl nimmt seit den 1990er Jahren ab."
                               },
                               {
-                                 "begruendung": "Nein, 2015 nur 2,9 %.",
+                                 "begruendung": "Nein, ihr Anteil bleibt klein.",
                                  "richtig": false,
                                  "text": "Gewaltkriminalität macht einen großen Teil der Straftaten aus."
                               }
@@ -4047,27 +4078,26 @@
                            "id": "krim-s3-D3-w1-a3",
                            "luecken": [
                               [
-                                 "3.000",
-                                 "3000"
+                                 "gestiegen",
+                                 "angestiegen"
                               ],
                               [
-                                 "8.000",
-                                 "8000"
+                                 "Rückgang"
                               ],
                               [
-                                 "1993"
+                                 "Betrug"
                               ]
                            ],
-                           "text": "Die HZ stieg von knapp {} im Jahr 1963 auf über {} mit Höchststand {}.",
+                           "text": "Die HZ ist seit 1963 stark {}, mit Höchststand Anfang der 1990er; danach gab es einen leichten {}. Kontinuierlich zugenommen hat der {}.",
                            "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s3-D3-w1",
-                     "merke": "Die **HZ** stieg von **knapp 3.000 (1963)** auf **über 8.000**, mit **Höchststand 1993**; danach leichter Rückgang. **Diebstahl** stellt immer den größten Teil (schwerer Diebstahl sinkt seit den 1990ern), **Betrug nimmt kontinuierlich zu**, Gewaltkriminalität bleibt klein (2015: 2,9 %).",
+                     "merke": "Die **HZ** ist seit 1963 **stark gestiegen**, mit **Höchststand Anfang der 1990er**; danach **leichter Rückgang**. **Diebstahl** stellt immer den größten Teil (schwerer Diebstahl sinkt seit den 1990ern), **Betrug nimmt kontinuierlich zu**, Gewaltkriminalität bleibt **klein**.",
                      "seiten": [
                         33
                      ],
-                     "titel": "Von 3.000 auf über 8.000"
+                     "titel": "Langfristiger Anstieg der HZ"
                   },
                   {
                      "aufgaben": [
@@ -4536,10 +4566,9 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "einen Anstieg um 5,6 %",
+                              "einen deutlichen Anstieg",
                               "keine Veränderung",
-                              "einen Rückgang um 25 %",
-                              "einen Anstieg um 12 %"
+                              "eine Verdopplung"
                            ],
                            "fragen": [
                               "Wie veränderte sich die Zahl der registrierten Straftaten 2025 gegenüber dem Vorjahr?",
@@ -4547,49 +4576,56 @@
                            ],
                            "id": "krim-s3-D7-w1-a1",
                            "richtig": [
-                              "einen Rückgang um 5,6 %"
+                              "einen Rückgang"
                            ],
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne die Zahlen der PKS 2025 zu.",
-                           "id": "krim-s3-D7-w1-a2",
-                           "paare": [
+                           "aussagen": [
                               {
-                                 "links": "registrierte Straftaten",
-                                 "rechts": "5,5 Mio. (−5,6 %)"
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "2025 registrierte die Polizei weniger Tatverdächtige als 2024."
                               },
                               {
-                                 "links": "Tatverdächtige",
-                                 "rechts": "2,05 Mio. (−5,9 %)"
+                                 "begruendung": "Nein, sie sank leicht (v. a. Raub).",
+                                 "richtig": false,
+                                 "text": "Die Gewaltkriminalität stieg 2025 stark an."
                               },
                               {
-                                 "links": "Gewaltkriminalität",
-                                 "rechts": "212.335 Fälle (−2,3 %)"
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Fahrrad- und Kfz-Diebstahl gingen 2025 zurück."
                               },
                               {
-                                 "links": "Aufklärungsquote",
-                                 "rechts": "57,9 %"
+                                 "begruendung": "Nein, aufgeklärt wird gut die Hälfte der Fälle.",
+                                 "richtig": false,
+                                 "text": "Die Polizei klärt weniger als ein Viertel der Fälle auf."
                               }
                            ],
-                           "typ": "zuordnung"
+                           "frage": "Richtig oder falsch? (PKS 2025)",
+                           "id": "krim-s3-D7-w1-a4",
+                           "typ": "richtigfalsch"
                         },
                         {
-                           "akzeptiert": [
-                              "57,9",
-                              "57,9 %",
-                              "58",
-                              "58 %",
-                              "57.9"
+                           "falsch": [
+                              "fast alle",
+                              "etwa ein Viertel",
+                              "etwa ein Zehntel"
                            ],
-                           "frage": "Wie hoch war die Aufklärungsquote der PKS 2025?",
-                           "id": "krim-s3-D7-w1-a3",
-                           "musterloesung": "57,9 %.",
-                           "typ": "kurzfrage"
+                           "fragen": [
+                              "Welcher Anteil der Fälle wird laut PKS 2025 aufgeklärt?",
+                              "Wie hoch ist die Aufklärungsquote der PKS 2025 ungefähr?"
+                           ],
+                           "id": "krim-s3-D7-w1-a5",
+                           "richtig": [
+                              "gut die Hälfte"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-D7-w1",
-                     "merke": "PKS 2025: **5,5 Mio. Straftaten (−5,6 %)**, **2,05 Mio. Tatverdächtige (−5,9 %)**, **Gewaltkriminalität 212.335 Fälle (−2,3 %, v. a. Raub)**. Die **Aufklärungsquote** liegt bei **57,9 %**. Rückgänge auch bei Fahrrad- und Kfz-Diebstahl.",
+                     "merke": "PKS 2025: **weniger Straftaten** und **weniger Tatverdächtige** als im Vorjahr; auch die **Gewaltkriminalität sank leicht** (v. a. Raub). Rückgänge auch bei Fahrrad- und Kfz-Diebstahl. Aufgeklärt wird **gut die Hälfte** der Fälle.",
                      "seiten": [
                         44
                      ],
@@ -4600,17 +4636,17 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, auch die Zahl tatverdächtiger Kinder sank (−6,4 %).",
+                                 "begruendung": "Ja, auch die Zahl tatverdächtiger Kinder sank.",
                                  "richtig": true,
-                                 "text": "Die Zahl tatverdächtiger Jugendlicher sank 2025 um 10,4 %."
+                                 "text": "Die Zahl tatverdächtiger Jugendlicher sank 2025."
                               },
                               {
-                                 "begruendung": "Nein, er stieg von 3,8 % (2016) auf 4,6 % (2025).",
+                                 "begruendung": "Nein, er ist seit 2016 gestiegen.",
                                  "richtig": false,
                                  "text": "Der Anteil der Kinder an allen Tatverdächtigen ist seit 2016 gesunken."
                               },
                               {
-                                 "begruendung": "Nein, sie sank um 6,4 %.",
+                                 "begruendung": "Nein, sie sank.",
                                  "richtig": false,
                                  "text": "Die Zahl tatverdächtiger Kinder ist 2025 gestiegen."
                               }
@@ -4624,36 +4660,33 @@
                            "id": "krim-s3-D7-w2-a2",
                            "luecken": [
                               [
-                                 "6,4"
+                                 "sank",
+                                 "sinkt",
+                                 "fiel"
                               ],
                               [
-                                 "10,4"
-                              ],
-                              [
-                                 "3,8"
-                              ],
-                              [
-                                 "4,6"
+                                 "gestiegen",
+                                 "angestiegen"
                               ]
                            ],
-                           "text": "2025 sank die Zahl tatverdächtiger Kinder um {} % und Jugendlicher um {} %. Der Kinderanteil an allen Tatverdächtigen stieg aber von {} % (2016) auf {} %.",
+                           "text": "2025 {} die Zahl tatverdächtiger Kinder und Jugendlicher. Der Anteil der Kinder an allen Tatverdächtigen ist seit 2016 aber {}.",
                            "typ": "lueckentext"
                         },
                         {
-                           "erklaerung": "Die Erklärung des Widerspruchs ist eine Rechenüberlegung; die Zahlen stehen in der Mitschrift.",
+                           "erklaerung": "Die Erklärung des Widerspruchs ist eine Rechenüberlegung; die Entwicklung steht in der Mitschrift.",
                            "frage": "Wie passt es zusammen, dass die Zahl tatverdächtiger Kinder sinkt, ihr Anteil an allen Tatverdächtigen aber steigt?",
                            "id": "krim-s3-D7-w2-a3",
                            "kernpunkte": [
-                              "absolute Zahl: Kinder −6,4 % (2025)",
-                              "Anteil seit 2016 von 3,8 % auf 4,6 % gestiegen",
+                              "absolute Zahl tatverdächtiger Kinder sinkt",
+                              "Anteil an allen Tatverdächtigen ist seit 2016 gestiegen",
                               "Anteil steigt, wenn die Gesamtzahl der Tatverdächtigen stärker sinkt bzw. andere Gruppen stärker zurückgehen"
                            ],
-                           "musterloesung": "Die absolute Zahl tatverdächtiger Kinder sank 2025 um 6,4 %. Der Anteil ist eine relative Größe: Er steigt, wenn die Zahl aller Tatverdächtigen stärker zurückgeht als die der Kinder. Seit 2016 wuchs der Kinderanteil so von 3,8 % auf 4,6 %.",
+                           "musterloesung": "Die absolute Zahl tatverdächtiger Kinder sank 2025. Der Anteil ist eine relative Größe: Er steigt, wenn die Zahl aller Tatverdächtigen stärker zurückgeht als die der Kinder. So ist der Kinderanteil seit 2016 gewachsen.",
                            "typ": "offen"
                         }
                      ],
                      "id": "krim-s3-D7-w2",
-                     "merke": "Die Zahl **tatverdächtiger Kinder (−6,4 %)** und **Jugendlicher (−10,4 %)** ist weiter gesunken. **Aber:** Der **Anteil der Kinder** an allen Tatverdächtigen ist **seit 2016 gestiegen** (**3,8 % → 4,6 %**).",
+                     "merke": "Die Zahl **tatverdächtiger Kinder** und **Jugendlicher** ist 2025 weiter **gesunken**. **Aber:** Der **Anteil der Kinder** an allen Tatverdächtigen ist **seit 2016 gestiegen**.",
                      "seiten": [
                         44
                      ],
@@ -4716,23 +4749,28 @@
                            "typ": "multi"
                         },
                         {
-                           "akzeptiert": [
-                              "5,7",
-                              "5,7 %",
-                              "5.7",
-                              "rund 6",
-                              "6 %"
+                           "erklaerung": "Die Trend-Tabelle der PKS 2025 ist in der Mitschrift verrutscht; bitte mit den Folien abgleichen.",
+                           "falsch": [
+                              "Gewaltkriminalität",
+                              "Kfz-Diebstahl",
+                              "Fahrraddiebstahl",
+                              "Straftaten insgesamt"
                            ],
-                           "erklaerung": "Die Trend-Tabelle der PKS 2025 ist in der Mitschrift verrutscht; die Zuordnung der Prozentwerte bitte mit den Folien abgleichen.",
-                           "frage": "Um wie viel Prozent stieg der Wohnungseinbruchdiebstahl 2025?",
-                           "id": "krim-s3-D7-w3-a3",
-                           "musterloesung": "Um 5,7 %.",
+                           "fragen": [
+                              "Welcher Bereich ist 2025 gegen den allgemeinen Trend gestiegen?",
+                              "Was hat laut PKS 2025 zugenommen?"
+                           ],
+                           "id": "krim-s3-D7-w3-a4",
                            "pruefen": true,
-                           "typ": "kurzfrage"
+                           "richtig": [
+                              "Wohnungseinbruchdiebstahl",
+                              "Sexualdelikte"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-D7-w3",
-                     "merke": "Gegen den Trend **gestiegen** sind 2025 die **Sexualdelikte (+2,8 %)** und der **Wohnungseinbruchdiebstahl (+5,7 %)**; Straftaten mit kinderpornografischen Inhalten sanken (−2,7 %).",
+                     "merke": "Gegen den Trend **gestiegen** sind 2025 die **Sexualdelikte** und der **Wohnungseinbruchdiebstahl**; Straftaten mit kinderpornografischen Inhalten **sanken**.",
                      "seiten": [
                         44
                      ],
@@ -4984,9 +5022,9 @@
                                  "text": "Während der Pandemie stieg die Jugenddelinquenz stark an."
                               },
                               {
-                                 "begruendung": "Ja, bei Kindern gab es dagegen noch einen Zuwachs von 3,3 %.",
+                                 "begruendung": "Ja, bei Kindern gab es dagegen noch einen leichten Zuwachs.",
                                  "richtig": true,
-                                 "text": "2025 ist die Zahl gewalttätiger Jugendlicher um 7,4 % gesunken."
+                                 "text": "2025 ist die Zahl gewalttätiger Jugendlicher gesunken."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
@@ -5027,7 +5065,7 @@
                         }
                      ],
                      "id": "krim-s3-D9-w2",
-                     "merke": "**Während der Corona-Pandemie** sank die Delinquenz junger Menschen weiter, weil **kontaktreduzierende Maßnahmen** Freizeitaktivitäten und das **unbeaufsichtigte Ansammeln** von Jugendlichen im öffentlichen Raum sanktionierten. **Nach der Pandemie** ist die **Kinder- und Jugendgewalt angestiegen**; 2025 wuchs die Zahl gewalttätiger Kinder nur noch um **3,3 %** (2024: +11,3 %), bei Jugendlichen gab es einen **Rückgang um 7,4 %**.",
+                     "merke": "**Während der Corona-Pandemie** sank die Delinquenz junger Menschen weiter, weil **kontaktreduzierende Maßnahmen** Freizeitaktivitäten und das **unbeaufsichtigte Ansammeln** von Jugendlichen im öffentlichen Raum sanktionierten. **Nach der Pandemie** ist die **Kinder- und Jugendgewalt angestiegen**; 2025 wuchs sie bei **Kindern nur noch leicht**, bei **Jugendlichen ging sie zurück**.",
                      "seiten": [
                         43
                      ],
@@ -5925,7 +5963,7 @@
                         }
                      ],
                      "id": "krim-s3-F1-w2",
-                     "merke": "SKiD befragt die **in Privathaushalten lebende Bevölkerung ab 16 Jahren** in einer **simultanen Mixed-Mode-Befragung**: **schriftlich-postalisch (PAPI)** und **online (CAWI)**. 2024: rund 186.000 Angeschriebene, **Ausschöpfung 33,8 %**.",
+                     "merke": "SKiD befragt die **in Privathaushalten lebende Bevölkerung ab 16 Jahren** in einer **simultanen Mixed-Mode-Befragung**: **schriftlich-postalisch (PAPI)** und **online (CAWI)**.",
                      "seiten": [
                         58,
                         59
@@ -5953,7 +5991,7 @@
                            ],
                            "id": "krim-s3-F2-w1-a1",
                            "richtig": [
-                              "Kfz-Beschädigung (9,0 %)"
+                              "Kfz-Beschädigung"
                            ],
                            "typ": "single"
                         },
@@ -5974,17 +6012,17 @@
                               {
                                  "begruendung": "Ja, ein markierter Unterschied.",
                                  "richtig": true,
-                                 "text": "Online-Betrug beim Warenkauf ist von 2020 auf 2024 gestiegen (7,5 → 8,7 %)."
+                                 "text": "Online-Betrug beim Warenkauf ist von 2020 auf 2024 gestiegen."
                               },
                               {
-                                 "begruendung": "Nein, nur 0,5 %.",
+                                 "begruendung": "Nein, er ist sehr selten.",
                                  "richtig": false,
                                  "text": "Kfz-Diebstahl ist laut SKiD eines der häufigsten Opfererlebnisse."
                               },
                               {
                                  "begruendung": "Ja.",
                                  "richtig": true,
-                                 "text": "Datenmissbrauch im Internet hat zugenommen (6,1 → 8,2 %)."
+                                 "text": "Datenmissbrauch im Internet hat seit 2020 zugenommen."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
@@ -5993,7 +6031,7 @@
                         }
                      ],
                      "id": "krim-s3-F2-w1",
-                     "merke": "Häufigste **Eigentums- und Vermögensdelikte** (SKiD 2024): **Kfz-Beschädigung 9,0 %**, **Waren-/Dienstleistungsbetrug online 8,7 %**, **Datenmissbrauch im Internet 8,2 %**. Viele Online-Delikte sind seit 2020 gestiegen. **Kfz-Diebstahl** ist mit **0,5 %** selten.",
+                     "merke": "Häufigste **Eigentums- und Vermögensdelikte** (SKiD 2024): **Kfz-Beschädigung**, dann **Online-Betrug beim Waren-/Dienstleistungskauf** und **Datenmissbrauch im Internet**. Viele **Online-Delikte** sind seit 2020 **gestiegen**. **Kfz-Diebstahl** ist **selten**.",
                      "seiten": [
                         58,
                         59
@@ -6015,7 +6053,7 @@
                            ],
                            "id": "krim-s3-F2-w2-a1",
                            "richtig": [
-                              "Beleidigung offline (12,9 %)"
+                              "Beleidigung offline"
                            ],
                            "typ": "single"
                         },
@@ -6032,7 +6070,7 @@
                            ],
                            "id": "krim-s3-F2-w2-a2",
                            "richtig": [
-                              "anderes Geschlecht als Täter:in (4,6 %)"
+                              "anderes Geschlecht als Täter:in"
                            ],
                            "typ": "single"
                         },
@@ -6041,19 +6079,19 @@
                            "id": "krim-s3-F2-w2-a3",
                            "luecken": [
                               [
-                                 "11,9",
-                                 "12"
+                                 "Beleidigung"
                               ],
                               [
-                                 "Beleidigung"
+                                 "Geschlecht",
+                                 "Geschlechts"
                               ]
                            ],
-                           "text": "In SKiD 2024 erlebten {} % eine vorurteilsgeleitete Gewalt- oder Sexualtat. Häufigstes Opfererlebnis war die {} offline mit 12,9 %.",
+                           "text": "In SKiD 2024 ist die {} offline das häufigste Gewalt- oder Sexualdelikt. Vorurteilsgeleitete Taten führten die Opfer am häufigsten auf ihr {} zurück.",
                            "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s3-F2-w2",
-                     "merke": "Bei **Gewalt- und Sexualdelikten** ist die **Beleidigung offline (12,9 %)** am häufigsten, schwere Delikte sind selten (z. B. Raub 1,0 %, Vergewaltigung 0,4 %). **11,9 %** erlebten eine **vorurteilsgeleitete** Tat, am häufigsten wegen des **Geschlechts (4,6 %)**.",
+                     "merke": "Bei **Gewalt- und Sexualdelikten** ist die **Beleidigung offline** am häufigsten, schwere Delikte wie **Raub** oder **Vergewaltigung** sind **selten**. Gut **jede:r Zehnte** erlebte eine **vorurteilsgeleitete** Tat, am häufigsten wegen des **Geschlechts**.",
                      "seiten": [
                         58,
                         59
@@ -6114,7 +6152,7 @@
                               {
                                  "begruendung": "Ja.",
                                  "richtig": true,
-                                 "text": "Die Rücklaufquote 2024 lag bei 52,9 %."
+                                 "text": "Befragt wird mit einem schriftlichen, standardisierten Fragebogen."
                               },
                               {
                                  "begruendung": "Nein, vom Kriminologischen Forschungsinstitut Niedersachsen (KfN).",
@@ -6138,7 +6176,7 @@
                         }
                      ],
                      "id": "krim-s3-F3-w1",
-                     "merke": "Der **Niedersachsensurvey** des **KfN** (seit 1998, in jetziger Form seit 2013) befragt **alle 2–3 Jahre** **Neuntklässler:innen** aus Niedersachsen mit einem **schriftlichen, standardisierten Fragebogen**. 2024: 9.202 Teilnehmende, **Rücklaufquote 52,9 %**.",
+                     "merke": "Der **Niedersachsensurvey** des **KfN** (seit 1998, in jetziger Form seit 2013) befragt **alle 2–3 Jahre** **Neuntklässler:innen** aus Niedersachsen mit einem **schriftlichen, standardisierten Fragebogen**.",
                      "seiten": [
                         60
                      ],
@@ -6159,7 +6197,7 @@
                            ],
                            "id": "krim-s3-F3-w2-a1",
                            "richtig": [
-                              "der Ladendiebstahl (4,0 % → 8,2 %)"
+                              "der Ladendiebstahl"
                            ],
                            "typ": "single"
                         },
@@ -6168,33 +6206,40 @@
                            "id": "krim-s3-F3-w2-a2",
                            "luecken": [
                               [
-                                 "4,0",
-                                 "4"
-                              ],
-                              [
-                                 "8,2"
+                                 "Ladendiebstahl"
                               ],
                               [
                                  "verdoppelt"
                               ]
                            ],
-                           "text": "Der Ladendiebstahl stieg von {} % (2015) auf {} % (2024), hat sich also mehr als {}.",
+                           "text": "Im Niedersachsensurvey hat sich der {} seit 2015 mehr als {}.",
                            "typ": "lueckentext"
                         },
                         {
-                           "akzeptiert": [
-                              "8,2",
-                              "8,2 %",
-                              "8.2"
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, er hat sich mehr als verdoppelt.",
+                                 "richtig": true,
+                                 "text": "Ladendiebstahl ist im Niedersachsensurvey seit 2015 gestiegen."
+                              },
+                              {
+                                 "begruendung": "Nein, er hat sich mehr als verdoppelt.",
+                                 "richtig": false,
+                                 "text": "Ladendiebstahl ist seit 2015 etwa gleich geblieben."
+                              },
+                              {
+                                 "begruendung": "Nein, er ist gestiegen.",
+                                 "richtig": false,
+                                 "text": "Ladendiebstahl ist seit 2015 deutlich zurückgegangen."
+                              }
                            ],
-                           "frage": "Wie hoch war die 12-Monats-Prävalenz für Ladendiebstahl im Niedersachsensurvey 2024?",
-                           "id": "krim-s3-F3-w2-a3",
-                           "musterloesung": "8,2 % (2015: 4,0 %).",
-                           "typ": "kurzfrage"
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-F3-w2-a4",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-F3-w2",
-                     "merke": "Auffällig im Niedersachsensurvey: Der **Ladendiebstahl** hat sich **seit 2015 mehr als verdoppelt** (**4,0 % → 8,2 %** 2024, 12-Monats-Prävalenz der Täter:innen).",
+                     "merke": "Auffällig im Niedersachsensurvey: Der **Ladendiebstahl** hat sich **seit 2015 mehr als verdoppelt** (12-Monats-Prävalenz der Täter:innen).",
                      "seiten": [
                         61
                      ],
@@ -6227,12 +6272,12 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, 35,3 % gegenüber 27,0 %.",
+                                 "begruendung": "Ja, es ist seit 2013 zurückgegangen.",
                                  "richtig": true,
                                  "text": "Illegales Downloaden war 2013 häufiger als 2024."
                               },
                               {
-                                 "begruendung": "Ja, 27,2 %.",
+                                 "begruendung": "Ja, es ist eines der beiden häufigsten Eigentumsdelikte.",
                                  "richtig": true,
                                  "text": "Rund ein Viertel der Neuntklässler:innen ist 2024 ohne Fahrschein gefahren."
                               },
@@ -6251,24 +6296,26 @@
                            "id": "krim-s3-F3b-w1-a3",
                            "luecken": [
                               [
-                                 "27,2",
-                                 "27.2"
+                                 "Fahrschein",
+                                 "Ticket",
+                                 "Fahrkarte"
                               ],
                               [
                                  "Downloaden",
                                  "Herunterladen"
                               ],
                               [
-                                 "35,3",
-                                 "35.3"
+                                 "zurückgegangen",
+                                 "gesunken",
+                                 "gefallen"
                               ]
                            ],
-                           "text": "Im Niedersachsensurvey 2024 gaben {} % an, ohne Fahrschein gefahren zu sein, und 27,0 % illegales {}. 2013 waren es beim Downloaden noch {} %.",
+                           "text": "Die häufigsten Eigentumsdelikte im Niedersachsensurvey 2024 sind Fahren ohne {} und illegales {}. Das illegale Downloaden ist seit 2013 {}.",
                            "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s3-F3b-w1",
-                     "merke": "Im **Niedersachsensurvey 2024** (12-Monats-Prävalenz der Täter:innen) sind die häufigsten Eigentumsdelikte **Fahren ohne Fahrschein im ÖPNV (27,2 %)** und **illegales Downloaden (27,0 %**, 2013 noch 35,3 %). Erhoben wurde 2013, 2015, 2017, 2019, 2022 und 2024.",
+                     "merke": "Im **Niedersachsensurvey 2024** sind die häufigsten Eigentumsdelikte **Fahren ohne Fahrschein im ÖPNV** und **illegales Downloaden** (je rund ein Viertel); illegales Downloaden ist **seit 2013 zurückgegangen**. Erhoben wird alle 2–3 Jahre.",
                      "seiten": [
                         60,
                         61
@@ -6349,49 +6396,29 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "rund 2,6 %",
-                              "rund 10 %",
+                              "kaum jemand",
                               "rund die Hälfte",
                               "rund drei Viertel"
                            ],
                            "fragen": [
-                              "Wie viel Prozent der Neuntklässler:innen führen laut Niedersachsensurvey Waffen mit?",
+                              "Welcher Anteil der Neuntklässler:innen führt laut Niedersachsensurvey Waffen mit?",
                               "Welcher Anteil der befragten Jugendlichen trägt Waffen bei sich?"
                            ],
                            "id": "krim-s3-F5-w1-a1",
                            "richtig": [
-                              "rund ein Viertel (26,4 %)"
+                              "rund ein Viertel"
                            ],
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne die Anteile zu (Mitführen von Waffen).",
-                           "id": "krim-s3-F5-w1-a2",
-                           "paare": [
-                              {
-                                 "links": "gesamt",
-                                 "rechts": "26,4 %"
-                              },
-                              {
-                                 "links": "Jungen",
-                                 "rechts": "31,6 %"
-                              },
-                              {
-                                 "links": "Mädchen",
-                                 "rechts": "20,5 %"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
                            "aussagen": [
                               {
-                                 "begruendung": "Nein, Jungen 31,6 %, Mädchen 20,5 %.",
+                                 "begruendung": "Nein, Jungen führen häufiger Waffen mit.",
                                  "richtig": false,
                                  "text": "Mädchen führen häufiger Waffen mit als Jungen."
                               },
                               {
-                                 "begruendung": "Ja, 23,2 % gegenüber 28,2 %.",
+                                 "begruendung": "Ja, an anderen Schulformen ist der Anteil höher.",
                                  "richtig": true,
                                  "text": "Am Gymnasium werden seltener Waffen mitgeführt als an anderen Schulformen."
                               }
@@ -6399,10 +6426,26 @@
                            "frage": "Richtig oder falsch?",
                            "id": "krim-s3-F5-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "Mädchen und Gymnasiast:innen",
+                              "Mädchen und Schüler:innen ohne Gymnasium",
+                              "Jungen und Gymnasiast:innen"
+                           ],
+                           "fragen": [
+                              "Wer führt laut Niedersachsensurvey häufiger Waffen mit?",
+                              "Bei wem ist das Mitführen von Waffen häufiger?"
+                           ],
+                           "id": "krim-s3-F5-w1-a4",
+                           "richtig": [
+                              "Jungen und Schüler:innen ohne Gymnasium"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-F5-w1",
-                     "merke": "**26,4 %** der Neuntklässler:innen führen Waffen mit, **Jungen (31,6 %)** häufiger als **Mädchen (20,5 %)**, Schüler:innen ohne Gymnasium (28,2 %) häufiger als am Gymnasium (23,2 %).",
+                     "merke": "Rund **ein Viertel** der Neuntklässler:innen führt Waffen mit, **Jungen häufiger** als **Mädchen**, Schüler:innen **ohne Gymnasium häufiger** als am Gymnasium.",
                      "seiten": [
                         63
                      ],
@@ -6460,18 +6503,17 @@
                         },
                         {
                            "falsch": [
-                              "2,5 % – weniger als 2022",
-                              "18,4 % – unverändert",
-                              "45 % – fast die Hälfte",
-                              "10 % – deutlich weniger als 2019"
+                              "Er ist deutlich gesunken.",
+                              "Er ist unverändert geblieben.",
+                              "Er ist leicht gesunken."
                            ],
                            "fragen": [
-                              "Wie viele Schüler:innen waren 2024 Opfer von Bullying?",
-                              "Wie entwickelte sich der Anteil der Bullying-Opfer bis 2024?"
+                              "Wie entwickelte sich der Anteil der Bullying-Opfer von 2022 bis 2024?",
+                              "Was zeigt der Niedersachsensurvey zur Entwicklung von Bullying?"
                            ],
                            "id": "krim-s3-F5-w2-a3",
                            "richtig": [
-                              "22,5 % – mehr als 2022 (18,4 %)"
+                              "Er ist gestiegen."
                            ],
                            "typ": "single"
                         },
@@ -6524,7 +6566,7 @@
                         }
                      ],
                      "id": "krim-s3-F5-w2",
-                     "merke": "**Bullying (Mobbing)** = **wiederholte, aggressive Handlungen** bei einem **Machtungleichgewicht** zwischen Täter:in und Opfer. **Vier Formen:** **verbal** (Hänseln, Beleidigungen), **physisch** (Schlagen, Sachen wegnehmen), **relational** (Ausgrenzung, Gerüchte), **Cyberbullying** (beleidigende Nachrichten digital). 2024 waren **22,5 %** Opfer (2022: 18,4 %).",
+                     "merke": "**Bullying (Mobbing)** = **wiederholte, aggressive Handlungen** bei einem **Machtungleichgewicht** zwischen Täter:in und Opfer. **Vier Formen:** **verbal** (Hänseln, Beleidigungen), **physisch** (Schlagen, Sachen wegnehmen), **relational** (Ausgrenzung, Gerüchte), **Cyberbullying** (beleidigende Nachrichten digital). Der Anteil der Opfer ist von 2022 auf 2024 **gestiegen**.",
                      "seiten": [
                         64
                      ],
@@ -6551,7 +6593,7 @@
                            ],
                            "id": "krim-s3-F6-w1-a1",
                            "richtig": [
-                              "homosexuelle Personen (6,2 %)"
+                              "homosexuelle Personen"
                            ],
                            "typ": "single"
                         },
@@ -6570,7 +6612,7 @@
                               {
                                  "begruendung": "Ja.",
                                  "richtig": true,
-                                 "text": "Diskriminierung gegenüber Homosexuellen stieg von 3,9 % (2019) auf 6,2 % (2024)."
+                                 "text": "Diskriminierung gegenüber Homosexuellen hat von 2019 bis 2024 zugenommen."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
@@ -6592,7 +6634,7 @@
                         }
                      ],
                      "id": "krim-s3-F6-w1",
-                     "merke": "Diskriminierendes Verhalten richtete sich 2024 am häufigsten **gegen homosexuelle Personen (6,2 %)**. **Rechtsextreme Einstellungen** erreichen 2024 in fast allen Dimensionen den **Höchstwert seit 2019**; **Jungen** stimmen **knapp doppelt so häufig** zu wie Mädchen.",
+                     "merke": "Diskriminierendes Verhalten richtete sich 2024 am häufigsten **gegen homosexuelle Personen** (seit 2019 gestiegen). **Rechtsextreme Einstellungen** erreichen 2024 in fast allen Dimensionen den **Höchstwert seit 2019**; **Jungen** stimmen **knapp doppelt so häufig** zu wie Mädchen.",
                      "seiten": [
                         65
                      ],
@@ -6632,7 +6674,7 @@
                            ],
                            "id": "krim-s3-F7-w1-a1",
                            "richtig": [
-                              "Wohnungseinbruch (56,7 %)"
+                              "Wohnungseinbruch"
                            ],
                            "typ": "single"
                         },
@@ -6649,31 +6691,57 @@
                            "typ": "reihenfolge"
                         },
                         {
-                           "frage": "Ordne die Anzeigequoten zu (SKiD 2024).",
-                           "id": "krim-s3-F7-w1-a3",
-                           "paare": [
+                           "frage": "Eher hohe oder sehr niedrige Anzeigequote (SKiD 2024)?",
+                           "id": "krim-s3-F7-w1-a4",
+                           "items": [
                               {
-                                 "links": "Wohnungseinbruch",
-                                 "rechts": "56,7 %"
+                                 "kategorie": "eher hoch",
+                                 "text": "Wohnungseinbruch"
                               },
                               {
-                                 "links": "Körperverletzung",
-                                 "rechts": "29,1 %"
+                                 "kategorie": "eher hoch",
+                                 "text": "Diebstahl"
                               },
                               {
-                                 "links": "Sexualdelikte",
-                                 "rechts": "6,2 %"
+                                 "kategorie": "sehr niedrig",
+                                 "text": "Sexualdelikte"
                               },
                               {
-                                 "links": "verbale Gewalt online",
-                                 "rechts": "1,7 %"
+                                 "kategorie": "sehr niedrig",
+                                 "text": "verbale Gewalt online"
                               }
                            ],
-                           "typ": "zuordnung"
+                           "kategorien": [
+                              "eher hoch",
+                              "sehr niedrig"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, sie ist gesunken, bleibt aber die höchste.",
+                                 "richtig": true,
+                                 "text": "Die Anzeigequote beim Wohnungseinbruch ist seit 2020 gesunken."
+                              },
+                              {
+                                 "begruendung": "Nein, sie werden sehr selten angezeigt.",
+                                 "richtig": false,
+                                 "text": "Sexualdelikte werden besonders häufig angezeigt."
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Diebstahl wird häufiger angezeigt als Körperverletzung."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-F7-w1-a5",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-F7-w1",
-                     "merke": "Anzeigequoten (SKiD 2024): **Wohnungseinbruch 56,7 %** (2020: 66,3 %) am höchsten, Diebstahl 49,3 %, Körperverletzung 29,1 %; sehr niedrig bei **Sexualdelikten (6,2 %)** und **verbaler Gewalt online (1,7 %)**.",
+                     "merke": "Anzeigequoten (SKiD 2024): am höchsten beim **Wohnungseinbruch** (gut die Hälfte, aber seit 2020 **gesunken**), dann **Diebstahl** und **Körperverletzung**; **sehr niedrig** bei **Sexualdelikten** und **verbaler Gewalt online**.",
                      "seiten": [
                         58,
                         59
@@ -6730,7 +6798,7 @@
                            ],
                            "id": "krim-s3-F7-w2-a2",
                            "richtig": [
-                              "Es wird seltener angezeigt (8,9 % statt 16,7 %)."
+                              "Es wird seltener angezeigt."
                            ],
                            "typ": "single"
                         },
@@ -6738,16 +6806,16 @@
                            "frage": "Wovon hängt laut Niedersachsensurvey ab, ob eine Gewalttat der Polizei gemeldet wird?",
                            "id": "krim-s3-F7-w2-a3",
                            "kernpunkte": [
-                              "Schwere der Folgen: Schaden ab 50 Euro (45,7 %), ärztliche Behandlung (30,5 %)",
-                              "Deliktsart: Raub am häufigsten (38,7 %), sexuelle Belästigung kaum (4,6 %)",
-                              "Täter:in bekannt → selten angezeigt (8,9 % vs. 16,7 %)"
+                              "Schwere der Folgen: finanzieller Schaden ab 50 Euro, ärztliche Behandlung → häufiger angezeigt",
+                              "Deliktsart: Raub am häufigsten, sexuelle Belästigung kaum",
+                              "Täter:in bekannt → seltener angezeigt"
                            ],
-                           "musterloesung": "Angezeigt wird vor allem bei schweren Folgen: bei einem Schaden ab 50 Euro in 45,7 % und bei ärztlicher Behandlung in 30,5 % der Fälle. Raub wird mit 38,7 % am häufigsten gemeldet, sexuelle Belästigung kaum (4,6 %). Ist die Täter:in bekannt, wird seltener angezeigt (8,9 % gegenüber 16,7 %).",
+                           "musterloesung": "Angezeigt wird vor allem bei schweren Folgen, etwa bei einem finanziellen Schaden ab 50 Euro oder wenn eine ärztliche Behandlung nötig war. Raub wird am häufigsten gemeldet, sexuelle Belästigung kaum. Ist die Täter:in bekannt, wird seltener angezeigt als bei Unbekannten.",
                            "typ": "offen"
                         }
                      ],
                      "id": "krim-s3-F7-w2",
-                     "merke": "Angezeigt wird vor allem bei **schweren Folgen** (**Schaden ab 50 Euro: 45,7 %**, **ärztliche Behandlung: 30,5 %**) und bei **Raub (38,7 %)**; bei **bekannten Täter:innen selten** (**8,9 %** gegenüber **16,7 %** bei Unbekannten) (Niedersachsensurvey 2022).",
+                     "merke": "Angezeigt wird vor allem bei **schweren Folgen** (finanzieller Schaden ab 50 Euro, ärztliche Behandlung) und bei **Raub**, **kaum** bei sexueller Belästigung. Sind die Täter:innen **bekannt**, wird **seltener** angezeigt (etwa halb so oft) (Niedersachsensurvey 2022).",
                      "seiten": [
                         66
                      ],
@@ -6782,7 +6850,7 @@
                               "weil die PKS Kfz-Diebstahl doppelt zählt"
                            ],
                            "fragen": [
-                              "Warum ist der Kfz-Diebstahl fast vollständig im Hellfeld (95,2 %)?",
+                              "Warum ist der Kfz-Diebstahl fast vollständig im Hellfeld?",
                               "Warum wird Kfz-Diebstahl fast immer bekannt?"
                            ],
                            "id": "krim-s3-F8-w1-a2",
@@ -6792,44 +6860,51 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne den Hellfeld-Anteil zu.",
-                           "id": "krim-s3-F8-w1-a3",
-                           "paare": [
-                              {
-                                 "links": "Kfz-Diebstahl",
-                                 "rechts": "95,2 %"
-                              },
-                              {
-                                 "links": "Körperverletzung",
-                                 "rechts": "35,6 %"
-                              },
-                              {
-                                 "links": "Hasskriminalität",
-                                 "rechts": "12,0 %"
-                              },
-                              {
-                                 "links": "sexueller Missbrauch",
-                                 "rechts": "1,5 %"
-                              }
+                           "falsch": [
+                              "fast alle Fälle",
+                              "etwa die Hälfte",
+                              "etwa drei Viertel"
                            ],
-                           "typ": "zuordnung"
+                           "fragen": [
+                              "Wie viel häusliche Gewalt kommt zur Anzeige?",
+                              "Welcher Teil der Fälle häuslicher Gewalt wird angezeigt?"
+                           ],
+                           "id": "krim-s3-F8-w1-a5",
+                           "richtig": [
+                              "nur ein kleiner Teil"
+                           ],
+                           "typ": "single"
                         },
                         {
-                           "akzeptiert": [
-                              "jeder 8.",
-                              "jeder achte",
-                              "8",
-                              "achte",
-                              "jeder 8"
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, vor allem wegen der Versicherung.",
+                                 "richtig": true,
+                                 "text": "Kfz-Diebstahl wird fast vollständig bekannt."
+                              },
+                              {
+                                 "begruendung": "Ja, er hat den kleinsten Hellfeldanteil.",
+                                 "richtig": true,
+                                 "text": "Sexueller Missbrauch bleibt fast ganz im Dunkelfeld."
+                              },
+                              {
+                                 "begruendung": "Nein, nur etwa ein Drittel wird bekannt.",
+                                 "richtig": false,
+                                 "text": "Körperverletzung ist fast vollständig im Hellfeld."
+                              },
+                              {
+                                 "begruendung": "Ja, nur ein kleiner Teil wird bekannt.",
+                                 "richtig": true,
+                                 "text": "Hasskriminalität bleibt überwiegend im Dunkelfeld."
+                              }
                            ],
-                           "frage": "Der wievielte Fall häuslicher Gewalt kommt zur Anzeige?",
-                           "id": "krim-s3-F8-w1-a4",
-                           "musterloesung": "Nur jeder 8. Fall.",
-                           "typ": "kurzfrage"
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-F8-w1-a6",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-F8-w1",
-                     "merke": "Anteil im **Hellfeld**: **Kfz-Diebstahl 95,2 %**, **Körperverletzung 35,6 %**, **Hasskriminalität 12,0 %**, **Sexualdelikte 6,2 %**, **sexueller Missbrauch 1,5 %**. Bei **häuslicher Gewalt** kommt **nur jeder 8. Fall** zur Anzeige.",
+                     "merke": "Anteil im **Hellfeld**: **Kfz-Diebstahl** wird **fast vollständig** bekannt, **Körperverletzung** etwa zu einem Drittel; bei **Hasskriminalität**, **Sexualdelikten** und besonders **sexuellem Missbrauch** nur ein **kleiner Teil**. Auch **häusliche Gewalt** kommt nur **selten** zur Anzeige (etwa jeder 8. Fall).",
                      "seiten": [
                         67
                      ],
