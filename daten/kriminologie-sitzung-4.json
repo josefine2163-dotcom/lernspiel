@@ -586,7 +586,7 @@
       "titel": "Probeklausur Kriminologie I, Sitzung 4"
    },
    "quelle": [
-      "Kriminologie/4_KRI_Klassische Theorien.pdf",
+      "Kriminologie/Vorlesungen Krimi 2627/4_KRI_Klassische Theorien.pdf",
       "Kriminologie/Arbeitsblatt 4.pdf"
    ],
    "sprache": "de",
@@ -658,6 +658,11 @@
                      ],
                      "id": "krim-s4-A1-w1",
                      "merke": "Kriminologische Theorien lassen sich nach **Analyseebenen** ordnen: **Mikroebene** = **Individualperspektive** (einzelne Personen und ihre Entwicklung), **Mesoebene** = **Gruppenperspektive** (soziale Gruppen und unmittelbares Umfeld), **Makroebene** = **Gesellschaftsperspektive** (gesellschaftliche/strukturelle Zusammenhänge).",
+                     "seiten": [
+                        5,
+                        6,
+                        7
+                     ],
                      "titel": "Die drei Ebenen"
                   },
                   {
@@ -742,6 +747,11 @@
                      ],
                      "id": "krim-s4-A1-w2",
                      "merke": "**Mikro:** biologische Ansätze, **Rational Choice**, **Lerntheorien**. **Meso:** **Bindungstheorie**, **Selbstkontrolltheorie**. **Makro:** soziale Desorganisation, Subkulturtheorie, Labeling Approach, General Strain, **Anomietheorie**. Daneben **integrative Konzepte** (Lebenslauftheorien, Routine Activity, Situational Action Theory).",
+                     "seiten": [
+                        5,
+                        6,
+                        7
+                     ],
                      "titel": "Welche Theorie wohin"
                   }
                ]
@@ -823,6 +833,9 @@
                      ],
                      "id": "krim-s4-A2-w1",
                      "merke": "**Lombroso** (auf den Folien „Lambroso“; Arzt, Professor der gerichtlichen Medizin und Psychiatrie) begründete mit der Frage nach den Ursachen der Kriminalität die Kriminologie als Disziplin (**positivistische Schule**). „**Der geborene Verbrecher**“ (**1876**): **Atavismen**, **biologischer Determinismus** – Kriminalität sei **anlagebedingt und am Phänotyp ablesbar**. Heute: **nicht empirisch belegt, wissenschaftlich unhaltbar**, auch wegen **rassistischer Hintergründe** kritisiert.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Lombroso 1876"
                   }
                ]
@@ -889,6 +902,9 @@
                      ],
                      "id": "krim-s4-A3-w1",
                      "merke": "**Frühe Zwillingsstudien:** bei **10 von 13 eineiigen**, aber nur **2 von 17 zweieiigen** Paaren waren beide kriminell – methodisch unzureichend (**zu geringe Fallzahl**). **Spätere Studien** (über 3.000 Paare): **33 %** Übereinstimmung bei eineiigen, **12,5 %** bei zweieiigen Zwillingen; **keine eindeutige genetische Verursachung**, Umwelteinflüsse zu wenig berücksichtigt.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Zwillingsforschung"
                   },
                   {
@@ -944,6 +960,9 @@
                      ],
                      "id": "krim-s4-A3-w2",
                      "merke": "**Adoptionsstudien:** **20 %** Kriminalität bei Adoptivsöhnen mit **kriminellem biologischem Vater**, **13,5 %** bei nichtkriminellem, **24,5 %**, wenn **zusätzlich der Adoptivvater kriminell** ist. Probleme: Verzerrung durch Adoptionskriterien, Umwelt nicht kontrolliert → **komplexe Wechselwirkung zwischen Anlage und Umwelt**.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Adoptionsstudien"
                   }
                ]
@@ -1008,6 +1027,9 @@
                      ],
                      "id": "krim-s4-A4-w1",
                      "merke": "Die These vom „**Mörderchromosom**“ (1960er) ist **empirisch nicht bestätigt**. Bei **Hormonen und Neurotransmittern** liegt der Fokus auf **Testosteron und Serotonin**: Ein **niedriger Serotoninspiegel korreliert mit erhöhter Impulsivität** – aber **Korrelation ≠ Kausalität**.",
+                     "seiten": [
+                        12
+                     ],
                      "titel": "Chromosomen und Hormone"
                   },
                   {
@@ -1069,6 +1091,9 @@
                      ],
                      "id": "krim-s4-A4-w2",
                      "merke": "**Neurobiologie:** Bildgebende Verfahren (z. B. **MRT**) zeigen Zusammenhänge zwischen dissozialer Persönlichkeit und Hirnaktivität; aber Wechselwirkung von Genetik und Umwelt, das Gehirn ist ein „**Sozialorgan**“, kein reines Denkorgan. **Epigenetik:** **Lebenserfahrungen hinterlassen epigenetische Marker** (Methylmoleküle), die die Aktivierung von Genen blockieren können.",
+                     "seiten": [
+                        12
+                     ],
                      "titel": "Neurobiologie und Epigenetik"
                   }
                ]
@@ -1144,6 +1169,9 @@
                      ],
                      "id": "krim-s4-A5-w1",
                      "merke": "Die **Biosocial Criminology** untersucht **Interaktionen zwischen biologischen und sozialen Faktoren**: z. B. können **pränatale oder frühkindliche Belastungen** (Stress, Substanzmissbrauch, Vernachlässigung, Missbrauch) **biologische Reaktionen und Verhaltensmuster beeinflussen**. Sie ist ein **korrelationaler Ansatz** (Korrelation ≠ Kausalität).",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Biologisch und sozial"
                   }
                ]
@@ -1242,6 +1270,9 @@
                      ],
                      "id": "krim-s4-B1-w1",
                      "merke": "Die **Rational Choice Theorie** stammt aus der **Volkswirtschaft** (ursprünglich keine Kriminalitätstheorie). Der Mensch ist ein „**homo oeconomicus**“; betont werden **Willensfreiheit und persönliche Verantwortung** (in Anlehnung an die **klassische Schule, Beccaria**). Kriminalität tritt auf, wenn der **Nutzen die Kosten übersteigt**. Der **Fokus liegt auf Tat und Situation, nicht auf der Täter:in**.",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Grundannahmen"
                   }
                ]
@@ -1325,6 +1356,9 @@
                      ],
                      "id": "krim-s4-B2-w1",
                      "merke": "**Theorie der rationalen Wahl (Becker, 1968):** **Nutzen** = **materiell** (z. B. Geld, wirtschaftlicher Gewinn) und **immateriell** (z. B. Nervenkitzel, Anerkennung). **Kosten** = **direkte Aufwendungen**, **Folgekosten bei Entdeckung** (Risiko und Höhe der Bestrafung, soziale Konsequenzen) und **Entdeckungswahrscheinlichkeit**.",
+                     "seiten": [
+                        17
+                     ],
                      "titel": "Becker 1968"
                   }
                ]
@@ -1382,6 +1416,9 @@
                      ],
                      "id": "krim-s4-B3-w1",
                      "merke": "Rational Choice ist **besonders relevant** für **Eigentums- und Vermögensdelikte**, **organisierte Kriminalität** und **Wirtschaftskriminalität**. **Affekttaten** erklärt sie **nicht**.",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Eigentum, OK, Wirtschaft"
                   }
                ]
@@ -1445,6 +1482,9 @@
                      ],
                      "id": "krim-s4-B4-w1",
                      "merke": "**Kritik 1:** **Irrationale, psychologische und situative Faktoren** werden ausgeblendet: **Affekte und Emotionen**, **unbewusste Konflikte**, **Sucht, Zwänge, Dominanzverhalten** – auch bei Wirtschaftskriminalität (Ehrgeiz, Statusdenken, Konkurrenzdruck, Rettung des Familienunternehmens, Gruppenkonformität).",
+                     "seiten": [
+                        18
+                     ],
                      "titel": "Irrationales wird ausgeblendet"
                   },
                   {
@@ -1503,6 +1543,9 @@
                      ],
                      "id": "krim-s4-B4-w2",
                      "merke": "**Kritik 2:** **Realitätsferne**: „Rational-Choice-Kriminalität“ taucht **selten in Strafjustiz und Strafvollzug** auf, weil das Entdeckungsrisiko einkalkuliert und abgesichert wird (Delegation, juristische Hilfe). Verurteilte machten sich oft **keine Gedanken über Folgen**. Der homo oeconomicus blendet Gefühle, Ideale und das Verlangen nach Anerkennung aus. **Kritik 3:** Empirisch nur **geringe Abschreckungseffekte** durch Strafen (**negative Generalprävention**).",
+                     "seiten": [
+                        18
+                     ],
                      "titel": "Realitätsferne und Empirie"
                   }
                ]
@@ -1584,6 +1627,9 @@
                      ],
                      "id": "krim-s4-C1-w1",
                      "merke": "**Klassische Konditionierung:** Ein **neutraler Reiz** wird mit einem **unbedingten Reiz gekoppelt** und löst dann eine ähnliche Reaktion aus (**Pawlows Hunde**: Speichelfluss auf die Glocke). Die Reaktion erfolgt **automatisch und unwillkürlich**.",
+                     "seiten": [
+                        21
+                     ],
                      "titel": "Klassische Konditionierung"
                   },
                   {
@@ -1666,6 +1712,9 @@
                      ],
                      "id": "krim-s4-C1-w2",
                      "merke": "**Operante Konditionierung:** **Verhalten wird durch Konsequenzen beeinflusst** (**Verstärkung oder Bestrafung**). Beispiel: Eine **Ratte in der Skinner-Box** lernt, durch **Hebeldrücken Futter** zu bekommen. Das Individuum ist **aktiv**, lernt durch **Versuch und Irrtum** und passt sein Verhalten an, um gewünschte Ergebnisse zu erzielen.",
+                     "seiten": [
+                        21
+                     ],
                      "titel": "Operante Konditionierung"
                   }
                ]
@@ -1725,6 +1774,9 @@
                      ],
                      "id": "krim-s4-C2-w1",
                      "merke": "**Grundannahme:** Kriminalität ist Ergebnis **misslungener Sozialisation** und wird **durch Interaktion erlernt**; Verhalten kann **erlernt und verlernt** werden. Lernprozesse sind **kognitiv**, nicht nur Konditionierung. Zwei Lernarten: **Modelllernen** (Beobachtung/Imitation) und **Lernen durch Erfolg**. Lernorte: **Familie, Peers, Schule**.",
+                     "seiten": [
+                        22
+                     ],
                      "titel": "Kriminalität ist erlernt"
                   }
                ]
@@ -1787,6 +1839,9 @@
                      ],
                      "id": "krim-s4-C3-w1",
                      "merke": "**Theorie der differenziellen Assoziation (Sutherland, 1934):** Identität ist ein soziales Produkt. **(1)** Kriminelles Verhalten wird **erlernt**, **(2)** in **Interaktion mit anderen** (Kommunikationsprozesse), **(3)** in **kleinen sozialen Gruppen**.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Prinzipien 1–3"
                   },
                   {
@@ -1866,6 +1921,9 @@
                      ],
                      "id": "krim-s4-C3-w2",
                      "merke": "**Lerninhalte:** **(4)** praktische **Fertigkeiten** („kriminelles Handwerkszeug“), **(5)** **Werte, Normen und Einstellungen**, **(6)** **Definitionen („Wahrheiten“) pro und kontra Gesetzesverstöße**, **(7)** **Häufigkeit, Dauer, Priorität und Intensität** der Kontakte sind von Relevanz.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Prinzipien 4–7: Lerninhalte"
                   },
                   {
@@ -1924,6 +1982,9 @@
                      ],
                      "id": "krim-s4-C3-w3",
                      "merke": "**(8)** Der **Lernprozess** folgt den **gleichen Mechanismen wie jedes andere Lernen**. **(9)** **Allgemeine Bedürfnisse und Werte erklären Kriminalität nicht** (denn auch nicht-kriminelles Verhalten dient ihnen).",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Prinzipien 8–9"
                   }
                ]
@@ -2006,6 +2067,9 @@
                      ],
                      "id": "krim-s4-C4-w1",
                      "merke": "Kriminalität ist wahrscheinlich, wenn das **Gesamtgewicht der Definitionen pro Gesetzesverstoß** das der **Definitionen kontra** übersteigt. Pro: „Wenn es niemandem schadet, ist es kein Verbrechen.“ Kontra: „Kriminalität zahlt sich nicht aus.“",
+                     "seiten": [
+                        26
+                     ],
                      "titel": "Wann Kriminalität wahrscheinlich ist"
                   },
                   {
@@ -2051,6 +2115,9 @@
                      ],
                      "id": "krim-s4-C4-w2",
                      "merke": "**Notwendige und hinreichende Bedingung** für kriminelles Handeln: **1.** die Person hat **mehr Definitionen pro** gelernt, **2.** sie hat die **nötigen Fertigkeiten und Techniken**, **3.** es gibt eine **entsprechende Gelegenheit** – „günstig“ im Sinne der Person, die die Situation definiert. Erklärt z. B. **Drogenkonsum, Prostitution, Waffenkauf**.",
+                     "seiten": [
+                        25
+                     ],
                      "titel": "Notwendig und hinreichend"
                   }
                ]
@@ -2140,6 +2207,9 @@
                      ],
                      "id": "krim-s4-C5-w1",
                      "merke": "**Kritik:** Nur bestimmte Delikte erklärbar, **nicht z. B. Affekttaten**; der **Ursprung** abweichenden Verhaltens wird nicht erklärt (**Tautologie**); **individuelle Unterschiede in der Lernfähigkeit** fehlen; Lernerfahrungen sind **schwer messbar**. **Beleg:** Die **Anzahl krimineller Freunde** ist ein **starker Prädiktor** (**Warr, 2001**), die **Kausalrichtung bleibt aber unklar**.",
+                     "seiten": [
+                        28
+                     ],
                      "titel": "Grenzen und Belege"
                   }
                ]
@@ -2213,6 +2283,9 @@
                      ],
                      "id": "krim-s4-C6-w1",
                      "merke": "**Ronald Akers** knüpft an die **differenzielle Assoziation** an und ergänzt **sozialpsychologische Lernmechanismen**: Kriminelles Verhalten wird in Interaktion, in Kommunikation und in kleinen Gruppen erlernt; **Normen, Techniken und Verhaltensweisen** werden durch **operante Konditionierung** (Belohnung, Tolerierung, Bestrafung) **verstärkt**. Er betont **differenzielle Verstärkung und Imitation**.",
+                     "seiten": [
+                        30
+                     ],
                      "titel": "Akers verbindet"
                   },
                   {
@@ -2278,6 +2351,9 @@
                      ],
                      "id": "krim-s4-C6-w2",
                      "merke": "**Bandura (1960er)**: **Modell- bzw. Beobachtungslernen**. Im **Bobo-Doll-Experiment** zeigten Kinder **Aggression und Nachahmungseffekte**: Sie ahmten aggressives Verhalten nach, das sie bei einem Vorbild **beobachtet** hatten. Schluss: Verhalten wird **nicht nur durch eigene Belohnung**, sondern auch **durch Beobachtung** gelernt.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Bandura: Bobo-Doll-Experiment"
                   }
                ]
@@ -2371,6 +2447,9 @@
                      ],
                      "id": "krim-s4-D1-w1",
                      "merke": "**Kontrolltheorien:** **Jeder Mensch neigt von Natur aus zu Kriminalität**; **soziale Kontrolle** (informell und formell) schränkt das ein. Sie fragen nicht nach den Ursachen, sondern **warum Menschen konform bleiben** – Perspektivwechsel: „**Warum begehen die meisten Menschen keine Straftaten?**“ **Soziale Bindungen** (Familie, Schule, Gesellschaft) **verhindern** kriminelles Verhalten.",
+                     "seiten": [
+                        35
+                     ],
                      "titel": "Warum bleiben Menschen konform?"
                   }
                ]
@@ -2509,6 +2588,9 @@
                      ],
                      "id": "krim-s4-D2-w1",
                      "merke": "**Social Control Theory (Hirschi, 1969)** – vier Elemente sozialer Bindung: **Attachment** (Bindung an Familie, Freunde, Gemeinschaft), **Commitment** (Verpflichtung gegenüber Zukunft, Karriere, Erfolg, persönlichen Zielen), **Belief** (Überzeugungen: Ehrlichkeit, Werte, Normen, Moral, Fairness), **Involvement** (Einbindung in Aktivitäten: Schule, Ehrenamt, Religion, Sportvereine).",
+                     "seiten": [
+                        36
+                     ],
                      "titel": "Attachment, Commitment, Belief, Involvement"
                   }
                ]
@@ -2577,6 +2659,9 @@
                      ],
                      "id": "krim-s4-D3-w1",
                      "merke": "**Belege:** **Attachment und Commitment** hängen **negativ** mit Delinquenz zusammen; Delinquente haben ein **niedrigeres Anspruchsniveau**. **Belief** korreliert tendenziell negativ; unklar, ob schwache konventionelle oder starke deviante Überzeugungen verantwortlich sind. **Kritik:** **Involvement** korreliert mitunter sogar **positiv** mit Delinquenz; **Affekttaten und Wirtschaftskriminalität** werden nicht erklärt; ob starke Bindungen **hinreichend** sind, ist offen; die **Wirkrichtung ist unklar**.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Was die Forschung zeigt"
                   },
                   {
@@ -2627,6 +2712,9 @@
                      ],
                      "id": "krim-s4-D3-w2",
                      "merke": "Laut **Hirschi** ist die Korrelation zwischen der **Anzahl delinquenter Freunde und Delinquenz** eine **Scheinkorrelation**: **Mangelnde Bindung an die Gesellschaft** bewirkt **sowohl** den Zusammenschluss mit delinquenten Peers **als auch** Kriminalität.",
+                     "seiten": [
+                        38
+                     ],
                      "titel": "Delinquente Peers: Scheinkorrelation"
                   }
                ]
@@ -2720,6 +2808,9 @@
                      ],
                      "id": "krim-s4-D4-w1",
                      "merke": "**General Theory of Crime (Gottfredson & Hirschi, 1990):** Kriminelles Verhalten ist durch **geringe Selbstkontrolle** erklärbar; Selbstkontrolle ist ein **stabiles Persönlichkeitsmerkmal**. Zwei Elemente: **a) Criminality** – geringe Selbstkontrolle durch **mangelnde frühkindliche Fürsorge**, entwickelt **bis ca. 8 Jahre**, führt zu **lebenslang stabiler Neigung**; **b) Opportunity** – **Gelegenheit**, situationsabhängig, **notwendig**, um Criminality zu realisieren.",
+                     "seiten": [
+                        42
+                     ],
                      "titel": "Geringe Selbstkontrolle"
                   },
                   {
@@ -2778,6 +2869,9 @@
                      ],
                      "id": "krim-s4-D4-w2",
                      "merke": "**Kritik:** eher Theorie **niedriger Selbstkontrolle** als Kriminalitätstheorie (fördert **Moralisierung**); **Tautologie** (Kriminalität wird mit niedriger Selbstkontrolle erklärt, die aus Kriminalität geschlossen wird); verlagert die **Verantwortung auf die Eltern** (konservativer Erziehungsstil, weniger gesellschaftliche Verantwortung); **lebenslange Konstanz** zweifelhaft und empirisch unbelegt; Rolle staatlicher Kontrolle unklar.",
+                     "seiten": [
+                        43
+                     ],
                      "titel": "Kritik an der General Theory"
                   }
                ]
@@ -2863,6 +2957,9 @@
                      ],
                      "id": "krim-s4-E1-w1",
                      "merke": "Theorien unterscheiden sich nach **Herkunft** (Psychologie, Soziologie …), **Untersuchungsebene** (Mikro, Meso, Makro) und **Fokus** (Täter:in, gesellschaftliche Rahmenbedingungen, Tatbegehung oder Tatumstände). **Keine klassische Theorie erklärt jede Art von Kriminalität**, aber verschiedene Theorien erklären **bestimmte Delikte sehr gut**.",
+                     "seiten": [
+                        46
+                     ],
                      "titel": "Keine Theorie erklärt alles"
                   },
                   {
@@ -2926,6 +3023,9 @@
                      ],
                      "id": "krim-s4-E1-w2",
                      "merke": "**Differenzielle Assoziation, soziale Lerntheorie und Bindungstheorie** suchen die Ursachen **im Individuum** (**individualbezogene, ätiologische** Theorien). **Rational Choice** geht in Anlehnung an die **klassische Schule (Beccaria)** von **Willensfreiheit und persönlicher Verantwortung** aus. In jüngerer Zeit werden **vermehrt auch biologische und medizinische Ansätze** diskutiert.",
+                     "seiten": [
+                        46
+                     ],
                      "titel": "Ätiologisch oder Willensfreiheit"
                   }
                ]
@@ -2994,6 +3094,11 @@
                      ],
                      "id": "krim-s4-E2-w1",
                      "merke": "Eine **Absenkung der Strafmündigkeit** (Schweden diskutiert 13 Jahre) lässt sich mit den Theorien kritisch prüfen: **Rational Choice** setzt rationale Abwägung voraus, empirisch gibt es aber **nur geringe Abschreckungseffekte**; **biologische/entwicklungsbezogene Befunde** (präfrontaler Kortex, Pubertät, exekutive Funktionen) sprechen gegen voll rationale Entscheidungen; **Bindungs- und Lerntheorien** setzen auf Bindung (Familie, Schule) und lernen in Gruppen – Strafe kann Bindungen schwächen und Kontakt zu kriminellen Gruppen verstärken.",
+                     "seiten": [
+                        13,
+                        18,
+                        36
+                     ],
                      "titel": "Strafmündigkeit mit 13?"
                   }
                ]
@@ -3069,6 +3174,11 @@
                      ],
                      "id": "krim-s4-E3-w1",
                      "merke": "**Videoüberwachung** erhöht nach **Rational Choice** die **wahrgenommene Entdeckungswahrscheinlichkeit** (höhere Kosten) → weniger **geplante** Taten (z. B. Diebstahl). **Unbeabsichtigt** möglich: **Verdrängung** an andere Orte, kaum Wirkung bei **Affekttaten**, Taten unter Alkohol oder Sucht, trügerisches Sicherheitsgefühl. **Befürworter:innen:** Abschreckung, Aufklärung; **Kritiker:innen:** geringe Abschreckungseffekte, irrationale Taten, Eingriff in die Privatsphäre.",
+                     "seiten": [
+                        16,
+                        17,
+                        18
+                     ],
                      "titel": "Kameras am Bahnhof"
                   }
                ]

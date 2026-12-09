@@ -22,6 +22,7 @@ Hängt die Nutzerin eine Datei an, die nicht in `dokumente/` liegt: erst dorthin
 5. **Pro Wissenspunkt:**
    - `titel`: kurz. Wird erst gezeigt, wenn der Punkt schon einmal gefragt wurde.
    - `merke`: 1–2 Sätze, die den Kern enthalten. Erscheint **nach** jeder Aufgabe, nie vorher. Autor und Jahr nennen, falls vorhanden.
+   - `seiten`: Liste der **PDF-Seiten** (Seite im Dokument, **nicht** die Foliennummer; z. B. ist in Vorlesung 3 Folie 10 die Seite 8), auf denen der Inhalt steht, z. B. `[8]` oder `[18, 19, 20]`. Die Rückblick-Liste nach jeder Runde zeigt daraus „📄 Nachlesen: <Dateiname>, S. 18–20“ (`fundstelle()` in `katalog.js`). Die Seiten beziehen sich auf `quelle[0]`; steht der Inhalt in einer anderen Quelle, zusätzlich `quelleNr` (Index in `quelle`). Ermitteln: `pdftotext -layout` trennt Seiten mit `\f`; Bildfolien ohne Text über die Nachbarseiten und Folientitel zuordnen.
    - `aufgaben`: **mindestens 3, besser 4 oder mehr Formen**, mit verschiedenen Typen und aus allen drei Schweregraden (siehe unten). **Keine Karteikarten:** Die Nutzerin will sie weder zum Lernen noch zur Abfrage. Möglichst mit Antwort-Pools und `fragen`-Varianten, damit es nie zweimal dieselbe Frage ist.
 6. **Arbeitsblatt:** Fragen **wörtlich** als `offen` mit `"ab": true` und `wissen`-Verweisen, Musterlösung aus dem Stoff. Musterantworten im Dokument übernehmen.
 7. **Probeklausur:** eigener Pool (mindestens 16 Aufgaben, neue Formulierungen, möglichst alle Typen, jede mit `wissen`), `anzahl` = pro Durchgang gezogene Aufgaben, `bestehenProzent` (Standard 50). Die Zeit rechnet die App (1,2 Min. pro Punkt), außer `zeitMinuten` ist gesetzt. Bosse stellt die App selbst aus den Wissenspunkten zusammen.
@@ -72,7 +73,7 @@ Schema: Dokument `krim-s1` · Welt `krim-s1-A` · Level `krim-s1-A1` · Mischlev
   "quelle": ["Kriminologie/Datei.pdf"], "verarbeitet": "JJJJ-MM-TT", "sprache": "de",
   "welten": [{ "id": "krim-s1-A", "titel": "…", "farbe": 262,
     "level": [{ "id": "krim-s1-A1", "titel": "…",
-      "wissen": [{ "id": "krim-s1-A1-w1", "titel": "…", "merke": "…", "aufgaben": [ … ] }]
+      "wissen": [{ "id": "krim-s1-A1-w1", "titel": "…", "merke": "…", "seiten": [13], "aufgaben": [ … ] }]
     }]
   }],
   "arbeitsblatt": { "titel": "…", "aufgaben": [ { "typ": "offen", "ab": true, "wissen": ["…"], … } ] },

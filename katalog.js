@@ -75,6 +75,9 @@ export async function ladeKatalog() {
           if (K.wissen.has(w.id)) K.fehler.push(`${datei} – ${w.id}: Wissenspunkt-ID doppelt`);
           if (!w.merke) K.fehler.push(`${datei} – ${w.id}: „merke“ fehlt`);
           if ((w.aufgaben || []).length < 3) K.fehler.push(`${datei} – ${w.id}: weniger als 3 Aufgabenformen`);
+          if (w.seiten && !(Array.isArray(w.seiten) && w.seiten.every(s => Number.isInteger(s) && s > 0)))
+            K.fehler.push(`${datei} – ${w.id}: „seiten“ muss eine Liste von Seitenzahlen sein`);
+          if (w.seiten && !(doc.quelle || [])[w.quelleNr ?? 0]) K.fehler.push(`${datei} – ${w.id}: „quelleNr“ zeigt auf keine Quelle`);
           K.wissen.set(w.id, { w, level, welt, doc });
           for (const f of w.aufgaben || []) {
             pruefeForm(f, w.id, datei);
@@ -108,6 +111,22 @@ export function faecher() {
 }
 
 export const docVon = id => K.docs.find(d => d.id === id);
+
+// Fundstelle eines Wissenspunkts zum Nachlesen: Seite(n) im Originaldokument (PDF-Seite, nicht Foliennummer),
+// z. B. „3_KrimI_Hell- und Dunkelfeld_WS26_27, S. 18–20“. Ohne „seiten“ im Wissenspunkt: null.
+export function fundstelle(eintrag) {
+  const s = [...new Set(eintrag?.w?.seiten || [])].sort((a, b) => a - b);
+  if (!s.length) return null;
+  const datei = ((eintrag.doc?.quelle || [])[eintrag.w.quelleNr ?? 0] || "").split("/").pop().replace(/\.[^.]+$/, "");
+  const teile = [];
+  for (let i = 0; i < s.length; i++) {
+    let j = i;
+    while (j + 1 < s.length && s[j + 1] === s[j] + 1) j++;
+    teile.push(i === j ? String(s[i]) : `${s[i]}–${s[j]}`);
+    i = j;
+  }
+  return `${datei ? datei + ", " : ""}S. ${teile.join(", ")}`;
+}
 
 // Alle Wissenspunkt-IDs eines Bereichs: "alles", "f:Fach", "d:Dokument", "w:Welt", "l:Level"
 export function wissenIn(bereich) {

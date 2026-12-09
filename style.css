@@ -461,6 +461,8 @@ blockquote.zitat { margin: 0 0 1rem; padding: .7rem 1rem; border-left: 5px solid
 .rueck-frage { font-weight: 700; overflow-wrap: anywhere; }
 .rueck-thema { font-size: .82rem; color: var(--muted); }
 .rueck-eintrag > .aufgabe { margin: 0 .6rem .6rem; box-shadow: none; padding: 1rem 1.1rem; }
+.rueck-fund { margin: -.2rem .9rem .8rem; font-size: .92rem; color: var(--muted); overflow-wrap: anywhere; }
+.rueck-fund strong { color: var(--text, inherit); }
 .nur-vorlesen { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 560px) {
   .rueck-eintrag > .aufgabe { margin: 0 .3rem .3rem; padding: .9rem .8rem; }

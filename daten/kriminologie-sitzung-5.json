@@ -620,7 +620,7 @@
       "titel": "Probeklausur Kriminologie I, Sitzung 5"
    },
    "quelle": [
-      "Kriminologie/5_KrimI_Sozialstrukturelle Theorien_WS26_27.pdf",
+      "Kriminologie/Vorlesungen Krimi 2627/5_KrimI_Sozialstrukturelle Theorien_WS26_27.pdf",
       "Kriminologie/Arbeitsblatt 5.pdf"
    ],
    "sprache": "de",
@@ -690,6 +690,9 @@
                      ],
                      "id": "krim-s5-A1-w1",
                      "merke": "Frühe **Kriminalgeografie** (v. a. Frankreich, Belgien, England; u. a. **Guerry 1833**, **Quetelet 1831**) stellte die **Verteilung von Devianz kartografisch** dar und verknüpfte sie mit **Bevölkerungsdichte, Einkommen, Wirtschaft und Bildung** – mit **großen Analyseeinheiten** (Departements, Provinzen) und **nur offiziellen Statistiken**. Die **Regelhaftigkeit** legte nahe, dass menschliches Handeln **sozialen Gesetzen** folgt.",
+                     "seiten": [
+                        5
+                     ],
                      "titel": "Kriminalität auf der Landkarte"
                   },
                   {
@@ -755,6 +758,9 @@
                      ],
                      "id": "krim-s5-A1-w2",
                      "merke": "**Guerry (1833):** In den **reichsten Regionen** fanden sich **höhere Eigentumsdeliktsraten**, aber **nur halb so hohe Gewaltdeliktsraten** wie in ärmeren Regionen; höhere Bildung ging mit mehr Eigentumsdelikten einher. Seine These: **bessere Kriminalitätsgelegenheiten in reicheren Regionen**. Wäre Kriminalität nur durch freien Willen erklärbar, gäbe es keine so regelmäßigen Muster.",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Guerrys Befunde"
                   }
                ]
@@ -818,6 +824,9 @@
                      ],
                      "id": "krim-s5-A2-w1",
                      "merke": "**Émile Durkheim (1858–1917)** etablierte die **makrosoziologische Perspektive** in der Kriminologie. Er lebte zeitgleich mit **Lombroso**, grenzte sich aber ab: **Kriminalität ist nicht zu pathologisieren**. Als Begründer der empirischen Soziologie wollte er „**Soziales mit Sozialem erklären**“. Er bezog Kriminalität auf die **Struktur der modernen Industriegesellschaft** (**strukturfunktionale Kriminalitätstheorie**).",
+                     "seiten": [
+                        8
+                     ],
                      "titel": "Soziales mit Sozialem erklären"
                   },
                   {
@@ -874,6 +883,9 @@
                      ],
                      "id": "krim-s5-A2-w2",
                      "merke": "Durkheims Hintergrund: **rascher sozialer Wandel**, **Arbeitsteilung** und ungleiche Lebensverhältnisse; **religiöse und moralische Vorstellungen verlieren an Bedeutung**; das **Postulat der Chancengleichheit** wird nicht eingehalten; die **Großfamilie nimmt ab**, die Kleinfamilie zu.",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Gesellschaftlicher Hintergrund"
                   }
                ]
@@ -939,6 +951,9 @@
                      ],
                      "id": "krim-s5-A3-w1",
                      "merke": "Durkheims **funktionalistische Sicht**: Kriminalität ist ein **„normales“ und funktionales Phänomen** – **unvermeidbar, sogar notwendig für soziale Ordnung**. „**Es gibt keine Gesellschaft, in der keine Kriminalität existierte.**“ Sie ist **kein pathologisches** Phänomen, sondern **integrierender Bestandteil jedes gesunden Gemeinwesens**.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Normal und notwendig"
                   },
                   {
@@ -986,6 +1001,9 @@
                      ],
                      "id": "krim-s5-A3-w2",
                      "merke": "Das **kollektive Gewissen** („**conscience collective**“) wird durch **Erziehung** in den Einzelnen hineingetragen. **Funktionen von Kriminalität:** **Normbekräftigung durch kollektive Reaktion** (die Reaktion auf die Tat bestätigt die Norm) und **sozialer Wandel**.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Funktionen der Kriminalität"
                   }
                ]
@@ -1044,6 +1062,9 @@
                      ],
                      "id": "krim-s5-A4-w1",
                      "merke": "**Anomie** = **Zustand der Regellosigkeit**: schwache oder fehlende soziale Ordnung und verbindliche Werte und Normen, **Verlust sozialer Solidarität**, **Schwächung sozialer Kontrolle**, **soziale Desintegration** in einer arbeitsteiligen Gesellschaft. Sie erklärt **erhöhte Kriminalität in Zeiten raschen sozialen Wandels** und moralischer Desorientierung.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Zustand der Regellosigkeit"
                   },
                   {
@@ -1093,6 +1114,9 @@
                      ],
                      "id": "krim-s5-A4-w2",
                      "merke": "**Pathologisch** wird Kriminalität, wenn die **Abweichung zur Regel** wird, das **kollektive Gewissen** also **nicht mehr für die Aufrechterhaltung der Ordnung sorgen kann** (= Anomie). Dann steigen **statistisch messbare negative soziale Akte** wie **Selbstmord, Kriminalität, Ehescheidungen**.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Wann es pathologisch wird"
                   }
                ]
@@ -1179,6 +1203,9 @@
                      ],
                      "id": "krim-s5-A5-w1",
                      "merke": "**Suizidtypen (Durkheim 1897):** **egoistisch** (Integration niedrig, keine Bindungen, Sinnkrise), **altruistisch** (Integration hoch, Aufopferung für ein Kollektiv), **anomisch** (Regulation niedrig: Bedürfnisse und Mittel fallen auseinander, z. B. Wirtschaftskrise oder plötzlicher Wohlstand), **fatalistisch** (Regulation hoch: Überreglementierung, z. B. totale Institutionen).",
+                     "seiten": [
+                        12
+                     ],
                      "titel": "Integration und Regulation"
                   }
                ]
@@ -1261,6 +1288,9 @@
                      ],
                      "id": "krim-s5-B1-w1",
                      "merke": "**Robert K. Merton (1910–2003)**: In einer „gesunden“ Gesellschaft sind **Ziele** (Werte) und **Normen bzw. Mittel** im Gleichgewicht. **Zentrale These:** Abweichendes Verhalten ist ein „**Symptom für das Auseinanderklaffen von kulturell vorgegebenen Zielen und von sozial strukturierten Wegen**, auf denen diese Ziele zu erreichen sind“.",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Mertons zentrale These"
                   },
                   {
@@ -1316,6 +1346,9 @@
                      ],
                      "id": "krim-s5-B1-w2",
                      "merke": "**Integrierte** Gesellschaft: **Balance** von Normen und Zielen → Veränderung, Kriminalität **niedrig**. **Ritualistische** Gesellschaft: Normen betont, Ziele vernachlässigt → **Stagnation**, Kriminalität **sehr gering**. **Anomische** Gesellschaft: Ziele betont, Normen vernachlässigt → **Instabilität**, Kriminalität **hoch**. Anomie kann **chronisch** sein, laut Merton in der **modernen amerikanischen Gesellschaft**.",
+                     "seiten": [
+                        14
+                     ],
                      "titel": "Drei Gesellschaftstypen"
                   }
                ]
@@ -1454,6 +1487,9 @@
                      ],
                      "id": "krim-s5-B2-w1",
                      "merke": "**Konformität:** Ziele und Mittel akzeptiert. **Innovation:** Ziele akzeptiert, legitime Mittel abgelehnt (nicht verfügbar) → **auch illegitime, kriminelle Mittel**. **Ritualismus** (Überkonformität): Ziele aufgegeben, Mittel **blind befolgt**. **Rückzug:** Ziele und Mittel abgelehnt, **kein Ersatz**. **Rebellion:** Ziele und Mittel abgelehnt und **durch neue ersetzt**.",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Die Typologie"
                   },
                   {
@@ -1516,6 +1552,9 @@
                      ],
                      "id": "krim-s5-B2-w2",
                      "merke": "**Konformität:** Kriminalität niedrig, **die meisten**. **Innovation:** Kriminalität **sehr hoch**, **Unterschicht**. **Ritualismus:** sehr niedrig, **untere Mittelschicht**. **Rückzug:** mäßig, **einzelne Personen**. **Rebellion:** **Revolution**, **Radikale**.",
+                     "seiten": [
+                        15
+                     ],
                      "titel": "Wer wie abweicht"
                   }
                ]
@@ -1562,6 +1601,9 @@
                      ],
                      "id": "krim-s5-B3-w1",
                      "merke": "Zwei Diskrepanzen (Anomie): **innerhalb der kulturellen Struktur** (Normen und Ziele) und **zwischen kultureller und sozialer Struktur** (Ziele und Mittel). Die **Diskrepanz führt zu Druck (Strain)**, Strain ruft **Anpassungsreaktionen** hervor (passiv oder aktiv abweichend). Weil der **Unterschicht legitime Mittel fehlen**, um gleiche Erfolgsziele zu erreichen, ist dort die **Rate abweichenden Verhaltens höher**.",
+                     "seiten": [
+                        17
+                     ],
                      "titel": "Vom Druck zur Abweichung"
                   }
                ]
@@ -1631,6 +1673,9 @@
                      ],
                      "id": "krim-s5-B4-w1",
                      "merke": "**Kritik:** zu einfaches Gesellschaftsbild (**Homogenitätsannahme**), **ungenaue Begriffe** („kulturelle Ziele“), **keine Prozesssicht** (Übergang als „Sprung“); Fokus auf **ökonomische Kriminalität** (Raub, Einbruch, nicht Mord oder Vergewaltigung) und **nur Unterschicht**; **individuelle Reaktionsunterschiede** unerklärt (warum Ritualist oder Innovator?); **Zugang zu illegitimen Mitteln / Gelegenheitsstrukturen** nicht betrachtet; fraglich für moderne Gesellschaften.",
+                     "seiten": [
+                        19
+                     ],
                      "titel": "Schwächen der Anomietheorie"
                   }
                ]
@@ -1723,6 +1768,9 @@
                      ],
                      "id": "krim-s5-B5-w1",
                      "merke": "**Messner & Rosenfeld (1994), „Crime and the American Dream“ – Institutionelle Anomietheorie (IAT):** Die **Balance gesellschaftlicher Institutionen** (**Ökonomie, Politik, Gemeinwesen, Familie, Religion**) ist entscheidend für **Ausmaß und Art** der Kriminalitätsbelastung. **Bindung an Institutionen** reguliert Verhalten; auch die **Wirksamkeit sozialer Kontrolle** hängt von der Balance ab. Besonderheit: Vorhersagen auch zur **Struktur** der Kriminalität.",
+                     "seiten": [
+                        23
+                     ],
                      "titel": "Balance der Institutionen"
                   },
                   {
@@ -1799,6 +1847,9 @@
                      ],
                      "id": "krim-s5-B5-w2",
                      "merke": "**Dominanz der Ökonomie:** **Streben nach Profit mit allen Mitteln** → hohes Niveau **profitorientierter, instrumenteller Kriminalität**. **Dominanz von Staat/Politik:** **Misstrauen** in politische Institutionen, zynische Einstellungen → **Korruption, Schwarzmarkt, Steuerbetrug**. **Dominanz ziviler Institutionen:** **Hypermoral** → **Hasskriminalität, Bürgerwehren, Menschenrechtsverletzungen**.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Folgen der Dominanz"
                   },
                   {
@@ -1849,6 +1900,9 @@
                      ],
                      "id": "krim-s5-B5-w3",
                      "merke": "**Marktförmiger Extremismus** wird mit Aussagen gemessen wie: „**Wer nicht bereit ist, was Neues zu wagen, ist selber schuld, wenn er scheitert**“, „**Menschen, die wenig nützlich sind, kann sich keine Gesellschaft leisten**“, „**Der Schlüssel zum Erfolg ist, besser als die Anderen zu sein**“, „**Fortschritt gibt es nur durch Wettbewerb**“.",
+                     "seiten": [
+                        25
+                     ],
                      "titel": "Marktförmiger Extremismus"
                   }
                ]
@@ -1929,6 +1983,9 @@
                      ],
                      "id": "krim-s5-C1-w1",
                      "merke": "Die **Chicago School of Sociology** wurde in den **1920er Jahren** an der University of Chicago begründet: ein **stadtsoziologischer Ansatz** mit **kleineren Analyseeinheiten** als die europäische Kriminalgeografie. Hintergrund: **rasantes Städtewachstum** (Chicago: **unter 5.000 Einwohner 1840 → 3,5 Mio. 1930**), **Einwanderungswellen**, rapider Wandel.",
+                     "seiten": [
+                        27
+                     ],
                      "titel": "Stadtsoziologie der 1920er"
                   },
                   {
@@ -1988,6 +2045,9 @@
                      ],
                      "id": "krim-s5-C1-w2",
                      "merke": "**Park & Burgess (1925)**, Humanökologie: Die Großstadt als **sozialer Organismus** (natürliche Selektion, **Invasion, Konkurrenz und Sukzession**). **Konzentrische Zonen (Burgess):** **1. zentraler Geschäftsbezirk (City)**, **2. Übergangszone** (jüngste Einwanderungsgruppen, verwahrloste Häuser, Fabriken, Leerstand), **3. Zone der Arbeiterklasse** (Mietwohnungen), **4. Wohnviertel** (Einfamilienhäuser), **5. Pendlerzone** (Vorstädte).",
+                     "seiten": [
+                        29
+                     ],
                      "titel": "Das Zonenmodell"
                   }
                ]
@@ -2047,6 +2107,9 @@
                      ],
                      "id": "krim-s5-C2-w1",
                      "merke": "**Shaw & McKay (1942)** – Studie zu **60.000 männlichen Jugendlichen** in Chicago. **Vier Befunde:** **1.** **hohe** Kriminalitätsraten in **Übergangszonen**, **2.** **geringere** Raten in **Randzonen**, **3.** Raten bleiben **hoch trotz Wechsel der (ethnischen) Zusammensetzung**, **4.** **ethnische Gruppen, die in Randbereiche ziehen**, haben **niedrigere Raten**.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Delinquenz in Chicago"
                   },
                   {
@@ -2100,6 +2163,9 @@
                      ],
                      "id": "krim-s5-C2-w2",
                      "merke": "**Delinquency areas:** hohe **Delinquenz- und Schulschwänzraten**, **soziale Probleme** (Säuglingssterblichkeit, Tuberkulose), **wenig Sozialkontrolle**, **Überbevölkerung und hohe Mobilität**, **Abhängigkeit von staatlicher Unterstützung**, **mangelnde Freizeitangebote**, **geringe Mieten**.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Merkmale der „delinquency areas“"
                   }
                ]
@@ -2153,6 +2219,10 @@
                      ],
                      "id": "krim-s5-C3-w1",
                      "merke": "**Soziale Desorganisation** = **Unfähigkeit einer Gemeinschaft, ihre Probleme kollektiv zu lösen** (oder kollektive Werte/Ziele zu erreichen). Gemessen über **Bewohnermobilität**, **Mieteranteil**, **Einkommen/Armut**, **physische Verwahrlosung** und **Ethnizität** (Anteil nicht-weißer Menschen). Teufelskreis: Armut und hohe Fluktuation → schwache Nachbarschaft → **geringe soziale Kontrolle** → **mehr Devianz** → Destabilisierung.",
+                     "seiten": [
+                        33,
+                        46
+                     ],
                      "titel": "Soziale Desorganisation"
                   },
                   {
@@ -2218,6 +2288,9 @@
                      ],
                      "id": "krim-s5-C3-w2",
                      "merke": "**Kulturelle Transmission:** **Delinquente Traditionen** werden **über Generationen von Jugendgruppen weitergegeben**: **ältere Gangmitglieder** geben delinquentes Verhalten an **jüngere Spielgruppen** weiter; Traditionen bestehen aus **Werten, Druck und Sanktionen**; Transmission = **Erlernen einer Kultur**. So bleiben die Delinquenzraten im Viertel **dauerhaft hoch**.",
+                     "seiten": [
+                        34
+                     ],
                      "titel": "Kulturelle Transmission"
                   }
                ]
@@ -2285,6 +2358,9 @@
                      ],
                      "id": "krim-s5-C4-w1",
                      "merke": "**Chicago Area Project:** Bewohner von Problemvierteln unterstützen, Delinquenz zu verhindern; **Gemeinschaftssinn fördern** (gegen Verlust informeller Kontrolle): **Beteiligung an Belangen des Viertels**, **Institutionen stärken** (Familien, Schulen, Kirchen, Nachbarschaftsorganisationen) und vernetzen, **Kontrolle über die Kinder erhöhen**, **community empowerment** durch „natürliche Führungspersonen“, **Freizeitprogramme**. Wirksamkeit: **ungeklärt**.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Gemeinschaft stärken"
                   },
                   {
@@ -2338,6 +2414,9 @@
                      ],
                      "id": "krim-s5-C4-w2",
                      "merke": "Bis **Ende der 1950er/Anfang der 1960er** war die soziale Desorganisationstheorie **dominant**. Mit **individuenbezogenen Theorien** wuchs die Kritik, **Replikationen** brachten **widersprüchliche Ergebnisse**. **Seit Mitte der 1980er** gibt es **erneutes Interesse** mit theoretischen Erweiterungen.",
+                     "seiten": [
+                        38
+                     ],
                      "titel": "Niedergang und Wiederaufstieg"
                   }
                ]
@@ -2416,6 +2495,9 @@
                      ],
                      "id": "krim-s5-D1-w1",
                      "merke": "**Zimbardo (1969):** Zwei Autos ohne Nummernschild, Motorhaube offen. In der **Bronx** wurde das Auto **sehr schnell zerlegt und zerstört**; in **Palo Alto** blieb es **unberührt** – bis die **Frontscheibe zerschlagen** wurde, dann wurde es ebenfalls demoliert. Grundlage der Broken-Windows-Theorie: Menschen übertreten Regeln eher, **wenn andere es auch schon getan haben**, und verhalten sich in einem **verwahrlosten Umfeld** eher unordentlich.",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Bronx und Palo Alto"
                   }
                ]
@@ -2484,6 +2566,9 @@
                      ],
                      "id": "krim-s5-D2-w1",
                      "merke": "**Wilson & Kelling (1982):** **1.** **Verfallserscheinungen** (zerbrochene Fenster, Leerstand, Müll, Graffiti) signalisieren **fehlende Sozialkontrolle** → **2.** der unkontrolliert wirkende Raum **zieht problematische Personen an** → **3.** Ansässige nehmen Unordnung wahr, **Kriminalitätsfurcht steigt**, sie **ziehen sich zurück** oder weg → **4.** **Zivilcourage und informelle Sozialkontrolle gehen zurück** → **5.** **zieht Straftäter:innen an**, **Kriminalität steigt** → **6.** Furcht steigt weiter, weiterer Rückzug, weiter sinkende Kontrolle.",
+                     "seiten": [
+                        41
+                     ],
                      "titel": "Sechs Schritte nach Wilson & Kelling"
                   },
                   {
@@ -2539,6 +2624,9 @@
                      ],
                      "id": "krim-s5-D2-w2",
                      "merke": "Konsequenz: **Nicht erst steigende Kriminalität**, sondern **bereits „incivilities“** zeigen Handlungsbedarf → **„broken windows policing“** (auch „**order maintenance policing**“). Kleine Anzeichen von Unordnung fördern das Gefühl von **Anomie und Unsicherheit** und begünstigen **schwerere Kriminalität**.",
+                     "seiten": [
+                        41
+                     ],
                      "titel": "Schon Unordnung zählt"
                   }
                ]
@@ -2620,6 +2708,9 @@
                      ],
                      "id": "krim-s5-D3-w1",
                      "merke": "**(Situationale) Prävention:** **Reinigung verwahrloster Orte**, **Bürgereinbindung/Aktivierung**, **Stärkung der Gemeinschaft** → Übernahme informeller Kontrolle. **Polizeiliche Strategien:** **Fußstreifen statt motorisierter Einheiten**, **mehr Ressourcen und Präsenz**, **konsequente Verfolgung kleiner Vergehen („Zero Tolerance“, NY-Modell, Giuliani)** mit gesenkter Eingriffsschwelle, **computergestützte Dokumentation**, **Schnellgerichte**.",
+                     "seiten": [
+                        43
+                     ],
                      "titel": "Zwei Ansatzbereiche"
                   }
                ]
@@ -2700,6 +2791,9 @@
                      ],
                      "id": "krim-s5-D4-w1",
                      "merke": "**Positiv:** Die Kriminalitätsrate in **New York sank** unter **Bratton**, besonders die **Gewaltverbrechen**; vormals gemiedene Gebiete (U-Bahn, Central Park) waren **keine No-go-Areas** mehr. **Negativ:** **starker Anstieg der Beschwerden über Übergriffe und Amtsmissbrauch** (1997: **27 Mio. $ Schadensersatz**), **Proteste** der Bürgerrechtsbewegung, **rigide Managementmethoden** („hire and fire“). Kritisch: **übermäßige Polizeigewalt, Diskriminierung, soziale Ungerechtigkeit**.",
+                     "seiten": [
+                        44
+                     ],
                      "titel": "Positiv und negativ"
                   }
                ]

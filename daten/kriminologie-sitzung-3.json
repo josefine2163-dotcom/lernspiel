@@ -582,6 +582,9 @@
                      ],
                      "id": "krim-s3-A1-w1",
                      "merke": "**Kriminalität** sind Verstöße gegen das **StGB und strafrechtliche Nebengesetze** (im Modell „oberhalb der Linie“). Darunter liegen Ereignisse, die nicht als Kriminalität zu bewerten sind.",
+                     "seiten": [
+                        5
+                     ],
                      "titel": "Kriminalität im Modell"
                   },
                   {
@@ -643,6 +646,9 @@
                      ],
                      "id": "krim-s3-A1-w2",
                      "merke": "**Hellfeld:** die **offiziell registrierte** Kriminalität, vor allem die **Polizeiliche Kriminalstatistik (PKS)**.",
+                     "seiten": [
+                        5
+                     ],
                      "titel": "Hellfeld"
                   }
                ]
@@ -699,6 +705,9 @@
                      ],
                      "id": "krim-s3-A2-w1",
                      "merke": "**Relatives Dunkelfeld:** nicht registrierte Taten, die durch **Dunkelfeldforschung aufgehellt** werden können.",
+                     "seiten": [
+                        5
+                     ],
                      "titel": "Relatives Dunkelfeld"
                   },
                   {
@@ -775,6 +784,9 @@
                      ],
                      "id": "krim-s3-A2-w2",
                      "merke": "**Absolutes Dunkelfeld:** Taten, die **weder durch die PKS noch durch Dunkelfeldforschung** aufzuhellen sind. Hell- und Dunkelfeld **überschneiden sich teilweise**.",
+                     "seiten": [
+                        5
+                     ],
                      "titel": "Absolutes Dunkelfeld"
                   }
                ]
@@ -865,6 +877,9 @@
                      ],
                      "id": "krim-s3-A3-w1",
                      "merke": "Zwischen Hell- und Dunkelfeld gibt es **keine feste Relation**: Je nach Delikt sind **Anzeige- und Entdeckungsrate** anders, z. B. **Wohnungseinbruch: hohe**, **Sexualdelikte: niedrige** Anzeigequote.",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "Warum das Verhältnis schwankt"
                   }
                ]
@@ -923,6 +938,9 @@
                      ],
                      "id": "krim-s3-A4-w1",
                      "merke": "**Realistische Position:** **Ja**, es gibt ein Dunkelfeld unabhängig von der Bewertung: Es sind **Verstöße, die eigentlich hätten erfasst werden müssen**.",
+                     "seiten": [
+                        49
+                     ],
                      "titel": "Realistische Position"
                   },
                   {
@@ -992,6 +1010,9 @@
                      ],
                      "id": "krim-s3-A4-w2",
                      "merke": "**Definitionstheoretische Position:** **Nein**. Die **Objektivierung ist ein Fehler**: Der Normbruch ist an sich nicht sichtbar und wird erst durch **Bewertung und Zuschreibung** zu einem solchen.",
+                     "seiten": [
+                        49
+                     ],
                      "titel": "Definitionstheoretische Position"
                   },
                   {
@@ -1044,6 +1065,9 @@
                      ],
                      "id": "krim-s3-A4-w3",
                      "merke": "**Vermittelnd:** Dass Kriminalität von **sozialen Definitionsprozessen** abhängt, heißt **nicht, dass es keine Kriminalität gibt**, sondern nur, dass **dieselbe Situation** von verschiedenen Akteuren **unterschiedlich definiert** wird.",
+                     "seiten": [
+                        49
+                     ],
                      "titel": "Vermittelnde Sicht"
                   }
                ]
@@ -1123,6 +1147,9 @@
                      ],
                      "id": "krim-s3-B1-w1",
                      "merke": "Die **PKS** gibt das **BKA** heraus. Gedruckt wird nur noch eine **Kurzfassung** („Bericht zur Polizeilichen Kriminalstatistik“), die ausführlichen **Tabellen sind online frei verfügbar**.",
+                     "seiten": [
+                        8
+                     ],
                      "titel": "Herausgeber und Form"
                   },
                   {
@@ -1178,6 +1205,10 @@
                      ],
                      "id": "krim-s3-B1-w2",
                      "merke": "Die **PKS 2025** weist **5.550.106 Straftaten** aus (ohne ausländerrechtliche Verstöße), also rund **5,5 Millionen**.",
+                     "seiten": [
+                        27,
+                        28
+                     ],
                      "titel": "PKS 2025: 5,55 Millionen"
                   }
                ]
@@ -1240,6 +1271,9 @@
                      ],
                      "id": "krim-s3-B2-w1",
                      "merke": "Die PKS hat Tabellen zu **Fällen**, **Tatverdächtigen** (Alter, Geschlecht, Staatsangehörigkeit), **Opfern und Schäden**, **Opfer-Tatverdächtigen-Beziehung**, **Tatort-Wohnort-Beziehung** und **Aufklärung**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Was gezählt wird"
                   },
                   {
@@ -1317,6 +1351,9 @@
                      ],
                      "id": "krim-s3-B2-w2",
                      "merke": "**Nicht** in der PKS: **Staatsschutzdelikte**, **(die meisten) Verkehrsdelikte**, **Finanz- und Steuerdelikte** und **Ordnungswidrigkeiten**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Was nicht erfasst wird"
                   }
                ]
@@ -1383,6 +1420,9 @@
                      ],
                      "id": "krim-s3-B3-w1",
                      "merke": "**Tatverdächtig** ist jeder, der nach dem **polizeilichen Ermittlungsergebnis** aufgrund **zureichender tatsächlicher Anhaltspunkte** verdächtig ist, eine rechtswidrige (Straf-)Tat begangen zu haben, **einschließlich Mittäter, Anstifter und Gehilfen**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Wer tatverdächtig ist"
                   },
                   {
@@ -1446,6 +1486,9 @@
                      ],
                      "id": "krim-s3-B3-w2",
                      "merke": "Die PKS informiert über **Tatverdächtige, nicht über verurteilte Täter:innen**. Es gibt **keine nachträgliche Korrektur** (z. B. bei **Freispruch** oder **Einstellung**). Fazit: Die PKS ist eine **Tatverdächtigen-Statistik**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Keine nachträgliche Korrektur"
                   }
                ]
@@ -1514,6 +1557,9 @@
                      ],
                      "id": "krim-s3-B4-w1",
                      "merke": "**Bis 1983** wurden Tatverdächtige **mehrfach gezählt**, **seit 1984** gilt die **„echte Tatverdächtigenzählung“**. **2009** kam die **bundesweite** echte Zählung: Eine Person zählt bundesweit nur einmal → **Zeitreihenbruch**.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Echte Tatverdächtigenzählung"
                   },
                   {
@@ -1588,6 +1634,9 @@
                      ],
                      "id": "krim-s3-B4-w2",
                      "merke": "Bei **Zeitreihenvergleichen** beachten: **geänderte Erfassungsmodalitäten**, **Gesetzesänderungen** (z. B. 1975 Versuch der gefährlichen Körperverletzung strafbar, 2016 Reform des Sexualstrafrechts) und **geänderte gesellschaftliche Aufmerksamkeit** → anderes **Anzeigeverhalten**.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Weitere Stolpersteine"
                   }
                ]
@@ -1643,6 +1692,9 @@
                      ],
                      "id": "krim-s3-B5-w1",
                      "merke": "Fälle gehen erst bei **Abschluss der polizeilichen Ermittlungen** in die PKS ein. **Tatjahr ≠ Entdeckungsjahr ≠ Ermittlungsende** (PKS 2016: bei **24 %** lag die Tat nicht im Jahr 2016).",
+                     "seiten": [
+                        19
+                     ],
                      "titel": "Erfasst bei Ermittlungsende"
                   },
                   {
@@ -1694,6 +1746,9 @@
                      ],
                      "id": "krim-s3-B5-w2",
                      "merke": "Die registrierten Opfer vorsätzlicher Tötungsdelikte stiegen **2016** (876) – vor allem durch **Sonderfälle**: den **Germanwings-Absturz** und die **Tatserie eines Krankenpflegers**. Der Anstieg geht also auf **Einzelereignisse und nachträglich ermittelte Taten** zurück.",
+                     "seiten": [
+                        19
+                     ],
                      "titel": "Beispiel Tötungsdelikte 2016"
                   }
                ]
@@ -1764,6 +1819,9 @@
                      ],
                      "id": "krim-s3-B6-w1",
                      "merke": "**Verfahrensgang:** Ermittlung (**Polizei**) → **Staatsanwaltschaft** (Einstellung oder Anklage/Strafbefehl) → **Gericht** (Einstellung oder Eröffnung) → Hauptverfahren → Einstellung, Freispruch, Strafe oder Maßregel. Die Statistiken sind **Ergebnisse der Sachverhaltsbewertung** dieser Stellen.",
+                     "seiten": [
+                        12
+                     ],
                      "titel": "Der Verfahrensgang"
                   },
                   {
@@ -1873,6 +1931,10 @@
                      ],
                      "id": "krim-s3-B6-w2",
                      "merke": "**Polizei:** PKS · **Staatsanwaltschaft:** Staatsanwaltschaftsstatistik · **Gericht:** **Strafverfolgungsstatistik** (Abgeurteilte, Verurteilte, Art der Strafe) · **Vollzug:** **Strafvollzugsstatistik** · Bewährung: **Bewährungshilfestatistik** (seit 2012 nicht mehr geführt).",
+                     "seiten": [
+                        12,
+                        13
+                     ],
                      "titel": "Welche Statistik zu welcher Stufe"
                   }
                ]
@@ -1936,6 +1998,9 @@
                      ],
                      "id": "krim-s3-B7-w1",
                      "merke": "Von **2,09 Mio.** registrierten **Tatverdächtigen** (2022) werden viele durch **Einstellungen** ausgefiltert (z. B. § 170 II, §§ 153, 153a StPO, § 45 JGG). Es bleiben rund **605.600 Angeklagte** und rund **491.000 Verurteilte** (2023).",
+                     "seiten": [
+                        14
+                     ],
                      "titel": "Ausfilterung"
                   },
                   {
@@ -1991,6 +2056,9 @@
                      ],
                      "id": "krim-s3-B7-w2",
                      "merke": "Von den Verurteilten 2023 erhielten **83 %** eine **Geldstrafe** bzw. Erziehungsmaßregeln/Zuchtmittel, **12 %** eine Freiheits-/Jugendstrafe **mit Bewährung** und nur **5 %** **ohne Bewährung**.",
+                     "seiten": [
+                        14
+                     ],
                      "titel": "Wie verurteilt wird"
                   }
                ]
@@ -2068,6 +2136,9 @@
                      ],
                      "id": "krim-s3-B8-w1",
                      "merke": "**PKS**, Staatsanwaltschafts- und **Bewährungshilfestatistik** liefern **Aggregatdaten**; die **Strafverfolgungs-** und **Strafvollzugsstatistik** beruhen auf **Einzeldatensätzen**. **Strafvollzugs-** und **Bewährungshilfestatistik** sind **Stichtagsstatistiken**, PKS, Staatsanwaltschafts- und Strafverfolgungsstatistik **Verlaufsstatistiken**.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Aggregat- und Einzeldaten"
                   },
                   {
@@ -2123,6 +2194,9 @@
                      ],
                      "id": "krim-s3-B8-w2",
                      "merke": "Die PKS stammt von **BKA und LKÄ**, die Rechtspflegestatistiken vom **Statistischen Bundesamt**. Die Daten sind eher **Arbeitsdaten der Institutionen** und schwer vergleichbar. Der **RatSWD** empfiehlt eine **Weiterentwicklung** der Kriminal- und Strafrechtspflegestatistik.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Herausgeber und Reformbedarf"
                   }
                ]
@@ -2214,6 +2288,9 @@
                      ],
                      "id": "krim-s3-B9-w1",
                      "merke": "**PKS:** Fall-, Tatverdächtigen- und Opferdaten. **Staatsanwaltschaftsstatistik:** ermittelte Verfahren (seit 2001 auch Personen) und die **Art der Erledigung** (Einstellung, Anklage, Sonstiges). **Strafverfolgungsstatistik:** **Abgeurteilte und Verurteilte** nach Paragraf, Freispruch oder Verurteilung und **Art der Strafe**. **Strafvollzugsstatistik:** **Belegung** der Anstalten nach Art des Vollzugs.",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Inhalte der einzelnen Statistiken"
                   },
                   {
@@ -2339,6 +2416,9 @@
                      ],
                      "id": "krim-s3-B9-w2",
                      "merke": "**Deliktszuordnung:** Die **PKS** ordnet alle Delikte über eine **Schlüsselzahl** (kriminologisch) zu, die **Staatsanwaltschaftsstatistik** nur nach **Sachgebieten**, die übrigen Statistiken nach dem **Paragrafen mit der schwersten Straftat**. **Erhebungseinheit:** PKS **Fälle/Echttäterzählung**, Staatsanwaltschaftsstatistik **Verfahren/Personen**, die übrigen **Personen**.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Deliktszuordnung und Erhebungseinheit"
                   }
                ]
@@ -2433,6 +2513,9 @@
                      ],
                      "id": "krim-s3-C1-w1",
                      "merke": "In **90 %** der Fälle erfährt die Polizei **nicht durch eigene Tätigkeit**, sondern durch **Anzeigen** von der Tat: „**victim as gate-keeper** of the criminal justice system“. Das **Anzeigeverhalten** ist darum der wichtigste Verzerrungsfaktor der PKS.",
+                     "seiten": [
+                        15
+                     ],
                      "titel": "90 % über Anzeigen"
                   },
                   {
@@ -2521,6 +2604,9 @@
                      ],
                      "id": "krim-s3-C1-w2",
                      "merke": "Die **Anzeigebereitschaft** hängt ab von **Anreizen** (z. B. **Versicherung**) und **Hemmschwellen** (Art des Delikts, Erfolgsaussicht), von Straf- und Kriminalitätseinstellungen, der öffentlichen Diskussion und dem **Vertrauen in Polizei und Justiz**. Bei **enger Täter-Opfer-Beziehung** wird seltener angezeigt (höhere Dunkelziffer), **anonyme Delikte** häufiger.",
+                     "seiten": [
+                        15
+                     ],
                      "titel": "Wovon die Anzeige abhängt"
                   }
                ]
@@ -2577,6 +2663,9 @@
                      ],
                      "id": "krim-s3-C2-w1",
                      "merke": "**Ermittlungsressourcen:** Wo die Polizei **Schwerpunkte** setzt, wird mehr aufgedeckt → **größeres Hellfeld**, besonders bei **organisierter, politischer oder Wirtschaftskriminalität**.",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Wo viel ermittelt wird …"
                   },
                   {
@@ -2627,6 +2716,9 @@
                      ],
                      "id": "krim-s3-C2-w2",
                      "merke": "Zwischen polizeilicher und justizieller Registrierung kann der **Tatverdacht** oder die **Subsumtion** (strafrechtliche Bewertung) später nicht bestätigt werden. Darum sind polizeiliche und justizielle Statistiken nur als **Logbuch der jeweiligen Registrierungstätigkeit** verlässlich.",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Logbuch der Registrierungstätigkeit"
                   }
                ]
@@ -2685,6 +2777,9 @@
                      ],
                      "id": "krim-s3-C3-w1",
                      "merke": "Die PKS ist möglicherweise **zu niedrig**: viele Delikte bleiben im **Dunkelfeld**, manche Bereiche werden **nicht erfasst** (Staatsschutz, Straßenverkehr), **andere Behörden** (StA, Finanzbehörden) melden nicht zurück, und **nicht alle Anzeigen werden aufgenommen**.",
+                     "seiten": [
+                        20
+                     ],
                      "titel": "Warum die PKS zu niedrig sein kann"
                   },
                   {
@@ -2774,6 +2869,9 @@
                      ],
                      "id": "krim-s3-C3-w2",
                      "merke": "Die PKS ist möglicherweise **zu hoch**: **Freispruch und Einstellung** werden nicht berücksichtigt, schwere Straftaten werden **überbewertet** (versuchter Totschlag, später Körperverletzung), und die Erfassungsrichtlinien sind komplex: Man schätzt **⅓ Falscherfassungen**. **35 %** der befragten Beamt:innen kannten die PKS-Richtlinien nicht, **29 %** interpretierten sie falsch.",
+                     "seiten": [
+                        20
+                     ],
                      "titel": "Warum die PKS zu hoch sein kann"
                   }
                ]
@@ -2894,6 +2992,9 @@
                      ],
                      "id": "krim-s3-C4-w1",
                      "merke": "Die **PKS ist kein getreues Abbild der Kriminalitätswirklichkeit**. Die Polizei selbst nennt **vier Einflussfaktoren**: **Anzeigeverhalten**, **Kontrollstrategien**, **statistische Erfassung** und **Änderung des Strafrechts**. Trotzdem wird die PKS in Politik und Medien oft falsch interpretiert.",
+                     "seiten": [
+                        17
+                     ],
                      "titel": "Vier Einflussfaktoren laut Polizei"
                   }
                ]
@@ -2952,6 +3053,10 @@
                      ],
                      "id": "krim-s3-C5-w1",
                      "merke": "„Mehr Sexualdelikte in der PKS über Jahre = mehr Opfer“ stimmt so **nicht**: **mehr Aufmerksamkeit**, mehr Anzeigen und mehr Kontrollen (sowie Gesetzesänderungen wie 2016) bringen **mehr Fälle ins Hellfeld**.",
+                     "seiten": [
+                        11,
+                        18
+                     ],
                      "titel": "Mehr Sexualdelikte in der PKS"
                   },
                   {
@@ -3029,6 +3134,11 @@
                      ],
                      "id": "krim-s3-C5-w2",
                      "merke": "**BtMG-Unterschiede zwischen Bundesländern** zeigen nicht, dass dort mehr konsumiert wird, sondern v. a. eine **unterschiedliche polizeiliche Kontrollintensität**: Wo die Polizei **Schwerpunkte** setzt und gezielt kontrolliert, wird mehr registriert (Hellfeld wächst).",
+                     "seiten": [
+                        16,
+                        17,
+                        18
+                     ],
                      "titel": "BtMG-Unterschiede"
                   },
                   {
@@ -3112,6 +3222,11 @@
                      ],
                      "id": "krim-s3-C5-w3",
                      "merke": "„Mehr Totschlag in der PKS eines Jahres = mehr Taten“ stimmt so **nicht**: Fälle gehen erst bei **Ermittlungsende** in die PKS ein (**Tatzeit-Problem**, PKS 2016: 24 % der Taten nicht im Berichtsjahr), schwere Straftaten werden **überbewertet** (versuchter Totschlag, später nur Körperverletzung), und gezählt wird nur der **Tatverdacht**.",
+                     "seiten": [
+                        18,
+                        19,
+                        20
+                     ],
                      "titel": "Mehr Totschlag in der PKS"
                   }
                ]
@@ -3184,6 +3299,10 @@
                      ],
                      "id": "krim-s3-C6-w1",
                      "merke": "Vergleiche zwischen **unterschiedlich großen Gruppen** (Zeiten, Altersgruppen, Geschlechter, Nationalitäten) sind nur mit **relativen Zahlen** möglich, bezogen auf die Gruppengröße. Grund u. a.: Der **Altersaufbau** ändert sich stark, **von der Pyramide zur „Urne“** (weniger Junge, mehr Alte).",
+                     "seiten": [
+                        21,
+                        22
+                     ],
                      "titel": "Warum relative Zahlen"
                   },
                   {
@@ -3323,6 +3442,11 @@
                      ],
                      "id": "krim-s3-C6-w2",
                      "merke": "**HZ** (Häufigkeitszahl) = Fälle × 100.000 / Einwohner. **TVBZ** (Tatverdächtigenbelastungszahl) = altersgleiche Tatverdächtige × 100.000 / altersgleiche Einwohner. **VUZ** (Verurteiltenziffer) = altersgleiche Verurteilte × 100.000 / altersgleiche Einwohner. **GZ** (Gefangenenziffer) = Gefangene pro 100.000 der Bevölkerung.",
+                     "seiten": [
+                        28,
+                        29,
+                        30
+                     ],
                      "titel": "Die Formeln"
                   }
                ]
@@ -3389,6 +3513,9 @@
                      ],
                      "id": "krim-s3-C7-w1",
                      "merke": "Die **HZ 2025** liegt bei **6.555** (5.550.106 Straftaten, ohne ausländerrechtliche Verstöße); im **Osten** ist sie etwas höher (6.787) als im **Westen** (6.515).",
+                     "seiten": [
+                        28
+                     ],
                      "titel": "HZ 2025"
                   },
                   {
@@ -3458,6 +3585,9 @@
                      ],
                      "id": "krim-s3-C7-w2",
                      "merke": "**TVBZ** nach Altersgruppen: **Jugendliche (14–17): 4.692** – am höchsten –, **Heranwachsende (18–20): 4.285**, **Erwachsene (ab 21): 1.679**, **Kinder (8–13): 1.498**. Junge Menschen sind also deutlich höher belastet.",
+                     "seiten": [
+                        29
+                     ],
                      "titel": "TVBZ nach Alter"
                   }
                ]
@@ -3539,6 +3669,9 @@
                      ],
                      "id": "krim-s3-C8-w1",
                      "merke": "**VUZ** der deutschen Verurteilten 2022 (Strafverfolgung, ohne Straßenverkehr): **Heranwachsende (18–20): 876,4** – am höchsten –, **Jugendliche (14–17): 475,8**, **Erwachsene (ab 21): 394,9**. Anders als bei der TVBZ (Jugendliche vorn) sind bei den Verurteilten die **Heranwachsenden** am höchsten belastet.",
+                     "seiten": [
+                        30
+                     ],
                      "titel": "VUZ 2022 nach Altersgruppen"
                   }
                ]
@@ -3643,6 +3776,10 @@
                      ],
                      "id": "krim-s3-D1-w1",
                      "merke": "Am häufigsten ist laut PKS 2025 der **Diebstahl**: **einfacher Diebstahl 20,4 %**, schwerer 13,8 %, zusammen **ein Drittel (34,2 %)** aller Straftaten. Dahinter folgen **Betrug (12,8 %)** und **Sachbeschädigung (10,3 %)**.",
+                     "seiten": [
+                        26,
+                        27
+                     ],
                      "titel": "Diebstahl ist ein Drittel"
                   },
                   {
@@ -3709,6 +3846,9 @@
                      ],
                      "id": "krim-s3-D1-w2",
                      "merke": "**Schwere Gewaltdelikte sind sehr selten**: **Raub 0,8 %**, **Straftaten gegen das Leben 0,1 %**. Auch Sexualdelikte (2,5 %) und gefährliche/schwere Körperverletzung (2,9 %) haben nur kleine Anteile.",
+                     "seiten": [
+                        27
+                     ],
                      "titel": "Schwere Gewalt ist selten"
                   }
                ]
@@ -3787,6 +3927,9 @@
                      ],
                      "id": "krim-s3-D2-w1",
                      "merke": "**Age-crime curve** (umgekehrte J-Kurve): Die Belastung **steigt im Jugendalter steil an**, erreicht ihren **Höhepunkt zwischen etwa 21 und 25 Jahren** und **fällt danach kontinuierlich ab**. Das Muster zeigt sich **in allen Erhebungsjahren seit 1886/95**.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Gipfel zwischen 21 und 25"
                   },
                   {
@@ -3842,6 +3985,9 @@
                      ],
                      "id": "krim-s3-D2-w2",
                      "merke": "Der **höchste Gipfel** lag **2005** (rund **2.700** Verurteilte pro 100.000, ca. 25 Jahre). **2023** liegt die Kurve **so niedrig wie nie** (Gipfel rund **1.300**). Um 1900 lagen die Werte im höheren Alter (ab 40) deutlich über den heutigen.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Höhe des Gipfels"
                   }
                ]
@@ -3918,6 +4064,9 @@
                      ],
                      "id": "krim-s3-D3-w1",
                      "merke": "Die **HZ** stieg von **knapp 3.000 (1963)** auf **über 8.000**, mit **Höchststand 1993**; danach leichter Rückgang. **Diebstahl** stellt immer den größten Teil (schwerer Diebstahl sinkt seit den 1990ern), **Betrug nimmt kontinuierlich zu**, Gewaltkriminalität bleibt klein (2015: 2,9 %).",
+                     "seiten": [
+                        33
+                     ],
                      "titel": "Von 3.000 auf über 8.000"
                   },
                   {
@@ -3974,6 +4123,10 @@
                      ],
                      "id": "krim-s3-D3-w2",
                      "merke": "Erklärungen für die Zunahme seit 1963: **Verstädterung und Anonymisierung** (weniger Sozialkontrolle, mehr Tatgelegenheiten), **Sicherheitsdienste und Kontrolltechnik**, **gesellschaftliche Sensibilisierung**, **demografische Entwicklung**, **wirtschaftlicher Wandel, Wohlstand und Technologien**, **Liberalisierung**, **Strafverfolgung/Erfassung**.",
+                     "seiten": [
+                        32,
+                        34
+                     ],
                      "titel": "Erklärungen für die Zunahme"
                   }
                ]
@@ -4061,6 +4214,9 @@
                      ],
                      "id": "krim-s3-D4-w1",
                      "merke": "**Gewaltkriminalität** (PKS) umfasst u. a. **Mord, Totschlag, Tötung auf Verlangen**, **Vergewaltigung** und schwere sexuelle Übergriffe, **Raub** und räuberische Erpressung, **gefährliche und schwere Körperverletzung** (auch mit Todesfolge), **erpresserischen Menschenraub, Geiselnahme** und Angriffe auf den Luft- und Seeverkehr. Die **einfache Körperverletzung gehört nicht** dazu.",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Der Summenschlüssel"
                   }
                ]
@@ -4135,6 +4291,10 @@
                      ],
                      "id": "krim-s3-D5-w1",
                      "merke": "**Bis 2008** gab es **mehr registrierte Straftaten im Hellfeld**, zugleich **nahm die tatsächliche Kriminalität im Dunkelfeld ab (1998–2008)** → **Hellfeld-Dunkelfeld-Verschiebung**. Erklärung: **höhere Anzeigerate**, **mehr Aufmerksamkeit** und **geringere Toleranz gegenüber Gewalt**.",
+                     "seiten": [
+                        40,
+                        41
+                     ],
                      "titel": "Die Ausgangssituation bis 2008"
                   },
                   {
@@ -4200,6 +4360,9 @@
                      ],
                      "id": "krim-s3-D5-w2",
                      "merke": "Geringere Toleranz gegenüber Gewalt zeigt sich in **Gesetzesverschärfungen**: **6. Strafrechtsreformgesetz 1998**, **Ächtung der Gewalt in der Erziehung (§ 1631 II BGB)**, **Gewaltschutzgesetz 2001**, **Stalking strafbar 2007 (§ 238 StGB)**. Dazu Konzepte gegen Jugendgewalt und ein sensiblerer Umgang der Polizei mit Gewaltopfern.",
+                     "seiten": [
+                        41
+                     ],
                      "titel": "Gesetze gegen Gewalt"
                   },
                   {
@@ -4249,6 +4412,9 @@
                      ],
                      "id": "krim-s3-D5-w3",
                      "merke": "**Verstärkungskreislauf:** höhere Zahlen im Hellfeld → Deutung als **erfolgreiche Strafverfolgung** → **mehr Vertrauen** → höhere **Sozialkontrolle und Anzeigebereitschaft** → **mehr registrierte Fälle**.",
+                     "seiten": [
+                        42
+                     ],
                      "titel": "Der Verstärkungskreislauf"
                   }
                ]
@@ -4355,6 +4521,9 @@
                      ],
                      "id": "krim-s3-D6-w1",
                      "merke": "Die **drei Haupteinflussfaktoren** auf Hellfeld-Dunkelfeld-Verschiebungen: **Anzeigeverhalten** (Sensibilisierung, Toleranz, Anreize, Täter-Opfer-Beziehung), **polizeiliche Kontrollintensität** (Ressourcen, Präventions- und Kontrollprogramme) und **rechtliche Änderungen** (neue Straftatbestände, Verschärfungen, Rechtsprechung). Eine Verschiebung heißt **nicht zwangsläufig mehr reale Kriminalität**, oft nur **bessere Erfassung**.",
+                     "seiten": [
+                        42
+                     ],
                      "titel": "Anzeige, Kontrolle, Recht"
                   }
                ]
@@ -4421,6 +4590,9 @@
                      ],
                      "id": "krim-s3-D7-w1",
                      "merke": "PKS 2025: **5,5 Mio. Straftaten (−5,6 %)**, **2,05 Mio. Tatverdächtige (−5,9 %)**, **Gewaltkriminalität 212.335 Fälle (−2,3 %, v. a. Raub)**. Die **Aufklärungsquote** liegt bei **57,9 %**. Rückgänge auch bei Fahrrad- und Kfz-Diebstahl.",
+                     "seiten": [
+                        44
+                     ],
                      "titel": "Weniger Straftaten 2025"
                   },
                   {
@@ -4482,6 +4654,9 @@
                      ],
                      "id": "krim-s3-D7-w2",
                      "merke": "Die Zahl **tatverdächtiger Kinder (−6,4 %)** und **Jugendlicher (−10,4 %)** ist weiter gesunken. **Aber:** Der **Anteil der Kinder** an allen Tatverdächtigen ist **seit 2016 gestiegen** (**3,8 % → 4,6 %**).",
+                     "seiten": [
+                        44
+                     ],
                      "titel": "Kinder und Jugendliche 2025"
                   },
                   {
@@ -4558,6 +4733,9 @@
                      ],
                      "id": "krim-s3-D7-w3",
                      "merke": "Gegen den Trend **gestiegen** sind 2025 die **Sexualdelikte (+2,8 %)** und der **Wohnungseinbruchdiebstahl (+5,7 %)**; Straftaten mit kinderpornografischen Inhalten sanken (−2,7 %).",
+                     "seiten": [
+                        44
+                     ],
                      "titel": "Mehr Sexualdelikte und Einbrüche"
                   }
                ]
@@ -4632,6 +4810,9 @@
                      ],
                      "id": "krim-s3-D8-w1",
                      "merke": "Die **HZ** (1982–2024) lag im **Osten** lange **deutlich höher** als im Westen, mit einer Spitze **Mitte der 1990er**; danach haben sich Ost und West **angenähert**. Der **schwere Diebstahl** ist seit den 1990ern **stark gesunken**, die **Gewalt** bleibt auf **niedrigem Niveau** und fast gleich.",
+                     "seiten": [
+                        35
+                     ],
                      "titel": "Ost und West seit 1982"
                   },
                   {
@@ -4696,6 +4877,9 @@
                      ],
                      "id": "krim-s3-D8-w2",
                      "merke": "Entwicklung der HZ ausgewählter Delikte **seit 2006** (2006 = 100): Der **Wohnungseinbruchdiebstahl** stieg bis **2015** stark an und ging danach deutlich zurück; die **Rauschgiftkriminalität** stieg bis etwa **2020** und fiel **2024** stark; der **Diebstahl aus Kfz** ging zurück.",
+                     "seiten": [
+                        36
+                     ],
                      "titel": "Einzelne Delikte seit 2006"
                   }
                ]
@@ -4763,6 +4947,10 @@
                      ],
                      "id": "krim-s3-D9-w1",
                      "merke": "**TVBZ** junger deutscher Tatverdächtiger: Beim **schweren Diebstahl** lag der Höhepunkt **Mitte der 1990er** (16- bis 17-Jährige am höchsten), seitdem sank sie **stark**. Bei der **Gewaltkriminalität** lag der Höhepunkt **um 2007/08**, danach ging sie bis etwa 2015 zurück.",
+                     "seiten": [
+                        38,
+                        39
+                     ],
                      "titel": "Schwerer Diebstahl und Gewalt"
                   },
                   {
@@ -4840,6 +5028,9 @@
                      ],
                      "id": "krim-s3-D9-w2",
                      "merke": "**Während der Corona-Pandemie** sank die Delinquenz junger Menschen weiter, weil **kontaktreduzierende Maßnahmen** Freizeitaktivitäten und das **unbeaufsichtigte Ansammeln** von Jugendlichen im öffentlichen Raum sanktionierten. **Nach der Pandemie** ist die **Kinder- und Jugendgewalt angestiegen**; 2025 wuchs die Zahl gewalttätiger Kinder nur noch um **3,3 %** (2024: +11,3 %), bei Jugendlichen gab es einen **Rückgang um 7,4 %**.",
+                     "seiten": [
+                        43
+                     ],
                      "titel": "Corona und danach"
                   }
                ]
@@ -4930,6 +5121,10 @@
                      ],
                      "id": "krim-s3-E1-w1",
                      "merke": "Die **PKS** ist als **Indikator für Veränderungen** und für die **Wirkung von Handlungskonzepten unzureichend**; Befragungen erlauben eine **multimodale Kontrastierung** (Opfererlebnisse ↔ Anzeigeverhalten, Tathandeln ↔ Polizeikontakte). Offizielle Statistiken sagen nichts über die **Prozesse hinter Veränderungen** und kaum etwas über **weichere Formen von Gewalt** (z. B. in der Schule). Befragungen erheben **Einstellungen, Normen, Werte und Lebensbedingungen** direkt.",
+                     "seiten": [
+                        47,
+                        48
+                     ],
                      "titel": "Was Statistiken nicht leisten"
                   },
                   {
@@ -4993,6 +5188,9 @@
                      ],
                      "id": "krim-s3-E1-w2",
                      "merke": "Dunkelfeldbefragungen helfen, **wahrgenommene Fehlentwicklungen** aufzudecken (z. B. angeblicher **Anstieg der Jugendkriminalität**), **Stigmatisierung** von Gruppen in der PKS aufzudecken, **Medienklischees** zu korrigieren, **gezielte Prävention** zu ermöglichen und **Risiko- und Schutzfaktoren** zu analysieren.",
+                     "seiten": [
+                        50
+                     ],
                      "titel": "Ergänzung zum Hellfeld"
                   }
                ]
@@ -5052,6 +5250,9 @@
                      ],
                      "id": "krim-s3-E2-w1",
                      "merke": "In Deutschland befragen **verschiedene Forschungsinstitute**, **unregelmäßig, aber recht häufig** – oft **Schüler:innen, Studierende, Rekrut:innen und Gefangene**. Grund: **Zugänglichkeit und Teilnahmebereitschaft**.",
+                     "seiten": [
+                        51
+                     ],
                      "titel": "Schüler, Studierende, Rekruten, Gefangene"
                   }
                ]
@@ -5124,6 +5325,9 @@
                      ],
                      "id": "krim-s3-E3-w1",
                      "merke": "Repräsentative Opferbefragungen der **LKA Niedersachsen (seit 2012)** und **Schleswig-Holstein (seit 2014)**, je alle 2 Jahre, gingen **2019** in die **bundesweite Befragung SKiD** über (koordiniert vom **BKA**). Vorher: **Deutscher Viktimisierungssurvey 2012 (BaSiD) und 2017**. **SKiD 2020** → Corona → **SKiD 2024**.",
+                     "seiten": [
+                        51
+                     ],
                      "titel": "Von den LKÄ zu SKiD"
                   },
                   {
@@ -5222,6 +5426,9 @@
                      ],
                      "id": "krim-s3-E3-w2",
                      "merke": "**Jährliche** repräsentative Befragungen im Ausland: **USA – National Crime Victimization Survey (seit 1973)**, **England – British Crime (Victim) Survey (seit 1981)**, **Schweden – Swedish Crime Survey (seit 2007)**.",
+                     "seiten": [
+                        51
+                     ],
                      "titel": "Befragungen im Ausland"
                   }
                ]
@@ -5285,6 +5492,9 @@
                      ],
                      "id": "krim-s3-E4-w1",
                      "merke": "Ein Fragebogen muss **verständlich** sein: **nicht nach dem Paragrafen fragen** (z. B. § 242 StGB), sondern **die Handlung beschreiben** („Hast du schon mal in einem Laden etwas geklaut?“). Bei „Ja“ wird gefragt, **wie oft in den letzten 12 Monaten** (Referenzzeitraum).",
+                     "seiten": [
+                        53
+                     ],
                      "titel": "Handlung beschreiben"
                   }
                ]
@@ -5352,6 +5562,9 @@
                      ],
                      "id": "krim-s3-E5-w1",
                      "merke": "Grenzen: Misst sie „**wirkliche**“ Kriminalität? **Subjektive Bewertung** der Befragten; **schwer erreichbare Gruppen** (risikobehaftete Gruppen, Sprachschwierigkeiten, sehr Alte/Junge); **opferlose Delikte**, „**Kriminalität der Mächtigen**“ und **Umweltkriminalität** sind schwer erfassbar.",
+                     "seiten": [
+                        54
+                     ],
                      "titel": "Was Befragungen schwer erfassen"
                   },
                   {
@@ -5412,6 +5625,9 @@
                      ],
                      "id": "krim-s3-E5-w2",
                      "merke": "**Bewusste Falschangaben** entstehen durch **Scham**, **Imponierbestreben**, **soziale Erwünschtheit**, **Angst vor Entdeckung** und **Neutralisation**.",
+                     "seiten": [
+                        54
+                     ],
                      "titel": "Bewusste Falschangaben"
                   }
                ]
@@ -5516,6 +5732,9 @@
                      ],
                      "id": "krim-s3-E6-w1",
                      "merke": "**Recency-Effekt:** Kürzlich Geschehenes wird **besser erinnert**. **Vorwärtsteleskopieren:** **Länger Zurückliegendes** wird als **kürzlich geschehen** empfunden (Ursache: **intensive Auseinandersetzung, Nichtvergessen/Vigilanz**). **Rückwärtsteleskopieren:** **Kürzlich Geschehenes** wird als **länger zurückliegend** empfunden (Ursache: **Verdrängung, Bagatellen**).",
+                     "seiten": [
+                        55
+                     ],
                      "titel": "Recency und Teleskopieren"
                   },
                   {
@@ -5568,6 +5787,9 @@
                      ],
                      "id": "krim-s3-E6-w2",
                      "merke": "Gegen Erinnerungsprobleme helfen **kurze Referenzperioden** (z. B. **12 Monate statt „jemals“**) und eine **Strukturierung der Referenzperiode mit Fixpunkten**.",
+                     "seiten": [
+                        55
+                     ],
                      "titel": "Gegenmaßnahmen"
                   }
                ]
@@ -5644,6 +5866,9 @@
                      ],
                      "id": "krim-s3-F1-w1",
                      "merke": "SKiD hat **zwei Ziele**: 1. Erkenntnisse über das **Dunkelfeld** durch Befragung nach **Opfererlebnissen**, 2. Erkenntnisse über das **subjektive Sicherheitsempfinden** und das **Vertrauen in Polizei und Justiz**.",
+                     "seiten": [
+                        57
+                     ],
                      "titel": "Zwei Ziele"
                   },
                   {
@@ -5701,6 +5926,10 @@
                      ],
                      "id": "krim-s3-F1-w2",
                      "merke": "SKiD befragt die **in Privathaushalten lebende Bevölkerung ab 16 Jahren** in einer **simultanen Mixed-Mode-Befragung**: **schriftlich-postalisch (PAPI)** und **online (CAWI)**. 2024: rund 186.000 Angeschriebene, **Ausschöpfung 33,8 %**.",
+                     "seiten": [
+                        58,
+                        59
+                     ],
                      "titel": "Wer und wie befragt wird"
                   }
                ]
@@ -5765,6 +5994,10 @@
                      ],
                      "id": "krim-s3-F2-w1",
                      "merke": "Häufigste **Eigentums- und Vermögensdelikte** (SKiD 2024): **Kfz-Beschädigung 9,0 %**, **Waren-/Dienstleistungsbetrug online 8,7 %**, **Datenmissbrauch im Internet 8,2 %**. Viele Online-Delikte sind seit 2020 gestiegen. **Kfz-Diebstahl** ist mit **0,5 %** selten.",
+                     "seiten": [
+                        58,
+                        59
+                     ],
                      "titel": "Eigentum und Vermögen"
                   },
                   {
@@ -5821,6 +6054,10 @@
                      ],
                      "id": "krim-s3-F2-w2",
                      "merke": "Bei **Gewalt- und Sexualdelikten** ist die **Beleidigung offline (12,9 %)** am häufigsten, schwere Delikte sind selten (z. B. Raub 1,0 %, Vergewaltigung 0,4 %). **11,9 %** erlebten eine **vorurteilsgeleitete** Tat, am häufigsten wegen des **Geschlechts (4,6 %)**.",
+                     "seiten": [
+                        58,
+                        59
+                     ],
                      "titel": "Gewalt und Vorurteile"
                   }
                ]
@@ -5902,6 +6139,9 @@
                      ],
                      "id": "krim-s3-F3-w1",
                      "merke": "Der **Niedersachsensurvey** des **KfN** (seit 1998, in jetziger Form seit 2013) befragt **alle 2–3 Jahre** **Neuntklässler:innen** aus Niedersachsen mit einem **schriftlichen, standardisierten Fragebogen**. 2024: 9.202 Teilnehmende, **Rücklaufquote 52,9 %**.",
+                     "seiten": [
+                        60
+                     ],
                      "titel": "Design"
                   },
                   {
@@ -5955,6 +6195,9 @@
                      ],
                      "id": "krim-s3-F3-w2",
                      "merke": "Auffällig im Niedersachsensurvey: Der **Ladendiebstahl** hat sich **seit 2015 mehr als verdoppelt** (**4,0 % → 8,2 %** 2024, 12-Monats-Prävalenz der Täter:innen).",
+                     "seiten": [
+                        61
+                     ],
                      "titel": "Ladendiebstahl verdoppelt"
                   }
                ]
@@ -6026,6 +6269,10 @@
                      ],
                      "id": "krim-s3-F3b-w1",
                      "merke": "Im **Niedersachsensurvey 2024** (12-Monats-Prävalenz der Täter:innen) sind die häufigsten Eigentumsdelikte **Fahren ohne Fahrschein im ÖPNV (27,2 %)** und **illegales Downloaden (27,0 %**, 2013 noch 35,3 %). Erhoben wurde 2013, 2015, 2017, 2019, 2022 und 2024.",
+                     "seiten": [
+                        60,
+                        61
+                     ],
                      "titel": "Häufigste Eigentumsdelikte"
                   }
                ]
@@ -6087,6 +6334,9 @@
                      ],
                      "id": "krim-s3-F4-w1",
                      "merke": "Jugendliche mit **elterlicher Gewalterfahrung** sind **zwei- bis viermal so häufig selbst delinquent** (Niedersachsensurvey 2024) – bei **Gewalt- und bei Eigentumsdelikten**, sowohl nach physischer als auch nach psychischer elterlicher Gewalt.",
+                     "seiten": [
+                        62
+                     ],
                      "titel": "Zwei- bis viermal so häufig"
                   }
                ]
@@ -6153,6 +6403,9 @@
                      ],
                      "id": "krim-s3-F5-w1",
                      "merke": "**26,4 %** der Neuntklässler:innen führen Waffen mit, **Jungen (31,6 %)** häufiger als **Mädchen (20,5 %)**, Schüler:innen ohne Gymnasium (28,2 %) häufiger als am Gymnasium (23,2 %).",
+                     "seiten": [
+                        63
+                     ],
                      "titel": "Waffen mitführen"
                   },
                   {
@@ -6272,6 +6525,9 @@
                      ],
                      "id": "krim-s3-F5-w2",
                      "merke": "**Bullying (Mobbing)** = **wiederholte, aggressive Handlungen** bei einem **Machtungleichgewicht** zwischen Täter:in und Opfer. **Vier Formen:** **verbal** (Hänseln, Beleidigungen), **physisch** (Schlagen, Sachen wegnehmen), **relational** (Ausgrenzung, Gerüchte), **Cyberbullying** (beleidigende Nachrichten digital). 2024 waren **22,5 %** Opfer (2022: 18,4 %).",
+                     "seiten": [
+                        64
+                     ],
                      "titel": "Was Bullying ist"
                   }
                ]
@@ -6337,6 +6593,9 @@
                      ],
                      "id": "krim-s3-F6-w1",
                      "merke": "Diskriminierendes Verhalten richtete sich 2024 am häufigsten **gegen homosexuelle Personen (6,2 %)**. **Rechtsextreme Einstellungen** erreichen 2024 in fast allen Dimensionen den **Höchstwert seit 2019**; **Jungen** stimmen **knapp doppelt so häufig** zu wie Mädchen.",
+                     "seiten": [
+                        65
+                     ],
                      "titel": "Ergebnisse 2024"
                   }
                ]
@@ -6415,6 +6674,10 @@
                      ],
                      "id": "krim-s3-F7-w1",
                      "merke": "Anzeigequoten (SKiD 2024): **Wohnungseinbruch 56,7 %** (2020: 66,3 %) am höchsten, Diebstahl 49,3 %, Körperverletzung 29,1 %; sehr niedrig bei **Sexualdelikten (6,2 %)** und **verbaler Gewalt online (1,7 %)**.",
+                     "seiten": [
+                        58,
+                        59
+                     ],
                      "titel": "Anzeigequoten nach Delikt"
                   },
                   {
@@ -6485,6 +6748,9 @@
                      ],
                      "id": "krim-s3-F7-w2",
                      "merke": "Angezeigt wird vor allem bei **schweren Folgen** (**Schaden ab 50 Euro: 45,7 %**, **ärztliche Behandlung: 30,5 %**) und bei **Raub (38,7 %)**; bei **bekannten Täter:innen selten** (**8,9 %** gegenüber **16,7 %** bei Unbekannten) (Niedersachsensurvey 2022).",
+                     "seiten": [
+                        66
+                     ],
                      "titel": "Wann angezeigt wird"
                   }
                ]
@@ -6564,6 +6830,9 @@
                      ],
                      "id": "krim-s3-F8-w1",
                      "merke": "Anteil im **Hellfeld**: **Kfz-Diebstahl 95,2 %**, **Körperverletzung 35,6 %**, **Hasskriminalität 12,0 %**, **Sexualdelikte 6,2 %**, **sexueller Missbrauch 1,5 %**. Bei **häuslicher Gewalt** kommt **nur jeder 8. Fall** zur Anzeige.",
+                     "seiten": [
+                        67
+                     ],
                      "titel": "Wie viel bekannt wird"
                   }
                ]
@@ -6652,6 +6921,9 @@
                      ],
                      "id": "krim-s3-G4-w1",
                      "merke": "Kriminal- und Rechtspflegestatistiken bilden nur die **Hellfeldkriminalität** ab und sind **in erster Linie ein Arbeitsnachweis der Institutionen der formellen Sozialkontrolle**. Um sich dem **„wahren“ Ausmaß** zu nähern, muss das **Dunkelfeld** über **Täter- oder Opferbefragungen** untersucht werden – die eigene Grenzen haben (Erinnerungslücken, verzerrtes Antworten, Erreichbarkeit).",
+                     "seiten": [
+                        68
+                     ],
                      "titel": "Statistiken sind Arbeitsnachweise"
                   },
                   {
@@ -6715,6 +6987,9 @@
                      ],
                      "id": "krim-s3-G4-w2",
                      "merke": "Eine **Zunahme in der PKS** muss **weder** mit einer **Zunahme der realen Kriminalität** einhergehen (**Hellfeld-Dunkelfeld-Problematik**) **noch** zu einer Zunahme in **Strafverfolgungs- und Strafvollzugsstatistik** führen.",
+                     "seiten": [
+                        68
+                     ],
                      "titel": "Eine Zunahme in der PKS …"
                   }
                ]
@@ -6778,6 +7053,9 @@
                      ],
                      "id": "krim-s3-G5-w1",
                      "merke": "Mit **Befragungen** lassen sich Informationen zum **Anzeigeverhalten** und zu **Polizeikontakten** erheben, außerdem zum **familiären und sozialen Umfeld**, zu **Einstellungen, Norm- und Wertvorstellungen** und **persönlichen Kompetenzen**. So gewinnt man Erkenntnisse über die **Ursachen von Kriminalität** und kann **theoretische Annahmen** zur Entwicklung devianten Verhaltens **überprüfen**.",
+                     "seiten": [
+                        68
+                     ],
                      "titel": "Was Befragungen zusätzlich liefern"
                   },
                   {
@@ -6837,6 +7115,9 @@
                      ],
                      "id": "krim-s3-G5-w2",
                      "merke": "Auf das **„wahre“ Ausmaß** der Kriminalität wirkt ein **sehr breites Spektrum gesellschaftlicher und individueller Einflussfaktoren**. Die **registrierte Hellfeldkriminalität** hängt zusätzlich von **Wechselwirkungen zwischen den Institutionen der formellen Sozialkontrolle** ab.",
+                     "seiten": [
+                        68
+                     ],
                      "titel": "Breites Spektrum und Wechselwirkungen"
                   }
                ]

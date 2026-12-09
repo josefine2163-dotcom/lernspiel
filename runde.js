@@ -3,7 +3,7 @@
 
 import { h, fmt, fuelle, neueId } from "./util.js";
 import { aufgabeKarte, beantwortet, punkteVon, SELBST } from "./aufgaben.js";
-import { K } from "./katalog.js";
+import { K, fundstelle } from "./katalog.js";
 import { S, instanziere, waehleForm, merkeAntwort, merkeLauf, rang, erreichteErfolge, ERFOLGE, pfadVon, infoAn, INFO_MODI, themaVon } from "./spiel.js";
 import { meldeDialog, versteckt } from "./meldungen.js";
 
@@ -353,6 +353,7 @@ export function spieleRunde(wurzel, def) {
   function eintrag(v) {
     const art = v.quote >= 0.999 ? "voll" : v.quote >= 0.5 ? "teil" : "null";
     const info = K.wissen.get(v.wissen);
+    const fund = fundstelle(info);
     const frage = v.a.typ === "zitat" ? `Wer hat’s gesagt? ${v.a.zitat}` : v.a.frage || "";
     const melden = () => meldeDialog(v.a, v.st, () => karte.replaceWith(eintrag(v)));
     const karte = h("details", { class: "rueck-eintrag " + art, open: art !== "voll" },
@@ -362,7 +363,8 @@ export function spieleRunde(wurzel, def) {
         h("span", { class: "rueck-text" },
           h("span", { class: "rueck-frage" }, frage.replace(/\*+/g, "")),
           info ? h("span", { class: "rueck-thema" }, info.w.titel) : null)),
-      aufgabeKarte(v.a, v.st, { gesperrt: true, nurLesen: true, wiederholung: v.wdh, gemeldet: versteckt(v.a.id), melden }));
+      aufgabeKarte(v.a, v.st, { gesperrt: true, nurLesen: true, wiederholung: v.wdh, gemeldet: versteckt(v.a.id), melden }),
+      fund ? h("p", { class: "rueck-fund" }, h("span", { "aria-hidden": "true" }, "📄 "), h("strong", {}, "Nachlesen: "), fund) : null);
     return karte;
   }
 

@@ -787,7 +787,7 @@
       "titel": "Probeklausur Kriminologie I, Sitzung 2"
    },
    "quelle": [
-      "Kriminologie/2_Geschichte Kriminologie.pdf",
+      "Kriminologie/Vorlesungen Krimi 2627/2_Geschichte Kriminologie.pdf",
       "Kriminologie/Arbeitsblatt 2.pdf"
    ],
    "sprache": "de",
@@ -859,6 +859,9 @@
                      ],
                      "id": "krim-s2-A1-w1",
                      "merke": "Kriminologie ist nicht nur Wissenschaft vom Verbrechen, sondern auch **Herrschaftstechnik**.",
+                     "seiten": [
+                        4
+                     ],
                      "titel": "Herrschaftstechnik"
                   },
                   {
@@ -935,6 +938,9 @@
                      ],
                      "id": "krim-s2-A1-w2",
                      "merke": "Wissen über Verbrechen hängt von **Zeitgeist**, **Machtverhältnissen** und **gesellschaftlichen Interessen** ab. Auch wissenschaftliche Aussagen sind nie neutral.",
+                     "seiten": [
+                        4
+                     ],
                      "titel": "Wissen ist nie neutral"
                   },
                   {
@@ -996,6 +1002,9 @@
                      ],
                      "id": "krim-s2-A1-w3",
                      "merke": "Für die These, Kriminologie sei auch **Herrschaftstechnik**, verweist die Vorlesung auf **Foucault, Fleck und Garland**.",
+                     "seiten": [
+                        4
+                     ],
                      "titel": "Foucault, Fleck, Garland"
                   }
                ]
@@ -1062,6 +1071,9 @@
                      ],
                      "id": "krim-s2-A2-w1",
                      "merke": "**Episteme** sind historisch spezifische Wissensordnungen, die bestimmen, was als wahr gilt.",
+                     "seiten": [
+                        4
+                     ],
                      "titel": "Episteme"
                   },
                   {
@@ -1133,6 +1145,9 @@
                      ],
                      "id": "krim-s2-A2-w2",
                      "merke": "Historische Konzepte sind nicht unbedingt richtig, aber **wirkmächtig**.",
+                     "seiten": [
+                        4
+                     ],
                      "titel": "Nicht richtig, aber wirkmächtig"
                   }
                ]
@@ -1217,6 +1232,9 @@
                      ],
                      "id": "krim-s2-A3-w1",
                      "merke": "**Platon:** Strafe soll den Täter **bessern** (er ist krank, nicht böse) und die **Polis schützen**.",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Platon: bessern und schützen"
                   }
                ]
@@ -1299,6 +1317,9 @@
                      ],
                      "id": "krim-s2-A4-w1",
                      "merke": "**Aristoteles:** Strafe stellt **Gleichheit** wieder her. Er verglich Menschen und Tiere **phänotypisch**.",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Aristoteles: Gleichheit"
                   }
                ]
@@ -1390,6 +1411,9 @@
                      ],
                      "id": "krim-s2-A5-w1",
                      "merke": "**Seneca:** **Zweckstrafe statt Vergeltung**. Man straft, damit künftig keine Taten geschehen (**relative Straftheorie**).",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Seneca: Zweckstrafe"
                   }
                ]
@@ -1462,6 +1486,9 @@
                      ],
                      "id": "krim-s2-A5b-w1",
                      "merke": "**Seneca:** „Der kluge Mensch straft nicht, weil eine Straftat begangen worden ist, sondern **damit künftig Straftaten unterbleiben**.“ Das ist eine **relative Straftheorie**.",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Der kluge Mensch straft"
                   },
                   {
@@ -1534,6 +1561,9 @@
                      ],
                      "id": "krim-s2-A5b-w2",
                      "merke": "**Platon** ca. 375 v. Chr., **Aristoteles** ca. 350 v. Chr., **Seneca** ca. 41 n. Chr., **Corpus Iuris Civilis** (Justinian) 528–534 n. Chr.",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Zeitleiste der Antike"
                   }
                ]
@@ -1625,6 +1655,9 @@
                      ],
                      "id": "krim-s2-A6-w1",
                      "merke": "Das **Corpus Iuris Civilis** (Justinian, 528–534) ist die erste systematische Rechtskodifizierung des Abendlandes.",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Corpus Iuris Civilis"
                   }
                ]
@@ -1698,6 +1731,9 @@
                      ],
                      "id": "krim-s2-A7-w1",
                      "merke": "Im Mittelalter gilt **Verbrechen = Sünde** (*crimen = peccatum*; Augustinus, Thomas von Aquin).",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "crimen = peccatum"
                   },
                   {
@@ -1775,6 +1811,9 @@
                      ],
                      "id": "krim-s2-A7-w2",
                      "merke": "Im Mittelalter stellt Strafe die **kosmische Ordnung** wieder her. Sie soll **kein Verhalten steuern**.",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "Strafe und kosmische Ordnung"
                   }
                ]
@@ -1848,6 +1887,9 @@
                      ],
                      "id": "krim-s2-A8-w2",
                      "merke": "Im Mittelalter verbreitet sich das **Talionsprinzip** (Vergeltung).",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "Talionsprinzip"
                   }
                ]
@@ -1928,6 +1970,9 @@
                      ],
                      "id": "krim-s2-A9-w1",
                      "merke": "Die **Landfrieden** (1235, 1495) schränken das **Selbsthilferecht** ein: Die Verbrechensverfolgung geht in **mächtigere Hände** über, die **Landesherren** erstarken, eine **neue Prozessform** wird nötig.",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "Landfrieden 1235 und 1495"
                   }
                ]
@@ -2023,6 +2068,9 @@
                      ],
                      "id": "krim-s2-A10-w1",
                      "merke": "Im **Inquisitionsprozess** (ab dem 13. Jh.) gilt das **Geständnis** als „Königin der Beweise“ (*regina probationum*). **Folter** ist legitimiert.",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "Geständnis als Königin der Beweise"
                   }
                ]
@@ -2099,6 +2147,9 @@
                      ],
                      "id": "krim-s2-A10b-w1",
                      "merke": "Der **Hexenhammer** (*Malleus Maleficarum*, **1486**) wurde **nicht offiziell anerkannt**: Die **Inquisition lehnte ihn ab**.",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "Der Hexenhammer (1486)"
                   },
                   {
@@ -2172,6 +2223,9 @@
                      ],
                      "id": "krim-s2-A10b-w2",
                      "merke": "Unter dem **Einfluss des kanonischen Rechts** entstanden wichtige Strafprozessordnungen: die **CCB (1507)** und die **CCC (1532)**.",
+                     "seiten": [
+                        7
+                     ],
                      "titel": "CCB 1507 und CCC 1532"
                   }
                ]
@@ -2327,6 +2381,9 @@
                      ],
                      "id": "krim-s2-A11-w1",
                      "merke": "**Platon:** bessern und Polis schützen. **Aristoteles:** Gleichheit wiederherstellen. **Seneca:** Zweckstrafe statt Vergeltung. **Mittelalter:** kosmische Ordnung wiederherstellen, kein Verhalten steuern.",
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Strafzwecke im Vergleich"
                   }
                ]
@@ -2405,6 +2462,9 @@
                      ],
                      "id": "krim-s2-B1-w1",
                      "merke": "Die **Constitutio Criminalis Carolina** (CCC) stammt von **1532**. „Peinlich“ kommt von lat. *poena* (Strafe) und meint **Leibes- und Lebensstrafen**.",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "CCC 1532 und „peinlich“"
                   }
                ]
@@ -2486,6 +2546,9 @@
                      ],
                      "id": "krim-s2-B2-w1",
                      "merke": "In der Carolina wird **von Amts wegen** verfolgt. Der **Richter ist zugleich Ankläger** (Inquisitor).",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Von Amts wegen, Richter als Ankläger"
                   },
                   {
@@ -2556,6 +2619,9 @@
                      ],
                      "id": "krim-s2-B2-w2",
                      "merke": "Das Verfahren der Carolina ist **schriftlich und geheim**. Ziel ist die **materielle Wahrheit**.",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Schriftlich, geheim, materielle Wahrheit"
                   }
                ]
@@ -2631,6 +2697,9 @@
                      ],
                      "id": "krim-s2-B3-w1",
                      "merke": "Die Carolina führt die Begriffe **Notwehr**, **Versuch** und **Vorsatz/Fahrlässigkeit** ein.",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Notwehr, Versuch, Vorsatz/Fahrlässigkeit"
                   }
                ]
@@ -2708,6 +2777,9 @@
                      ],
                      "id": "krim-s2-B4-w1",
                      "merke": "**Beweis** in der Carolina: **zwei Zeugen oder ein Geständnis** (*unus testis – nullus testis*).",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Zwei Zeugen oder Geständnis"
                   }
                ]
@@ -2789,6 +2861,9 @@
                      ],
                      "id": "krim-s2-B4b-w1",
                      "merke": "Ziel der Carolina ist die Erforschung der **materiellen Wahrheit**: **„vincit veritas“** (Es siege die Wahrheit).",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "vincit veritas"
                   },
                   {
@@ -2859,6 +2934,9 @@
                      ],
                      "id": "krim-s2-B4b-w2",
                      "merke": "Beweisregel der Carolina: **zwei einwandfreie Zeugen** oder ein **Geständnis**. „**Zweier Zeugen Mund tut der Wahrheit kund**“ (unus testis – nullus testis).",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Zweier Zeugen Mund"
                   }
                ]
@@ -2958,6 +3036,9 @@
                      ],
                      "id": "krim-s2-B5-w1",
                      "merke": "In der Carolina **fehlen**: **Verhältnismäßigkeit**, **Unschuldsvermutung** und **Verteidigung**.",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Es fehlen Garantien"
                   },
                   {
@@ -3028,6 +3109,9 @@
                      ],
                      "id": "krim-s2-B5-w2",
                      "merke": "Die Strafen der Carolina sind **Tod**, **Verstümmelung** und **Verbannung**.",
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Strafen der Carolina"
                   }
                ]
@@ -3119,6 +3203,9 @@
                      ],
                      "id": "krim-s2-B6-w1",
                      "merke": "**Hobbes** (*Leviathan*, 1651) trennt **erstmals Sünde und Verbrechen**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Hobbes trennt Sünde und Verbrechen"
                   }
                ]
@@ -3175,6 +3262,9 @@
                      ],
                      "id": "krim-s2-B7-w1",
                      "merke": "**Locke** (1689): Die Bürger übertragen das **Strafrecht an den Staat**, damit er sie **schützt**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Locke: Strafrecht an den Staat"
                   },
                   {
@@ -3244,6 +3334,9 @@
                      ],
                      "id": "krim-s2-B7-w2",
                      "merke": "**Rousseau** (1762): Der **Gemeinwille** (*volonté générale*) legitimiert Strafe.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Rousseau: Gemeinwille"
                   }
                ]
@@ -3320,6 +3413,9 @@
                      ],
                      "id": "krim-s2-B7b-w1",
                      "merke": "Die Gesellschaftsverträge bringen die **Säkularisierung des Strafrechts**: seine **Loslösung von Theologie und kosmischer Ordnung**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Was Säkularisierung heißt"
                   },
                   {
@@ -3396,6 +3492,9 @@
                      ],
                      "id": "krim-s2-B7b-w2",
                      "merke": "Bei **Locke** (1689) übertragen die Individuen aus dem **Naturzustand** das Strafrecht an den Staat (**Schutzfunktion**). **Rousseau** schrieb **„Du contrat social“ (1762)**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Naturzustand und Contrat social"
                   }
                ]
@@ -3479,6 +3578,9 @@
                      ],
                      "id": "krim-s2-B8-w1",
                      "merke": "**Kernverschiebung** durch die Gesellschaftsverträge (**Säkularisierung**): Strafe muss **begründet werden**; sie muss dem **Gesellschaftsvertrag dienen**.",
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Strafe muss begründet werden"
                   }
                ]
@@ -3555,6 +3657,9 @@
                      ],
                      "id": "krim-s2-B9-w1",
                      "merke": "**Kant und Hegel:** Strafe ist **Vergeltung** zur Wiederherstellung von **Gerechtigkeit**, **losgelöst von jeder sozialen Wirkung** (daher „absolut“).",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Vergeltung, losgelöst von Wirkung"
                   }
                ]
@@ -3639,6 +3744,9 @@
                      ],
                      "id": "krim-s2-B10-w1",
                      "merke": "**Kants Inselbeispiel:** Selbst wenn sich eine Gesellschaft auflöst, muss der **letzte Mörder** vorher **hingerichtet** werden.",
+                     "seiten": [
+                        12
+                     ],
                      "titel": "Der letzte Mörder"
                   }
                ]
@@ -3709,6 +3817,9 @@
                      ],
                      "id": "krim-s2-B10b-w1",
                      "merke": "**Kant:** „Das **Strafgesetz ist ein kategorischer Imperativ**, und wehe dem, welcher die **Schlangenwindungen der Glückseligkeitslehre** durchkriecht“, um einen Vorteil zu finden, der von der Strafe entbindet.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Strafgesetz als kategorischer Imperativ"
                   },
                   {
@@ -3778,6 +3889,9 @@
                      ],
                      "id": "krim-s2-B10b-w2",
                      "merke": "**Kant:** „**Soviel also der Mörder sind**, die den Mord verübt oder auch befohlen oder auch dazu mitgewirkt haben, **so viele müssen auch den Tod leiden**.“ So will es die **Gerechtigkeit**.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "So viele Mörder, so viele Tote"
                   }
                ]
@@ -3860,6 +3974,9 @@
                      ],
                      "id": "krim-s2-B10c-w1",
                      "merke": "Absolute Straftheorie: Strafe ist **keine persönliche Rache**, sondern stellt **Gerechtigkeit** wieder her. Legitimiert ist sie durch ein **Übel**, mit dem das **Unrecht des Täters in gerechter Weise vergolten** wird.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Gerechte Vergeltung statt Rache"
                   },
                   {
@@ -3924,6 +4041,9 @@
                      ],
                      "id": "krim-s2-B10c-w2",
                      "merke": "Kant und Hegel gehen von einer **a priori bestehenden Idee der Gerechtigkeit** aus. Kant: So will es die Gerechtigkeit „nach allgemeinen, **a priori begründeten Gesetzen**“.",
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Gerechtigkeit a priori"
                   }
                ]
@@ -3997,6 +4117,9 @@
                      ],
                      "id": "krim-s2-B11-w1",
                      "merke": "Kant und Hegel lehnen **Nützlichkeitserwägungen** ab, denn der Mensch darf **nie bloß Mittel zum Zweck** sein. **Hegel:** Abschreckung behandelt den Menschen **„wie einen Hund“**.",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Nie bloß Mittel zum Zweck"
                   }
                ]
@@ -4069,6 +4192,9 @@
                      ],
                      "id": "krim-s2-B12-w1",
                      "merke": "Für Kant und Hegel ist der Verbrecher ein **vernünftiger, verantwortlicher Mensch**. Hegel spricht vom **Recht auf Strafe**.",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Recht auf Strafe"
                   },
                   {
@@ -4135,6 +4261,9 @@
                      ],
                      "id": "krim-s2-B12-w2",
                      "merke": "**Schuldprinzip** (Kant, Hegel): **Tat und Strafe** müssen **gleichwertig** sein.",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Schuldprinzip"
                   }
                ]
@@ -4206,6 +4335,9 @@
                      ],
                      "id": "krim-s2-B12b-w1",
                      "merke": "**Hegel:** Die Strafe ist auch „**ein Recht an den Verbrecher selbst**“. Darin wird der Verbrecher „**als Vernünftiges geehrt**“ (Recht auf Strafe).",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Als Vernünftiges geehrt"
                   },
                   {
@@ -4284,6 +4416,9 @@
                      ],
                      "id": "krim-s2-B12b-w2",
                      "merke": "**Kant** lebte von **1724 bis 1804**, **Hegel** von **1770 bis 1831**.",
+                     "seiten": [
+                        13
+                     ],
                      "titel": "Lebensdaten Kant und Hegel"
                   }
                ]
@@ -4382,6 +4517,9 @@
                      ],
                      "id": "krim-s2-C1-w1",
                      "merke": "Die **Klassische Schule** (18. Jh.) steht vor dem Hintergrund der **Aufklärung**: Würde und Autonomie des Bürgers, **freier Wille**, **rationaler Mensch**, Gleichheit.",
+                     "seiten": [
+                        15
+                     ],
                      "titel": "Aufklärung und freier Wille"
                   }
                ]
@@ -4463,6 +4601,9 @@
                      ],
                      "id": "krim-s2-C2-w1",
                      "merke": "**Cesare Beccaria** (1738–1794), Hauptwerk: **„Dei delitti e delle pene“** (*Über Verbrechen und Strafe*, **1764**).",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Beccarias Hauptwerk"
                   },
                   {
@@ -4532,6 +4673,9 @@
                      ],
                      "id": "krim-s2-C2-w2",
                      "merke": "Beccaria kritisiert **Vergeltung, Inquisition, Folter und Galgen**. **Vernünftig ist, was der Gesellschaft nützt.**",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Beccarias Kritik"
                   }
                ]
@@ -4610,6 +4754,9 @@
                      ],
                      "id": "krim-s2-C2b-w1",
                      "merke": "**Beccaria** setzte sich mit der **Sinnlosigkeit der brutalen Strafen** auseinander. Er **bezweifelte ihren Nutzen** für die Gesellschaft und **ihre Legitimation**.",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Sinnlose brutale Strafen"
                   }
                ]
@@ -4690,6 +4837,9 @@
                      ],
                      "id": "krim-s2-C3-w1",
                      "merke": "Nach Beccaria soll sich die Strafpraxis an **Taten** orientieren, **nicht an Menschen**.",
+                     "seiten": [
+                        16
+                     ],
                      "titel": "Orientierung an Taten"
                   }
                ]
@@ -4785,6 +4935,9 @@
                      ],
                      "id": "krim-s2-C4-w1",
                      "merke": "**Beccarias Forderungen:** ausreichend Zeit für die Verteidigung, öffentliche Verhandlungen, Unschuldsvermutung, Abschreckung statt Vergeltung, **Verhältnismäßigkeit**, Abschaffung der Folter, **lebenslängliche Freiheitsstrafe/Zwangsarbeit statt Todesstrafe**.",
+                     "seiten": [
+                        17
+                     ],
                      "titel": "Was Beccaria fordert"
                   }
                ]
@@ -4863,6 +5016,9 @@
                      ],
                      "id": "krim-s2-C4b-w1",
                      "merke": "Beccarias **Verhältnismäßigkeit**: Strafen müssen **proportional zur Schwere des Delikts** sein, **nicht nach Belieben des Richters**.",
+                     "seiten": [
+                        17
+                     ],
                      "titel": "Verhältnismäßig, nicht nach Belieben"
                   },
                   {
@@ -4931,6 +5087,9 @@
                      ],
                      "id": "krim-s2-C4b-w2",
                      "merke": "Beccaria fordert die **Abschaffung der Folter und grausamer Bestrafung** und den **Ersatz der Todesstrafe durch lebenslängliche Freiheitsstrafe oder Zwangsarbeit**.",
+                     "seiten": [
+                        17
+                     ],
                      "titel": "Freiheitsstrafe statt Tod"
                   }
                ]
@@ -5004,6 +5163,9 @@
                      ],
                      "id": "krim-s2-C5-w1",
                      "merke": "**Feuerbach** (1775–1833), **Theorie des psychologischen Zwangs:** Die **Strafdrohung** ist ein **Gegenanreiz** zum sinnlichen Antrieb zur Tat.",
+                     "seiten": [
+                        18
+                     ],
                      "titel": "Theorie des psychologischen Zwangs"
                   }
                ]
@@ -5084,6 +5246,9 @@
                      ],
                      "id": "krim-s2-C5b-w1",
                      "merke": "**Feuerbach:** Alle Übertretungen haben ihren Grund in der **Sinnlichkeit**. Der Antrieb wird aufgehoben, wenn jeder weiß, dass auf die Tat **unausbleiblich ein Übel** folgt, das **größer** ist als die **Unlust** aus dem nicht befriedigten Antrieb.",
+                     "seiten": [
+                        18
+                     ],
                      "titel": "Übel größer als Unlust"
                   }
                ]
@@ -5154,6 +5319,9 @@
                      ],
                      "id": "krim-s2-C6-w1",
                      "merke": "Feuerbach: Die Strafdrohung muss **gesetzlich festgelegt, bekannt und berechenbar** sein: **nullum crimen, nulla poena sine lege**.",
+                     "seiten": [
+                        18
+                     ],
                      "titel": "nullum crimen, nulla poena sine lege"
                   },
                   {
@@ -5217,6 +5385,9 @@
                      ],
                      "id": "krim-s2-C6-w2",
                      "merke": "Bei Feuerbach führt die **Androhung** zum **Unterlassen der Tat**: **negative Generalprävention**.",
+                     "seiten": [
+                        18
+                     ],
                      "titel": "Negative Generalprävention"
                   }
                ]
@@ -5284,6 +5455,9 @@
                      ],
                      "id": "krim-s2-C7-w1",
                      "merke": "Das **Bayerische StGB von 1813** (Feuerbach) ist das **erste moderne deutsche Strafgesetzbuch**.",
+                     "seiten": [
+                        18
+                     ],
                      "titel": "Bayerisches StGB 1813"
                   }
                ]
@@ -5365,6 +5539,9 @@
                      ],
                      "id": "krim-s2-C8-w1",
                      "merke": "**Jeremy Bentham** (1748–1832): **Utilitarismus**. **Greatest Happiness Principle:** das größte Glück der größten Zahl.",
+                     "seiten": [
+                        19
+                     ],
                      "titel": "Greatest Happiness Principle"
                   },
                   {
@@ -5425,6 +5602,9 @@
                      ],
                      "id": "krim-s2-C8-w2",
                      "merke": "**Strafeffizienz** (Bentham): Die Strafe muss den **Gewinn aus der Tat gerade so übersteigen**.",
+                     "seiten": [
+                        19
+                     ],
                      "titel": "Strafeffizienz"
                   }
                ]
@@ -5502,6 +5682,9 @@
                      ],
                      "id": "krim-s2-C8b-w1",
                      "merke": "**Bentham** vertritt den **britischen Utilitarismus**: Handlungen sind **motiviert durch das Streben nach Wohlbefinden und die Vermeidung von Leid**.",
+                     "seiten": [
+                        19
+                     ],
                      "titel": "Wohlbefinden und Leid"
                   }
                ]
@@ -5587,6 +5770,9 @@
                      ],
                      "id": "krim-s2-C9-w1",
                      "merke": "**Panopticon** (Bentham): Ein **zentraler Wachturm** überwacht alle Insassen, die **nie wissen, ob sie gerade beobachtet werden**. Das führt zu **Selbstdisziplinierung** und kostet wenig.",
+                     "seiten": [
+                        20
+                     ],
                      "titel": "Wie das Panopticon funktioniert"
                   },
                   {
@@ -5645,6 +5831,9 @@
                      ],
                      "id": "krim-s2-C9-w2",
                      "merke": "**Foucault (1975):** Das Panopticon ist das **Paradigma der Disziplinargesellschaft**.",
+                     "seiten": [
+                        20
+                     ],
                      "titel": "Foucault und die Disziplinargesellschaft"
                   }
                ]
@@ -5715,6 +5904,9 @@
                      ],
                      "id": "krim-s2-C9b-w1",
                      "merke": "**„Panopticon, or the Inspection-House“ (1791)**: kreisförmige Gefängnisarchitektur. **Ziel:** Verhaltenssteuerung durch **Überwachungsdruck** (Abschreckung/Besserung) und **maximale Kontrolle bei minimalen Kosten** durch **Personalreduktion**.",
+                     "seiten": [
+                        20
+                     ],
                      "titel": "Panopticon 1791"
                   }
                ]
@@ -5791,6 +5983,9 @@
                      ],
                      "id": "krim-s2-C10-w1",
                      "merke": "Benthams Denken lebt in der **Rational-Choice-Theorie** weiter.",
+                     "seiten": [
+                        19
+                     ],
                      "titel": "Rational-Choice-Theorie"
                   }
                ]
@@ -5861,6 +6056,9 @@
                      ],
                      "id": "krim-s2-C11-w1",
                      "merke": "Der **„homo penalis“** der Klassischen Schule ist **frei, rational** und **wägt Kosten und Nutzen ab**.",
+                     "seiten": [
+                        21
+                     ],
                      "titel": "Menschenbild des homo penalis"
                   },
                   {
@@ -5934,6 +6132,9 @@
                      ],
                      "id": "krim-s2-C11-w2",
                      "merke": "Klassische Schule: **Strafzweck** ist **Abschreckung** (negative Generalprävention). Das **Strafmaß** richtet sich nach der **Tatschwere**, nicht nach der Persönlichkeit des Täters.",
+                     "seiten": [
+                        21
+                     ],
                      "titel": "Strafzweck und Strafmaß"
                   }
                ]
@@ -6006,6 +6207,9 @@
                      ],
                      "id": "krim-s2-C11b-w1",
                      "merke": "Homo penalis: **frei, rational und intelligent**; er handelt im **Eigeninteresse** (Kosten-Nutzen-Kalkül). Die **Gesellschaft senkt den Nutzen** von Verbrechen und **erhöht die Kosten**.",
+                     "seiten": [
+                        21
+                     ],
                      "titel": "Nutzen senken, Kosten erhöhen"
                   },
                   {
@@ -6069,6 +6273,9 @@
                      ],
                      "id": "krim-s2-C11b-w2",
                      "merke": "Für die Klassische Schule sind **Gesetzlichkeit**, **Verhältnismäßigkeit** und **Gleichheit vor dem Gesetz** zentral.",
+                     "seiten": [
+                        21
+                     ],
                      "titel": "Gesetzlichkeit, Verhältnismäßigkeit, Gleichheit"
                   }
                ]
@@ -6137,6 +6344,9 @@
                      ],
                      "id": "krim-s2-C12-w1",
                      "merke": "**Kritik** an der Klassischen Schule: **nicht empirisch**; die **Ursachen** von Kriminalität bleiben kaum beachtet.",
+                     "seiten": [
+                        21
+                     ],
                      "titel": "Nicht empirisch"
                   }
                ]
@@ -6278,6 +6488,11 @@
                      ],
                      "id": "krim-s2-C13-w1",
                      "merke": "**Beccaria:** Kritik an Folter und Galgen, Verhältnismäßigkeit, Taten statt Menschen. **Feuerbach:** psychologischer Zwang, nullum crimen sine lege, Bayerisches StGB 1813. **Bentham:** Utilitarismus, Strafeffizienz, Panopticon.",
+                     "seiten": [
+                        16,
+                        17,
+                        18
+                     ],
                      "titel": "Die drei Klassiker unterscheiden"
                   }
                ]
@@ -6373,6 +6588,9 @@
                      ],
                      "id": "krim-s2-D1-w1",
                      "merke": "Hintergrund der **Positivistischen Schule** (19. Jh.): **Industrialisierung**, **Armut**, **Bevölkerungswachstum**, **Arbeiterklasse**, **soziale Spannungen**.",
+                     "seiten": [
+                        23
+                     ],
                      "titel": "Industrialisierung und soziale Spannungen"
                   },
                   {
@@ -6436,6 +6654,9 @@
                      ],
                      "id": "krim-s2-D1-w2",
                      "merke": "**Positivismus**, **Naturwissenschaften** und **Darwinismus** prägen die Zeit. **Psychiatrie und Psychologie** prägen die Kriminologie (**quasi-medizinisch**).",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Naturwissenschaft und Medizin"
                   }
                ]
@@ -6509,6 +6730,9 @@
                      ],
                      "id": "krim-s2-D1b-w1",
                      "merke": "Zu Beginn des 19. Jh. kommen **Armut und soziale Ungleichheit**, der **Aufstieg der Arbeiterklasse** und **veränderte Moralvorstellungen** zusammen. Folge: **Unsicherheiten, soziale Spannungen, Proteste, Kriminalität**.",
+                     "seiten": [
+                        23
+                     ],
                      "titel": "Ungleichheit, Moral, Proteste"
                   },
                   {
@@ -6580,6 +6804,9 @@
                      ],
                      "id": "krim-s2-D1b-w2",
                      "merke": "Im 19. Jh. kommen **Methoden aus Psychologie und Psychiatrie** in die Humanwissenschaften, die **Zurechnungsfähigkeit** wird Teil der modernen Strafrechtspraxis, und die **Kriminologie wird eigenständige „Wissenschaft“**: die positivistische Schule.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Kriminologie wird eigenständig"
                   }
                ]
@@ -6655,6 +6882,9 @@
                      ],
                      "id": "krim-s2-D2-w1",
                      "merke": "Positivistische Schule: **Nicht die Tat, sondern der Täter** steht im Mittelpunkt. Sie sucht mit **empirischer Methode** nach den Ursachen kriminellen Verhaltens.",
+                     "seiten": [
+                        24
+                     ],
                      "titel": "Der Täter statt der Tat"
                   }
                ]
@@ -6730,6 +6960,9 @@
                      ],
                      "id": "krim-s2-D3-w1",
                      "merke": "Die **italienische Schule** der Positivisten: **Lombroso, Ferri, Garofalo**.",
+                     "seiten": [
+                        25
+                     ],
                      "titel": "Lombroso, Ferri, Garofalo"
                   }
                ]
@@ -6803,6 +7036,9 @@
                      ],
                      "id": "krim-s2-D3b-w1",
                      "merke": "Die **italienische biologisch-anthropologische Schule**: **Lombroso** (1835–1909), **Ferri** (1856–1929), **Garofalo** (1851–1934). Gemeinsam ist ihnen der **biologisch determinierte, „geborene“ Verbrecher**.",
+                     "seiten": [
+                        25
+                     ],
                      "titel": "Name und Lebensdaten"
                   },
                   {
@@ -6890,6 +7126,9 @@
                      ],
                      "id": "krim-s2-D3b-w2",
                      "merke": "**Enrico Ferri** unterschied **1881** zwischen **anthropologischen, physischen und sozialen Faktoren** der Kriminalität. Zu den physischen zählte er u. a. Klima, Fruchtbarkeit und Bodenbeschaffenheit, Tag-Nacht-Zyklen, Jahreszeiten, Meteoriten, die jährliche Durchschnittstemperatur und sog. „Rasse“.",
+                     "seiten": [
+                        26
+                     ],
                      "titel": "Ferris Faktoren (1881)"
                   }
                ]
@@ -6961,6 +7200,9 @@
                      ],
                      "id": "krim-s2-D4-w1",
                      "merke": "**Cesare Lombroso** (1835–1909), **„L’uomo delinquente“ (1876)**: der **„geborene Verbrecher“**.",
+                     "seiten": [
+                        26
+                     ],
                      "titel": "L’uomo delinquente"
                   },
                   {
@@ -7022,6 +7264,9 @@
                      ],
                      "id": "krim-s2-D4-w2",
                      "merke": "Nach Lombroso seien Kriminelle **atavistische** Rückentwicklungen auf eine **primitive Stufe** (beeinflusst von **Darwin**).",
+                     "seiten": [
+                        26
+                     ],
                      "titel": "Atavismus"
                   }
                ]
@@ -7098,6 +7343,9 @@
                      ],
                      "id": "krim-s2-D5-w1",
                      "merke": "Lombrosos **angebliche** Merkmale: **fliehende Stirn**, **vorstehender Kiefer** (Prognathie), **abstehende Ohren**, **Asymmetrien**, **Schmerzunempfindlichkeit**, **Tätowierungen**.",
+                     "seiten": [
+                        26
+                     ],
                      "titel": "Angebliche Verbrechermerkmale"
                   }
                ]
@@ -7210,6 +7458,9 @@
                      ],
                      "id": "krim-s2-D5b-w1",
                      "merke": "Lombroso (1887) beschrieb Tätergruppen angeblich am Aussehen: **Diebe** mit beweglichen Gesichtszügen und kleinen, unruhigen Augen, **Unzüchtige** mit funkelnden Augen und schwellenden Lippen, **Mörder** mit glasigem, eisigem, starrem Blick.",
+                     "seiten": [
+                        29
+                     ],
                      "titel": "Diebe, Unzüchtige, Mörder"
                   }
                ]
@@ -7289,6 +7540,9 @@
                      ],
                      "id": "krim-s2-D6-w1",
                      "merke": "Lombroso erklärte Kriminalität **zuerst rein biologisch**, **später multifaktoriell** (auch psychologisch und sozial).",
+                     "seiten": [
+                        26
+                     ],
                      "titel": "Von biologisch zu multifaktoriell"
                   }
                ]
@@ -7378,6 +7632,9 @@
                      ],
                      "id": "krim-s2-D7-w1",
                      "merke": "**Vorläufer** Lombrosos: **Physiognomie**, **Temperamentenlehre** (Choleriker, Phlegmatiker, Sanguiniker, Melancholiker) und **Phrenologie**.",
+                     "seiten": [
+                        27
+                     ],
                      "titel": "Physiognomie, Temperamente, Phrenologie"
                   }
                ]
@@ -7454,6 +7711,9 @@
                      ],
                      "id": "krim-s2-D7b-w1",
                      "merke": "Vorläufer der kriminalbiologischen Schule gab es **schon im 17. Jh.**: Physiognomie und Charakter. **Choleriker** leicht erregbar, jähzornig; **Phlegmatiker** langsam, schwerfällig; **Sanguiniker** heiter, lebhaft, gesprächig; **Melancholiker** schwermütig, trübsinnig.",
+                     "seiten": [
+                        27
+                     ],
                      "titel": "Die vier Temperamente"
                   },
                   {
@@ -7525,6 +7785,9 @@
                      ],
                      "id": "krim-s2-D7b-w2",
                      "merke": "**Phrenologie** (Franz Joseph **Gall**, um **1800**): eine **Pseudowissenschaft**, nach der geistige Fähigkeiten und Charakterzüge an **bestimmten Hirnarealen** liegen und sich über die **Schädelform** ablesen lassen.",
+                     "seiten": [
+                        30
+                     ],
                      "titel": "Phrenologie nach Gall"
                   }
                ]
@@ -7593,6 +7856,9 @@
                      ],
                      "id": "krim-s2-D8-w1",
                      "merke": "**Pathologisierung:** Verbrechen wird **ins Individuum verlagert**. „**Verborgener Wahnsinn**“ und **Monomanie** gelten als partielle Störungen.",
+                     "seiten": [
+                        30
+                     ],
                      "titel": "Verbrechen im Individuum"
                   }
                ]
@@ -7657,6 +7923,9 @@
                      ],
                      "id": "krim-s2-D8b-w1",
                      "merke": "Im **18. bis 19. Jh.** wandelt sich das Bild vom **äußerlich sichtbaren** zum **„verborgenen Wahnsinn“**. Die **Monomanie** gilt als „partielle“ Störung psychischer Funktionen. Die **Kriterien für kriminalisierbare Pathologien** werden präzisiert.",
+                     "seiten": [
+                        30
+                     ],
                      "titel": "Verborgener Wahnsinn"
                   }
                ]
@@ -7737,6 +8006,9 @@
                      ],
                      "id": "krim-s2-D9-w1",
                      "merke": "**Kritik:** Die Annahme, biologische Merkmale führten zu Verbrechen, ist **unbelegt**. Lombrosos Behauptung, **30–40 %** der Verbrecher seien „geboren“, hatte **keine Grundlage**.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Unbelegte Annahmen"
                   },
                   {
@@ -7800,6 +8072,9 @@
                      ],
                      "id": "krim-s2-D9-w2",
                      "merke": "Lombrosos „Studien“ waren **unsystematisch** und entsprachen nicht heutigen Standards: **ungeprüftes Material anderer Forschender**, **unzureichende Kontrollgruppen**.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Methodische Mängel"
                   }
                ]
@@ -7876,6 +8151,9 @@
                      ],
                      "id": "krim-s2-D9b-w1",
                      "merke": "Lombrosos „Studien“ entsprachen **nicht den heutigen wissenschaftlichen Standards**: **ungeprüftes Material anderer Forschender**, **unzureichende Kontrollgruppen** (z. B. **Soldaten**; auch Kriminelle bzw. zu Unrecht Verurteilte).",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Ungeprüftes Material, schwache Kontrollgruppen"
                   },
                   {
@@ -7939,6 +8217,9 @@
                      ],
                      "id": "krim-s2-D9b-w2",
                      "merke": "Charles **Goring** (1913): „**Our inevitable conclusion must be that there is no such thing as a physical criminal type.**“",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "No such thing as a physical criminal type"
                   }
                ]
@@ -8010,6 +8291,9 @@
                      ],
                      "id": "krim-s2-D10-w1",
                      "merke": "**Charles Goring** (1913) fand **keinen physischen Verbrechertyp**.",
+                     "seiten": [
+                        31
+                     ],
                      "titel": "Kein physischer Verbrechertyp"
                   }
                ]
@@ -8085,6 +8369,9 @@
                      ],
                      "id": "krim-s2-D11-w1",
                      "merke": "**„Homo criminalis“:** Menschen sind durch **Evolution und äußere Faktoren bestimmt** (**Determinismus**). Einen **freien Willen gibt es nicht**.",
+                     "seiten": [
+                        32
+                     ],
                      "titel": "Determinismus"
                   },
                   {
@@ -8152,6 +8439,9 @@
                      ],
                      "id": "krim-s2-D11-w2",
                      "merke": "Homo criminalis: **Gefährlichkeit statt Schuld**, der **Täter statt der Tat**. **Reaktion:** **Behandlung** oder **Unschädlichmachung**.",
+                     "seiten": [
+                        32
+                     ],
                      "titel": "Gefährlichkeit statt Schuld"
                   }
                ]
@@ -8225,6 +8515,9 @@
                      ],
                      "id": "krim-s2-D11b-w1",
                      "merke": "Die positivistische Kriminologie sucht **biologische Ursachen** am **Phänotyp**: **empirische Methode** und **Tätertypologien**.",
+                     "seiten": [
+                        32
+                     ],
                      "titel": "Phänotyp und Tätertypologien"
                   },
                   {
@@ -8297,6 +8590,9 @@
                      ],
                      "id": "krim-s2-D11b-w2",
                      "merke": "Lombroso wollte bei Kindern mit „kriminellen Neigungen“ **früh intervenieren**: Aus-/Absonderung und „**hemmende Faktoren verstärken**“.",
+                     "seiten": [
+                        32
+                     ],
                      "titel": "Hemmende Faktoren verstärken"
                   }
                ]
@@ -8368,6 +8664,9 @@
                      ],
                      "id": "krim-s2-D12-w1",
                      "merke": "**Lombrosos Forderungen:** Kinder mit „kriminellen Neigungen“ **früh absondern**; „geborene Verbrecher“ schon **nach der ersten schweren Tat lebenslang einsperren**.",
+                     "seiten": [
+                        32
+                     ],
                      "titel": "Absondern und einsperren"
                   }
                ]
@@ -8464,6 +8763,9 @@
                      ],
                      "id": "krim-s2-D13-w1",
                      "merke": "Rassistische Thesen bildeten die Grundlage des **Eugenik-Programms** im Nationalsozialismus. Delikte wurden rassistisch angeblichen **„Erbstämmen“** zugeordnet, etwa Sinti und Roma, Juden und „ostisch-slawischen“ Menschen.",
+                     "seiten": [
+                        34
+                     ],
                      "titel": "Rassistische Thesen und Eugenik"
                   },
                   {
@@ -8530,6 +8832,9 @@
                      ],
                      "id": "krim-s2-D13-w2",
                      "merke": "Im Nationalsozialismus galt Kriminalität als **„Erreger“**. Es folgten sog. **„Euthanasie“ und Vernichtung**. **1943** waren etwa **70.000** „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte interniert.",
+                     "seiten": [
+                        34
+                     ],
                      "titel": "Kriminalität als „Erreger“"
                   }
                ]
@@ -8612,6 +8917,9 @@
                      ],
                      "id": "krim-s2-D13b-w1",
                      "merke": "**Himmler** schätzte die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten **am 14. Oktober 1943** auf **etwa 70.000**. Es folgten **Verfolgung und Ermordung in Konzentrations- und Vernichtungslagern**.",
+                     "seiten": [
+                        34
+                     ],
                      "titel": "14. Oktober 1943"
                   }
                ]
@@ -8688,6 +8996,9 @@
                      ],
                      "id": "krim-s2-D14-w1",
                      "merke": "**Kontinuität nach 1945:** Aus der „**Zigeunerpolizei**“ wurde die „**Landfahrerstelle**“.",
+                     "seiten": [
+                        34
+                     ],
                      "titel": "Von der „Zigeunerpolizei“ zur „Landfahrerstelle“"
                   }
                ]
@@ -8768,6 +9079,9 @@
                      ],
                      "id": "krim-s2-D15-w1",
                      "merke": "**Sheldon et al. (1949), Somatotypen:** **Mesomorph** (muskulös): **höhere Neigung zu delinquentem Verhalten**. **Ektomorph** (schlank): neigt weniger zu aggressivem Verhalten. **Endomorph** (rund): eher weniger delinquent.",
+                     "seiten": [
+                        35
+                     ],
                      "titel": "Meso-, ekto-, endomorph"
                   },
                   {
@@ -8852,6 +9166,9 @@
                      ],
                      "id": "krim-s2-D15-w2",
                      "merke": "**Kritik an Sheldon:** veraltet und unwissenschaftlich. **Methodische Schwächen**, **Kausalitätsproblem**, **soziale und psychologische Faktoren ignoriert**, **biologischer Determinismus**, **nicht replizierbar**.",
+                     "seiten": [
+                        35
+                     ],
                      "titel": "Kritik an Sheldon"
                   }
                ]
@@ -8929,6 +9246,9 @@
                      ],
                      "id": "krim-s2-D15b-w1",
                      "merke": "**William Sheldon et al. (1949)**, „**Varieties of Delinquent Youth**“: Beziehung zwischen **Körpertypen** und delinquentem Verhalten bei **Jugendlichen**. Drei Hauptkategorien: ektomorph, mesomorph, endomorph.",
+                     "seiten": [
+                        35
+                     ],
                      "titel": "Varieties of Delinquent Youth"
                   },
                   {
@@ -9032,6 +9352,9 @@
                      ],
                      "id": "krim-s2-D15b-w2",
                      "merke": "**Ektomorph:** schlank, lange Gliedmaßen; introvertiert, kreativ, intellektuell; weniger aggressiv. **Mesomorph:** muskulös, athletisch; energisch, durchsetzungsfähig; höhere Delinquenz (körperliche Dominanz). **Endomorph:** rund, mehr Körperfett; gesellig, entspannt; eher weniger delinquent.",
+                     "seiten": [
+                        35
+                     ],
                      "titel": "Eigenschaften der Somatotypen"
                   }
                ]
@@ -9124,6 +9447,9 @@
                      ],
                      "id": "krim-s2-E1-w1",
                      "merke": "**Französische Schule (Kriminalsoziologie, Mitte 19. Jh.):** Kriminalität erklärt sich aus **sozialen Faktoren**, nicht aus der Biologie. Methoden sind **Statistik und Empirie**.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Soziale Faktoren statt Biologie"
                   }
                ]
@@ -9201,6 +9527,9 @@
                      ],
                      "id": "krim-s2-E1b-w1",
                      "merke": "Kontext der Französischen Schule: **Industrialisierung und soziale Frage**. Aus **positivistischen Ansätzen** übernimmt sie **Statistik und Empirie**.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Soziale Frage"
                   }
                ]
@@ -9273,6 +9602,9 @@
                      ],
                      "id": "krim-s2-E2-w1",
                      "merke": "**Adolphe Quetelet** (1796–1874): **„homme moyen“** (Durchschnittsmensch). Kriminalitätsraten sind **konstant**, also **keine individuelle Entscheidung**.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Homme moyen und konstante Raten"
                   },
                   {
@@ -9350,6 +9682,9 @@
                      ],
                      "id": "krim-s2-E2-w2",
                      "merke": "Nach **Quetelet** erreicht Kriminalität ihren **Höhepunkt zwischen 20 und 25 Jahren**.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Höhepunkt mit 20 bis 25"
                   }
                ]
@@ -9420,6 +9755,9 @@
                      ],
                      "id": "krim-s2-E3-w1",
                      "merke": "**Auguste Comte** (1798–1857): **Mitbegründer der Soziologie**. Die **Gesellschaft folgt Gesetzen wie die Natur**. Methoden: **Beobachtung, Experiment, Klassifikation**.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Gesellschaft folgt Gesetzen"
                   }
                ]
@@ -9492,6 +9830,9 @@
                      ],
                      "id": "krim-s2-E4-w1",
                      "merke": "**Gabriel Tarde** (1843–1904): **Gesetze der Nachahmung**. Kriminelles Verhalten wird **gelernt**.",
+                     "seiten": [
+                        38
+                     ],
                      "titel": "Gesetze der Nachahmung"
                   },
                   {
@@ -9556,6 +9897,9 @@
                      ],
                      "id": "krim-s2-E4-w2",
                      "merke": "Von **Tarde** stammt der Satz: **„Jedermann ist schuldig mit Ausnahme des Kriminellen.“**",
+                     "seiten": [
+                        38
+                     ],
                      "titel": "Tardes Zitat"
                   }
                ]
@@ -9629,6 +9973,9 @@
                      ],
                      "id": "krim-s2-E5-w1",
                      "merke": "**Alexandre Lacassagne** (1843–1924): Das **soziale Milieu** ist der **„Nährboden“** des Verbrechens. Reform heißt, die **Gesellschaft zu verbessern**, statt Täter auszusortieren.",
+                     "seiten": [
+                        38
+                     ],
                      "titel": "Milieu als Nährboden"
                   },
                   {
@@ -9702,6 +10049,9 @@
                      ],
                      "id": "krim-s2-E5-w2",
                      "merke": "**Lacassagne** und **Lombroso** waren **wissenschaftliche Konkurrenten**: Lacassagne betonte **soziale Faktoren** und das Milieu, Lombroso den „geborenen Verbrecher“.",
+                     "seiten": [
+                        38
+                     ],
                      "titel": "Konkurrent Lombrosos"
                   }
                ]
@@ -9781,6 +10131,9 @@
                      ],
                      "id": "krim-s2-E5b-w1",
                      "merke": "**Lacassagne** gründete **1886** die **„Archives de l’Anthropologie Criminelle“**. **Lombroso war Mitarbeiter**: wissenschaftliche Konkurrenz, aber **institutionell verflochten**.",
+                     "seiten": [
+                        38
+                     ],
                      "titel": "Archives de l’Anthropologie Criminelle"
                   },
                   {
@@ -9853,6 +10206,9 @@
                      ],
                      "id": "krim-s2-E5b-w2",
                      "merke": "**Quetelet:** Mathematiker und Sozialstatistiker. **Comte:** Mitbegründer der Soziologie. **Tarde:** Soziologe und Kriminologe. **Lacassagne:** Professor für Gerichtsmedizin.",
+                     "seiten": [
+                        37
+                     ],
                      "titel": "Berufe der Vertreter"
                   }
                ]
@@ -9939,6 +10295,9 @@
                      ],
                      "id": "krim-s2-E6-w1",
                      "merke": "**Émile Durkheim** (1858–1917) begründet die **makrosoziologische Perspektive**.",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Makrosoziologische Perspektive"
                   },
                   {
@@ -10010,6 +10369,9 @@
                      ],
                      "id": "krim-s2-E6-w2",
                      "merke": "**Durkheim** wendete **Statistik auf soziale Phänomene** an: **„Der Selbstmord“ (1897)**.",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Der Selbstmord (1897)"
                   }
                ]
@@ -10092,6 +10454,9 @@
                      ],
                      "id": "krim-s2-E7-w1",
                      "merke": "Nach **Durkheim** ist Verbrechen **universal, normal und nicht pathologisch**; es ist sogar **notwendig**.",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Universal, normal, notwendig"
                   }
                ]
@@ -10159,6 +10524,9 @@
                      ],
                      "id": "krim-s2-E8-w1",
                      "merke": "**Funktionen der Kriminalität (Durkheim):** Sie **stärkt kollektive Normen** und ist **Indikator und Motor sozialen Wandels**.",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Normen stärken, Wandel"
                   }
                ]
@@ -10236,6 +10604,9 @@
                      ],
                      "id": "krim-s2-E8b-w1",
                      "merke": "Durkheim argumentiert **funktionalistisch**: Kriminalität ist **unvermeidbar** und sogar **notwendig für die soziale Ordnung**. Sie bestätigt und stärkt kollektive Normen, ein **symbolischer Akt** der **Selbstbestätigung**.",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Unvermeidbar und notwendig"
                   }
                ]
@@ -10332,6 +10703,9 @@
                      ],
                      "id": "krim-s2-E9-w1",
                      "merke": "**Anomie (Durkheim):** ein **Zustand der Regellosigkeit**. Er erklärt **mehr Kriminalität** in Zeiten **raschen sozialen Wandels** und **moralischer Desorientierung** (→ Anomietheorie, später **Merton**).",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Regellosigkeit im Wandel"
                   }
                ]
@@ -10418,6 +10792,9 @@
                      ],
                      "id": "krim-s2-E10-w1",
                      "merke": "**Durkheim** beeinflusste die **Kontrolltheorien** und den **Labeling Approach**.",
+                     "seiten": [
+                        39
+                     ],
                      "titel": "Kontrolltheorien und Labeling"
                   }
                ]
@@ -10611,6 +10988,9 @@
                      ],
                      "id": "krim-s2-E11-w1",
                      "merke": "**Quetelet:** homme moyen, konstante Raten. **Comte:** Gesellschaft folgt Gesetzen. **Tarde:** Nachahmung. **Lacassagne:** Milieu als Nährboden. **Durkheim:** Verbrechen normal, Anomie.",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Vertreter unterscheiden"
                   }
                ]
@@ -10711,6 +11091,9 @@
                      ],
                      "id": "krim-s2-F1-w1",
                      "merke": "**Leitfragen:** Klassisch = **WAS?** (Tat), positivistisch = **WER?** (Täter), französisch = **WARUM?** (Milieu, soziale Bedingungen).",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Die drei Leitfragen"
                   }
                ]
@@ -10809,6 +11192,9 @@
                      ],
                      "id": "krim-s2-F2-w1",
                      "merke": "**Menschenbilder:** Klassisch: **freier Wille, rational und kalkulierend**. Positivistisch: **primär biologisch determiniert**. Französisch: **beeinflusst durch gesellschaftliche Umstände**.",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Frei, determiniert, beeinflusst"
                   }
                ]
@@ -10888,6 +11274,9 @@
                      ],
                      "id": "krim-s2-F3-w1",
                      "merke": "**Ursachen:** Klassisch: **rationale Entscheidung**. Positivistisch: **angeborene Merkmale** (auch Umwelt). Französisch: **soziale Bedingungen, Nachahmung**.",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Entscheidung, Anlage, Gesellschaft"
                   }
                ]
@@ -10966,6 +11355,9 @@
                      ],
                      "id": "krim-s2-F4-w1",
                      "merke": "**Reaktion:** Klassisch: **gesetzlich fixierte, verhältnismäßige Strafe** (Generalprävention). Positivistisch: **Behandlung abhängig vom Individuum** (bis zur Unschädlichmachung). Französisch: **Prävention durch gesellschaftliche Veränderungen**.",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Strafe, Behandlung, Prävention"
                   }
                ]
@@ -11084,6 +11476,9 @@
                      ],
                      "id": "krim-s2-F5-w1",
                      "merke": "**Klassisch:** Beccaria, Feuerbach, Bentham. **Positivistisch:** Lombroso, Ferri, Garofalo. **Französisch:** Quetelet, Comte, Tarde, Lacassagne, Durkheim.",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Wer gehört wohin?"
                   },
                   {
@@ -11223,6 +11618,11 @@
                      ],
                      "id": "krim-s2-F5-w2",
                      "merke": "**Klassische Schule:** 18. Jh. **Positivistische Schule:** 19. Jh. **Französische Schule:** 19. Jh. (Mitte).",
+                     "seiten": [
+                        15,
+                        23,
+                        37
+                     ],
                      "titel": "Die Schulen und ihre Zeit"
                   }
                ]
@@ -11298,6 +11698,9 @@
                      ],
                      "id": "krim-s2-F5b-w1",
                      "merke": "In der Vergleichstabelle gilt Verbrechen bei den Positivisten als **messbare Pathologie**; die Reaktion ist eine **Behandlung abhängig vom Individuum**. Die Klassik setzt auf **gesetzlich fixierte, verhältnismäßige Strafe**, die Französische Schule auf **Prävention durch gesellschaftliche Veränderungen**.",
+                     "seiten": [
+                        40
+                     ],
                      "titel": "Messbare Pathologie"
                   }
                ]
@@ -11408,6 +11811,10 @@
                      ],
                      "id": "krim-s2-F6-w1",
                      "merke": "**Homo penalis** (Klassik): frei, rational, wägt Kosten und Nutzen ab; das Strafmaß richtet sich nach der **Tat**schwere. **Homo criminalis** (Positivismus): determiniert, kein freier Wille; es zählt die **Gefährlichkeit** des **Täters**.",
+                     "seiten": [
+                        21,
+                        32
+                     ],
                      "titel": "Zwei Menschenbilder"
                   }
                ]
@@ -11523,6 +11930,12 @@
                      ],
                      "id": "krim-s2-F7-w1",
                      "merke": "**Absolute Straftheorie** (Kant, Hegel): Strafe ist **Vergeltung**, losgelöst von jeder sozialen Wirkung. **Relative Straftheorie** (Seneca): **Zweckstrafe**, damit künftig Straftaten unterbleiben. Die **Klassische Schule** straft zur **Abschreckung** (negative Generalprävention).",
+                     "seiten": [
+                        6,
+                        11,
+                        12,
+                        13
+                     ],
                      "titel": "Vergeltung, Zweck, Abschreckung"
                   }
                ]
@@ -11595,6 +12008,9 @@
                      ],
                      "id": "krim-s2-F8-w1",
                      "merke": "**20. Jahrhundert, Nordamerika:** **Sozialpsychologie und Soziologie**, **interaktionistische Perspektiven**, **Mehrfaktorenansätze**.",
+                     "seiten": [
+                        41
+                     ],
                      "titel": "Nordamerika"
                   }
                ]
@@ -11690,6 +12106,9 @@
                      ],
                      "id": "krim-s2-F9-w1",
                      "merke": "**Deutschland** (seit Mitte des 20. Jh.): **Institutionalisierung und Ausdifferenzierung in den 1960ern**. In den **1970ern** Lagerbildung zwischen **„alter“ (Mainstream)** und **„neuer“ (kritischer, radikaler)** Kriminologie.",
+                     "seiten": [
+                        41
+                     ],
                      "titel": "Alte und neue Kriminologie"
                   },
                   {
@@ -11759,6 +12178,9 @@
                      ],
                      "id": "krim-s2-F9-w2",
                      "merke": "**Heute (21. Jh.):** Die Kriminologie ist eine **internationale Wissenschaft**, das **Lagerdenken** zwischen „alter“ und „neuer“ Kriminologie ist **weniger bedeutsam**, und es gibt **vielfältige Methoden und Forschungsfelder**.",
+                     "seiten": [
+                        41
+                     ],
                      "titel": "Kriminologie heute"
                   }
                ]
@@ -11835,6 +12257,9 @@
                      ],
                      "id": "krim-s2-F10-w1",
                      "merke": "Take Home: **Klassische Schule insb. Beccaria**, **Positivistische Schule insb. Lombroso**, **Französische Schule insb. Durkheim**.",
+                     "seiten": [
+                        42
+                     ],
                      "titel": "Die wichtigsten Köpfe"
                   },
                   {
@@ -11927,6 +12352,9 @@
                      ],
                      "id": "krim-s2-F10-w2",
                      "merke": "**Klassisch:** gerechtes Strafsystem, Strafe proportional zur Tatschwere. **Positivistisch:** Ursachenforschung, Anfänge empirischer (biologisch-deterministischer) Erklärungen, Prävention/Behandlung, auch „Unschädlichmachung“ und Eugenik. **Französisch:** Vorrang sozialer vor biologischen Faktoren, interdisziplinär und empirisch fundiert.",
+                     "seiten": [
+                        42
+                     ],
                      "titel": "Kernaussagen der Schulen"
                   },
                   {
@@ -11997,6 +12425,9 @@
                      ],
                      "id": "krim-s2-F10-w3",
                      "merke": "Kriminologie ist auch eine **Herrschaftstechnik**, als **Resultat gesellschaftlicher Differenzierungsprozesse**.",
+                     "seiten": [
+                        42
+                     ],
                      "titel": "Herrschaftstechnik durch Differenzierung"
                   }
                ]
