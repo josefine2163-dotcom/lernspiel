@@ -1,0 +1,2053 @@
+{
+ "format": 1,
+ "id": "stat2-s6",
+ "fach": "Statistik 2",
+ "titel": "Mittelwert von Zufallsvariablen und Binomialverteilung",
+ "kurztitel": "Sitzung 6",
+ "quelle": [
+  "Statistik 2/S2_Sitzung06_BinomialverteilungStetigeZV.pdf",
+  "Statistik 2/Übungsaufgaben + Lösungen/Musterlösung 6.pdf",
+  "Statistik 2/tutorium/Tutorium_S2_6.pdf"
+ ],
+ "verarbeitet": "2026-12-10",
+ "sprache": "de",
+ "welten": [
+  {
+   "id": "stat2-s6-A",
+   "titel": "Der Mittelwert als Zufallsvariable",
+   "farbe": 200,
+   "level": [
+    {
+     "id": "stat2-s6-A1",
+     "titel": "Mittelwert zweier Würfel",
+     "wissen": [
+      {
+       "id": "stat2-s6-A1-w1",
+       "titel": "Realisationen des Mittelwerts",
+       "merke": "Der Mittelwert X̄ = ½ · (X₁ + X₂) zweier Würfel (Xᵢ ~ U(6)) ist wieder eine Zufallsvariable. Seine Realisationen sind **1; 1,5; 2; …; 6** (11 Werte), die Wahrscheinlichkeiten wie bei der Augensumme: P(X̄ = 1) = 1/36, P(X̄ = 3,5) = 6/36.",
+       "seiten": [
+        4
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-A1-w1-a1",
+         "typ": "single",
+         "kontext": "Zwei faire Würfel werden geworfen, X̄ = ½ · (X₁ + X₂) ist der Mittelwert der beiden Augenzahlen.",
+         "frage": "Welche Realisationen hat X̄?",
+         "optionen": [
+          "1; 1,5; 2; …; 5,5; 6",
+          "1; 2; …; 6",
+          "2; 3; …; 12",
+          "0,5; 1; …; 3"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-A1-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Zwei faire Würfel werden geworfen, X̄ = ½ · (X₁ + X₂) ist der Mittelwert der beiden Augenzahlen.",
+         "frage": "Wie viele Realisationen hat X̄?",
+         "akzeptiert": [
+          "11",
+          "elf"
+         ],
+         "musterloesung": "1; 1,5; …; 6: **11** Realisationen – so viele wie die Augensumme."
+        },
+        {
+         "id": "stat2-s6-A1-w1-a3",
+         "typ": "tabelle",
+         "kontext": "Zwei faire Würfel werden geworfen, X̄ = ½ · (X₁ + X₂) ist der Mittelwert der beiden Augenzahlen.",
+         "frage": "Ergänze die Wahrscheinlichkeiten (Nenner 36).",
+         "kopf": [
+          "x̄",
+          "P(X̄ = x̄)"
+         ],
+         "zeilen": [
+          [
+           "1",
+           {
+            "akzeptiert": [
+             "1/36"
+            ]
+           }
+          ],
+          [
+           "1,5",
+           {
+            "akzeptiert": [
+             "2/36",
+             "1/18"
+            ]
+           }
+          ],
+          [
+           "3,5",
+           {
+            "akzeptiert": [
+             "6/36",
+             "1/6"
+            ]
+           }
+          ],
+          [
+           "5",
+           {
+            "akzeptiert": [
+             "3/36",
+             "1/12"
+            ]
+           }
+          ],
+          [
+           "6",
+           {
+            "akzeptiert": [
+             "1/36"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s6-A1-w1-a4",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "Der Mittelwert zweier Zufallsvariablen ist wieder eine Zufallsvariable.",
+           "richtig": true,
+           "begruendung": "Ja: eine zusammengesetzte ZV."
+          },
+          {
+           "text": "Der Mittelwert zweier Würfel kann nur ganze Zahlen annehmen.",
+           "richtig": false,
+           "begruendung": "Nein: auch 1,5; 2,5 usw."
+          },
+          {
+           "text": "X̄ = 3,5 ist beim Mittelwert zweier Würfel die wahrscheinlichste Realisation.",
+           "richtig": true,
+           "begruendung": "Ja: 6 von 36 Realisationsfolgen."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s6-A1-w2",
+       "titel": "E und Var des Mittelwerts zweier Würfel",
+       "merke": "Für den Mittelwert zweier Würfel gilt **E(X̄) = ½ · (E(X) + E(X)) = E(X) = 3,5** und **Var(X̄) = ¼ · 2 · Var(X) = ½ · Var(X) ≈ 1,458**.",
+       "seiten": [
+        4
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-A1-w2-a1",
+         "typ": "kurzfrage",
+         "kontext": "Zwei faire Würfel mit E(Xᵢ) = 3,5 und Var(Xᵢ) = 2,917. X̄ = ½ · (X₁ + X₂).",
+         "frage": "Berechne E(X̄).",
+         "akzeptiert": [
+          "3,5"
+         ],
+         "musterloesung": "E(X̄) = ½ · (3,5 + 3,5) = **3,5** – wie bei einem einzelnen Würfel."
+        },
+        {
+         "id": "stat2-s6-A1-w2-a2",
+         "typ": "kurzfrage",
+         "kontext": "Zwei faire Würfel mit E(Xᵢ) = 3,5 und Var(Xᵢ) = 2,917. X̄ = ½ · (X₁ + X₂).",
+         "frage": "Berechne Var(X̄). (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "1,458",
+          "1,459",
+          "1,46",
+          "35/24"
+         ],
+         "musterloesung": "Var(X̄) = (½)² · (2,917 + 2,917) = ¼ · 5,833 ≈ **1,458**.",
+         "erklaerung": "Auf der Folie und im Tutorium steht 1,483; gerechnet ergibt 2,917 / 2 aber 1,458."
+        },
+        {
+         "id": "stat2-s6-A1-w2-a3",
+         "typ": "reihenfolge",
+         "frage": "Bringe die Herleitung von Var(X̄) für zwei Zufallsvariablen in die richtige Reihenfolge.",
+         "elemente": [
+          "Var(½ · (X₁ + X₂))",
+          "= ¼ · Var(X₁ + X₂)",
+          "= ¼ · (Var(X₁) + Var(X₂))",
+          "= ¼ · 2 · Var(X)",
+          "= ½ · Var(X)"
+         ]
+        },
+        {
+         "id": "stat2-s6-A1-w2-a4",
+         "typ": "single",
+         "frage": "Warum steht bei Var(½ · (X₁ + X₂)) der Faktor ¼ vor der Varianz der Summe?",
+         "richtig": [
+          "Weil ein konstanter Faktor b bei der Varianz quadriert wird: (½)² = ¼."
+         ],
+         "falsch": [
+          "Weil man durch die Anzahl der Würfel mal zwei teilt.",
+          "Weil die Varianz immer geviertelt wird.",
+          "Weil der Erwartungswert ½ ist."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-A2",
+     "titel": "Mittelwert von n Zufallsvariablen",
+     "wissen": [
+      {
+       "id": "stat2-s6-A2-w1",
+       "titel": "E(X̄) = μ",
+       "merke": "Für den Mittelwert **X̄ = 1/n · (X₁ + … + Xₙ)** von n unabhängigen, identischen ZV mit E(X) = μ gilt **E(X̄) = μ**: Der Erwartungswert entspricht dem der **ursprünglichen** Zufallsvariable.",
+       "seiten": [
+        5
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-A2-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Wie groß ist der Erwartungswert des Mittelwerts von n unabhängigen, identischen ZV mit E(X) = μ?",
+          "E(X̄) = ?"
+         ],
+         "optionen": [
+          "μ",
+          "n · μ",
+          "μ/n",
+          "μ²"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-A2-w1-a2",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 6)",
+         "aussagen": [
+          {
+           "text": "Der Erwartungswert des Mittelwertes von n unabhängigen, identischen Zufallsvariablen ist größer als der der ursprünglichen Zufallsvariable.",
+           "richtig": false,
+           "begruendung": "Falsch: Er entspricht dem der ursprünglichen Zufallsvariable."
+          },
+          {
+           "text": "E(X̄) hängt nicht von n ab.",
+           "richtig": true,
+           "begruendung": "Ja: E(X̄) = μ für jedes n."
+          },
+          {
+           "text": "E(X̄) = n · μ.",
+           "richtig": false,
+           "begruendung": "Nein: n · μ ist E der Summe; E(X̄) = μ."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s6-A2-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat fünf gleich große Felder mit den Gewinnen 1 € bis 5 €; X = Gewinn mit E(X) = 3 und Var(X) = 2. Es wird viermal gedreht, ausgezahlt wird der Mittelwert X̄ der vier Gewinne.",
+         "frage": "Berechne E(X̄).",
+         "akzeptiert": [
+          "3"
+         ],
+         "musterloesung": "E(X̄) = 1/4 · 4 · E(X) = E(X) = **3** (Musterlösung 6, Aufgabe 1d)."
+        },
+        {
+         "id": "stat2-s6-A2-w1-a4",
+         "typ": "reihenfolge",
+         "frage": "Bringe die Herleitung von E(X̄) in die richtige Reihenfolge.",
+         "elemente": [
+          "E(1/n · (X₁ + … + Xₙ))",
+          "= 1/n · E(X₁ + … + Xₙ)",
+          "= 1/n · (E(X₁) + … + E(Xₙ))",
+          "= 1/n · n · μ",
+          "= μ"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s6-A2-w2",
+       "titel": "Var(X̄) = σ²/n",
+       "merke": "Für den Mittelwert von n unabhängigen, identischen ZV gilt **Var(X̄) = 1/n² · n · σ² = σ²/n**: Die Varianz ist um den **Faktor 1/n geringer** als bei der ursprünglichen Zufallsvariable.",
+       "seiten": [
+        5
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-A2-w2-a1",
+         "typ": "single",
+         "fragen": [
+          "Wie groß ist die Varianz des Mittelwerts von n unabhängigen, identischen ZV mit Var(X) = σ²?",
+          "Var(X̄) = ?"
+         ],
+         "optionen": [
+          "σ²/n",
+          "n · σ²",
+          "σ²",
+          "σ²/n²"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-A2-w2-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat fünf gleich große Felder mit den Gewinnen 1 € bis 5 €; X = Gewinn mit E(X) = 3 und Var(X) = 2. Es wird viermal gedreht, ausgezahlt wird der Mittelwert X̄ der vier Gewinne.",
+         "frage": "Berechne Var(X̄).",
+         "akzeptiert": [
+          "0,5",
+          "1/2"
+         ],
+         "musterloesung": "Var(X̄) = 1/16 · 4 · Var(X) = ¼ · 2 = **0,5** (Musterlösung 6, Aufgabe 1d)."
+        },
+        {
+         "id": "stat2-s6-A2-w2-a3",
+         "typ": "kurzfrage",
+         "kontext": "X₁, X₂, X₃ sind unabhängig und identisch verteilt mit E(Xᵢ) = 11 und Var(Xᵢ) = 23. Y₄ = 1/3 · (X₁ + X₂ + X₃).",
+         "frage": "Berechne Var(Y₄). (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "7,667",
+          "7,666",
+          "23/3",
+          "7,67"
+         ],
+         "musterloesung": "Var(Y₄) = 1/9 · 3 · 23 = 23/3 ≈ **7,667** (Übungszettel 5, Aufgabe 4d; E(Y₄) = 11)."
+        },
+        {
+         "id": "stat2-s6-A2-w2-a4",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Beim Mittelwert von n unabhängigen, identischen Zufallsvariablen entspricht der Erwartungswert dem der {} Zufallsvariable. Die Varianz ist um den Faktor {} geringer.",
+         "luecken": [
+          [
+           "ursprünglichen",
+           "einzelnen"
+          ],
+          [
+           "1/n"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s6-A2-w2-a5",
+         "typ": "single",
+         "frage": "Was passiert mit Var(X̄), wenn man immer mehr Zufallsvariablen mittelt (n wird größer)?",
+         "richtig": [
+          "Sie wird kleiner, weil sie σ²/n beträgt."
+         ],
+         "falsch": [
+          "Sie wird größer, weil mehr Werte streuen.",
+          "Sie bleibt gleich σ².",
+          "Sie wächst mit n · σ²."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-A3",
+     "titel": "Mensa-Glücksrad: Transformation oder Zusammensetzung?",
+     "wissen": [
+      {
+       "id": "stat2-s6-A3-w1",
+       "titel": "Dienstag 3 · X, Mittwoch X₁ + X₂ + X₃",
+       "merke": "Glücksrad mit Gewinnen 1–5 €: X ~ U(5), E(X) = 3, Var(X) = 2. **Dienstag** Y_D = 3 · X (Transformation): Werte {3, 6, 9, 12, 15}, E = 9, Var = 9 · 2 = 18. **Mittwoch** Y_M = X₁ + X₂ + X₃ (zusammengesetzt): Werte {3, 4, …, 15}, E = 9, Var = 2 + 2 + 2 = 6.",
+       "seiten": [
+        2,
+        3
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s6-A3-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Glücksrad mit fünf gleich großen Feldern A–E; Gewinn A = 1 €, B = 2 €, C = 3 €, D = 4 €, E = 5 €. X = Gewinn beim einmaligen Drehen.",
+         "frage": "Berechne Var(X).",
+         "akzeptiert": [
+          "2"
+         ],
+         "musterloesung": "X ~ U(5): Var(X) = (5² − 1)/12 = **2** (E(X) = 3)."
+        },
+        {
+         "id": "stat2-s6-A3-w1-a2",
+         "typ": "tabelle",
+         "kontext": "Glücksrad mit Gewinnen 1 € bis 5 € (X ~ U(5), E(X) = 3, Var(X) = 2). Dienstags wird das Dreifache des gedrehten Gewinns ausgezahlt (Y_D), mittwochs wird dreimal gedreht und die Summe ausgezahlt (Y_M).",
+         "frage": "Ergänze.",
+         "kopf": [
+          "",
+          "Y_D (Dienstag)",
+          "Y_M (Mittwoch)"
+         ],
+         "zeilen": [
+          [
+           "E",
+           {
+            "akzeptiert": [
+             "9"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "9"
+            ]
+           }
+          ],
+          [
+           "Var",
+           {
+            "akzeptiert": [
+             "18"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "6"
+            ]
+           }
+          ],
+          [
+           "kleinste Realisation",
+           {
+            "akzeptiert": [
+             "3"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "3"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s6-A3-w1-a3",
+         "typ": "beispiel",
+         "kontext": "Glücksrad mit Gewinnen 1 € bis 5 €. Dienstags: Y_D = 3 · X. Mittwochs: Y_M = X₁ + X₂ + X₃.",
+         "frage": "Welche Zahl kann nur Y_M annehmen, welche beide?",
+         "kategorien": [
+          "Realisation von Y_D und Y_M",
+          "nur Realisation von Y_M"
+         ],
+         "items": [
+          {
+           "text": "3",
+           "kategorie": 0
+          },
+          {
+           "text": "4",
+           "kategorie": 1
+          },
+          {
+           "text": "9",
+           "kategorie": 0
+          },
+          {
+           "text": "10",
+           "kategorie": 1
+          },
+          {
+           "text": "15",
+           "kategorie": 0
+          },
+          {
+           "text": "7",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s6-A3-w1-a4",
+         "typ": "offen",
+         "kontext": "Glücksrad mit Gewinnen 1 € bis 5 €. Dienstags wird das Dreifache des gedrehten Gewinns ausgezahlt, mittwochs wird dreimal gedreht und die Summe ausgezahlt.",
+         "frage": "Wie unterscheiden sich die Spiele am Dienstag und am Mittwoch im Hinblick auf die Verrechnung der Zufallsvariablen?",
+         "kernpunkte": [
+          "Dienstag: Transformation einer ZV (Multiplikation mit 3)",
+          "Anzahl Realisationen und Punktwahrscheinlichkeiten bleiben gleich",
+          "Mittwoch: zusammengesetzte ZV (Folge X₁…X₃, Funktion Summe)",
+          "mehr Realisationen, Punktwahrscheinlichkeiten neu berechnen"
+         ],
+         "musterloesung": "Dienstag: Transformation – eine Zufallsvariable wird mit der Konstanten 3 multipliziert; Anzahl der Realisationen und Punktwahrscheinlichkeiten verändern sich nicht. Mittwoch: zusammengesetzte Zufallsvariable – Basis ist eine Folge X₁…X₃, auf die eine mathematische Funktion (Summe) angewendet wird; es entstehen mehr Realisationen, und die Punktwahrscheinlichkeiten müssen neu berechnet werden (Musterlösung 6)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-A-mix1",
+     "titel": "Mix: Mittelwert",
+     "mix": [
+      "stat2-s6-A1",
+      "stat2-s6-A2",
+      "stat2-s6-A3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s6-B",
+   "titel": "Von Bernoulli zur Binomialverteilung",
+   "farbe": 140,
+   "level": [
+    {
+     "id": "stat2-s6-B1",
+     "titel": "Drei Bernoulli-Variablen addieren",
+     "wissen": [
+      {
+       "id": "stat2-s6-B1-w1",
+       "titel": "Eine Bernoulli-Variable X",
+       "merke": "Glücksrad mit Zielereignis r = „rotes Feld“ (Wahrscheinlichkeit 0,3) und Gegenereignis s = „sonstiges Feld“ (0,7): X ~ Bin(1; 0,3). Definitionsbereich Ω = {s, r}, Wertebereich X(Ω) = {0, 1}, **E(X) = 0,3**, **Var(X) = 0,3 · 0,7 = 0,21**.",
+       "seiten": [
+        7
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-B1-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 ein rotes Feld (Zielereignis, X = 1) und mit 0,7 ein sonstiges Feld (X = 0).",
+         "frage": "Berechne Var(X).",
+         "akzeptiert": [
+          "0,21"
+         ],
+         "musterloesung": "Var(X) = 0,3 · 0,7 = **0,21** (E(X) = 0,3)."
+        },
+        {
+         "id": "stat2-s6-B1-w1-a2",
+         "typ": "zuordnung",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 ein rotes Feld r (X = 1) und mit 0,7 ein sonstiges Feld s (X = 0).",
+         "frage": "Ordne zu.",
+         "paare": [
+          {
+           "links": "Definitionsbereich",
+           "rechts": "Ω = {s, r}"
+          },
+          {
+           "links": "Wertebereich",
+           "rechts": "X(Ω) = {0, 1}"
+          },
+          {
+           "links": "Erwartungswert",
+           "rechts": "0,3"
+          },
+          {
+           "links": "Varianz",
+           "rechts": "0,21"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s6-B1-w1-a3",
+         "typ": "single",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 ein rotes Feld (X = 1) und mit 0,7 ein sonstiges Feld (X = 0).",
+         "frage": "Welche Verteilung hat X?",
+         "optionen": [
+          "Bin(1; 0,3)",
+          "Bin(3; 0,3)",
+          "U(2)",
+          "Bin(1; 0,7)"
+         ],
+         "loesung": 0
+        }
+       ]
+      },
+      {
+       "id": "stat2-s6-B1-w2",
+       "titel": "Die Summe Y = X₁ + X₂ + X₃",
+       "merke": "Dreimal drehen: Y = X₁ + X₂ + X₃ mit Xᵢ ~ Bin(1; 0,3). Definitionsbereich Ω = {(sss), (ssr), …, (rrr)}, Wertebereich **Y(Ω) = {0, 1, 2, 3}**, **E(Y) = 3 · 0,3 = 0,9**, **Var(Y) = 3 · 0,21 = 0,63**.",
+       "seiten": [
+        7
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-B1-w2-a1",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot (Xᵢ = 1), sonst Xᵢ = 0. Es wird dreimal gedreht; Y = X₁ + X₂ + X₃.",
+         "frage": "Berechne E(Y).",
+         "akzeptiert": [
+          "0,9"
+         ],
+         "musterloesung": "E(Y) = 3 · 0,3 = **0,9**."
+        },
+        {
+         "id": "stat2-s6-B1-w2-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot (Xᵢ = 1), sonst Xᵢ = 0. Es wird dreimal gedreht; Y = X₁ + X₂ + X₃.",
+         "frage": "Berechne Var(Y).",
+         "akzeptiert": [
+          "0,63"
+         ],
+         "musterloesung": "Var(Y) = 3 · 0,21 = **0,63**."
+        },
+        {
+         "id": "stat2-s6-B1-w2-a3",
+         "typ": "single",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot (Xᵢ = 1), sonst Xᵢ = 0. Es wird dreimal gedreht; Y = X₁ + X₂ + X₃.",
+         "frage": "Was ist der Wertebereich Y(Ω)?",
+         "optionen": [
+          "{0, 1, 2, 3}",
+          "{0, 1}",
+          "{1, 2, 3}",
+          "{(sss), …, (rrr)}"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-B1-w2-a4",
+         "typ": "richtigfalsch",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot (Xᵢ = 1), sonst Xᵢ = 0. Es wird dreimal gedreht; Y = X₁ + X₂ + X₃.",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "Der Definitionsbereich von Y besteht aus Ergebnisfolgen wie (ssr).",
+           "richtig": true,
+           "begruendung": "Ja: Ω = {(sss), (ssr), …, (rrr)}."
+          },
+          {
+           "text": "Y zählt, wie oft rot gedreht wurde.",
+           "richtig": true,
+           "begruendung": "Ja: Summe der Einsen = Anzahl der Zielereignisse."
+          },
+          {
+           "text": "Y hat genauso viele Realisationen wie X.",
+           "richtig": false,
+           "begruendung": "Nein: 4 statt 2."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-B2",
+     "titel": "Die Verteilung von Bin(3; 0,3)",
+     "wissen": [
+      {
+       "id": "stat2-s6-B2-w1",
+       "titel": "Aus dem Pfaddiagramm ablesen",
+       "merke": "Für Y ~ Bin(3; 0,3) liefert das Pfaddiagramm: P(Y = 0) = 0,7³ = 0,343; P(Y = 1) = **3** · 0,7² · 0,3 = 0,441; P(Y = 2) = **3** · 0,7 · 0,3² = 0,189; P(Y = 3) = 0,3³ = 0,027. Die Vorfaktoren zählen die Pfade mit y Zielereignissen.",
+       "seiten": [
+        8,
+        10
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-B2-w1-a1",
+         "typ": "tabelle",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot. Es wird dreimal gedreht; Y = Anzahl rot.",
+         "frage": "Ergänze die Wahrscheinlichkeitsverteilung.",
+         "kopf": [
+          "y",
+          "P(Y = y)"
+         ],
+         "zeilen": [
+          [
+           "0",
+           {
+            "akzeptiert": [
+             "0,343"
+            ]
+           }
+          ],
+          [
+           "1",
+           {
+            "akzeptiert": [
+             "0,441"
+            ]
+           }
+          ],
+          [
+           "2",
+           {
+            "akzeptiert": [
+             "0,189"
+            ]
+           }
+          ],
+          [
+           "3",
+           {
+            "akzeptiert": [
+             "0,027"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 2
+        },
+        {
+         "id": "stat2-s6-B2-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot. Es wird dreimal gedreht; Y = Anzahl rot.",
+         "frage": "Wie viele Pfade (Realisationsfolgen) führen zu Y = 2?",
+         "akzeptiert": [
+          "3",
+          "drei"
+         ],
+         "musterloesung": "(0, 1, 1), (1, 0, 1), (1, 1, 0): **3** Pfade."
+        },
+        {
+         "id": "stat2-s6-B2-w1-a3",
+         "typ": "single",
+         "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot. Es wird dreimal gedreht; Y = Anzahl rot.",
+         "frage": "Wie berechnet man P(Y = 1)?",
+         "optionen": [
+          "3 · 0,3¹ · 0,7²",
+          "0,3 · 0,7 · 0,7",
+          "3 · 0,3",
+          "0,3 + 0,7 + 0,7"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-B2-w1-a4",
+         "typ": "multi",
+         "frage": "Wofür stehen die Teile von „3 · 0,3² · 0,7¹“ bei P(Y = 2) für Y ~ Bin(3; 0,3)?",
+         "richtig": [
+          "3 = Anzahl der Möglichkeiten, in 3 Durchgängen zweimal das Zielereignis zu erhalten",
+          "0,3 = Wahrscheinlichkeit für das Zielereignis",
+          "der Exponent 2 = Häufigkeit, mit der das Zielereignis eintritt"
+         ],
+         "falsch": [
+          "3 = Erwartungswert",
+          "0,7 = Wahrscheinlichkeit für das Zielereignis"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-B3",
+     "titel": "Definition Binomialverteilung",
+     "wissen": [
+      {
+       "id": "stat2-s6-B3-w1",
+       "titel": "Summe unabhängiger, identisch bernoulliverteilter ZV",
+       "merke": "Die **Summe von n unabhängigen, identisch bernoulliverteilten ZV** ist **binomialverteilt**: **Y ~ Bin(n, p₁)**. *Unabhängig* = die Verteilung einer ZV hängt nicht vom Ergebnis der vorherigen ab; *identisch bernoulliverteilt* = für jede ZV gilt Xᵢ ~ Bin(1; p₁).",
+       "seiten": [
+        9,
+        15
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-B3-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Was ist eine binomialverteilte Zufallsvariable?",
+          "Eine Binomialverteilung ergibt sich als …"
+         ],
+         "richtig": [
+          "die Summe von n unabhängigen, identisch bernoulliverteilten Zufallsvariablen"
+         ],
+         "falsch": [
+          "der Mittelwert von n gleichverteilten Zufallsvariablen",
+          "eine Zufallsvariable mit genau zwei Realisationen",
+          "das Produkt von n Bernoulli-Variablen"
+         ]
+        },
+        {
+         "id": "stat2-s6-B3-w1-a2",
+         "typ": "zuordnung",
+         "frage": "Ordne die Begriffe ihrer Bedeutung zu.",
+         "paare": [
+          {
+           "links": "unabhängig",
+           "rechts": "Die Verteilung einer ZV hängt nicht vom Ergebnis der vorherigen ZV ab."
+          },
+          {
+           "links": "identisch bernoulliverteilt",
+           "rechts": "Für jede ZV X₁ … Xₙ gilt Xᵢ ~ Bin(1; p₁)."
+          },
+          {
+           "links": "Y ~ Bin(n, p₁)",
+           "rechts": "Y ist binomialverteilt mit den Parametern n und p₁."
+          }
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s6-B3-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 6)",
+         "aussagen": [
+          {
+           "text": "Eine Binomialverteilung ist die Summe aus mehreren unabhängigen, identisch bernoulliverteilten Zufallsvariablen.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Eine Zufallsvariable Y, die aus mehreren identischen, unabhängigen Zufallsvariablen X zusammengesetzt ist, hat genauso viele Realisationen wie X.",
+           "richtig": false,
+           "begruendung": "Falsch: Bei zusammengesetzten Zufallsvariablen ändert sich die Anzahl an Realisationen."
+          },
+          {
+           "text": "Beim Ziehen mit Zurücklegen sind die einzelnen Bernoulli-Variablen unabhängig.",
+           "richtig": true,
+           "begruendung": "Ja: Die Wahrscheinlichkeiten ändern sich nicht."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s6-B3-w1-a4",
+         "typ": "definition",
+         "frage": "Definiere die Binomialverteilung.",
+         "kernpunkte": [
+          "Summe von n unabhängigen, identisch bernoulliverteilten ZV",
+          "Schreibweise Y ~ Bin(n, p₁)",
+          "Parameter n (Anzahl der Bernoulli-Variablen bzw. -Experimente) und p₁ (Wahrscheinlichkeit des Zielereignisses)"
+         ],
+         "musterloesung": "Die Summe von n unabhängigen, identisch bernoulliverteilten Zufallsvariablen (Xᵢ ~ Bin(1; p₁)) ist binomialverteilt: Y ~ Bin(n, p₁). Charakterisierende Parameter sind n, die Anzahl der addierten Bernoulli-Variablen (bzw. hintereinander ausgeführten Bernoulli-Experimente), und p₁, die Wahrscheinlichkeit für das Zielereignis."
+        }
+       ]
+      },
+      {
+       "id": "stat2-s6-B3-w2",
+       "titel": "Die Parameter n und p₁",
+       "merke": "Die Binomialverteilung hat **zwei** charakterisierende Parameter: **n** = Anzahl der addierten Bernoulli-Variablen bzw. der hintereinander ausgeführten Bernoulli-Experimente; **p₁** = Wahrscheinlichkeit für das **Zielereignis** (wie bei der Bernoulliverteilung).",
+       "seiten": [
+        9,
+        15
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-B3-w2-a1",
+         "typ": "single",
+         "frage": "Wofür steht p₁ in Y ~ Bin(n, p₁)?",
+         "richtig": [
+          "die Wahrscheinlichkeit für das Zielereignis"
+         ],
+         "falsch": [
+          "die Wahrscheinlichkeit für das Gegenereignis",
+          "die Anzahl der Durchgänge",
+          "den Erwartungswert"
+         ]
+        },
+        {
+         "id": "stat2-s6-B3-w2-a2",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 6)",
+         "aussagen": [
+          {
+           "text": "Die Binomialverteilung wird durch die Parameter n und p₁ bestimmt; n steht für die Anzahl der addierten bernoulliverteilten Zufallsvariablen, p₁ für die Wahrscheinlichkeit für das Gegenereignis.",
+           "richtig": false,
+           "begruendung": "Falsch: p₁ steht für die Wahrscheinlichkeit für das Zielereignis."
+          },
+          {
+           "text": "Bin(1; p₁) ist die Bernoulliverteilung.",
+           "richtig": true,
+           "begruendung": "Ja: n = 1."
+          },
+          {
+           "text": "Bei Y ~ Bin(3; 0,3) ist n = 3.",
+           "richtig": true,
+           "begruendung": "Ja: drei Summanden."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s6-B3-w2-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Die Binomialverteilung ist durch {} Parameter gekennzeichnet: n = Anzahl addierter {} Zufallsvariablen und p₁ = Wahrscheinlichkeit für das {}.",
+         "luecken": [
+          [
+           "zwei",
+           "2"
+          ],
+          [
+           "bernoulliverteilter",
+           "bernoulliverteilte"
+          ],
+          [
+           "Zielereignis"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s6-B3-w2-a4",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält Kugeln mit den Zahlen 1 bis 49. Zieht man 1, 2 oder 3, gibt es den Hauptpreis. Es wird sechsmal mit Zurücklegen gezogen; Y = Anzahl der Hauptpreise.",
+         "frage": "Gib die Verteilung von Y in Kurzschreibweise an.",
+         "akzeptiert": [
+          "Bin(6; 3/49)",
+          "Bin(6, 3/49)",
+          "Y ~ Bin(6; 3/49)",
+          "Bin(6; 0,061)"
+         ],
+         "musterloesung": "n = 6 Züge, p₁ = 3/49: **Y ~ Bin(6; 3/49)** (Tutorium 6, Aufgabe 3)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-B4",
+     "titel": "Realisationen deuten",
+     "wissen": [
+      {
+       "id": "stat2-s6-B4-w1",
+       "titel": "Anzahl der Zielereignisse",
+       "merke": "Y ~ Bin(n, p₁) kann **n + 1** verschiedene ganzzahlige Werte annehmen: **0, 1, …, n**. Die Realisationen sind die **Anzahl der Zielereignisse**, wenn ein Bernoulli-Experiment n-mal durchgeführt wird.",
+       "seiten": [
+        9,
+        16
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-B4-w1-a1",
+         "typ": "kurzfrage",
+         "frage": "Wie viele verschiedene Werte kann Y ~ Bin(7; 0,77) annehmen?",
+         "akzeptiert": [
+          "8",
+          "acht"
+         ],
+         "musterloesung": "n + 1 = **8** Werte: 0, 1, …, 7."
+        },
+        {
+         "id": "stat2-s6-B4-w1-a2",
+         "typ": "single",
+         "frage": "Wie lassen sich die Realisationen einer binomialverteilten Zufallsvariable interpretieren?",
+         "richtig": [
+          "als Anzahl der Zielereignisse bei n-maliger Durchführung eines Bernoulli-Experiments"
+         ],
+         "falsch": [
+          "als Wahrscheinlichkeit des Zielereignisses",
+          "als Anzahl der Durchgänge bis zum ersten Zielereignis",
+          "als Mittelwert der Bernoulli-Variablen"
+         ]
+        },
+        {
+         "id": "stat2-s6-B4-w1-a3",
+         "typ": "beispiel",
+         "frage": "Ist Y binomialverteilt?",
+         "kategorien": [
+          "binomialverteilt",
+          "nicht binomialverteilt"
+         ],
+         "items": [
+          {
+           "text": "Anzahl Kopf bei 10 Münzwürfen",
+           "kategorie": 0
+          },
+          {
+           "text": "Augenzahl bei einem Würfelwurf",
+           "kategorie": 1
+          },
+          {
+           "text": "Anzahl Sechsen bei 5 Würfelwürfen",
+           "kategorie": 0
+          },
+          {
+           "text": "Summe der Augenzahlen bei 2 Würfeln",
+           "kategorie": 1
+          },
+          {
+           "text": "Anzahl der Straßen mit freier Fahrt, wenn auf jeder von 7 Straßen unabhängig mit 23 % Stau ist",
+           "kategorie": 0
+          },
+          {
+           "text": "Mittelwert zweier Würfel",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s6-B4-w1-a4",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Y ~ Bin(n, p₁) kann {} verschiedene ganzzahlige Werte annehmen, nämlich 0, 1, …, {}.",
+         "luecken": [
+          [
+           "n + 1",
+           "n+1"
+          ],
+          [
+           "n"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-B-mix1",
+     "titel": "Mix: Binomialverteilung",
+     "mix": [
+      "stat2-s6-B1",
+      "stat2-s6-B2",
+      "stat2-s6-B3",
+      "stat2-s6-B4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s6-C",
+   "titel": "Wahrscheinlichkeiten der Binomialverteilung",
+   "farbe": 20,
+   "level": [
+    {
+     "id": "stat2-s6-C1",
+     "titel": "Die allgemeine Formel",
+     "wissen": [
+      {
+       "id": "stat2-s6-C1-w1",
+       "titel": "P(Y = y) für Bin(n, p₁)",
+       "merke": "**P(Y = y) = (n über y) · p₁^y · (1 − p₁)^(n − y)**: Anzahl der Möglichkeiten, in n Durchgängen y-mal das Zielereignis zu erhalten · Wahrscheinlichkeit des Zielereignisses hoch Häufigkeit des Zielereignisses (y) · Wahrscheinlichkeit des Gegenereignisses hoch Häufigkeit des Gegenereignisses (n − y).",
+       "seiten": [
+        11,
+        12,
+        13
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-C1-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Wie lautet die Formel für P(Y = y) bei Y ~ Bin(n, p₁)?",
+          "P(Y = y) = ?"
+         ],
+         "optionen": [
+          "(n über y) · p₁^y · (1 − p₁)^(n − y)",
+          "(n über y) · p₁^(n − y) · (1 − p₁)^y",
+          "n · p₁ · (1 − p₁)",
+          "p₁^y / n"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-C1-w1-a2",
+         "typ": "zuordnung",
+         "frage": "Ordne die Teile der Formel P(Y = y) = (n über y) · p₁^y · (1 − p₁)^(n − y) zu.",
+         "paare": [
+          {
+           "links": "(n über y)",
+           "rechts": "Anzahl der Möglichkeiten, in n Durchgängen y-mal das Zielereignis zu erhalten"
+          },
+          {
+           "links": "p₁",
+           "rechts": "Wahrscheinlichkeit für das Zielereignis"
+          },
+          {
+           "links": "1 − p₁",
+           "rechts": "Wahrscheinlichkeit für das Gegenereignis"
+          },
+          {
+           "links": "n − y",
+           "rechts": "Häufigkeit, mit der das Gegenereignis eintritt"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s6-C1-w1-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "P(Y = y) = (n über y) · p₁ hoch {} · (1 − p₁) hoch {}.",
+         "luecken": [
+          [
+           "y"
+          ],
+          [
+           "n − y",
+           "n-y",
+           "n – y"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s6-C1-w1-a4",
+         "typ": "fehler",
+         "frage": "In dieser Erklärung stecken zwei Fehler.",
+         "segmente": [
+          {
+           "text": "In P(Y = y) = (n über y) · p₁^y · (1 − p₁)^(n − y) gibt"
+          },
+          {
+           "text": " (n über y) den Erwartungswert",
+           "fehler": true,
+           "korrektur": " (n über y) die Anzahl der Möglichkeiten, in n Durchgängen y-mal das Zielereignis zu erhalten,"
+          },
+          {
+           "text": " an; p₁ ist die Wahrscheinlichkeit für"
+          },
+          {
+           "text": " das Gegenereignis",
+           "fehler": true,
+           "korrektur": " das Zielereignis"
+          },
+          {
+           "text": ", und n − y ist die Häufigkeit des Gegenereignisses."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-C2",
+     "titel": "Binomialkoeffizient und Fakultät",
+     "wissen": [
+      {
+       "id": "stat2-s6-C2-w1",
+       "titel": "(n über y) = n! / (y! · (n − y)!)",
+       "merke": "Der **Binomialkoeffizient (n über y) = n! / (y! · (n − y)!)** gibt an, wie viele Möglichkeiten es gibt, in n Durchgängen y-mal das Zielereignis zu erhalten. **n!** („n Fakultät“) ist das Produkt der ersten n natürlichen Zahlen 1 · 2 · … · n. Taschenrechner: nCr.",
+       "seiten": [
+        13,
+        14
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-C2-w1-a1",
+         "typ": "kurzfrage",
+         "frage": "Berechne (3 über 2).",
+         "akzeptiert": [
+          "3"
+         ],
+         "musterloesung": "3! / (2! · 1!) = 6 / 2 = **3**."
+        },
+        {
+         "id": "stat2-s6-C2-w1-a2",
+         "typ": "kurzfrage",
+         "frage": "Berechne 4! (4 Fakultät).",
+         "akzeptiert": [
+          "24"
+         ],
+         "musterloesung": "1 · 2 · 3 · 4 = **24**."
+        },
+        {
+         "id": "stat2-s6-C2-w1-a3",
+         "typ": "kurzfrage",
+         "frage": "Berechne (7 über 2).",
+         "akzeptiert": [
+          "21"
+         ],
+         "musterloesung": "7! / (2! · 5!) = (7 · 6) / 2 = **21**."
+        },
+        {
+         "id": "stat2-s6-C2-w1-a4",
+         "typ": "single",
+         "frage": "Was gibt der Binomialkoeffizient (n über y) an?",
+         "richtig": [
+          "wie viele Möglichkeiten es gibt, in n Durchgängen y-mal das Zielereignis zu erhalten"
+         ],
+         "falsch": [
+          "die Wahrscheinlichkeit, y-mal das Zielereignis zu erhalten",
+          "den Erwartungswert der Binomialverteilung",
+          "das Produkt der ersten n natürlichen Zahlen"
+         ]
+        },
+        {
+         "id": "stat2-s6-C2-w1-a5",
+         "typ": "begriff",
+         "frage": "Wie heißt n! (das Produkt der ersten n natürlichen Zahlen)?",
+         "akzeptiert": [
+          "Fakultät",
+          "n Fakultät"
+         ],
+         "musterloesung": "**n Fakultät**: 1 · 2 · … · n."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-C3",
+     "titel": "Punktwahrscheinlichkeiten berechnen",
+     "wissen": [
+      {
+       "id": "stat2-s6-C3-w1",
+       "titel": "Eier und Achterbahn",
+       "merke": "Vorgehen: Zielereignis und p₁ bestimmen, n zählen, dann **P(Y = y) = (n über y) · p₁^y · (1 − p₁)^(n − y)**. Beispiel: Ein Huhn legt pro Woche 4 Eier, je zu 70 % braun → X ~ Bin(4; 0,7), P(X = 3) = 4 · 0,7³ · 0,3 ≈ 0,412.",
+       "seiten": [
+        23,
+        26
+       ],
+       "quelleNr": 2,
+       "aufgaben": [
+        {
+         "id": "stat2-s6-C3-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Ein Huhn legt pro Woche 4 Eier, die unabhängig voneinander zu 70 % braun und zu 30 % weiß sind. X = Anzahl der braunen Eier pro Woche.",
+         "frage": "Mit welcher Wahrscheinlichkeit legt das Huhn genau 3 braune Eier? (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "0,412",
+          "0,4116",
+          "0,41"
+         ],
+         "musterloesung": "X ~ Bin(4; 0,7): P(X = 3) = 4 · 0,7³ · 0,3 = 4 · 0,343 · 0,3 ≈ **0,412**."
+        },
+        {
+         "id": "stat2-s6-C3-w1-a2",
+         "typ": "tabelle",
+         "kontext": "Ein Huhn legt pro Woche 4 Eier, die unabhängig voneinander zu 70 % braun und zu 30 % weiß sind. X = Anzahl der braunen Eier pro Woche.",
+         "frage": "Vervollständige die Tabelle (auf vier Nachkommastellen).",
+         "kopf": [
+          "x",
+          "P(X = x)"
+         ],
+         "zeilen": [
+          [
+           "0",
+           {
+            "akzeptiert": [
+             "0,0081"
+            ]
+           }
+          ],
+          [
+           "1",
+           {
+            "akzeptiert": [
+             "0,0756"
+            ]
+           }
+          ],
+          [
+           "2",
+           {
+            "akzeptiert": [
+             "0,2646"
+            ]
+           }
+          ],
+          [
+           "3",
+           {
+            "akzeptiert": [
+             "0,4116"
+            ]
+           }
+          ],
+          [
+           "4",
+           {
+            "akzeptiert": [
+             "0,2401"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 2
+        },
+        {
+         "id": "stat2-s6-C3-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein Huhn legt pro Woche 4 Eier, die unabhängig voneinander zu 70 % braun und zu 30 % weiß sind. X = Anzahl der braunen Eier pro Woche.",
+         "frage": "Mit welcher Wahrscheinlichkeit legt das Huhn mindestens 2 braune Eier? (auf vier Nachkommastellen)",
+         "akzeptiert": [
+          "0,9163",
+          "0,916",
+          "0,92"
+         ],
+         "musterloesung": "1 − P(X = 0) − P(X = 1) = 1 − 0,0081 − 0,0756 = **0,9163**."
+        },
+        {
+         "id": "stat2-s6-C3-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Eine Achterbahn hat sieben Züge; bei einem davon gehen die Lautsprecher nicht. Vor jeder Fahrt wird zufällig ein Zug ausgewählt. Romy fährt viermal; Y = Anzahl der Fahrten im Zug ohne Lautsprecher.",
+         "frage": "Wie hoch ist die Wahrscheinlichkeit, dass Romy kein einziges Mal mit dem Zug ohne Lautsprecher fährt? (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "0,540",
+          "0,54",
+          "1296/2401",
+          "0,5398"
+         ],
+         "musterloesung": "Y ~ Bin(4; 1/7): P(Y = 0) = (6/7)⁴ ≈ **0,540**."
+        },
+        {
+         "id": "stat2-s6-C3-w1-a5",
+         "typ": "single",
+         "kontext": "Ein Huhn legt pro Woche 4 Eier, die unabhängig voneinander zu 70 % braun und zu 30 % weiß sind. X = Anzahl der braunen Eier pro Woche.",
+         "frage": "Welche Verteilung hat X, und warum?",
+         "richtig": [
+          "Bin(4; 0,7): Summe von 4 unabhängigen Bernoulli-Variablen mit Zielereignis „braun“ (p₁ = 0,7)"
+         ],
+         "falsch": [
+          "U(4): Es gibt 4 Eier.",
+          "Bin(1; 0,7): Jedes Ei ist braun oder weiß.",
+          "Bin(4; 0,3): Zielereignis ist immer das seltenere Ergebnis."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-C4",
+     "titel": "Höchstens und mindestens",
+     "wissen": [
+      {
+       "id": "stat2-s6-C4-w1",
+       "titel": "Punktwahrscheinlichkeiten aufsummieren",
+       "merke": "„Höchstens k“: P(Y ≤ k) = P(Y = 0) + … + P(Y = k). „Mindestens k“: P(Y ≥ k) = P(Y = k) + … + P(Y = n). Andrea (Y ~ Bin(7; 0,77), Y = Straßen mit freier Fahrt): P(Y ≤ 3) ≈ 0,054; **höchstens 2-mal Stau** = mindestens 5-mal frei: P(Y ≥ 5) = 0,301 + 0,336 + 0,160 = 0,797.",
+       "seiten": [
+        4,
+        5
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s6-C4-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Andrea fährt über 7 Straßen; auf jeder ist unabhängig mit 23 % Stau. Y = Anzahl der Straßen mit freier Fahrt, Y ~ Bin(7; 0,77). Es gilt P(Y = 5) = 0,301, P(Y = 6) = 0,336, P(Y = 7) = 0,160.",
+         "frage": "Wie hoch ist die Wahrscheinlichkeit, dass Andrea in höchstens 2 Straßen im Stau steht?",
+         "akzeptiert": [
+          "0,797",
+          "79,7 %",
+          "0,8"
+         ],
+         "musterloesung": "Höchstens 2-mal Stau = mindestens 5-mal frei: P(Y ≥ 5) = 0,301 + 0,336 + 0,160 = **0,797**."
+        },
+        {
+         "id": "stat2-s6-C4-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Andrea fährt über 7 Straßen; auf jeder ist unabhängig mit 23 % Stau. Y = Anzahl der Straßen mit freier Fahrt, Y ~ Bin(7; 0,77).",
+         "frage": "Wie hoch ist die Wahrscheinlichkeit, dass sie auf allen Straßen freie Fahrt hat? (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "0,160",
+          "0,16",
+          "16 %"
+         ],
+         "musterloesung": "P(Y = 7) = 0,77⁷ ≈ **0,160**."
+        },
+        {
+         "id": "stat2-s6-C4-w1-a3",
+         "typ": "single",
+         "kontext": "Andrea fährt über 7 Straßen; Y = Anzahl der Straßen mit freier Fahrt.",
+         "frage": "Welches Ereignis entspricht „höchstens 2-mal Stau“?",
+         "optionen": [
+          "Y ≥ 5",
+          "Y ≤ 2",
+          "Y ≥ 2",
+          "Y ≤ 5"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-C4-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Eine Achterbahn hat sieben Züge; bei einem gehen die Lautsprecher nicht. Vor jeder Fahrt wird zufällig ein Zug ausgewählt. Romy fährt viermal; Y = Anzahl der Fahrten im Zug ohne Lautsprecher. P(Y = 0) ≈ 0,540, P(Y = 1) ≈ 0,360.",
+         "frage": "Wie hoch ist die Wahrscheinlichkeit, dass Romy mindestens zweimal mit dem Zug ohne Lautsprecher fahren muss?",
+         "akzeptiert": [
+          "0,100",
+          "0,1",
+          "0,10"
+         ],
+         "musterloesung": "1 − P(Y = 0) − P(Y = 1) = 1 − 0,540 − 0,360 ≈ **0,100**."
+        },
+        {
+         "id": "stat2-s6-C4-w1-a5",
+         "typ": "multi",
+         "frage": "Wie berechnet man P(Y ≥ 2) bei Y ~ Bin(5, p₁)?",
+         "richtig": [
+          "P(Y = 2) + P(Y = 3) + P(Y = 4) + P(Y = 5)",
+          "1 − P(Y = 0) − P(Y = 1)",
+          "1 − P(Y ≤ 1)"
+         ],
+         "falsch": [
+          "P(Y = 0) + P(Y = 1) + P(Y = 2)",
+          "1 − P(Y = 2)"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-C-mix1",
+     "titel": "Mix: Wahrscheinlichkeiten berechnen",
+     "mix": [
+      "stat2-s6-C1",
+      "stat2-s6-C2",
+      "stat2-s6-C3",
+      "stat2-s6-C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s6-D",
+   "titel": "Kennwerte und Form der Binomialverteilung",
+   "farbe": 280,
+   "level": [
+    {
+     "id": "stat2-s6-D1",
+     "titel": "E und Var",
+     "wissen": [
+      {
+       "id": "stat2-s6-D1-w1",
+       "titel": "E(Y) = n · p₁, Var(Y) = n · p₁ · (1 − p₁)",
+       "merke": "Für Y ~ Bin(n, p₁) gilt **E(Y) = n · p₁** und **Var(Y) = n · p₁ · (1 − p₁)** – das n-fache der Bernoulli-Kennwerte.",
+       "seiten": [
+        16
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-D1-w1-a1",
+         "typ": "zuordnung",
+         "frage": "Ordne zu (Y ~ Bin(n, p₁)).",
+         "paare": [
+          {
+           "links": "E(Y)",
+           "rechts": "n · p₁"
+          },
+          {
+           "links": "Var(Y)",
+           "rechts": "n · p₁ · (1 − p₁)"
+          },
+          {
+           "links": "Anzahl der Realisationen",
+           "rechts": "n + 1"
+          },
+          {
+           "links": "kleinste Realisation",
+           "rechts": "0"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s6-D1-w1-a2",
+         "typ": "kurzfrage",
+         "frage": "Y ~ Bin(7; 0,77). Berechne E(Y).",
+         "akzeptiert": [
+          "5,39"
+         ],
+         "musterloesung": "7 · 0,77 = **5,39**."
+        },
+        {
+         "id": "stat2-s6-D1-w1-a3",
+         "typ": "kurzfrage",
+         "frage": "Y ~ Bin(7; 0,77). Berechne Var(Y). (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "1,240",
+          "1,24",
+          "1,2397"
+         ],
+         "musterloesung": "7 · 0,77 · 0,23 ≈ **1,240**."
+        },
+        {
+         "id": "stat2-s6-D1-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Ein Huhn legt pro Woche 4 Eier, die unabhängig voneinander zu 70 % braun sind. X = Anzahl der braunen Eier.",
+         "frage": "Berechne E(X) und Var(X). Gib Var(X) an.",
+         "akzeptiert": [
+          "0,84"
+         ],
+         "musterloesung": "E(X) = 4 · 0,7 = 2,8; Var(X) = 4 · 0,7 · 0,3 = **0,84**."
+        },
+        {
+         "id": "stat2-s6-D1-w1-a5",
+         "typ": "single",
+         "frage": "Y ~ Bin(10; 0,5). Var(Y) = ?",
+         "optionen": [
+          "2,5",
+          "5",
+          "0,25",
+          "25"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-D1-w1-a6",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Für Y ~ Bin(n, p₁) gilt E(Y) = {} und Var(Y) = {}.",
+         "luecken": [
+          [
+           "n · p₁",
+           "n·p₁",
+           "np₁",
+           "n*p₁"
+          ],
+          [
+           "n · p₁ · (1 − p₁)",
+           "n·p₁·(1−p₁)",
+           "np₁(1−p₁)",
+           "n*p₁*(1-p₁)"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-D2",
+     "titel": "Andreas Weg zum Café",
+     "wissen": [
+      {
+       "id": "stat2-s6-D2-w1",
+       "titel": "Zufallsvariable wählen und deuten",
+       "merke": "Andrea fährt über 7 Straßen, auf jeder mit 23 % Stau; sie hofft auf freie Fahrt. Jede Straße ist ein **Bernoulli-Experiment** (Ω = {Stau, freie Fahrt}); Zielereignis „freie Fahrt“ mit **p₁ = 0,77** → **Y ~ Bin(7; 0,77)**. E(Y) = 5,39: Auf lange Sicht hat sie im Mittel auf fünf bis sechs Straßen freie Fahrt.",
+       "seiten": [
+        3,
+        4
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s6-D2-w1-a1",
+         "typ": "single",
+         "kontext": "Andrea fährt über 7 Straßen. Auf jeder Straße gibt es unabhängig mit 23 % Wahrscheinlichkeit einen Stau. Sie hofft, auf möglichst vielen Straßen freie Fahrt zu haben. Y = Anzahl der Straßen mit freier Fahrt.",
+         "frage": "Welche Verteilung hat Y?",
+         "optionen": [
+          "Bin(7; 0,77)",
+          "Bin(7; 0,23)",
+          "Bin(1; 0,77)",
+          "U(7)"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-D2-w1-a2",
+         "typ": "single",
+         "kontext": "Andrea fährt über 7 Straßen; Y = Anzahl der Straßen mit freier Fahrt, E(Y) = 5,39.",
+         "frage": "Wie ist E(Y) = 5,39 zu interpretieren?",
+         "richtig": [
+          "Auf lange Sicht hat sie im Mittel auf fünf bis sechs Straßen freie Fahrt (bzw. steht auf ein bis zwei Straßen im Stau)."
+         ],
+         "falsch": [
+          "Sie hat bei jeder Fahrt genau 5,39 freie Straßen.",
+          "Mit 5,39 % Wahrscheinlichkeit gibt es Stau.",
+          "Der Wert ist nicht interpretierbar."
+         ]
+        },
+        {
+         "id": "stat2-s6-D2-w1-a3",
+         "typ": "offen",
+         "kontext": "Andrea fährt über 7 Straßen. Auf jeder Straße gibt es unabhängig mit 23 % Wahrscheinlichkeit einen Stau (höchstens ein Stau pro Straße). Sie hofft, auf möglichst vielen Straßen freie Fahrt zu haben.",
+         "frage": "Notiere eine passende Zufallsvariable und erkläre, wie du darauf gekommen bist.",
+         "kernpunkte": [
+          "jede Straße = Bernoulli-Experiment, Ω = {Stau, freie Fahrt}",
+          "X = 1 bei freier Fahrt, 0 bei Stau",
+          "Y = Summe über 7 Straßen = Anzahl Straßen mit freier Fahrt",
+          "Y ~ Bin(7; 0,77), Zielereignis freie Fahrt"
+         ],
+         "musterloesung": "Jede Straße ist ein Bernoulli-Experiment mit Ω = {Stau, freie Fahrt}; X = 1 bei freier Fahrt, X = 0 bei Stau. Die Anzahl der Straßen mit freier Fahrt ist die Summe dieser 7 Bernoulli-Variablen: Y ~ Bin(7; 0,77) mit n = 7 Durchführungen und p₁ = 1 − 0,23 = 0,77 für das Zielereignis „freie Fahrt“ (Musterlösung 6)."
+        },
+        {
+         "id": "stat2-s6-D2-w1-a4",
+         "typ": "richtigfalsch",
+         "kontext": "Andrea fährt über 7 Straßen; auf jeder ist unabhängig mit 23 % Stau. Y = Anzahl der Straßen mit freier Fahrt.",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "p₁ = 0,77, weil das Zielereignis „freie Fahrt“ ist.",
+           "richtig": true,
+           "begruendung": "Ja: 1 − 0,23."
+          },
+          {
+           "text": "Man könnte auch „Stau“ als Zielereignis wählen; dann wäre p₁ = 0,23.",
+           "richtig": true,
+           "begruendung": "Ja: Die Wahl des Zielereignisses ist frei, dann zählt die ZV die Staus."
+          },
+          {
+           "text": "Var(Y) = 7 · 0,77.",
+           "richtig": false,
+           "begruendung": "Nein: 7 · 0,77 · 0,23 ≈ 1,240."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-D3",
+     "titel": "Form der Verteilung",
+     "wissen": [
+      {
+       "id": "stat2-s6-D3-w1",
+       "titel": "Schiefe je nach p₁",
+       "merke": "Bei **p₁ = 0,5** ist die Binomialverteilung **symmetrisch**. Bei **p₁ < 0,5** ist sie **rechtsschief** (niedrige Werte dominieren), bei **p₁ > 0,5** **linksschief** (hohe Werte dominieren).",
+       "seiten": [
+        17
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s6-D3-w1-a1",
+         "typ": "zuordnung",
+         "frage": "Ordne zu.",
+         "paare": [
+          {
+           "links": "Bin(6; 0,1)",
+           "rechts": "rechtsschief – niedrige Werte dominieren"
+          },
+          {
+           "links": "Bin(6; 0,5)",
+           "rechts": "symmetrisch"
+          },
+          {
+           "links": "Bin(6; 0,8)",
+           "rechts": "linksschief – hohe Werte dominieren"
+          }
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s6-D3-w1-a2",
+         "typ": "single",
+         "frage": "Wie sieht die Verteilung von Y ~ Bin(8; 0,2) aus?",
+         "optionen": [
+          "rechtsschief, niedrige Werte dominieren",
+          "linksschief, hohe Werte dominieren",
+          "symmetrisch",
+          "gleichverteilt"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s6-D3-w1-a3",
+         "typ": "beispiel",
+         "frage": "Wie ist die Binomialverteilung geformt?",
+         "kategorien": [
+          "rechtsschief",
+          "symmetrisch",
+          "linksschief"
+         ],
+         "items": [
+          {
+           "text": "Bin(8; 0,5)",
+           "kategorie": 1
+          },
+          {
+           "text": "Bin(8; 0,9)",
+           "kategorie": 2
+          },
+          {
+           "text": "Bin(8; 0,15)",
+           "kategorie": 0
+          },
+          {
+           "text": "Bin(20; 0,5)",
+           "kategorie": 1
+          },
+          {
+           "text": "Bin(5; 0,7)",
+           "kategorie": 2
+          },
+          {
+           "text": "Bin(5; 0,3)",
+           "kategorie": 0
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s6-D3-w1-a4",
+         "typ": "offen",
+         "frage": "Wie verändert sich die Wahrscheinlichkeitsverteilung einer Binomialverteilung (z. B. n = 8) in Abhängigkeit von p₁?",
+         "kernpunkte": [
+          "p₁ = 0,5: symmetrisch um den Erwartungswert",
+          "p₁ < 0,5: rechtsschief, niedrige Werte dominieren",
+          "p₁ > 0,5: linksschief, hohe Werte dominieren"
+         ],
+         "musterloesung": "Bei p₁ = 0,5 liegt die Verteilung symmetrisch um den Erwartungswert. Ist p₁ < 0,5, ist sie rechtsschief, die niedrigen Werte dominieren. Ist p₁ > 0,5, ist sie linksschief, die höheren Werte dominieren (Musterlösung 6)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s6-D-mix1",
+     "titel": "Mix: Kennwerte und Form",
+     "mix": [
+      "stat2-s6-D1",
+      "stat2-s6-D2",
+      "stat2-s6-D3"
+     ]
+    }
+   ]
+  }
+ ],
+ "arbeitsblatt": {
+  "titel": "Übungszettel 6 (Sitzung 6)",
+  "aufgaben": [
+   {
+    "id": "stat2-s6-ab1",
+    "typ": "offen",
+    "ab": true,
+    "frage": "In der Mensa am Aasee gibt es ein Gewinnspiel: Es wird ein Glücksrad mit fünf gleich großen, von A bis E bezeichneten Feldern gedreht. Je nach Feld wird dir ein Gewinn ausgezahlt: A = 1€, B = 2€, C = 3€, D = 4€ oder E = 5€. Als besondere Aktion wird dienstags das Dreifache des gedrehten Preises ausgezahlt und mittwochs darf dreimal hintereinander gedreht werden und dir wird die Summe der gedrehten Gewinne ausbezahlt. a) Berechne Varianz und Erwartungswert für die Zufallsvariable X = Gewinn beim einmaligen Drehen am Glücksrad. b) Wie unterscheidet sich das Glücksspiel am Dienstag von dem am Mittwoch im Hinblick auf die Verrechnung der Zufallsvariablen? c) Notiere die Formeln für die Zufallsvariablen am Dienstag (YD) und am Mittwoch (YM). Gib den Definitions- und den Wertebereich von YD und YM an. Bestimme für beide Zufallsvariablen Erwartungswert und Varianz. d) Donnerstags darf viermal hintereinander gedreht werden. Dir wird der Mittelwert der gedrehten Gewinne ausgezahlt. Bestimme auch hierfür die Formel für die Zufallsvariable und die Verteilungskennwerte.",
+    "wissen": [
+     "stat2-s6-A3-w1",
+     "stat2-s6-A2-w1",
+     "stat2-s6-A2-w2"
+    ],
+    "kernpunkte": [
+     "a) E(X) = 3, Var(X) = 2",
+     "b) Dienstag Transformation, Mittwoch zusammengesetzte ZV",
+     "c) YD = 3 · X, Ω = {A, …, E}, {3, 6, 9, 12, 15}, E = 9, Var = 18; YM = X₁ + X₂ + X₃, Ω = {(AAA), …, (EEE)}, {3, …, 15}, E = 9, Var = 6",
+     "d) X̄ = ¼ · (X₁ + … + X₄), E = 3, Var = 0,5"
+    ],
+    "musterloesung": "a) X ~ U(5): E(X) = (5 + 1)/2 = 3; Var(X) = (5² − 1)/12 = 2. b) Dienstag: Transformation – eine ZV wird mit der Konstanten 3 multipliziert, Anzahl der Realisationen und Punktwahrscheinlichkeiten bleiben gleich. Mittwoch: zusammengesetzte ZV – auf die Folge X₁…X₃ wird die Summe angewendet; mehr Realisationen, Punktwahrscheinlichkeiten müssen neu berechnet werden. c) YD = 3 · X; Ω = {A, B, C, D, E}; YD(Ω) = {3, 6, 9, 12, 15}; E(YD) = 3 · 3 = 9; Var(YD) = 9 · 2 = 18. YM = X₁ + X₂ + X₃; Ω = {(AAA), (AAB), …, (EEE)}; YM(Ω) = {3, 4, …, 15}; E(YM) = 3 + 3 + 3 = 9; Var(YM) = 2 + 2 + 2 = 6. d) X̄ = ¼ · (X₁ + X₂ + X₃ + X₄); E(X̄) = ¼ · 4 · E(X) = 3; Var(X̄) = 1/16 · 4 · Var(X) = ¼ · 2 = 0,5."
+   },
+   {
+    "id": "stat2-s6-ab2",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Andrea hat sich mit ihrer Schulfreundin Andi zum Kaffeetrinken verabredet. Um zum Café zu gelangen, muss Andrea mit ihrem Auto über 7 Straßen fahren. Bei jeder Straße gibt es ein Risiko Stau. Auf jeder Straße kann es nur zu einem Stau kommen. Die Wahrscheinlichkeit, dass es einen Stau gibt, liegt jeweils bei 23%. Andrea hofft, in möglichst vielen Straßen freie Fahrt zu haben. a) Notiere eine passende Zufallsvariable und erkläre, wie du darauf gekommen bist. b) Stelle die Wahrscheinlichkeitsverteilung tabellarisch dar. c) Bei wie vielen Straßen kann Andrea erwarten, ohne Stau durchzukommen? d) Berechne die Varianz.",
+    "wissen": [
+     "stat2-s6-D2-w1",
+     "stat2-s6-C1-w1",
+     "stat2-s6-D1-w1"
+    ],
+    "kernpunkte": [
+     "a) Y = Anzahl Straßen mit freier Fahrt, Y ~ Bin(7; 0,77)",
+     "b) P(Y = y) = (7 über y) · 0,77^y · 0,23^(7 − y): 0,000034; 0,000798; 0,00801; 0,045; 0,150; 0,301; 0,336; 0,160",
+     "c) E(Y) = 5,39 → im Mittel 5 bis 6 Straßen frei",
+     "d) Var(Y) = 7 · 0,77 · 0,23 ≈ 1,240"
+    ],
+    "musterloesung": "a) Jede Straße ist ein Bernoulli-Experiment (Ω = {Stau, freie Fahrt}), X = 1 bei freier Fahrt, 0 bei Stau. Die Anzahl der Straßen mit freier Fahrt ist die Summe von 7 solchen ZV: Y ~ Bin(7; 0,77). b) P(Y = y) = (7 über y) · 0,77^y · 0,23^(7 − y): y = 0: 0,0000340; 1: 0,000798; 2: 0,00801; 3: 0,045; 4: 0,150; 5: 0,301; 6: 0,336; 7: 0,160. c) E(Y) = 7 · 0,77 = 5,39: Auf lange Sicht im Mittel fünf bis sechs Straßen mit freier Fahrt (bzw. ein bis zwei mit Stau). d) Var(Y) = 7 · 0,77 · 0,23 ≈ 1,240."
+   },
+   {
+    "id": "stat2-s6-ab3",
+    "typ": "offen",
+    "ab": true,
+    "frage": "e) Wie hoch ist die Wahrscheinlichkeit, dass Andrea auf allen Straßen freie Fahrt hat? f) Wie hoch ist die Wahrscheinlichkeit, dass Andrea auf höchstens 3 Straßen freie Fahrt hat? g) Wie hoch ist die Wahrscheinlichkeit, dass Andrea in höchstens 2 Straßen im Stau steht?",
+    "kontext": "Andrea fährt über 7 Straßen; auf jeder ist unabhängig mit 23 % Stau. Y = Anzahl der Straßen mit freier Fahrt.",
+    "wissen": [
+     "stat2-s6-C4-w1"
+    ],
+    "kernpunkte": [
+     "e) P(Y = 7) ≈ 0,160",
+     "f) P(Y ≤ 3) ≈ 0,054",
+     "g) P(Y ≥ 5) ≈ 0,797"
+    ],
+    "musterloesung": "e) P(Y = 7) = 0,77⁷ ≈ 0,160 (16 %). f) P(Y ≤ 3) = 0,0000340 + 0,000798 + 0,00801 + 0,045 ≈ 0,054 (5,4 %). g) Höchstens 2-mal Stau heißt mindestens 5-mal freie Fahrt: P(Y ≥ 5) = 0,301 + 0,336 + 0,160 = 0,797 (79,7 %)."
+   },
+   {
+    "id": "stat2-s6-ab4",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Skizziere die Wahrscheinlichkeitsverteilung von drei Binomialverteilungen mit n = 8 und 1. p1 = 0,5, 2. p1 < 0,5, 3. p1 > 0,5. Wie verändert sich die Wahrscheinlichkeitsverteilung in Abhängigkeit von p1?",
+    "wissen": [
+     "stat2-s6-D3-w1"
+    ],
+    "kernpunkte": [
+     "p₁ = 0,5: symmetrisch um den Erwartungswert",
+     "p₁ < 0,5: rechtsschief, niedrige Werte dominieren",
+     "p₁ > 0,5: linksschief, hohe Werte dominieren"
+    ],
+    "musterloesung": "Bei p₁ = 0,5 liegt die Verteilung symmetrisch um den Erwartungswert. Ist p₁ < 0,5, handelt es sich um eine rechtsschiefe Verteilung, in der die niedrigeren Werte dominieren. Wenn p₁ > 0,5, ist sie linksschief, die höheren Werte dominieren."
+   },
+   {
+    "id": "stat2-s6-ab5",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Richtig oder falsch? Begründe (bei falscher Aussage). 1. Eine Zufallsvariable Y, die aus mehreren identischen, unabhängigen Zufallsvariablen X zusammengesetzt ist (z.B. als Summe), hat genauso viele Realisationen wie die ursprüngliche Zufallsvariable X. 2. Der Erwartungswert des Mittelwertes von n unabhängigen, identischen Zufallsvariablen ist größer als der der ursprünglichen Zufallsvariable. 3. Eine Binomialverteilung ist die Summe aus mehreren unabhängigen, identisch bernoulliverteilten Zufallsvariablen. 4. Die Binomialverteilung wird durch die Parameter n und p1 bestimmt. n steht dabei für die Anzahl der addierten bernoulliverteilten Zufallsvariablen, und p1 steht für die Wahrscheinlichkeit für das Gegenereignis.",
+    "wissen": [
+     "stat2-s6-B3-w1",
+     "stat2-s6-B3-w2",
+     "stat2-s6-A2-w1"
+    ],
+    "kernpunkte": [
+     "1. falsch: Anzahl der Realisationen ändert sich",
+     "2. falsch: E(X̄) = E(X)",
+     "3. richtig",
+     "4. falsch: p₁ = Wahrscheinlichkeit für das Zielereignis"
+    ],
+    "musterloesung": "1. Falsch: Bei zusammengesetzten Zufallsvariablen ändert sich die Anzahl an Realisationen. 2. Falsch: Der Erwartungswert entspricht dem der ursprünglichen Zufallsvariable. 3. Richtig. 4. Falsch: p₁ steht für die Wahrscheinlichkeit für das Zielereignis."
+   }
+  ]
+ },
+ "probeklausur": {
+  "titel": "Probeklausur Statistik 2, Sitzung 6",
+  "bestehenProzent": 50,
+  "anzahl": 14,
+  "aufgaben": [
+   {
+    "id": "stat2-s6-pk1",
+    "typ": "single",
+    "frage": "X₁, …, X₅ sind unabhängig und identisch verteilt mit E(Xᵢ) = 10 und Var(Xᵢ) = 20. Was gilt für ihren Mittelwert X̄?",
+    "optionen": [
+     "E(X̄) = 10, Var(X̄) = 4",
+     "E(X̄) = 50, Var(X̄) = 100",
+     "E(X̄) = 10, Var(X̄) = 20",
+     "E(X̄) = 2, Var(X̄) = 4"
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s6-A2-w1",
+     "stat2-s6-A2-w2"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk2",
+    "typ": "kurzfrage",
+    "kontext": "X₁, …, X₄ sind unabhängig und identisch verteilt mit Var(Xᵢ) = 12.",
+    "frage": "Berechne die Varianz ihres Mittelwerts X̄.",
+    "akzeptiert": [
+     "3"
+    ],
+    "musterloesung": "12 / 4 = **3**.",
+    "wissen": [
+     "stat2-s6-A2-w2"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk3",
+    "typ": "richtigfalsch",
+    "frage": "Richtig oder falsch?",
+    "aussagen": [
+     {
+      "text": "Die Varianz des Mittelwerts ist kleiner als die der einzelnen Zufallsvariable.",
+      "richtig": true,
+      "begruendung": "Ja: σ²/n."
+     },
+     {
+      "text": "Der Mittelwert zweier Würfel hat 6 Realisationen.",
+      "richtig": false,
+      "begruendung": "Nein: 11 (1; 1,5; …; 6)."
+     },
+     {
+      "text": "Bei Y ~ Bin(n, p₁) ist n die Anzahl der addierten Bernoulli-Variablen.",
+      "richtig": true,
+      "begruendung": "Ja."
+     },
+     {
+      "text": "Eine Binomialverteilung mit p₁ = 0,2 ist linksschief.",
+      "richtig": false,
+      "begruendung": "Nein: rechtsschief (niedrige Werte dominieren)."
+     }
+    ],
+    "zeigen": 4,
+    "wissen": [
+     "stat2-s6-A2-w2",
+     "stat2-s6-A1-w1",
+     "stat2-s6-B3-w2",
+     "stat2-s6-D3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk4",
+    "typ": "kurzfrage",
+    "kontext": "Ein Glücksrad zeigt mit Wahrscheinlichkeit 0,3 rot. Es wird dreimal gedreht; Y = Anzahl rot.",
+    "frage": "Wie groß ist P(Y = 2)?",
+    "akzeptiert": [
+     "0,189"
+    ],
+    "musterloesung": "3 · 0,3² · 0,7 = **0,189**.",
+    "wissen": [
+     "stat2-s6-B2-w1",
+     "stat2-s6-C1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk5",
+    "typ": "single",
+    "frage": "Welche Zufallsvariable ist binomialverteilt?",
+    "richtig": [
+     "Anzahl der Treffer bei 10 unabhängigen Würfen mit jeweils 40 % Trefferwahrscheinlichkeit"
+    ],
+    "falsch": [
+     "Augensumme zweier Würfel",
+     "Augenzahl eines fairen Würfels",
+     "Gewinn bei einem Glücksrad mit den Feldern 1–5 €"
+    ],
+    "wissen": [
+     "stat2-s6-B3-w1",
+     "stat2-s6-B4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk6",
+    "typ": "kurzfrage",
+    "frage": "Berechne (5 über 2).",
+    "akzeptiert": [
+     "10"
+    ],
+    "musterloesung": "5! / (2! · 3!) = 120 / 12 = **10**.",
+    "wissen": [
+     "stat2-s6-C2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk7",
+    "typ": "kurzfrage",
+    "kontext": "Eine Münze zeigt mit Wahrscheinlichkeit 0,5 Kopf. Sie wird viermal geworfen; Y = Anzahl Kopf.",
+    "frage": "Wie groß ist P(Y = 2)?",
+    "akzeptiert": [
+     "0,375",
+     "3/8",
+     "6/16"
+    ],
+    "musterloesung": "(4 über 2) · 0,5² · 0,5² = 6 · 0,0625 = **0,375**.",
+    "wissen": [
+     "stat2-s6-C1-w1",
+     "stat2-s6-C3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk8",
+    "typ": "kurzfrage",
+    "kontext": "Auf einer Wiese mit fünf Teilfeldern stehen in jedem Teil 10 Rosen, 85 Tulpen und 45 Nelken. Im Dunkeln pflückst du aus jedem Teilfeld zufällig eine Blume. Y = Anzahl Rosen.",
+    "frage": "Wie hoch ist die Wahrscheinlichkeit, dass keine deiner Blumen eine Rose ist? (auf drei Nachkommastellen)",
+    "akzeptiert": [
+     "0,690",
+     "0,69"
+    ],
+    "musterloesung": "p₁ = 10/140 = 1/14, Y ~ Bin(5; 1/14): P(Y = 0) = (13/14)⁵ ≈ **0,690**.",
+    "wissen": [
+     "stat2-s6-C3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk9",
+    "typ": "kurzfrage",
+    "frage": "Y ~ Bin(20; 0,3). Berechne E(Y).",
+    "akzeptiert": [
+     "6"
+    ],
+    "musterloesung": "20 · 0,3 = **6**.",
+    "wissen": [
+     "stat2-s6-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk10",
+    "typ": "kurzfrage",
+    "frage": "Y ~ Bin(20; 0,3). Berechne Var(Y).",
+    "akzeptiert": [
+     "4,2"
+    ],
+    "musterloesung": "20 · 0,3 · 0,7 = **4,2**.",
+    "wissen": [
+     "stat2-s6-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk11",
+    "typ": "zuordnung",
+    "frage": "Ordne zu.",
+    "paare": [
+     {
+      "links": "Bin(10; 0,5)",
+      "rechts": "symmetrisch"
+     },
+     {
+      "links": "Bin(10; 0,1)",
+      "rechts": "rechtsschief"
+     },
+     {
+      "links": "Bin(10; 0,9)",
+      "rechts": "linksschief"
+     }
+    ],
+    "zeigen": 3,
+    "wissen": [
+     "stat2-s6-D3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk12",
+    "typ": "lueckentext",
+    "frage": "Fülle die Lücken.",
+    "text": "Die Binomialverteilung ist die Summe von n {}, identisch {} Zufallsvariablen. Ihre Realisationen sind die Anzahl der {}.",
+    "luecken": [
+     [
+      "unabhängigen"
+     ],
+     [
+      "bernoulliverteilten"
+     ],
+     [
+      "Zielereignisse"
+     ]
+    ],
+    "wissen": [
+     "stat2-s6-B3-w1",
+     "stat2-s6-B4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk13",
+    "typ": "fall",
+    "fall": "Romy fährt heute viermal mit einer Achterbahn, die sieben Züge hat. Bei einem Zug funktionieren die Lautsprecher nicht. Vor jeder Fahrt wird zufällig ein Zug ausgewählt.",
+    "frage": "Schreibe die Zufallsvariable und ihre Verteilung auf, berechne Erwartungswert und Varianz und interpretiere den Erwartungswert.",
+    "kernpunkte": [
+     "Y = Anzahl der Fahrten im Zug ohne Lautsprecher",
+     "Y ~ Bin(4; 1/7)",
+     "E(Y) = 4/7 ≈ 0,571",
+     "Var(Y) = 4 · 1/7 · 6/7 = 24/49 ≈ 0,490"
+    ],
+    "musterloesung": "Jede Fahrt ist ein Bernoulli-Experiment mit Zielereignis „Zug ohne Lautsprecher“ (p₁ = 1/7). Y = X₁ + … + X₄ = Anzahl dieser Fahrten, Y ~ Bin(4; 1/7). E(Y) = 4 · 1/7 ≈ 0,571: Auf lange Sicht fährt Romy bei vier Fahrten im Mittel etwa 0,57-mal mit dem Zug ohne Lautsprecher. Var(Y) = 4 · 1/7 · 6/7 = 24/49 ≈ 0,490.",
+    "wissen": [
+     "stat2-s6-B3-w2",
+     "stat2-s6-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk14",
+    "typ": "offen",
+    "frage": "Leite her, warum für den Mittelwert X̄ von n unabhängigen, identischen Zufallsvariablen E(X̄) = μ und Var(X̄) = σ²/n gilt.",
+    "kernpunkte": [
+     "E: Faktor 1/n vorziehen, E der Summe = n · μ, also μ",
+     "Var: Faktor 1/n wird quadriert (1/n²)",
+     "Var der Summe = n · σ², also σ²/n"
+    ],
+    "musterloesung": "E(X̄) = E(1/n · (X₁ + … + Xₙ)) = 1/n · (E(X₁) + … + E(Xₙ)) = 1/n · n · μ = μ. Var(X̄) = Var(1/n · (X₁ + … + Xₙ)) = 1/n² · (Var(X₁) + … + Var(Xₙ)) = 1/n² · n · σ² = σ²/n.",
+    "wissen": [
+     "stat2-s6-A2-w1",
+     "stat2-s6-A2-w2"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk15",
+    "typ": "multi",
+    "frage": "Welche Aussagen über Y ~ Bin(n, p₁) stimmen?",
+    "richtig": [
+     "Y kann n + 1 Werte annehmen.",
+     "E(Y) = n · p₁",
+     "Die Wahrscheinlichkeiten berechnet man mit dem Binomialkoeffizienten."
+    ],
+    "falsch": [
+     "Y kann nur die Werte 0 und 1 annehmen.",
+     "p₁ ist die Wahrscheinlichkeit des Gegenereignisses."
+    ],
+    "wissen": [
+     "stat2-s6-B4-w1",
+     "stat2-s6-D1-w1",
+     "stat2-s6-C1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk16",
+    "typ": "single",
+    "kontext": "Glücksrad mit Gewinnen 1 € bis 5 € (E(X) = 3, Var(X) = 2). Variante 1: das Dreifache eines Drehs. Variante 2: die Summe aus drei Drehungen.",
+    "frage": "Was stimmt?",
+    "optionen": [
+     "Beide haben E = 9; Variante 1 hat die größere Varianz (18 statt 6).",
+     "Beide haben dieselbe Varianz.",
+     "Variante 2 hat den größeren Erwartungswert.",
+     "Variante 2 hat die größere Varianz."
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s6-A3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s6-pk17",
+    "typ": "kurzfrage",
+    "kontext": "Ein Huhn legt pro Woche 4 Eier, die unabhängig voneinander zu 70 % braun sind. X = Anzahl der braunen Eier.",
+    "frage": "Wie groß ist P(X = 4)? (auf vier Nachkommastellen)",
+    "akzeptiert": [
+     "0,2401"
+    ],
+    "musterloesung": "0,7⁴ = **0,2401**.",
+    "wissen": [
+     "stat2-s6-C3-w1"
+    ]
+   }
+  ]
+ }
+}
