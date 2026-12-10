@@ -1,0 +1,1834 @@
+{
+ "format": 1,
+ "id": "stat2-s8",
+ "fach": "Statistik 2",
+ "titel": "Perzentile und die Normalverteilung",
+ "kurztitel": "Sitzung 8",
+ "quelle": [
+  "Statistik 2/S2_Sitzung08_Normalverteilung.pdf",
+  "Statistik 2/Übungsaufgaben + Lösungen/ÜZ_8.pdf",
+  "Statistik 2/StatistischeVerteilungenTabelle 1.pdf"
+ ],
+ "verarbeitet": "2026-12-10",
+ "sprache": "de",
+ "welten": [
+  {
+   "id": "stat2-s8-A",
+   "titel": "Perzentile der Standardnormalverteilung",
+   "farbe": 260,
+   "level": [
+    {
+     "id": "stat2-s8-A1",
+     "titel": "Aufwärmen: Flächen bei z = 1,5",
+     "wissen": [
+      {
+       "id": "stat2-s8-A1-w1",
+       "titel": "Vier Flächen, ein Tabellenwert",
+       "merke": "Mit Φ(1,50) = 0,9332: P(Z ≤ 1,50) = 0,9332; P(Z ≥ 1,50) = 1 − 0,9332 = 0,0668; P(Z ≤ −1,50) = 1 − 0,9332 = 0,0668; P(−1,50 ≤ Z ≤ 1,50) = 0,9332 − 0,0668 = 0,8664.",
+       "seiten": [
+        2
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-A1-w1-a1",
+         "typ": "tabelle",
+         "kontext": "Z ~ N(0, 1). Aus der Tabelle: Φ(1,50) = 0,9332.",
+         "frage": "Ergänze.",
+         "kopf": [
+          "gesucht",
+          "Wahrscheinlichkeit"
+         ],
+         "zeilen": [
+          [
+           "P(Z ≤ 1,50)",
+           {
+            "akzeptiert": [
+             "0,9332"
+            ]
+           }
+          ],
+          [
+           "P(Z ≥ 1,50)",
+           {
+            "akzeptiert": [
+             "0,0668"
+            ]
+           }
+          ],
+          [
+           "P(Z ≤ −1,50)",
+           {
+            "akzeptiert": [
+             "0,0668"
+            ]
+           }
+          ],
+          [
+           "P(−1,50 ≤ Z ≤ 1,50)",
+           {
+            "akzeptiert": [
+             "0,8664"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s8-A1-w1-a2",
+         "typ": "single",
+         "kontext": "Z ~ N(0, 1).",
+         "frage": "Warum ist P(Z ≥ 1,50) genauso groß wie P(Z ≤ −1,50)?",
+         "richtig": [
+          "Weil die Dichte der N(0, 1) symmetrisch um 0 ist."
+         ],
+         "falsch": [
+          "Weil beide Flächen links von 0 liegen.",
+          "Weil Φ(1,50) = 0,5 ist.",
+          "Das ist nur zufällig so."
+         ]
+        },
+        {
+         "id": "stat2-s8-A1-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Z ~ N(0, 1). Aus der Tabelle: Φ(1,50) = 0,9332.",
+         "frage": "Berechne P(−1,50 ≤ Z ≤ 1,50).",
+         "akzeptiert": [
+          "0,8664"
+         ],
+         "musterloesung": "0,9332 − (1 − 0,9332) = 0,9332 − 0,0668 = **0,8664**."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-A2",
+     "titel": "Was ist ein Perzentil?",
+     "wissen": [
+      {
+       "id": "stat2-s8-A2-w1",
+       "titel": "Vom empirischen zum theoretischen Perzentil",
+       "merke": "In Statistik 1 wurden **empirische** Perzentile aus der kumulierten relativen Häufigkeitsverteilung bestimmt. Im **theoretischen** Fall nutzt man die **Verteilungsfunktion**: Das **p-Perzentil x̃ₚ** ist die Realisation, für die gilt **P(X ≤ x̃ₚ) = p**.",
+       "seiten": [
+        3
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-A2-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Was ist das p-Perzentil x̃ₚ einer Zufallsvariable X?",
+          "Wie ist das p-Perzentil definiert?"
+         ],
+         "richtig": [
+          "die Realisation x̃ₚ, für die P(X ≤ x̃ₚ) = p gilt"
+         ],
+         "falsch": [
+          "die Realisation x̃ₚ, für die P(X ≥ x̃ₚ) = p gilt",
+          "die Wahrscheinlichkeit p, mit der X den Wert x annimmt",
+          "der Anteil p aller Realisationen, der über dem Erwartungswert liegt"
+         ]
+        },
+        {
+         "id": "stat2-s8-A2-w1-a2",
+         "typ": "zuordnung",
+         "frage": "Ordne zu.",
+         "paare": [
+          {
+           "links": "empirisches Perzentil (Statistik 1)",
+           "rechts": "aus der kumulierten relativen Häufigkeitsverteilung"
+          },
+          {
+           "links": "theoretisches Perzentil (Statistik 2)",
+           "rechts": "aus der Verteilungsfunktion"
+          },
+          {
+           "links": "0,1-Perzentil (empirisch)",
+           "rechts": "mindestens 10 % der Stichprobenwerte sind kleiner oder gleich"
+          }
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s8-A2-w1-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Als p-Perzentil wird diejenige Realisation x̃ₚ bezeichnet, für die gilt: P(X {} x̃ₚ) = {}.",
+         "luecken": [
+          [
+           "≤",
+           "<=",
+           "kleiner gleich"
+          ],
+          [
+           "p"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s8-A2-w1-a4",
+         "typ": "single",
+         "kontext": "Für eine Zufallsvariable X gilt P(X ≤ 12) = 0,3.",
+         "frage": "Was ist 12?",
+         "optionen": [
+          "das 0,3-Perzentil von X",
+          "das 0,7-Perzentil von X",
+          "der Erwartungswert von X",
+          "die Wahrscheinlichkeit P(X = 0,3)"
+         ],
+         "loesung": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-A3",
+     "titel": "Perzentile ablesen",
+     "wissen": [
+      {
+       "id": "stat2-s8-A3-w1",
+       "titel": "p in den Zellen suchen",
+       "merke": "Für das p-Perzentil der N(0, 1) sucht man **p in den Zellen** der Tabelle und liest das **Perzentil an den Rändern** ab: z̃₀,₅₀₈₀ = 0,02. Steht p nicht genau drin, wählt man einen Wert **zwischen** den Nachbarn: z̃₀,₅₁ ≈ 0,025 (zwischen 0,02 und 0,03).",
+       "seiten": [
+        4,
+        5,
+        6
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-A3-w1-a1",
+         "typ": "single",
+         "frage": "Wie bestimmt man ein p-Perzentil der N(0, 1) mit der Tabelle?",
+         "richtig": [
+          "Man sucht p in den Zellen und liest das Perzentil an den Tabellenrändern ab."
+         ],
+         "falsch": [
+          "Man sucht p am Rand und liest das Perzentil in der Zelle ab.",
+          "Man berechnet 1 − p und liest es am Rand ab.",
+          "Man teilt p durch die Standardabweichung."
+         ]
+        },
+        {
+         "id": "stat2-s8-A3-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ausschnitt N(0,1)-Tabelle, Zeile 1,8: Spalte 0,03 → 0,9664; Spalte 0,04 → 0,9671; Spalte 0,05 → 0,9678.",
+         "frage": "Bestimme z̃₀,₉₆₇₁.",
+         "akzeptiert": [
+          "1,84"
+         ],
+         "musterloesung": "0,9671 steht in Zeile 1,8, Spalte 0,04: **z̃₀,₉₆₇₁ = 1,84**."
+        },
+        {
+         "id": "stat2-s8-A3-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ausschnitt N(0,1)-Tabelle, Zeile 0,0: Spalte 0,02 → 0,5080; Spalte 0,03 → 0,5120.",
+         "frage": "Bestimme z̃₀,₅₁ (der Wert steht nicht genau in der Tabelle).",
+         "akzeptiert": [
+          "0,025"
+         ],
+         "musterloesung": "0,51 liegt zwischen 0,5080 (z = 0,02) und 0,5120 (z = 0,03): **z̃₀,₅₁ ≈ 0,025**."
+        },
+        {
+         "id": "stat2-s8-A3-w1-a4",
+         "typ": "tabelle",
+         "kontext": "Werte aus der N(0,1)-Tabelle: Φ(0) = 0,5000; Φ(0,52) = 0,6985; Φ(0,67) = 0,7486; Φ(0,68) = 0,7517; Φ(1,96) = 0,9750; Φ(2,16) = 0,9846.",
+         "frage": "Bestimme die Perzentile.",
+         "kopf": [
+          "p",
+          "z̃ₚ"
+         ],
+         "zeilen": [
+          [
+           "0,9846",
+           {
+            "akzeptiert": [
+             "2,16"
+            ]
+           }
+          ],
+          [
+           "0,6985",
+           {
+            "akzeptiert": [
+             "0,52"
+            ]
+           }
+          ],
+          [
+           "0,5",
+           {
+            "akzeptiert": [
+             "0"
+            ]
+           }
+          ],
+          [
+           "0,975",
+           {
+            "akzeptiert": [
+             "1,96"
+            ]
+           }
+          ],
+          [
+           "0,75",
+           {
+            "akzeptiert": [
+             "0,675",
+             "0,67",
+             "0,68"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s8-A3-w1-a5",
+         "typ": "single",
+         "frage": "Was bedeutet z̃₀,₅₀₈₀ = 0,02?",
+         "richtig": [
+          "Den Wert 0,02 oder einen kleineren realisiert eine N(0,1)-verteilte ZV mit Wahrscheinlichkeit 0,5080."
+         ],
+         "falsch": [
+          "Den Wert 0,5080 oder einen kleineren realisiert sie mit Wahrscheinlichkeit 0,02.",
+          "Mit Wahrscheinlichkeit 0,02 liegt die Realisation über 0,5080.",
+          "P(Z = 0,02) = 0,5080."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-A4",
+     "titel": "Perzentile unter 0,5",
+     "wissen": [
+      {
+       "id": "stat2-s8-A4-w1",
+       "titel": "z̃ₚ = −z̃₁₋ₚ",
+       "merke": "Die Tabelle enthält nur Wahrscheinlichkeiten **ab 0,5**. Für **p < 0,5** nutzt man die Symmetrie: **z̃ₚ = −z̃₁₋ₚ**. Beispiel: z̃₀,₄₉₂₀ = −z̃₀,₅₀₈₀ = −0,02.",
+       "seiten": [
+        7
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-A4-w1-a1",
+         "typ": "single",
+         "frage": "Wie bestimmt man ein p-Perzentil der N(0, 1) für p < 0,5?",
+         "optionen": [
+          "z̃ₚ = −z̃₁₋ₚ",
+          "z̃ₚ = 1 − z̃ₚ",
+          "z̃ₚ = z̃₁₋ₚ",
+          "Das ist nicht möglich."
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s8-A4-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ausschnitt N(0,1)-Tabelle, Zeile 1,1: Spalte 0,07 → 0,8790; Spalte 0,08 → 0,8810; Spalte 0,09 → 0,8830.",
+         "frage": "Bestimme z̃₀,₁₁₉₀.",
+         "akzeptiert": [
+          "−1,18",
+          "-1,18"
+         ],
+         "musterloesung": "z̃₀,₁₁₉₀ = −z̃₀,₈₈₁₀ = **−1,18**."
+        },
+        {
+         "id": "stat2-s8-A4-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Werte aus der N(0,1)-Tabelle: Φ(0,12) = 0,5478; Φ(2,16) = 0,9846.",
+         "frage": "Bestimme z̃₀,₄₅₂₂.",
+         "akzeptiert": [
+          "−0,12",
+          "-0,12"
+         ],
+         "musterloesung": "z̃₀,₄₅₂₂ = −z̃₀,₅₄₇₈ = **−0,12**."
+        },
+        {
+         "id": "stat2-s8-A4-w1-a4",
+         "typ": "reihenfolge",
+         "frage": "Bringe die Schritte zur Bestimmung von z̃₀,₀₁₅₄ in die richtige Reihenfolge.",
+         "elemente": [
+          "Erkennen: p = 0,0154 ist kleiner als 0,5",
+          "1 − p bilden: 0,9846",
+          "0,9846 in den Tabellenzellen suchen: z = 2,16",
+          "Vorzeichen umdrehen: z̃₀,₀₁₅₄ = −2,16"
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s8-A4-w2",
+       "titel": "Perzentile inhaltlich deuten",
+       "merke": "**z̃₀,₀₁₅₄ = −2,16** heißt: Mit **1,54 %** Wahrscheinlichkeit nimmt eine N(0,1)-verteilte ZV **höchstens** den Wert −2,16 an (liegt unterhalb von −2,16).",
+       "seiten": [
+        8
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-A4-w2-a1",
+         "typ": "single",
+         "frage": "Was besagt z̃₀,₀₁₅₄ = −2,16 inhaltlich?",
+         "richtig": [
+          "Mit 1,54 % Wahrscheinlichkeit liegt die Realisation einer N(0,1)-verteilten ZV höchstens bei −2,16."
+         ],
+         "falsch": [
+          "Mit 1,54 % Wahrscheinlichkeit liegt die Realisation über −2,16.",
+          "Die Realisation ist mit 2,16 % Wahrscheinlichkeit gleich −0,0154.",
+          "1,54 % der Realisationen sind genau −2,16."
+         ]
+        },
+        {
+         "id": "stat2-s8-A4-w2-a2",
+         "typ": "kurzfrage",
+         "frage": "z̃₀,₄₅₂₂ = −0,12. Mit welcher Wahrscheinlichkeit (in Prozent) liegt eine N(0,1)-verteilte Realisation höchstens bei −0,12?",
+         "akzeptiert": [
+          "45,22",
+          "45,22 %",
+          "0,4522"
+         ],
+         "musterloesung": "**45,22 %**."
+        },
+        {
+         "id": "stat2-s8-A4-w2-a3",
+         "typ": "offen",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Werte aus der Tabelle: Φ(1,96) = 0,975.",
+         "frage": "Welchen Messwert erreicht ein zufällig ausgewähltes Brett mit einer Wahrscheinlichkeit von 97,5 % höchstens? Was bedeutet das inhaltlich?",
+         "kernpunkte": [
+          "gesucht z̃₀,₉₇₅ = 1,96",
+          "mit 97,5 % ist ein Brett höchstens 1,96 cm zu lang",
+          "nur 2,5 % der Bretter sind mehr als 1,96 cm zu lang"
+         ],
+         "musterloesung": "Gesucht ist das 0,975-Perzentil: z̃₀,₉₇₅ = 1,96. Ein zufällig ausgewähltes Brett ist mit 97,5 % Wahrscheinlichkeit höchstens 1,96 cm länger als die Norm; nur 2,5 % der Bretter sind mehr als 1,96 cm zu lang."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-A5",
+     "titel": "Perzentile zum Merken",
+     "wissen": [
+      {
+       "id": "stat2-s8-A5-w1",
+       "titel": "1,65 – 1,96 – 2,33 – 2,58",
+       "merke": "Diese Perzentile der N(0, 1) lohnt es sich zu merken: **z̃₀,₉₅ = 1,65**, **z̃₀,₉₇₅ = 1,96**, **z̃₀,₉₉ = 2,33**, **z̃₀,₉₉₅ = 2,58** – und spiegelbildlich z̃₀,₀₅ = −1,65, z̃₀,₀₂₅ = −1,96, z̃₀,₀₁ = −2,33, z̃₀,₀₀₅ = −2,58.",
+       "seiten": [
+        9
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-A5-w1-a1",
+         "typ": "zuordnung",
+         "frage": "Ordne die Perzentile der N(0, 1) zu.",
+         "paare": [
+          {
+           "links": "z̃₀,₉₅",
+           "rechts": "1,65"
+          },
+          {
+           "links": "z̃₀,₉₇₅",
+           "rechts": "1,96"
+          },
+          {
+           "links": "z̃₀,₉₉",
+           "rechts": "2,33"
+          },
+          {
+           "links": "z̃₀,₉₉₅",
+           "rechts": "2,58"
+          },
+          {
+           "links": "z̃₀,₀₂₅",
+           "rechts": "−1,96"
+          },
+          {
+           "links": "z̃₀,₀₅",
+           "rechts": "−1,65"
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s8-A5-w1-a2",
+         "typ": "kurzfrage",
+         "frage": "Wie groß ist z̃₀,₉₇₅ der Standardnormalverteilung?",
+         "akzeptiert": [
+          "1,96"
+         ],
+         "musterloesung": "**1,96**."
+        },
+        {
+         "id": "stat2-s8-A5-w1-a3",
+         "typ": "kurzfrage",
+         "frage": "Wie groß ist z̃₀,₀₁ der Standardnormalverteilung?",
+         "akzeptiert": [
+          "−2,33",
+          "-2,33"
+         ],
+         "musterloesung": "z̃₀,₀₁ = −z̃₀,₉₉ = **−2,33**."
+        },
+        {
+         "id": "stat2-s8-A5-w1-a4",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken (N(0, 1)).",
+         "text": "z̃₀,₉₅ = {}, z̃₀,₉₉₅ = {}, z̃₀,₀₂₅ = {}.",
+         "luecken": [
+          [
+           "1,65"
+          ],
+          [
+           "2,58"
+          ],
+          [
+           "−1,96",
+           "-1,96"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-A-mix1",
+     "titel": "Mix: Perzentile",
+     "mix": [
+      "stat2-s8-A1",
+      "stat2-s8-A2",
+      "stat2-s8-A3",
+      "stat2-s8-A4",
+      "stat2-s8-A5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s8-B",
+   "titel": "Realisationsbereiche der Standardnormalverteilung",
+   "farbe": 170,
+   "level": [
+    {
+     "id": "stat2-s8-B1",
+     "titel": "Das 95-%-Intervall",
+     "wissen": [
+      {
+       "id": "stat2-s8-B1-w1",
+       "titel": "[−1,96; 1,96]",
+       "merke": "Mit Wahrscheinlichkeit **0,95** liegt z in einem um 0 symmetrischen Intervall, mit **0,05 außerhalb**: je **0,025 unterhalb und oberhalb**. Untere Grenze = 0,025-Perzentil, obere = 0,975-Perzentil: **[z̃₀,₀₂₅; z̃₀,₉₇₅] = [−1,96; 1,96]**.",
+       "seiten": [
+        10
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-B1-w1-a1",
+         "typ": "single",
+         "frage": "In welchem um 0 symmetrischen Intervall liegt die Realisation von Z ~ N(0, 1) mit Wahrscheinlichkeit 0,95?",
+         "optionen": [
+          "[−1,96; 1,96]",
+          "[−1,65; 1,65]",
+          "[−2,58; 2,58]",
+          "[−0,95; 0,95]"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s8-B1-w1-a2",
+         "typ": "reihenfolge",
+         "frage": "Bringe die Überlegung für das 95-%-Intervall in die richtige Reihenfolge.",
+         "elemente": [
+          "Mit 0,95 innen, also mit 0,05 außerhalb",
+          "Wegen der Symmetrie je 0,025 unten und oben",
+          "Untere Grenze: 0,025-Perzentil, obere Grenze: 0,975-Perzentil",
+          "Intervall: [−1,96; 1,96]"
+         ]
+        },
+        {
+         "id": "stat2-s8-B1-w1-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Liegt z mit Wahrscheinlichkeit 0,95 im Intervall, liegt es mit {} außerhalb, wegen der Symmetrie je {} unterhalb und oberhalb. Die obere Grenze ist das {}-Perzentil.",
+         "luecken": [
+          [
+           "0,05"
+          ],
+          [
+           "0,025"
+          ],
+          [
+           "0,975"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-B2",
+     "titel": "Intervall für beliebiges p",
+     "wissen": [
+      {
+       "id": "stat2-s8-B2-w1",
+       "titel": "α = 1 − p, Grenzen z̃α/2 und z̃1−α/2",
+       "merke": "Allgemein: Mit Wahrscheinlichkeit p im Intervall, mit **α = 1 − p** außerhalb, je **α/2** unten und oben. Intervall: **[z̃α/2; z̃1−α/2] = [−z̃1−α/2; z̃1−α/2]**. Beispiele: 90 % → ±1,65; 99 % → ±2,58.",
+       "seiten": [
+        11
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-B2-w1-a1",
+         "typ": "single",
+         "frage": "Welche obere Grenze hat das um 0 symmetrische Intervall, in dem Z ~ N(0, 1) mit Wahrscheinlichkeit p liegt?",
+         "optionen": [
+          "z̃1−α/2 mit α = 1 − p",
+          "z̃p",
+          "z̃α mit α = 1 − p",
+          "z̃1−p"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s8-B2-w1-a2",
+         "typ": "kurzfrage",
+         "frage": "In welchem um 0 symmetrischen Intervall liegt Z ~ N(0, 1) mit Wahrscheinlichkeit 0,99? Gib die obere Grenze an.",
+         "akzeptiert": [
+          "2,58"
+         ],
+         "musterloesung": "α = 0,01, α/2 = 0,005: [−z̃₀,₉₉₅; z̃₀,₉₉₅] = [−2,58; **2,58**]."
+        },
+        {
+         "id": "stat2-s8-B2-w1-a3",
+         "typ": "kurzfrage",
+         "frage": "In welchem um 0 symmetrischen Intervall liegt Z ~ N(0, 1) mit Wahrscheinlichkeit 0,90? Gib die obere Grenze an.",
+         "akzeptiert": [
+          "1,65"
+         ],
+         "musterloesung": "α = 0,1, α/2 = 0,05: [−z̃₀,₉₅; z̃₀,₉₅] = [−1,65; **1,65**]."
+        },
+        {
+         "id": "stat2-s8-B2-w1-a4",
+         "typ": "tabelle",
+         "frage": "Ergänze (symmetrisches Intervall um 0 für Z ~ N(0, 1)).",
+         "kopf": [
+          "p",
+          "α",
+          "obere Grenze"
+         ],
+         "zeilen": [
+          [
+           "0,95",
+           {
+            "akzeptiert": [
+             "0,05"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "1,96"
+            ]
+           }
+          ],
+          [
+           "0,99",
+           {
+            "akzeptiert": [
+             "0,01"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "2,58"
+            ]
+           }
+          ],
+          [
+           "0,90",
+           {
+            "akzeptiert": [
+             "0,1",
+             "0,10"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "1,65"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-B3",
+     "titel": "Bretter aus dem Baumarkt",
+     "wissen": [
+      {
+       "id": "stat2-s8-B3-w1",
+       "titel": "Wahrscheinlichkeiten und Bereiche deuten",
+       "merke": "Bretter: Abweichung vom Normwert (cm) ~ N(0, 1), negativ = zu kurz. P(Z ≤ −0,7) = 1 − 0,7580 = 0,2420 (gut 24 % sind mindestens 0,7 cm zu kurz). P(Z ≥ 1,5) = 0,0668. P(0,3 ≤ Z ≤ 1,0) = 0,8413 − 0,6179 = 0,2234. 80-%-Bereich: [−1,28; 1,28].",
+       "seiten": [
+        1,
+        2
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s8-B3-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Tabelle: Φ(0,7) = 0,7580.",
+         "frage": "Mit welcher Wahrscheinlichkeit hat ein zufällig ausgewähltes Brett einen Messwert von maximal −0,7 cm?",
+         "akzeptiert": [
+          "0,2420",
+          "0,242",
+          "24,2 %"
+         ],
+         "musterloesung": "P(Z ≤ −0,7) = 1 − 0,7580 = **0,2420**: Gut 24 % der Bretter sind mindestens 0,7 cm zu kurz."
+        },
+        {
+         "id": "stat2-s8-B3-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Tabelle: Φ(0,3) = 0,6179; Φ(1,0) = 0,8413.",
+         "frage": "Wie groß ist die Wahrscheinlichkeit, dass der Messwert mindestens 0,3 cm und maximal 1,0 cm beträgt?",
+         "akzeptiert": [
+          "0,2234",
+          "22,34 %"
+         ],
+         "musterloesung": "0,8413 − 0,6179 = **0,2234**: Etwa 22 % der Bretter sind zwischen 0,3 und 1,0 cm zu lang."
+        },
+        {
+         "id": "stat2-s8-B3-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Tabelle: Φ(0,51) = 0,6950; Φ(0,52) = 0,6985; Φ(0,53) = 0,7019.",
+         "frage": "Welchen Messwert überschreitet ein zufällig ausgewähltes Brett mit einer Wahrscheinlichkeit von 30,15 % mindestens?",
+         "akzeptiert": [
+          "0,52"
+         ],
+         "musterloesung": "P(Z ≥ z) = 0,3015 → Φ(z) = 0,6985 → **z = 0,52**: Mit 30,15 % ist ein Brett mindestens 0,52 cm zu lang."
+        },
+        {
+         "id": "stat2-s8-B3-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt. Tabelle: Φ(1,28) = 0,8997; Φ(1,29) = 0,9015.",
+         "frage": "In welchem um den Erwartungswert symmetrischen Intervall liegt der Messwert mit 80 % Wahrscheinlichkeit? Gib die obere Grenze an.",
+         "akzeptiert": [
+          "1,28",
+          "1,285",
+          "1,29"
+         ],
+         "musterloesung": "α = 0,2, α/2 = 0,1: obere Grenze z̃₀,₉ ≈ **1,28**; Intervall [−1,28; 1,28]. 80 % der Bretter weichen höchstens etwa 1,28 cm von der Norm ab."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-B-mix1",
+     "titel": "Mix: Realisationsbereiche",
+     "mix": [
+      "stat2-s8-B1",
+      "stat2-s8-B2",
+      "stat2-s8-B3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s8-C",
+   "titel": "Die allgemeine Normalverteilung",
+   "farbe": 60,
+   "level": [
+    {
+     "id": "stat2-s8-C1",
+     "titel": "Ein Modell für komplex determinierte Merkmale",
+     "wissen": [
+      {
+       "id": "stat2-s8-C1-w1",
+       "titel": "Warum Normalverteilung?",
+       "merke": "Viele **stetige** Merkmale haben eine annähernd **symmetrische, glockenförmige** Häufigkeitsverteilung, besonders wenn sie von verschiedenen zufälligen Faktoren abhängen (**„komplexe Determination“**). Die Normalverteilung ist daher ein häufiges Modell für **stetige, komplex determinierte Merkmale**.",
+       "seiten": [
+        12
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-C1-w1-a1",
+         "typ": "single",
+         "frage": "Wofür ist die Normalverteilung ein häufig genutztes Modell?",
+         "richtig": [
+          "für die Verteilung stetiger, komplex determinierter Merkmale"
+         ],
+         "falsch": [
+          "für die Verteilung diskreter, einfach determinierter Merkmale",
+          "für die Anzahl der Zielereignisse bei n Bernoulli-Experimenten",
+          "für nominalskalierte Merkmale"
+         ]
+        },
+        {
+         "id": "stat2-s8-C1-w1-a2",
+         "typ": "begriff",
+         "frage": "Wie nennt man es, wenn Merkmalsausprägungen von verschiedenen zufälligen Faktoren abhängen?",
+         "akzeptiert": [
+          "komplexe Determination",
+          "komplex determiniert"
+         ],
+         "musterloesung": "**Komplexe Determination**."
+        },
+        {
+         "id": "stat2-s8-C1-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 8)",
+         "aussagen": [
+          {
+           "text": "Die Normalverteilung ist ein häufig genutztes Modell zur Beschreibung der Verteilung diskreter, komplex determinierter Merkmale.",
+           "richtig": false,
+           "begruendung": "Falsch: stetiger, komplex determinierter Merkmale."
+          },
+          {
+           "text": "Viele Merkmale haben in der Empirie eine annähernd symmetrische, glockenförmige Häufigkeitsverteilung.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Komplexe Determination bedeutet, dass ein Merkmal von verschiedenen zufälligen Faktoren abhängt.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s8-C1-w2",
+       "titel": "Die Parameter μ und σ²",
+       "merke": "Die Dichte der Normalverteilung hängt von zwei **Parametern** ab: **μ** (Erwartungswert) und **σ²** (Varianz). Man schreibt **X ~ N(μ, σ²)**. Die N(0, 1) ist der Spezialfall mit μ = 0 und σ² = 1.",
+       "seiten": [
+        12
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-C1-w2-a1",
+         "typ": "single",
+         "frage": "X ~ N(100, 225). Was bedeuten die Zahlen?",
+         "optionen": [
+          "Erwartungswert 100, Varianz 225",
+          "Erwartungswert 100, Standardabweichung 225",
+          "Varianz 100, Erwartungswert 225",
+          "n = 100, p₁ = 225"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s8-C1-w2-a2",
+         "typ": "kurzfrage",
+         "frage": "X ~ N(100, 225). Wie groß ist die Standardabweichung σ?",
+         "akzeptiert": [
+          "15"
+         ],
+         "musterloesung": "σ = √225 = **15**."
+        },
+        {
+         "id": "stat2-s8-C1-w2-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Die Dichte der Normalverteilung hängt von den Parametern μ, dem {}, und σ², der {}, ab. Man schreibt X ~ {}.",
+         "luecken": [
+          [
+           "Erwartungswert"
+          ],
+          [
+           "Varianz"
+          ],
+          [
+           "N(μ, σ²)",
+           "N(μ,σ²)"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-C2",
+     "titel": "μ verschiebt, σ² streckt",
+     "wissen": [
+      {
+       "id": "stat2-s8-C2-w1",
+       "titel": "Verschiebung durch den Erwartungswert",
+       "merke": "Der **Erwartungswert** ist der **Schwerpunkt** und bei der Normalverteilung das **Symmetriezentrum**; dort hat die Dichte ihr **Maximum**. Ändert sich μ (z. B. X + 4 ~ N(4, 1)), wird die Kurve **entlang der x-Achse verschoben**, ihre Form bleibt gleich.",
+       "seiten": [
+        13
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-C2-w1-a1",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 8)",
+         "aussagen": [
+          {
+           "text": "Bei der Normalverteilung ist der Erwartungswert das Symmetriezentrum der Verteilung. Hier erreicht die Dichtefunktion ihr Maximum.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Eine Veränderung des Erwartungswertes bedingt eine Verschiebung des Kurvenmaximums auf der y-Achse.",
+           "richtig": false,
+           "begruendung": "Falsch: Die Kurve wird entlang der x-Achse verschoben; die Höhe des Maximums hängt von der Varianz ab."
+          },
+          {
+           "text": "X − 2 ~ N(−2, 1), wenn X ~ N(0, 1).",
+           "richtig": true,
+           "begruendung": "Richtig: Verschiebung um 2 nach links."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s8-C2-w1-a2",
+         "typ": "single",
+         "frage": "X ~ N(0, 1). Wie unterscheidet sich die Dichte von X + 4?",
+         "richtig": [
+          "Sie ist um 4 nach rechts verschoben, die Form bleibt gleich."
+         ],
+         "falsch": [
+          "Sie ist um 4 höher.",
+          "Sie ist viermal so breit.",
+          "Sie ist um 4 nach links verschoben."
+         ]
+        },
+        {
+         "id": "stat2-s8-C2-w1-a3",
+         "typ": "single",
+         "frage": "Wo erreicht die Dichtefunktion einer Normalverteilung ihr Maximum?",
+         "optionen": [
+          "beim Erwartungswert μ",
+          "bei μ + σ",
+          "bei 0, unabhängig von μ",
+          "bei μ − 2σ"
+         ],
+         "loesung": 0
+        }
+       ]
+      },
+      {
+       "id": "stat2-s8-C2-w2",
+       "titel": "Streckung und Stauchung durch die Varianz",
+       "merke": "Die **Varianz** bestimmt die Streuung: **Je größer σ², desto breiter** die Dichte; damit die Fläche 1 bleibt, wird das **Maximum geringer**. Bei **kleinerer Varianz** ist die Kurve **schmaler und höher**.",
+       "seiten": [
+        14
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-C2-w2-a1",
+         "typ": "beispiel",
+         "frage": "Breiter und flacher oder schmaler und höher als N(0, 1)?",
+         "kategorien": [
+          "breiter und flacher",
+          "schmaler und höher"
+         ],
+         "items": [
+          {
+           "text": "N(0, 4)",
+           "kategorie": 0
+          },
+          {
+           "text": "N(0, ¼)",
+           "kategorie": 1
+          },
+          {
+           "text": "N(3, 9)",
+           "kategorie": 0
+          },
+          {
+           "text": "N(−1; 0,5)",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s8-C2-w2-a2",
+         "typ": "single",
+         "frage": "Warum wird das Maximum der Dichte geringer, wenn die Varianz steigt?",
+         "richtig": [
+          "Damit die Fläche unter der breiteren Kurve weiterhin 1 bleibt."
+         ],
+         "falsch": [
+          "Weil der Erwartungswert sinkt.",
+          "Weil die Kurve nach rechts verschoben wird.",
+          "Weil die Dichte negativ werden kann."
+         ]
+        },
+        {
+         "id": "stat2-s8-C2-w2-a3",
+         "typ": "offen",
+         "frage": "Beschreibe eine Normalverteilung, die einen höheren Erwartungswert und eine geringere Varianz hat als die Standardnormalverteilung.",
+         "kernpunkte": [
+          "Kurve nach rechts verschoben (Maximum bei μ > 0)",
+          "schmaler",
+          "höheres Maximum"
+         ],
+         "musterloesung": "Die Kurve ist nach rechts verschoben (Symmetriezentrum bei einem μ > 0), schmaler als die N(0, 1) und hat ein höheres Maximum, damit die Fläche 1 bleibt (Übungszettel 8, Aufgabe 3a)."
+        },
+        {
+         "id": "stat2-s8-C2-w2-a4",
+         "typ": "multi",
+         "frage": "X ~ N(−2, 4) im Vergleich zu N(0, 1). Was stimmt?",
+         "richtig": [
+          "Die Kurve ist nach links verschoben.",
+          "Die Kurve ist breiter.",
+          "Das Maximum ist niedriger."
+         ],
+         "falsch": [
+          "Das Maximum liegt bei 0.",
+          "Die Kurve ist schmaler."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-C3",
+     "titel": "Alle Normalverteilungen sehen gleich aus",
+     "wissen": [
+      {
+       "id": "stat2-s8-C3-w1",
+       "titel": "Achsen geschickt skalieren",
+       "merke": "Bei geschickter Skalierung sehen alle Normalverteilungsdichten **identisch** aus: In der **Mitte der x-Achse liegt μ**, **eine Einheit = σ**, das **Maximum auf der y-Achse ist 0,4/σ**, eine sinnvolle y-Einheit ist 0,1/σ.",
+       "seiten": [
+        15
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-C3-w1-a1",
+         "typ": "single",
+         "frage": "Was entspricht bei geschickter Skalierung einer Einheit auf der x-Achse?",
+         "optionen": [
+          "der Standardabweichung σ",
+          "der Varianz σ²",
+          "dem Erwartungswert μ",
+          "dem Wert 0,4"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s8-C3-w1-a2",
+         "typ": "kurzfrage",
+         "frage": "X ~ N(50, 100). Wie hoch ist das Maximum der Dichtefunktion?",
+         "akzeptiert": [
+          "0,04",
+          "0,4/10"
+         ],
+         "musterloesung": "σ = 10, Maximum 0,4/σ = **0,04**."
+        },
+        {
+         "id": "stat2-s8-C3-w1-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Wählt man die Achsen geschickt, sehen alle Normalverteilungen gleich aus: In der Mitte der x-Achse liegt der {}, eine Einheit auf der x-Achse entspricht {}, und das Maximum auf der y-Achse ist 0,4/σ.",
+         "luecken": [
+          [
+           "Erwartungswert",
+           "μ"
+          ],
+          [
+           "σ",
+           "der Standardabweichung",
+           "Standardabweichung"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-C4",
+     "titel": "Sigma-Umgebungen",
+     "wissen": [
+      {
+       "id": "stat2-s8-C4-w1",
+       "titel": "68,3 % – 95,4 % – 99,7 %",
+       "merke": "Für **jede** normalverteilte ZV gilt: **P(μ − 1σ < X < μ + 1σ) = 0,683**, **P(μ − 2σ < X < μ + 2σ) = 0,954**, **P(μ − 3σ < X < μ + 3σ) = 0,997**.",
+       "seiten": [
+        16
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-C4-w1-a1",
+         "typ": "zuordnung",
+         "frage": "Ordne die Sigma-Umgebungen zu.",
+         "paare": [
+          {
+           "links": "μ ± 1σ",
+           "rechts": "0,683"
+          },
+          {
+           "links": "μ ± 2σ",
+           "rechts": "0,954"
+          },
+          {
+           "links": "μ ± 3σ",
+           "rechts": "0,997"
+          }
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s8-C4-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "IQ-Werte sind N(100, 225)-verteilt.",
+         "frage": "Mit welcher Wahrscheinlichkeit liegt der IQ einer zufällig ausgewählten Person zwischen 85 und 115?",
+         "akzeptiert": [
+          "0,683",
+          "68,3 %"
+         ],
+         "musterloesung": "σ = 15, also μ ± 1σ: **0,683**."
+        },
+        {
+         "id": "stat2-s8-C4-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "IQ-Werte sind N(100, 225)-verteilt.",
+         "frage": "Wie groß ist P(70 < X < 130)?",
+         "akzeptiert": [
+          "0,954",
+          "95,4 %"
+         ],
+         "musterloesung": "70 und 130 sind μ ± 2σ: **0,954**."
+        },
+        {
+         "id": "stat2-s8-C4-w1-a4",
+         "typ": "single",
+         "frage": "Für welche Zufallsvariablen gelten die Sigma-Umgebungen 0,683 / 0,954 / 0,997?",
+         "richtig": [
+          "für jede normalverteilte Zufallsvariable"
+         ],
+         "falsch": [
+          "nur für die Standardnormalverteilung",
+          "für jede stetige Zufallsvariable",
+          "nur für Binomialverteilungen"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-C-mix1",
+     "titel": "Mix: Normalverteilung",
+     "mix": [
+      "stat2-s8-C1",
+      "stat2-s8-C2",
+      "stat2-s8-C3",
+      "stat2-s8-C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s8-D",
+   "titel": "Wahrscheinlichkeiten normalverteilter Zufallsvariablen",
+   "farbe": 0,
+   "level": [
+    {
+     "id": "stat2-s8-D1",
+     "titel": "Die z-Transformation",
+     "wissen": [
+      {
+       "id": "stat2-s8-D1-w1",
+       "titel": "Z = (X − μ)/σ",
+       "merke": "Bei der **z-Transformation** zieht man zuerst den **Erwartungswert ab** und **teilt dann durch die Standardabweichung**: **Z = (X − μ)/σ**. Sie überführt X ~ N(μ, σ²) in **Z ~ N(0, 1)**. Es gilt **P(X ≤ x) = P(Z ≤ (x − μ)/σ)**.",
+       "seiten": [
+        17
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-D1-w1-a1",
+         "typ": "reihenfolge",
+         "frage": "Bringe die Schritte der z-Transformation in die richtige Reihenfolge.",
+         "elemente": [
+          "Erwartungswert μ abziehen",
+          "durch die Standardabweichung σ teilen"
+         ]
+        },
+        {
+         "id": "stat2-s8-D1-w1-a2",
+         "typ": "single",
+         "frage": "In welche Verteilung überführt die z-Transformation eine N(μ, σ²)-verteilte Zufallsvariable?",
+         "optionen": [
+          "N(0, 1)",
+          "N(μ, 1)",
+          "N(0, σ²)",
+          "Bin(1; 0,5)"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s8-D1-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 8)",
+         "aussagen": [
+          {
+           "text": "Eine Normalverteilung lässt sich nicht in eine Standardnormalverteilung überführen.",
+           "richtig": false,
+           "begruendung": "Falsch: Mit der z-Transformation Z = (X − μ)/σ wird X ~ N(μ, σ²) zu Z ~ N(0, 1)."
+          },
+          {
+           "text": "P(X ≤ x) = P(Z ≤ (x − μ)/σ).",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Bei der z-Transformation teilt man durch die Varianz.",
+           "richtig": false,
+           "begruendung": "Falsch: durch die Standardabweichung σ."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s8-D1-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(4, 9).",
+         "frage": "Welchen z-Wert hat x = 10?",
+         "akzeptiert": [
+          "2"
+         ],
+         "musterloesung": "σ = 3: (10 − 4)/3 = **2**."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-D2",
+     "titel": "Vorgehen am IQ-Beispiel",
+     "wissen": [
+      {
+       "id": "stat2-s8-D2-w1",
+       "titel": "Erst transformieren, dann Tabelle",
+       "merke": "Wahrscheinlichkeiten einer N(μ, σ²)-verteilten ZV bestimmt man, indem man **zuerst z-transformiert** und dann in der **N(0,1)-Tabelle** abliest. IQ ~ N(100, 225): P(X ≤ 95) = Φ((95 − 100)/15) = Φ(−0,33) = 1 − 0,6293 = **0,3707**.",
+       "seiten": [
+        18
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-D2-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "IQ-Werte sind N(100, 225)-verteilt. Aus der N(0,1)-Tabelle: Φ(0,33) = 0,6293; Φ(0,67) = 0,7486.",
+         "frage": "Wie wahrscheinlich ist es, dass eine zufällig ausgewählte Person einen IQ von weniger als 95 hat?",
+         "akzeptiert": [
+          "0,3707"
+         ],
+         "musterloesung": "z = (95 − 100)/15 = −0,33; Φ(−0,33) = 1 − 0,6293 = **0,3707**."
+        },
+        {
+         "id": "stat2-s8-D2-w1-a2",
+         "typ": "reihenfolge",
+         "frage": "Bringe den Rechenweg für P(X ≤ x) bei X ~ N(μ, σ²) in die richtige Reihenfolge.",
+         "elemente": [
+          "σ aus der Varianz bestimmen (Wurzel ziehen)",
+          "z = (x − μ)/σ berechnen",
+          "Φ(z) in der N(0,1)-Tabelle ablesen (bei negativem z: 1 − Φ(|z|))",
+          "Ergebnis inhaltlich deuten"
+         ]
+        },
+        {
+         "id": "stat2-s8-D2-w1-a3",
+         "typ": "fehler",
+         "frage": "Hier steckt ein typischer Fehler.",
+         "segmente": [
+          {
+           "text": "X ~ N(100, 225). Gesucht ist P(X ≤ 95)."
+          },
+          {
+           "text": " z = (95 − 100)/225 = −0,02.",
+           "fehler": true,
+           "korrektur": " z = (95 − 100)/15 = −0,33 (durch σ = √225 = 15 teilen, nicht durch die Varianz)."
+          },
+          {
+           "text": " Dann liest man Φ(z) in der Tabelle ab."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s8-D2-w1-a4",
+         "typ": "single",
+         "frage": "Warum transformiert man eine N(μ, σ²)-verteilte Zufallsvariable vor dem Ablesen?",
+         "richtig": [
+          "Weil nur die Verteilungsfunktion der N(0, 1) tabelliert ist."
+         ],
+         "falsch": [
+          "Weil sich sonst der Erwartungswert ändert.",
+          "Weil N(μ, σ²) keine Dichte hat.",
+          "Weil die Wahrscheinlichkeiten sonst negativ wären."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-D3",
+     "titel": "Üben mit verschiedenen Normalverteilungen",
+     "wissen": [
+      {
+       "id": "stat2-s8-D3-w1",
+       "titel": "P(X ≤ x) und P(X ≥ x)",
+       "merke": "Beispiele: X ~ N(1000, 40 000): P(X ≤ 1280) = Φ(1,4) = 0,9192. X ~ N(100, 2500): P(X ≤ −22,5) = Φ(−2,45) = 0,0071. X ~ N(50, 100): P(X ≥ 76,8) = 1 − Φ(2,68) = 0,0037. X ~ N(−10, 100): P(X ≥ −41,9) = Φ(3,19) = 0,9993.",
+       "seiten": [
+        19
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-D3-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(1000, 40 000). Aus der N(0,1)-Tabelle: Φ(1,4) = 0,9192; Φ(0,7) = 0,7580.",
+         "frage": "Berechne P(X ≤ 1280).",
+         "akzeptiert": [
+          "0,9192"
+         ],
+         "musterloesung": "σ = 200; z = 280/200 = 1,4; Φ(1,4) = **0,9192**."
+        },
+        {
+         "id": "stat2-s8-D3-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(100, 2500). Aus der N(0,1)-Tabelle: Φ(2,45) = 0,9929; Φ(1,23) = 0,8907.",
+         "frage": "Berechne P(X ≤ −22,5).",
+         "akzeptiert": [
+          "0,0071"
+         ],
+         "musterloesung": "σ = 50; z = (−22,5 − 100)/50 = −2,45; 1 − 0,9929 = **0,0071**."
+        },
+        {
+         "id": "stat2-s8-D3-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(50, 100). Aus der N(0,1)-Tabelle: Φ(2,68) = 0,9963; Φ(0,27) = 0,6064.",
+         "frage": "Berechne P(X ≥ 76,8).",
+         "akzeptiert": [
+          "0,0037"
+         ],
+         "musterloesung": "σ = 10; z = 26,8/10 = 2,68; 1 − 0,9963 = **0,0037**."
+        },
+        {
+         "id": "stat2-s8-D3-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(−10, 100). Aus der N(0,1)-Tabelle: Φ(3,19) = 0,9993; Φ(0,32) = 0,6255.",
+         "frage": "Berechne P(X ≥ −41,9).",
+         "akzeptiert": [
+          "0,9993"
+         ],
+         "musterloesung": "σ = 10; z = (−41,9 + 10)/10 = −3,19; P(Z ≥ −3,19) = Φ(3,19) = **0,9993**."
+        },
+        {
+         "id": "stat2-s8-D3-w1-a5",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(10, 144). Aus der N(0,1)-Tabelle: Φ(1,41) = 0,9207; Φ(1,42) = 0,9222.",
+         "frage": "Berechne P(X ≥ 27). (z auf zwei Nachkommastellen runden)",
+         "akzeptiert": [
+          "0,0778"
+         ],
+         "musterloesung": "σ = 12; z = 17/12 ≈ 1,42; 1 − 0,9222 = **0,0778**."
+        }
+       ]
+      },
+      {
+       "id": "stat2-s8-D3-w2",
+       "titel": "Intervalle bei N(μ, σ²)",
+       "merke": "Für Intervalle beide Grenzen transformieren: X ~ N(100, 225): **P(70 ≤ X ≤ 145) = Φ(3) − Φ(−2) = 0,9987 − 0,0228 = 0,9759**; **P(X ≤ 55 oder X ≥ 130) = Φ(−3) + (1 − Φ(2)) = 0,0013 + 0,0228 = 0,0241**.",
+       "seiten": [
+        19
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s8-D3-w2-a1",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(100, 225). Aus der N(0,1)-Tabelle: Φ(2) = 0,9772; Φ(3) = 0,9987.",
+         "frage": "Berechne P(70 ≤ X ≤ 145).",
+         "akzeptiert": [
+          "0,9759"
+         ],
+         "musterloesung": "z-Werte −2 und 3: Φ(3) − Φ(−2) = 0,9987 − (1 − 0,9772) = **0,9759**."
+        },
+        {
+         "id": "stat2-s8-D3-w2-a2",
+         "typ": "kurzfrage",
+         "kontext": "X ~ N(100, 225). Aus der N(0,1)-Tabelle: Φ(2) = 0,9772; Φ(3) = 0,9987.",
+         "frage": "Berechne P(X ≤ 55 oder X ≥ 130).",
+         "akzeptiert": [
+          "0,0241"
+         ],
+         "musterloesung": "z-Werte −3 und 2: (1 − 0,9987) + (1 − 0,9772) = 0,0013 + 0,0228 = **0,0241**."
+        },
+        {
+         "id": "stat2-s8-D3-w2-a3",
+         "typ": "tabelle",
+         "kontext": "X ~ N(100, 225).",
+         "frage": "Berechne die z-Werte.",
+         "kopf": [
+          "x",
+          "z"
+         ],
+         "zeilen": [
+          [
+           "70",
+           {
+            "akzeptiert": [
+             "−2",
+             "-2"
+            ]
+           }
+          ],
+          [
+           "145",
+           {
+            "akzeptiert": [
+             "3"
+            ]
+           }
+          ],
+          [
+           "55",
+           {
+            "akzeptiert": [
+             "−3",
+             "-3"
+            ]
+           }
+          ],
+          [
+           "130",
+           {
+            "akzeptiert": [
+             "2"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s8-D3-w2-a4",
+         "typ": "single",
+         "frage": "Wie berechnet man P(a ≤ X ≤ b) für X ~ N(μ, σ²)?",
+         "optionen": [
+          "Φ((b − μ)/σ) − Φ((a − μ)/σ)",
+          "Φ(b) − Φ(a)",
+          "Φ((b − a)/σ)",
+          "(b − a)/σ²"
+         ],
+         "loesung": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s8-D-mix1",
+     "titel": "Mix: z-Transformation",
+     "mix": [
+      "stat2-s8-D1",
+      "stat2-s8-D2",
+      "stat2-s8-D3"
+     ]
+    }
+   ]
+  }
+ ],
+ "arbeitsblatt": {
+  "titel": "Übungszettel 8 (Sitzung 8)",
+  "aufgaben": [
+   {
+    "id": "stat2-s8-ab1",
+    "typ": "offen",
+    "ab": true,
+    "frage": "a) Bestimme die Perzentile der Standardnormalverteilung: z̃0,9671, z̃0,5000, z̃0,1190. b) Eine Zufallsvariable Z sei standardnormalverteilt mit Z ~ N(0, 1). Bestimme mithilfe der Normalverteilungstabelle die Wahrscheinlichkeiten: P(Z ≤ 1,76), P(Z ≥ 0,88), P(1,67 ≤ Z ≤ 2,39).",
+    "wissen": [
+     "stat2-s8-A3-w1",
+     "stat2-s8-A4-w1"
+    ],
+    "kernpunkte": [
+     "z̃0,9671 = 1,84",
+     "z̃0,5 = 0",
+     "z̃0,1190 = −z̃0,8810 = −1,18",
+     "P(Z ≤ 1,76) = 0,9608",
+     "P(Z ≥ 0,88) = 1 − 0,8106 = 0,1894",
+     "P(1,67 ≤ Z ≤ 2,39) = 0,9916 − 0,9525 = 0,0391"
+    ],
+    "musterloesung": "a) z̃0,9671 = 1,84 (Zeile 1,8, Spalte 0,04); z̃0,5000 = 0; z̃0,1190 = −z̃0,8810 = −1,18. b) P(Z ≤ 1,76) = 0,9608; P(Z ≥ 0,88) = 1 − 0,8106 = 0,1894; P(1,67 ≤ Z ≤ 2,39) = Φ(2,39) − Φ(1,67) = 0,9916 − 0,9525 = 0,0391. (Selbst berechnet mit der Tabelle; zu Übungszettel 8 liegt keine Musterlösung vor.)"
+   },
+   {
+    "id": "stat2-s8-ab2",
+    "typ": "offen",
+    "ab": true,
+    "frage": "In einem Baumarkt werden aus Baumstämmen Bretter gesägt. Die Abweichung der Länge der Bretter vom Normwert [in cm] sei standardnormalverteilt; ein negativer Wert bedeutet, dass das Brett zu kurz ist, ein positiver, dass es zu lang ist. a) Mit welcher Wahrscheinlichkeit erreicht ein zufällig ausgewähltes Brett einen Messwert von maximal −0,7 cm? b) … von mindestens 1,5? c) … von mindestens 0,3 cm und maximal 1,0 cm? d) Welchen Messwert erreicht ein Brett mit einer Wahrscheinlichkeit von 97,5 % höchstens? e) Welchen Messwert überschreitet ein Brett mit einer Wahrscheinlichkeit von 30,15 % mindestens? f) In welchem Intervall (symmetrisch um den Erwartungswert) liegt der Messwert mit einer Wahrscheinlichkeit von 80 %? Was bedeuten die Ergebnisse jeweils inhaltlich?",
+    "wissen": [
+     "stat2-s8-B3-w1",
+     "stat2-s8-A4-w2",
+     "stat2-s8-B2-w1"
+    ],
+    "kernpunkte": [
+     "a) 0,2420",
+     "b) 0,0668",
+     "c) 0,2234",
+     "d) z̃0,975 = 1,96",
+     "e) 0,52",
+     "f) [−1,28; 1,28]"
+    ],
+    "musterloesung": "a) P(Z ≤ −0,7) = 1 − 0,7580 = 0,2420: Gut 24 % der Bretter sind mindestens 0,7 cm zu kurz. b) P(Z ≥ 1,5) = 1 − 0,9332 = 0,0668: Etwa 6,7 % sind mindestens 1,5 cm zu lang. c) P(0,3 ≤ Z ≤ 1,0) = 0,8413 − 0,6179 = 0,2234: Etwa 22 % sind zwischen 0,3 und 1,0 cm zu lang. d) z̃0,975 = 1,96: Mit 97,5 % ist ein Brett höchstens 1,96 cm zu lang. e) P(Z ≥ z) = 0,3015 → Φ(z) = 0,6985 → z = 0,52: Mit 30,15 % ist ein Brett mindestens 0,52 cm zu lang. f) α = 0,2: [z̃0,1; z̃0,9] ≈ [−1,28; 1,28]: 80 % der Bretter weichen höchstens etwa 1,28 cm von der Norm ab. (Selbst berechnet; keine Musterlösung vorhanden.)"
+   },
+   {
+    "id": "stat2-s8-ab3",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Bestimme die folgenden Wahrscheinlichkeiten mithilfe der z-Transformation: a) X ~ N(7, 35), P(X ≤ 6,8). b) X ~ N(0,5; 25), P(X ≤ 0,67). c) X ~ N(−6, 18), P(X ≤ −7,9). d) X ~ N(10, 144), P(X ≥ 27).",
+    "wissen": [
+     "stat2-s8-D1-w1",
+     "stat2-s8-D3-w1"
+    ],
+    "kernpunkte": [
+     "a) z ≈ −0,03 → 0,4880",
+     "b) z ≈ 0,03 → 0,5120",
+     "c) z ≈ −0,45 → 0,3264",
+     "d) z ≈ 1,42 → 0,0778"
+    ],
+    "musterloesung": "a) σ = √35 ≈ 5,92; z = −0,2/5,92 ≈ −0,03; Φ(−0,03) = 1 − 0,5120 = 0,4880. b) σ = 5; z = 0,17/5 ≈ 0,03; Φ(0,03) = 0,5120. c) σ = √18 ≈ 4,24; z = −1,9/4,24 ≈ −0,45; 1 − 0,6736 = 0,3264. d) σ = 12; z = 17/12 ≈ 1,42; 1 − 0,9222 = 0,0778. (z auf zwei Nachkommastellen gerundet; selbst berechnet.)"
+   },
+   {
+    "id": "stat2-s8-ab4",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Richtig oder falsch? Begründe. 1. Bei der Normalverteilung ist der Erwartungswert das Symmetriezentrum der Verteilung. Hier erreicht die Dichtefunktion ihr Maximum. 2. Die Normalverteilung ist ein häufig genutztes Modell zur Beschreibung der Verteilung diskreter, komplex determinierter Merkmale. 3. Eine Veränderung des Erwartungswertes bedingt eine Verschiebung des Kurvenmaximums auf der y-Achse. 4. Eine Normalverteilung lässt sich nicht in eine Standardnormalverteilung überführen.",
+    "wissen": [
+     "stat2-s8-C2-w1",
+     "stat2-s8-C1-w1",
+     "stat2-s8-D1-w1"
+    ],
+    "kernpunkte": [
+     "1. richtig",
+     "2. falsch: stetiger Merkmale",
+     "3. falsch: Verschiebung entlang der x-Achse",
+     "4. falsch: z-Transformation"
+    ],
+    "musterloesung": "1. Richtig. 2. Falsch: Modell für stetige, komplex determinierte Merkmale. 3. Falsch: Ändert sich der Erwartungswert, wird die Kurve entlang der x-Achse verschoben; die Höhe des Maximums hängt von der Varianz ab. 4. Falsch: Mit der z-Transformation Z = (X − μ)/σ wird X ~ N(μ, σ²) in Z ~ N(0, 1) überführt."
+   }
+  ]
+ },
+ "probeklausur": {
+  "titel": "Probeklausur Statistik 2, Sitzung 8",
+  "bestehenProzent": 50,
+  "anzahl": 14,
+  "aufgaben": [
+   {
+    "id": "stat2-s8-pk1",
+    "typ": "single",
+    "frage": "Was ist das 0,9-Perzentil einer Zufallsvariable X?",
+    "richtig": [
+     "die Realisation x̃, für die P(X ≤ x̃) = 0,9 gilt"
+    ],
+    "falsch": [
+     "die Realisation x̃, für die P(X ≥ x̃) = 0,9 gilt",
+     "der Wert 0,9 · E(X)",
+     "die Wahrscheinlichkeit P(X = 0,9)"
+    ],
+    "wissen": [
+     "stat2-s8-A2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk2",
+    "typ": "kurzfrage",
+    "kontext": "Werte aus der N(0,1)-Tabelle: Φ(1,75) = 0,9599; Φ(1,76) = 0,9608.",
+    "frage": "Bestimme z̃₀,₉₅₉₉.",
+    "akzeptiert": [
+     "1,75"
+    ],
+    "musterloesung": "**1,75**.",
+    "wissen": [
+     "stat2-s8-A3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk3",
+    "typ": "kurzfrage",
+    "kontext": "Werte aus der N(0,1)-Tabelle: Φ(1,75) = 0,9599; Φ(1,76) = 0,9608.",
+    "frage": "Bestimme z̃₀,₀₄₀₁.",
+    "akzeptiert": [
+     "−1,75",
+     "-1,75"
+    ],
+    "musterloesung": "z̃₀,₀₄₀₁ = −z̃₀,₉₅₉₉ = **−1,75**.",
+    "wissen": [
+     "stat2-s8-A4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk4",
+    "typ": "zuordnung",
+    "frage": "Ordne zu.",
+    "paare": [
+     {
+      "links": "z̃₀,₉₅",
+      "rechts": "1,65"
+     },
+     {
+      "links": "z̃₀,₉₉",
+      "rechts": "2,33"
+     },
+     {
+      "links": "z̃₀,₉₉₅",
+      "rechts": "2,58"
+     },
+     {
+      "links": "z̃₀,₀₂₅",
+      "rechts": "−1,96"
+     }
+    ],
+    "wissen": [
+     "stat2-s8-A5-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk5",
+    "typ": "single",
+    "frage": "In welchem um 0 symmetrischen Intervall liegt Z ~ N(0, 1) mit Wahrscheinlichkeit 0,99?",
+    "optionen": [
+     "[−2,58; 2,58]",
+     "[−2,33; 2,33]",
+     "[−1,96; 1,96]",
+     "[−0,99; 0,99]"
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s8-B2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk6",
+    "typ": "lueckentext",
+    "frage": "Fülle die Lücken.",
+    "text": "Für das Intervall mit Wahrscheinlichkeit p gilt α = {}. Die untere Grenze ist das {}-Perzentil, die obere das (1 − α/2)-Perzentil.",
+    "luecken": [
+     [
+      "1 − p",
+      "1-p",
+      "1 – p"
+     ],
+     [
+      "α/2",
+      "a/2"
+     ]
+    ],
+    "wissen": [
+     "stat2-s8-B2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk7",
+    "typ": "richtigfalsch",
+    "frage": "Richtig oder falsch?",
+    "aussagen": [
+     {
+      "text": "Je größer die Varianz einer Normalverteilung, desto breiter und flacher ist ihre Dichte.",
+      "richtig": true,
+      "begruendung": "Ja: Die Fläche bleibt 1."
+     },
+     {
+      "text": "Eine Änderung des Erwartungswerts verändert die Höhe des Maximums.",
+      "richtig": false,
+      "begruendung": "Nein: Sie verschiebt die Kurve entlang der x-Achse."
+     },
+     {
+      "text": "Die Normalverteilung ist ein Modell für stetige, komplex determinierte Merkmale.",
+      "richtig": true,
+      "begruendung": "Ja."
+     },
+     {
+      "text": "P(μ − 2σ < X < μ + 2σ) = 0,683.",
+      "richtig": false,
+      "begruendung": "Nein: 0,954; 0,683 gilt für μ ± 1σ."
+     }
+    ],
+    "zeigen": 4,
+    "wissen": [
+     "stat2-s8-C2-w2",
+     "stat2-s8-C2-w1",
+     "stat2-s8-C1-w1",
+     "stat2-s8-C4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk8",
+    "typ": "kurzfrage",
+    "kontext": "X ~ N(80, 16).",
+    "frage": "Mit welcher Wahrscheinlichkeit liegt X zwischen 72 und 88?",
+    "akzeptiert": [
+     "0,954",
+     "95,4 %"
+    ],
+    "musterloesung": "σ = 4; 72 und 88 sind μ ± 2σ: **0,954**.",
+    "wissen": [
+     "stat2-s8-C4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk9",
+    "typ": "kurzfrage",
+    "kontext": "X ~ N(60, 25).",
+    "frage": "Welchen z-Wert hat x = 52?",
+    "akzeptiert": [
+     "−1,6",
+     "-1,6"
+    ],
+    "musterloesung": "σ = 5: (52 − 60)/5 = **−1,6**.",
+    "wissen": [
+     "stat2-s8-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk10",
+    "typ": "kurzfrage",
+    "kontext": "X ~ N(60, 25). Aus der N(0,1)-Tabelle: Φ(1,6) = 0,9452; Φ(0,32) = 0,6255.",
+    "frage": "Berechne P(X ≤ 52).",
+    "akzeptiert": [
+     "0,0548"
+    ],
+    "musterloesung": "z = −1,6; 1 − 0,9452 = **0,0548**.",
+    "wissen": [
+     "stat2-s8-D2-w1",
+     "stat2-s8-D3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk11",
+    "typ": "kurzfrage",
+    "kontext": "X ~ N(4, 9). Aus der N(0,1)-Tabelle: Φ(2) = 0,9772; Φ(0,67) = 0,7486.",
+    "frage": "Berechne P(X ≤ 10).",
+    "akzeptiert": [
+     "0,9772"
+    ],
+    "musterloesung": "σ = 3; z = 2; **0,9772**.",
+    "wissen": [
+     "stat2-s8-D3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk12",
+    "typ": "kurzfrage",
+    "kontext": "IQ-Werte sind N(100, 225)-verteilt. Aus der N(0,1)-Tabelle: Φ(1) = 0,8413; Φ(2) = 0,9772.",
+    "frage": "Wie wahrscheinlich ist ein IQ von mindestens 130?",
+    "akzeptiert": [
+     "0,0228"
+    ],
+    "musterloesung": "z = 2; 1 − 0,9772 = **0,0228**.",
+    "wissen": [
+     "stat2-s8-D2-w1",
+     "stat2-s8-D3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk13",
+    "typ": "single",
+    "frage": "Wie lautet die z-Transformation?",
+    "optionen": [
+     "Z = (X − μ)/σ",
+     "Z = (X − σ)/μ",
+     "Z = (X − μ)/σ²",
+     "Z = X · σ − μ"
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s8-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk14",
+    "typ": "fall",
+    "fall": "Die Füllmenge von Saftflaschen (in ml) ist N(500, 100)-verteilt. Aus der N(0,1)-Tabelle: Φ(1,5) = 0,9332; Φ(1,96) = 0,975.",
+    "frage": "Wie wahrscheinlich ist eine Flasche mit höchstens 485 ml? Unterhalb welcher Füllmenge liegen 97,5 % aller Flaschen? Erkläre deinen Rechenweg.",
+    "kernpunkte": [
+     "σ = 10",
+     "z = (485 − 500)/10 = −1,5; P = 1 − 0,9332 = 0,0668",
+     "97,5-%-Perzentil: z̃₀,₉₇₅ = 1,96",
+     "zurückrechnen: x = 500 + 1,96 · 10 = 519,6 ml"
+    ],
+    "musterloesung": "σ = √100 = 10. P(X ≤ 485): z = (485 − 500)/10 = −1,5; Φ(−1,5) = 1 − 0,9332 = 0,0668 – etwa 6,7 % der Flaschen enthalten höchstens 485 ml. 97,5 %: z̃₀,₉₇₅ = 1,96, zurück in ml: x = μ + z · σ = 500 + 1,96 · 10 = 519,6 ml. 97,5 % der Flaschen enthalten höchstens 519,6 ml.",
+    "wissen": [
+     "stat2-s8-D2-w1",
+     "stat2-s8-A5-w1",
+     "stat2-s8-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk15",
+    "typ": "offen",
+    "frage": "Erkläre, wie man das p-Perzentil der Standardnormalverteilung mit der Tabelle bestimmt, auch für p < 0,5.",
+    "kernpunkte": [
+     "p in den Zellen suchen, Perzentil am Rand ablesen",
+     "p nicht exakt vorhanden: Wert zwischen den Nachbarn wählen",
+     "p < 0,5: z̃ₚ = −z̃₁₋ₚ (Symmetrie)"
+    ],
+    "musterloesung": "Man sucht p in den Zellen der N(0,1)-Tabelle und liest das zugehörige z an den Rändern ab (Randspalte + Randzeile). Steht p nicht exakt in der Tabelle, wählt man einen Wert zwischen den beiden benachbarten z-Werten. Die Tabelle enthält nur Werte ab 0,5; für p < 0,5 nutzt man die Symmetrie: z̃ₚ = −z̃₁₋ₚ, z. B. z̃₀,₄₉₂₀ = −z̃₀,₅₀₈₀ = −0,02.",
+    "wissen": [
+     "stat2-s8-A3-w1",
+     "stat2-s8-A4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk16",
+    "typ": "beispiel",
+    "frage": "Breiter oder schmaler als N(0, 1)?",
+    "kategorien": [
+     "breiter",
+     "schmaler"
+    ],
+    "items": [
+     {
+      "text": "N(5, 16)",
+      "kategorie": 0
+     },
+     {
+      "text": "N(0; 0,25)",
+      "kategorie": 1
+     },
+     {
+      "text": "N(−3, 2)",
+      "kategorie": 0
+     },
+     {
+      "text": "N(10; 0,5)",
+      "kategorie": 1
+     }
+    ],
+    "zeigen": 4,
+    "wissen": [
+     "stat2-s8-C2-w2"
+    ]
+   },
+   {
+    "id": "stat2-s8-pk17",
+    "typ": "multi",
+    "frage": "Welche Aussagen über die z-Transformation stimmen?",
+    "richtig": [
+     "Erst wird μ abgezogen, dann durch σ geteilt.",
+     "Das Ergebnis ist N(0, 1)-verteilt.",
+     "P(X ≤ x) = Φ((x − μ)/σ)"
+    ],
+    "falsch": [
+     "Man teilt durch die Varianz.",
+     "Das Ergebnis hat die Varianz σ²."
+    ],
+    "wissen": [
+     "stat2-s8-D1-w1"
+    ]
+   }
+  ]
+ }
+}
