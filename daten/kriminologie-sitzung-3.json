@@ -573,94 +573,6 @@
          "id": "krim-s3-A",
          "level": [
             {
-               "id": "krim-s3-A0",
-               "titel": "Wie Kriminalität wahrgenommen wird",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "anzahlFalsch": 2,
-                           "anzahlRichtig": 3,
-                           "falsch": [
-                              "Kriminalität nimmt seit Jahrzehnten ab.",
-                              "Jugendliche sind heute friedlicher als früher.",
-                              "Gewalt ist heute seltener als früher."
-                           ],
-                           "frage": "Welche Annahmen zeigen Studien zur Kriminalitätswahrnehmung immer wieder?",
-                           "id": "krim-s3-A0-w1-a1",
-                           "richtig": [
-                              "Früher war alles besser.",
-                              "Heute gibt es mehr Kriminalität.",
-                              "Jugendliche sind krimineller geworden.",
-                              "Es gibt mehr Gewalt.",
-                              "Kriminalität lässt sich gar nicht messen."
-                           ],
-                           "typ": "multi"
-                        },
-                        {
-                           "ausreisser": [
-                              "Die Gewalt hat langfristig abgenommen.",
-                              "Jugendliche sind heute weniger kriminell als früher."
-                           ],
-                           "frage": "Was gehört **nicht** zu den typischen Annahmen über Kriminalität?",
-                           "gehoert": [
-                              "Früher war alles besser.",
-                              "Es gibt immer mehr Kriminalität.",
-                              "Jugendliche werden immer krimineller.",
-                              "Es gibt immer mehr Gewalt."
-                           ],
-                           "id": "krim-s3-A0-w1-a2",
-                           "typ": "wasPasstNicht"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-A0-w1-a3",
-                           "luecken": [
-                              [
-                                 "besser"
-                              ],
-                              [
-                                 "Kriminalität",
-                                 "Gewalt"
-                              ],
-                              [
-                                 "Dunkelfeld"
-                              ]
-                           ],
-                           "text": "Typische Annahmen lauten: Früher war alles {}, heute gibt es mehr {}, Jugendliche sind krimineller. Die Vorlesung prüft das mit Hell- und {}daten.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Nein, Gewalt hat langfristig eher abgenommen; in den 1950er bis 1980er Jahren war sie vermutlich deutlich höher.",
-                                 "richtig": false,
-                                 "text": "Die Daten bestätigen, dass es heute mehr Gewalt gibt als früher."
-                              },
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Die Vorlesung prüft die typischen Annahmen mit Hell- und Dunkelfelddaten."
-                              },
-                              {
-                                 "begruendung": "Ja, auch diese Annahme taucht in Studien immer wieder auf.",
-                                 "richtig": true,
-                                 "text": "Dass sich Kriminalität „gar nicht messen“ lässt, ist eine der typischen Einschätzungen."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-A0-w1-a4",
-                           "typ": "richtigfalsch"
-                        }
-                     ],
-                     "id": "krim-s3-A0-w1",
-                     "merke": "Studien zur Kriminalitätswahrnehmung zeigen immer wieder dieselben Annahmen: **früher war alles besser**, heute gibt es **mehr Kriminalität**, Jugendliche sind **krimineller**, es gibt **mehr Gewalt** – oder: „**Das lässt sich gar nicht messen.**“ Die Vorlesung prüft diese Annahmen mit **Hell- und Dunkelfelddaten**.",
-                     "quelleNr": 1,
-                     "titel": "Typische Annahmen"
-                  }
-               ]
-            },
-            {
                "id": "krim-s3-A1",
                "titel": "Was ist Kriminalität, was ist Hellfeld?",
                "wissen": [
@@ -1458,100 +1370,13 @@
                ]
             },
             {
-               "id": "krim-s3-A4b",
-               "titel": "Verbindung zu Sitzung 1",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne die Sichtweisen zu.",
-                           "id": "krim-s3-A4b-w1-a1",
-                           "paare": [
-                              {
-                                 "links": "realistische Sicht",
-                                 "rechts": "Die Verstöße sind faktisch da."
-                              },
-                              {
-                                 "links": "konstruktivistische Sicht",
-                                 "rechts": "Kriminalität ist gesellschaftliche Wertung und Zuschreibung."
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "falsch": [
-                              "an den formellen (juristischen) Verbrechensbegriff",
-                              "an den natürlichen Verbrechensbegriff",
-                              "an den biologischen Verbrechensbegriff"
-                           ],
-                           "fragen": [
-                              "An welchen Verbrechensbegriff aus Sitzung 1 knüpft der Streit um das Dunkelfeld an?",
-                              "Welcher Verbrechensbegriff steht hinter der Frage, ob es ein Dunkelfeld „an sich“ gibt?"
-                           ],
-                           "id": "krim-s3-A4b-w1-a2",
-                           "richtig": [
-                              "an den interaktionistischen Verbrechensbegriff"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Realistische oder konstruktivistische Sicht?",
-                           "id": "krim-s3-A4b-w1-a3",
-                           "items": [
-                              {
-                                 "kategorie": "realistisch",
-                                 "text": "Es gibt Verstöße, auch wenn niemand sie bemerkt."
-                              },
-                              {
-                                 "kategorie": "realistisch",
-                                 "text": "Im Dunkelfeld liegen Taten, die eigentlich hätten erfasst werden müssen."
-                              },
-                              {
-                                 "kategorie": "konstruktivistisch",
-                                 "text": "Ob etwas Kriminalität ist, hängt von Strafverfolgern und Behörden ab."
-                              },
-                              {
-                                 "kategorie": "konstruktivistisch",
-                                 "text": "Kriminalität entsteht erst durch Bewertung und Zuschreibung."
-                              }
-                           ],
-                           "kategorien": [
-                              "realistisch",
-                              "konstruktivistisch"
-                           ],
-                           "typ": "beispiel"
-                        },
-                        {
-                           "akzeptiert": [
-                              "konstruktivistisch",
-                              "konstruktivistische Sicht",
-                              "Konstruktivismus",
-                              "konstruktivistische Position",
-                              "definitionstheoretisch"
-                           ],
-                           "frage": "Wie heißt die Sicht, nach der Kriminalität immer eine gesellschaftliche Wertung und Zuschreibung ist?",
-                           "id": "krim-s3-A4b-w1-a4",
-                           "musterloesung": "Die konstruktivistische Sicht.",
-                           "typ": "begriff"
-                        }
-                     ],
-                     "id": "krim-s3-A4b-w1",
-                     "merke": "Der Streit um das Dunkelfeld knüpft an den **interaktionistischen Verbrechensbegriff** an: Die **realistische** Sicht sagt, die Verstöße sind **faktisch da**; die **konstruktivistische** Sicht sagt, Kriminalität ist immer eine **gesellschaftliche Wertung und Zuschreibung** und hängt von Strafverfolgern und Behörden ab.",
-                     "quelleNr": 1,
-                     "titel": "Interaktionistischer Verbrechensbegriff"
-                  }
-               ]
-            },
-            {
                "id": "krim-s3-A-mix1",
                "mix": [
-                  "krim-s3-A0",
                   "krim-s3-A1",
                   "krim-s3-A2",
                   "krim-s3-A2b",
                   "krim-s3-A3",
-                  "krim-s3-A4",
-                  "krim-s3-A4b"
+                  "krim-s3-A4"
                ],
                "titel": "🔀 Gemischt: Hell- und Dunkelfeld"
             }
@@ -1616,25 +1441,10 @@
                            "id": "krim-s3-B1-w1-a3",
                            "musterloesung": "Polizeiliche Kriminalstatistik.",
                            "typ": "kurzfrage"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-B1-w1-a4",
-                           "luecken": [
-                              [
-                                 "online",
-                                 "im Internet"
-                              ],
-                              [
-                                 "1987"
-                              ]
-                           ],
-                           "text": "Die ausführlichen PKS-Tabellen gibt es jedes Jahr {}, mit Zeitreihen seit {}.",
-                           "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s3-B1-w1",
-                     "merke": "Die **PKS** gibt das **BKA** heraus. Gedruckt wird nur noch eine **Kurzfassung** („Bericht zur Polizeilichen Kriminalstatistik“); die ausführlichen **Tabellen** sind jedes Jahr **online** frei verfügbar, mit **Zeitreihen seit 1987**.",
+                     "merke": "Die **PKS** gibt das **BKA** heraus. Gedruckt wird nur noch eine **Kurzfassung** („Bericht zur Polizeilichen Kriminalstatistik“); die ausführlichen **Tabellen** sind jedes Jahr **online** frei verfügbar.",
                      "seiten": [
                         8
                      ],
@@ -1697,26 +1507,10 @@
                            "frage": "Richtig oder falsch?",
                            "id": "krim-s3-B1-w2-a4",
                            "typ": "richtigfalsch"
-                        },
-                        {
-                           "falsch": [
-                              "eine große Strafrechtsreform",
-                              "ein Streik der Polizei",
-                              "die Einführung der echten Tatverdächtigenzählung"
-                           ],
-                           "fragen": [
-                              "Warum lag die Zahl der registrierten Straftaten 2021 besonders niedrig?",
-                              "Was drückte die PKS-Zahlen im Jahr 2021?"
-                           ],
-                           "id": "krim-s3-B1-w2-a5",
-                           "richtig": [
-                              "Corona: weniger Delikte im öffentlichen Raum"
-                           ],
-                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-B1-w2",
-                     "merke": "Die **PKS 2025** zählt **gut 5 Millionen Straftaten** (ausländerrechtliche Verstöße herausgerechnet) und damit **weniger als in den Vorjahren**. Besonders niedrig lag die Zahl **2021** wegen **Corona** (weniger Delikte im öffentlichen Raum).",
+                     "merke": "Die **PKS 2025** zählt **gut 5 Millionen Straftaten** (ausländerrechtliche Verstöße herausgerechnet) und damit **weniger als in den Vorjahren**.",
                      "seiten": [
                         27,
                         28
@@ -2884,63 +2678,6 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "weil die Verurteiltenzahlen von 2022 verloren gingen",
-                              "weil die PKS nur alle zwei Jahre erscheint",
-                              "weil 2023 ein Gesetz geändert wurde"
-                           ],
-                           "fragen": [
-                              "Warum vergleicht der Trichter Tatverdächtige von 2022 mit Verurteilten von 2023?",
-                              "Warum stammen Tatverdächtige und Verurteilte im Trichter aus verschiedenen Jahren?"
-                           ],
-                           "id": "krim-s3-B7b-w1-a1",
-                           "richtig": [
-                              "weil Verfahren meist einige Monate dauern und ins nächste Jahr reichen"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-B7b-w1-a2",
-                           "luecken": [
-                              [
-                                 "Folgejahres",
-                                 "nächsten Jahres",
-                                 "Folgejahrs"
-                              ],
-                              [
-                                 "Monate"
-                              ]
-                           ],
-                           "text": "Im Trichter werden Tatverdächtige eines Jahres mit Verurteilten des {} verglichen, weil Verfahren meist einige {} dauern.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Nein, es dauert meist einige Monate und reicht oft ins nächste Jahr.",
-                                 "richtig": false,
-                                 "text": "Ein Strafverfahren ist meist noch im selben Monat abgeschlossen."
-                              },
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Deshalb vergleicht man Tatverdächtige 2022 mit Verurteilten 2023."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-B7b-w1-a3",
-                           "typ": "richtigfalsch"
-                        }
-                     ],
-                     "id": "krim-s3-B7b-w1",
-                     "merke": "Im Trichter werden die Tatverdächtigen eines Jahres mit den Verurteilten des **Folgejahres** verglichen (z. B. 2022 mit 2023), weil Verfahren meist **einige Monate** dauern und ins **nächste Jahr** reichen.",
-                     "quelleNr": 1,
-                     "titel": "Zeitversatz im Trichter"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
                               "Sie ist ein Versagen der Justiz.",
                               "Sie entsteht nur durch Fehler in der Statistik.",
                               "Ziel wäre, alle Tatverdächtigen zu verurteilen."
@@ -3126,198 +2863,6 @@
                         24
                      ],
                      "titel": "Herausgeber und Reformbedarf"
-                  }
-               ]
-            },
-            {
-               "id": "krim-s3-B8b",
-               "titel": "Nicht verknüpfbare Statistiken",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne die Erhebungsregel zu.",
-                           "id": "krim-s3-B8b-w1-a1",
-                           "paare": [
-                              {
-                                 "links": "Staatsanwaltschaftsstatistik",
-                                 "rechts": "nur grobe Sachgebiete"
-                              },
-                              {
-                                 "links": "Strafverfolgungsstatistik",
-                                 "rechts": "nur das schwerste Delikt"
-                              },
-                              {
-                                 "links": "Strafvollzugsstatistik",
-                                 "rechts": "Stichtag einmal im Jahr"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "falsch": [
-                              "Sie erscheinen in verschiedenen Sprachen.",
-                              "Sie werden alle vom BKA geführt.",
-                              "Sie zählen alle nur Opfer."
-                           ],
-                           "fragen": [
-                              "Warum lassen sich PKS, StA-, Strafverfolgungs- und Strafvollzugsstatistik nicht miteinander verknüpfen?",
-                              "Was verhindert, dass man eine Person durch alle Rechtspflegestatistiken verfolgen kann?"
-                           ],
-                           "id": "krim-s3-B8b-w1-a2",
-                           "richtig": [
-                              "Jede Statistik hat eigene Erhebungsregeln."
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Finde den Fehler.",
-                           "id": "krim-s3-B8b-w1-a3",
-                           "segmente": [
-                              {
-                                 "text": "Die Staatsanwaltschaftsstatistik erfasst nur grobe Sachgebiete."
-                              },
-                              {
-                                 "fehler": true,
-                                 "korrektur": "Sie erfasst nur das **schwerste Delikt**.",
-                                 "text": "Die Strafverfolgungsstatistik erfasst bei mehreren Delikten alle Delikte vollständig."
-                              },
-                              {
-                                 "text": "Die Strafvollzugsstatistik zählt an einem Stichtag im Jahr."
-                              }
-                           ],
-                           "typ": "fehler"
-                        }
-                     ],
-                     "id": "krim-s3-B8b-w1",
-                     "merke": "Jede Statistik hat **eigene Erhebungsregeln**: Die StA-Statistik erfasst nur grobe **Sachgebiete**, die Strafverfolgungsstatistik nur das **schwerste Delikt**, die Strafvollzugsstatistik zählt einmal im Jahr an einem **Stichtag (31.03.)**. Darum sind die Statistiken **nicht miteinander verknüpfbar**.",
-                     "quelleNr": 1,
-                     "titel": "Eigene Erhebungsregeln"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "eine Abschaffung der PKS",
-                              "mehr Stichtagszählungen",
-                              "eine Statistik nur über Opfer"
-                           ],
-                           "fragen": [
-                              "Was wird gefordert, um die Rechtspflegestatistiken aussagekräftiger zu machen?",
-                              "Welche Statistik fehlt in Deutschland, um Verfahren nachzuverfolgen?"
-                           ],
-                           "id": "krim-s3-B8b-w2-a1",
-                           "richtig": [
-                              "eine Verlaufsstatistik, die eine Person anonymisiert durch das ganze Verfahren verfolgt"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-B8b-w2-a2",
-                           "luecken": [
-                              [
-                                 "Arbeitsnachweis",
-                                 "Arbeitsnachweise"
-                              ],
-                              [
-                                 "Verlaufsstatistik"
-                              ],
-                              [
-                                 "teuer",
-                                 "kostspielig"
-                              ]
-                           ],
-                           "text": "Die Statistiken gelten eher als {} der Institutionen. Gefordert wird eine {}, die eine Person durch das ganze Verfahren verfolgt; das wäre aber aufwendig und {}.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Nein, sie wird gefordert; sie wäre sehr aufwendig und teuer.",
-                                 "richtig": false,
-                                 "text": "Eine Verlaufsstatistik gibt es in Deutschland bereits seit Jahrzehnten."
-                              },
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Eine Verlaufsstatistik würde eine Person anonymisiert durch das ganze Verfahren verfolgen."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-B8b-w2-a3",
-                           "typ": "richtigfalsch"
-                        }
-                     ],
-                     "id": "krim-s3-B8b-w2",
-                     "merke": "Weil die Statistiken nicht verknüpfbar sind, gelten sie eher als **Arbeitsnachweis** der jeweiligen Institution. Gefordert wird eine **Verlaufsstatistik**, die eine Person (anonymisiert) durch das **ganze Verfahren** verfolgt – das wäre aber sehr **aufwendig und teuer**.",
-                     "quelleNr": 1,
-                     "titel": "Verlaufsstatistik gefordert"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "Die PKS erscheint nur alle fünf Jahre.",
-                              "Die neuesten Zahlen sind geheim.",
-                              "Der Trichter wird nur einmal pro Jahrzehnt berechnet."
-                           ],
-                           "fragen": [
-                              "Warum stammen die Zahlen im Trichter der Strafverfolgung nicht aus dem neuesten Jahr?",
-                              "Welche Statistik bremst die Aktualität des Trichters?"
-                           ],
-                           "id": "krim-s3-B8b-w3-a1",
-                           "richtig": [
-                              "Die Strafverfolgungsstatistik erscheint viel später als die PKS."
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Die Justizstatistiken werden kaum ausgewertet und führen eher ein Schattendasein."
-                              },
-                              {
-                                 "begruendung": "Nein, umgekehrt: Die Polizei hat Forschungsstellen und eigene Fachleute für die PKS.",
-                                 "richtig": false,
-                                 "text": "Die Polizei ist für die Auswertung ihrer Zahlen schlechter aufgestellt als die Justiz."
-                              },
-                              {
-                                 "begruendung": "Ja, anders als die Strafverfolgungsstatistik.",
-                                 "richtig": true,
-                                 "text": "Die PKS erscheint jedes Jahr pünktlich und zuverlässig."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-B8b-w3-a2",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "frage": "Ordne zu.",
-                           "id": "krim-s3-B8b-w3-a3",
-                           "paare": [
-                              {
-                                 "links": "PKS",
-                                 "rechts": "erscheint jedes Jahr pünktlich, gut ausgewertet"
-                              },
-                              {
-                                 "links": "Strafverfolgungsstatistik",
-                                 "rechts": "erscheint später, kaum ausgewertet"
-                              },
-                              {
-                                 "links": "Staatsanwaltschaftsstatistik",
-                                 "rechts": "wegen grober Sachgebiete wenig brauchbar"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        }
-                     ],
-                     "id": "krim-s3-B8b-w3",
-                     "merke": "Die **PKS** erscheint jedes Jahr **pünktlich und zuverlässig** (etwa im Frühjahr), die **Strafverfolgungsstatistik** dagegen deutlich **später** – darum nutzt der Trichter ältere Jahre. Die Justizstatistiken führen ein **Schattendasein** und werden **kaum ausgewertet**; die Polizei ist mit eigenen **Forschungsstellen** und Fachleuten für ihre Zahlen viel besser aufgestellt.",
-                     "quelleNr": 2,
-                     "titel": "Schattendasein der Justizstatistiken"
                   }
                ]
             },
@@ -3551,7 +3096,6 @@
                   "krim-s3-B7",
                   "krim-s3-B7b",
                   "krim-s3-B8",
-                  "krim-s3-B8b",
                   "krim-s3-B9",
                   "krim-s3-B3",
                   "krim-s3-B4"
@@ -3793,78 +3337,6 @@
                         15
                      ],
                      "titel": "Wovon die Anzeige abhängt"
-                  }
-               ]
-            },
-            {
-               "id": "krim-s3-C1b",
-               "titel": "Bekannte und anonyme Täter",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "Die Polizei ermittelt dort besonders lange.",
-                              "Bekannte gestehen immer sofort.",
-                              "Solche Taten werden gar nicht gezählt."
-                           ],
-                           "fragen": [
-                              "Warum ist die Aufklärungsquote bei Delikten unter Bekannten meist hoch?",
-                              "Was passiert bei einer Anzeige gegen eine bekannte Person?"
-                           ],
-                           "id": "krim-s3-C1b-w1-a1",
-                           "richtig": [
-                              "Der Tatverdächtige wird mit der Anzeige gleich „mitgeliefert“."
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Eher hohe oder eher niedrige Aufklärungsquote?",
-                           "id": "krim-s3-C1b-w1-a2",
-                           "items": [
-                              {
-                                 "kategorie": "eher hoch",
-                                 "text": "Körperverletzung durch den Nachbarn"
-                              },
-                              {
-                                 "kategorie": "eher hoch",
-                                 "text": "Anzeige gegen die Ex-Partnerin"
-                              },
-                              {
-                                 "kategorie": "eher niedrig",
-                                 "text": "Fahrraddiebstahl am Bahnhof"
-                              },
-                              {
-                                 "kategorie": "eher niedrig",
-                                 "text": "Online-Betrug durch Unbekannte"
-                              }
-                           ],
-                           "kategorien": [
-                              "eher hoch",
-                              "eher niedrig"
-                           ],
-                           "typ": "beispiel"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-C1b-w1-a3",
-                           "luecken": [
-                              [
-                                 "mitgeliefert"
-                              ],
-                              [
-                                 "Aufklärungsquote",
-                                 "Aufklaerungsquote"
-                              ]
-                           ],
-                           "text": "Bei Anzeigen gegen Bekannte wird der Tatverdächtige gleich „{}“. Die Täter-Opfer-Beziehung beeinflusst daher auch die {}.",
-                           "typ": "lueckentext"
-                        }
-                     ],
-                     "id": "krim-s3-C1b-w1",
-                     "merke": "Bei Anzeigen gegen **Bekannte** wird der Tatverdächtige gleich „**mitgeliefert**“; bei **anonymen** Delikten gibt es viele Anzeigen **ohne** Tatverdächtigen. Die **Täter-Opfer-Beziehung** beeinflusst darum auch die **Aufklärungsquote**.",
-                     "quelleNr": 1,
-                     "titel": "Mitgelieferte Tatverdächtige"
                   }
                ]
             },
@@ -4949,7 +4421,6 @@
                "id": "krim-s3-C-mix1",
                "mix": [
                   "krim-s3-C1",
-                  "krim-s3-C1b",
                   "krim-s3-C2",
                   "krim-s3-C3",
                   "krim-s3-C3b",
@@ -5681,65 +5152,6 @@
                "id": "krim-s3-D1b",
                "titel": "Deliktsstruktur genauer",
                "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "anzahlFalsch": 2,
-                           "anzahlRichtig": 3,
-                           "falsch": [
-                              "einfache Körperverletzung",
-                              "Raub"
-                           ],
-                           "frage": "Was zählt in der PKS zu den Straftaten gegen das Leben?",
-                           "id": "krim-s3-D1b-w1-a1",
-                           "richtig": [
-                              "Mord",
-                              "Totschlag",
-                              "versuchter Totschlag",
-                              "Tötung auf Verlangen",
-                              "Körperverletzung mit Todesfolge"
-                           ],
-                           "typ": "multi"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja, die Gruppe umfasst alles, auch Versuche.",
-                                 "richtig": true,
-                                 "text": "Versuche zählen bei den Straftaten gegen das Leben mit."
-                              },
-                              {
-                                 "begruendung": "Nein, auch Totschlag, Versuche, Tötung auf Verlangen und Körperverletzung mit Todesfolge.",
-                                 "richtig": false,
-                                 "text": "Straftaten gegen das Leben umfassen nur vollendeten Mord."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-D1b-w1-a2",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "ausreisser": [
-                              "gefährliche Körperverletzung ohne Todesfolge",
-                              "Raub"
-                           ],
-                           "frage": "Was gehört **nicht** zu den Straftaten gegen das Leben?",
-                           "gehoert": [
-                              "Mord",
-                              "Totschlag",
-                              "versuchter Mord",
-                              "Tötung auf Verlangen",
-                              "Körperverletzung mit Todesfolge"
-                           ],
-                           "id": "krim-s3-D1b-w1-a3",
-                           "typ": "wasPasstNicht"
-                        }
-                     ],
-                     "id": "krim-s3-D1b-w1",
-                     "merke": "Die kleine Gruppe **Straftaten gegen das Leben** umfasst **alles**: Mord, Totschlag, auch **Versuche**, Tötung auf Verlangen und Körperverletzung mit Todesfolge.",
-                     "quelleNr": 1,
-                     "titel": "Straftaten gegen das Leben"
-                  },
                   {
                      "aufgaben": [
                         {
@@ -6930,129 +6342,6 @@
                ]
             },
             {
-               "id": "krim-s3-D6c",
-               "titel": "Gewaltächtung und Opferschutz",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "Eltern dürfen leichte Ohrfeigen weiter geben.",
-                              "Nur Lehrkräfte dürfen nicht mehr züchtigen.",
-                              "Körperliche Strafen wurden erst 2020 verboten."
-                           ],
-                           "fragen": [
-                              "Was änderte die Ächtung der Gewalt in der Erziehung im Jahr 2000?",
-                              "Was gilt seit 2000 für eine Ohrfeige durch die Eltern?"
-                           ],
-                           "id": "krim-s3-D6c-w1-a1",
-                           "richtig": [
-                              "Das Züchtigungsrecht ist kein Rechtfertigungsgrund mehr – eine Ohrfeige ist Körperverletzung."
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-D6c-w1-a2",
-                           "luecken": [
-                              [
-                                 "Züchtigungsrecht",
-                                 "Zuechtigungsrecht"
-                              ],
-                              [
-                                 "Körperverletzung",
-                                 "Koerperverletzung"
-                              ]
-                           ],
-                           "text": "Seit 2000 ist das {} der Eltern kein Rechtfertigungsgrund mehr. Eine Ohrfeige ist seitdem eine {}.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja, rund zehn Jahre früher.",
-                                 "richtig": true,
-                                 "text": "Schweden ächtete Gewalt in der Erziehung früher als Deutschland."
-                              },
-                              {
-                                 "begruendung": "Ja, wie jede Verschärfung, die sensibilisiert.",
-                                 "richtig": true,
-                                 "text": "Die Gewaltächtung in der Erziehung lässt das Hellfeld zunächst eher steigen."
-                              },
-                              {
-                                 "begruendung": "Nein, seit 2000 nicht mehr.",
-                                 "richtig": false,
-                                 "text": "Das Züchtigungsrecht ist bis heute ein Rechtfertigungsgrund."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-D6c-w1-a3",
-                           "typ": "richtigfalsch"
-                        }
-                     ],
-                     "id": "krim-s3-D6c-w1",
-                     "merke": "Seit der **Ächtung der Gewalt in der Erziehung (2000)** ist das **Züchtigungsrecht** der Eltern **kein Rechtfertigungsgrund** mehr: Eine Ohrfeige ist eine **Körperverletzung**. Schweden hatte das schon rund zehn Jahre früher.",
-                     "quelleNr": 1,
-                     "titel": "Ächtung der Gewalt in der Erziehung"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne zu.",
-                           "id": "krim-s3-D6c-w2-a1",
-                           "paare": [
-                              {
-                                 "links": "Strafrechtsreform 1998",
-                                 "rechts": "symbolisches Signal: Gewaltdelikte höher einstufen"
-                              },
-                              {
-                                 "links": "Opferschutzgesetze",
-                                 "rechts": "Hochkonjunktur in den 1990ern/2000ern"
-                              },
-                              {
-                                 "links": "Debatte über Jugendgewalt",
-                                 "rechts": "u. a. Einführung des Warnschussarrests"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja, Opferschutzgesetze hatten erst in den 1990ern/2000ern Hochkonjunktur.",
-                                 "richtig": true,
-                                 "text": "Vor den 1990er Jahren stand das Opfer im Strafrecht kaum im Fokus."
-                              },
-                              {
-                                 "begruendung": "Nein, sie war ein Signal, Gewaltdelikte höher einzustufen.",
-                                 "richtig": false,
-                                 "text": "Die Strafrechtsreform 1998 stufte Gewaltdelikte niedriger ein."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-D6c-w2-a2",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "akzeptiert": [
-                              "Warnschussarrest",
-                              "der Warnschussarrest",
-                              "Warnschuss-Arrest"
-                           ],
-                           "frage": "Welche jugendstrafrechtliche Maßnahme wurde u. a. nach den Debatten über steigende Jugendgewalt im Hellfeld eingeführt?",
-                           "id": "krim-s3-D6c-w2-a3",
-                           "musterloesung": "Der Warnschussarrest im JGG.",
-                           "typ": "begriff"
-                        }
-                     ],
-                     "id": "krim-s3-D6c-w2",
-                     "merke": "Die **Strafrechtsreform 1998** war ein **symbolisches Signal**, Gewaltdelikte **höher** einzustufen. **Opferschutzgesetze** hatten in den 1990ern/2000ern **Hochkonjunktur** – davor stand das Opfer kaum im Fokus. Die Zunahmen im Hellfeld lösten große Debatten über **Jugendgewalt** aus (u. a. Einführung des **Warnschussarrests** im JGG).",
-                     "quelleNr": 1,
-                     "titel": "Strafrechtsreform und Opferschutz"
-                  }
-               ]
-            },
-            {
                "id": "krim-s3-D7",
                "titel": "Trends der PKS 2025",
                "wissen": [
@@ -7786,7 +7075,6 @@
                   "krim-s3-D5",
                   "krim-s3-D6",
                   "krim-s3-D6b",
-                  "krim-s3-D6c",
                   "krim-s3-D7",
                   "krim-s3-D8",
                   "krim-s3-D8b",
@@ -7938,70 +7226,6 @@
                         50
                      ],
                      "titel": "Ergänzung zum Hellfeld"
-                  }
-               ]
-            },
-            {
-               "id": "krim-s3-E1b",
-               "titel": "Mehr als die PKS",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "anzahlFalsch": 2,
-                           "anzahlRichtig": 3,
-                           "falsch": [
-                              "nur die Zahl der Fälle",
-                              "nur das Ermittlungsergebnis der Polizei"
-                           ],
-                           "frage": "Was können Dunkelfeldbefragungen zusätzlich zur PKS erheben?",
-                           "id": "krim-s3-E1b-w1-a1",
-                           "richtig": [
-                              "Einstellungen",
-                              "frühere Opfererlebnisse",
-                              "familiäre Verhältnisse",
-                              "Erziehungsstil",
-                              "schulischen Kontext"
-                           ],
-                           "typ": "multi"
-                        },
-                        {
-                           "falsch": [
-                              "Die PKS erfasst keine Staatsangehörigkeit.",
-                              "Im Dunkelfeld antworten Migrant:innen immer ehrlicher.",
-                              "Die PKS zählt Migrant:innen doppelt."
-                           ],
-                           "fragen": [
-                              "Warum eignet sich das Dunkelfeld besser als die PKS, um zu prüfen, ob Jugendliche bestimmter Herkunft krimineller sind?",
-                              "Was spricht beim Thema Migration für Dunkelfeldbefragungen statt PKS?"
-                           ],
-                           "id": "krim-s3-E1b-w1-a2",
-                           "richtig": [
-                              "Man kann Herkunft mit familiären, schulischen und sozialen Variablen verbinden und unabhängig von Anzeige und Kontrolle prüfen."
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-E1b-w1-a3",
-                           "luecken": [
-                              [
-                                 "Variablen",
-                                 "Merkmale"
-                              ],
-                              [
-                                 "Ursachen",
-                                 "Gründe"
-                              ]
-                           ],
-                           "text": "Die PKS erhebt kaum {}. Befragungen verbinden z. B. Einstellungen, Erziehungsstil und schulischen Kontext und geben so Hinweise auf echte {}.",
-                           "typ": "lueckentext"
-                        }
-                     ],
-                     "id": "krim-s3-E1b-w1",
-                     "merke": "Die PKS erhebt **kaum Variablen**. In Befragungen kann man zusätzlich **Einstellungen**, frühere **Opfererlebnisse** (z. B. in der Kindheit), **familiäre Verhältnisse**, den **Erziehungsstil** und den **schulischen Kontext** erheben und verbinden → Hinweise auf **echte Ursachen**. **Beispiel Migration:** Im Dunkelfeld lässt sich viel genauer prüfen, ob Jugendliche bestimmter Herkunft wirklich krimineller sind, wie es auf Basis der PKS oft behauptet wird.",
-                     "quelleNr": 1,
-                     "titel": "Hinweise auf Ursachen"
                   }
                ]
             },
@@ -8244,127 +7468,6 @@
                ]
             },
             {
-               "id": "krim-s3-E3b",
-               "titel": "Spät, aber jetzt regelmäßig",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "bei Senior:innen",
-                              "bei Unternehmen",
-                              "bei Polizeibeamt:innen"
-                           ],
-                           "fragen": [
-                              "In welchem Bereich gab es in Deutschland lange fast als einzigem Dunkelfeldbefragungen?",
-                              "Wo wurde in Deutschland früher vor allem im Dunkelfeld geforscht?"
-                           ],
-                           "id": "krim-s3-E3b-w1-a1",
-                           "richtig": [
-                              "im Jugendbereich"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja, daraus wurde SKiD.",
-                                 "richtig": true,
-                                 "text": "Die ersten repräsentativen, bundesweiten Opferbefragungen gab es 2012 und 2017."
-                              },
-                              {
-                                 "begruendung": "Nein, Erwachsene lassen sich besser als Opfer befragen.",
-                                 "richtig": false,
-                                 "text": "Erwachsene lassen sich besser als Täter:innen befragen."
-                              },
-                              {
-                                 "begruendung": "Nein, lange gab es kaum welche.",
-                                 "richtig": false,
-                                 "text": "Deutschland hat eine lange Tradition regelmäßiger bundesweiter Dunkelfeldbefragungen."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-E3b-w1-a2",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-E3b-w1-a3",
-                           "luecken": [
-                              [
-                                 "Jugend"
-                              ],
-                              [
-                                 "Opfer"
-                              ]
-                           ],
-                           "text": "Lange gab es Dunkelfeldbefragungen fast nur im {}bereich. Aus den bundesweiten {}befragungen von 2012 und 2017 wurde SKiD.",
-                           "typ": "lueckentext"
-                        }
-                     ],
-                     "id": "krim-s3-E3b-w1",
-                     "merke": "In Deutschland gab es lange **kaum** Dunkelfeldbefragungen – fast nur im **Jugendbereich**. 2012 und 2017 kamen die ersten **repräsentativen, bundesweiten Opferbefragungen** (Erwachsene lassen sich besser als **Opfer** befragen); daraus wurde **SKiD**.",
-                     "quelleNr": 1,
-                     "titel": "Lange kaum Befragungen"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "ein Jahr vor der PKS 2025",
-                              "zufällig zeitgleich mit einer Wahl",
-                              "geheim, ohne Veröffentlichung"
-                           ],
-                           "fragen": [
-                              "Wann erschien SKiD 2024?",
-                              "Was war am Erscheinungstermin von SKiD 2024 besonders?"
-                           ],
-                           "id": "krim-s3-E3b-w2-a1",
-                           "richtig": [
-                              "bewusst am selben Tag wie die PKS 2025"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Regelmäßige Dunkelfeldbefragungen wurden politisch beschlossen."
-                              },
-                              {
-                                 "begruendung": "Nein, SKiD 2024 erschien bewusst am selben Tag wie die PKS 2025.",
-                                 "richtig": false,
-                                 "text": "SKiD und PKS werden absichtlich zu ganz unterschiedlichen Zeiten veröffentlicht."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-E3b-w2-a2",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-E3b-w2-a3",
-                           "luecken": [
-                              [
-                                 "politisch"
-                              ],
-                              [
-                                 "Tag"
-                              ]
-                           ],
-                           "text": "Dass es regelmäßige Dunkelfeldbefragungen geben soll, wurde {} entschieden. SKiD 2024 erschien bewusst am selben {} wie die PKS 2025.",
-                           "typ": "lueckentext"
-                        }
-                     ],
-                     "id": "krim-s3-E3b-w2",
-                     "merke": "Dass es jetzt **regelmäßige** Dunkelfeldbefragungen geben soll, wurde **politisch entschieden**. **SKiD 2024** erschien bewusst am **selben Tag** wie die **PKS 2025**.",
-                     "quelleNr": 1,
-                     "titel": "Politisch gewollt"
-                  }
-               ]
-            },
-            {
                "id": "krim-s3-E4",
                "titel": "Fragebogen gestalten",
                "wissen": [
@@ -8427,63 +7530,6 @@
                         53
                      ],
                      "titel": "Handlung beschreiben"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "damit der Fragebogen kürzer wird",
-                              "damit die Polizei die Täter findet",
-                              "damit die Befragten den Paragrafen lernen"
-                           ],
-                           "fragen": [
-                              "Warum formuliert man Fragen in Dunkelfeldbefragungen möglichst nah am konkreten Geschehen?",
-                              "Wozu beschreibt ein Fragebogen die Handlung möglichst konkret?"
-                           ],
-                           "id": "krim-s3-E4-w2-a1",
-                           "richtig": [
-                              "damit die Befragten erkennen, dass eine Straftat gemeint ist"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Nein, auch dann können Dinge angegeben werden, die am Ende keine Straftat waren.",
-                                 "richtig": false,
-                                 "text": "Mit konkreten Fragen ist ausgeschlossen, dass jemand etwas angibt, das keine Straftat war."
-                              },
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Konkrete Fragen helfen den Befragten zu erkennen, dass eine Straftat gemeint ist."
-                              }
-                           ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "krim-s3-E4-w2-a2",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-E4-w2-a3",
-                           "luecken": [
-                              [
-                                 "Geschehen",
-                                 "Ereignis",
-                                 "Handeln"
-                              ],
-                              [
-                                 "Straftat"
-                              ]
-                           ],
-                           "text": "Die Fragen werden möglichst nah am konkreten {} formuliert. Trotzdem können Dinge angegeben werden, die am Ende keine {} waren.",
-                           "typ": "lueckentext"
-                        }
-                     ],
-                     "id": "krim-s3-E4-w2",
-                     "merke": "Die Fragen werden **möglichst nah am konkreten Geschehen** formuliert, damit die Befragten erkennen, dass eine Straftat gemeint ist. Trotzdem können Dinge angegeben werden, die am Ende **keine Straftat** waren.",
-                     "quelleNr": 1,
-                     "titel": "Nah am Geschehen"
                   }
                ]
             },
@@ -8634,83 +7680,6 @@
                         54
                      ],
                      "titel": "Bewusste Falschangaben"
-                  }
-               ]
-            },
-            {
-               "id": "krim-s3-E5b",
-               "titel": "Übertreiben und Verschweigen",
-               "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "falsch": [
-                              "mit Erinnerungslücken",
-                              "mit einem missverständlichen Fragebogen",
-                              "mit Angst vor Entdeckung"
-                           ],
-                           "fragen": [
-                              "Warum gaben jugendliche Inhaftierte in einer Methodenstudie deutlich mehr Bagatellen an?",
-                              "Wie erklärten inhaftierte Jugendliche ihre vielen Angaben zu Bagatelldelikten?"
-                           ],
-                           "id": "krim-s3-E5b-w1-a1",
-                           "richtig": [
-                              "mit Imponiergehabe"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Führt das eher zu Über- oder zu Untertreibung?",
-                           "id": "krim-s3-E5b-w1-a2",
-                           "items": [
-                              {
-                                 "kategorie": "eher übertrieben",
-                                 "text": "Imponiergehabe"
-                              },
-                              {
-                                 "kategorie": "eher übertrieben",
-                                 "text": "Angeben vor anderen Inhaftierten"
-                              },
-                              {
-                                 "kategorie": "eher verschwiegen",
-                                 "text": "Scham"
-                              },
-                              {
-                                 "kategorie": "eher verschwiegen",
-                                 "text": "kein Vertrauen in die Anonymität"
-                              }
-                           ],
-                           "kategorien": [
-                              "eher übertrieben",
-                              "eher verschwiegen"
-                           ],
-                           "typ": "beispiel"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s3-E5b-w1-a3",
-                           "luecken": [
-                              [
-                                 "Imponiergehabe",
-                                 "Imponierbestreben",
-                                 "Angeberei"
-                              ],
-                              [
-                                 "Scham"
-                              ],
-                              [
-                                 "Anonymität",
-                                 "Anonymitaet"
-                              ]
-                           ],
-                           "text": "Jugendliche Inhaftierte gaben aus {} mehr Bagatellen an. Andere unterdrücken Angaben aus {} oder weil sie nicht an die {} glauben.",
-                           "typ": "lueckentext"
-                        }
-                     ],
-                     "id": "krim-s3-E5b-w1",
-                     "merke": "In einer **Methodenstudie** gaben **jugendliche Inhaftierte** deutlich **mehr** Bagatellen an als weniger belastete Jugendliche – im Nachgang erklärten sie das mit **Imponiergehabe**. Andere **unterdrücken** Angaben, weil sie sich **schämen** oder nicht an die **Anonymität** glauben.",
-                     "quelleNr": 1,
-                     "titel": "Imponiergehabe und Scham"
                   }
                ]
             },
@@ -8880,13 +7849,10 @@
                "id": "krim-s3-E-mix1",
                "mix": [
                   "krim-s3-E1",
-                  "krim-s3-E1b",
                   "krim-s3-E2",
                   "krim-s3-E3",
-                  "krim-s3-E3b",
                   "krim-s3-E4",
                   "krim-s3-E5",
-                  "krim-s3-E5b",
                   "krim-s3-E6"
                ],
                "titel": "🔀 Gemischt: Dunkelfeldforschung"
