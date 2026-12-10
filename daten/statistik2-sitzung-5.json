@@ -1,0 +1,2376 @@
+{
+ "format": 1,
+ "id": "stat2-s5",
+ "fach": "Statistik 2",
+ "titel": "Mehrstufige Zufallsprozesse und zusammengesetzte Zufallsvariablen",
+ "kurztitel": "Sitzung 5",
+ "quelle": [
+  "Statistik 2/S2_Sitzung05_MehrstufigeZVen (1).pdf",
+  "Statistik 2/Übungsaufgaben + Lösungen/Musterlösung 5.pdf",
+  "Statistik 2/tutorium/Tutorium_S2_5.pdf",
+  "Statistik 2/tutorium/Lösungen Tutorium 5.pdf"
+ ],
+ "verarbeitet": "2026-12-10",
+ "sprache": "de",
+ "welten": [
+  {
+   "id": "stat2-s5-A",
+   "titel": "Mehrstufige Zufallsprozesse",
+   "farbe": 200,
+   "level": [
+    {
+     "id": "stat2-s5-A1",
+     "titel": "Ergebnisfolgen",
+     "wissen": [
+      {
+       "id": "stat2-s5-A1-w1",
+       "titel": "Was ist eine Ergebnisfolge?",
+       "merke": "Werden Zufallsprozesse **mehrfach hintereinander** ausgeführt, entstehen Folgen von Einzelergebnissen, die **Ergebnisfolgen**. Man schreibt sie in **Klammern**, z. B. (KKK) oder (ZZK) beim dreifachen Münzwurf.",
+       "seiten": [
+        2
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-A1-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Was entsteht, wenn ein Zufallsprozess mehrfach hintereinander ausgeführt wird?",
+          "Wie heißen die Ergebnisse eines mehrstufigen Zufallsprozesses?"
+         ],
+         "richtig": [
+          "Ergebnisfolgen"
+         ],
+         "falsch": [
+          "Realisationen",
+          "Zufallsereignisse",
+          "Wahrscheinlichkeitsverteilungen",
+          "Teilmengen"
+         ]
+        },
+        {
+         "id": "stat2-s5-A1-w1-a2",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Werden Zufallsprozesse mehrfach {} ausgeführt, entstehen Folgen von Einzelergebnissen, sogenannte {}. Man notiert sie in einer einfachen {}schreibweise, z. B. (KKZ).",
+         "luecken": [
+          [
+           "hintereinander",
+           "nacheinander"
+          ],
+          [
+           "Ergebnisfolgen",
+           "Ergebnisfolge"
+          ],
+          [
+           "Klammer"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s5-A1-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "(KKZ) ist ein mögliches Ergebnis beim dreifachen Münzwurf.",
+           "richtig": true,
+           "begruendung": "Ja: eine Ergebnisfolge aus drei Einzelergebnissen."
+          },
+          {
+           "text": "Bei mehrstufigen Zufallsprozessen heißt die Ergebnismenge nicht mehr Ω.",
+           "richtig": false,
+           "begruendung": "Nein: Sie wird weiterhin mit Ω bezeichnet."
+          },
+          {
+           "text": "Eine Ergebnisfolge besteht aus mehreren Einzelergebnissen.",
+           "richtig": true,
+           "begruendung": "Ja: je ein Ergebnis pro Durchgang."
+          },
+          {
+           "text": "Beim vierfachen Würfeln besteht jede Ergebnisfolge aus vier Augenzahlen.",
+           "richtig": true,
+           "begruendung": "Ja, z. B. (⚀⚀⚅⚄)."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s5-A1-w1-a4",
+         "typ": "begriff",
+         "frage": "Wie heißt eine Folge von Einzelergebnissen, die entsteht, wenn ein Zufallsprozess mehrfach hintereinander ausgeführt wird?",
+         "akzeptiert": [
+          "Ergebnisfolge",
+          "Ergebnisfolgen"
+         ],
+         "musterloesung": "**Ergebnisfolge**, z. B. (KKZ)."
+        }
+       ]
+      },
+      {
+       "id": "stat2-s5-A1-w2",
+       "titel": "Ω umfasst alle Ergebnisfolgen",
+       "merke": "Auch bei mehrstufigen Zufallsprozessen heißt die Ergebnismenge **Ω**. Sie umfasst **alle möglichen Ergebnisfolgen**, z. B. beim dreifachen Münzwurf Ω = {(KKK), (KKZ), (KZK), (ZKK), (KZZ), (ZKZ), (ZZK), (ZZZ)}.",
+       "seiten": [
+        2,
+        3
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-A1-w2-a1",
+         "typ": "single",
+         "frage": "Was enthält die Ergebnismenge Ω eines mehrstufigen Zufallsprozesses?",
+         "richtig": [
+          "alle möglichen Ergebnisfolgen"
+         ],
+         "falsch": [
+          "nur die Ergebnisse des ersten Durchgangs",
+          "nur die wahrscheinlichste Ergebnisfolge",
+          "die Wahrscheinlichkeiten der Ergebnisfolgen"
+         ]
+        },
+        {
+         "id": "stat2-s5-A1-w2-a2",
+         "typ": "kurzfrage",
+         "frage": "Wie viele Ergebnisfolgen enthält Ω beim dreifachen Münzwurf (K = Kopf, Z = Zahl)?",
+         "akzeptiert": [
+          "8",
+          "acht",
+          "2³"
+         ],
+         "musterloesung": "**8**: (KKK), (KKZ), (KZK), (ZKK), (KZZ), (ZKZ), (ZZK), (ZZZ)."
+        },
+        {
+         "id": "stat2-s5-A1-w2-a3",
+         "typ": "kurzfrage",
+         "frage": "Wie viele Ergebnisfolgen enthält Ω beim zweimaligen Würfeln mit einem normalen Würfel?",
+         "akzeptiert": [
+          "36",
+          "6·6",
+          "6²"
+         ],
+         "musterloesung": "6 · 6 = **36** Ergebnisfolgen, von (⚀⚀) bis (⚅⚅)."
+        },
+        {
+         "id": "stat2-s5-A1-w2-a4",
+         "typ": "wasPasstNicht",
+         "frage": "Welche Ergebnisfolge gehört **nicht** zu Ω beim dreifachen Münzwurf?",
+         "gehoert": [
+          "(KKK)",
+          "(KZK)",
+          "(ZZK)",
+          "(ZKZ)",
+          "(ZZZ)"
+         ],
+         "ausreisser": [
+          "(KZ)",
+          "(KKZZ)",
+          "(K)"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-A2",
+     "titel": "Mit und ohne Zurücklegen",
+     "wissen": [
+      {
+       "id": "stat2-s5-A2-w1",
+       "titel": "Urne: mit oder ohne Zurücklegen",
+       "merke": "Dreimaliges Ziehen aus einer Urne mit 4 nummerierten Kugeln: **ohne Zurücklegen** kann jede Zahl in einer Folge nur einmal vorkommen, Ω = {(1 2 3), (1 2 4), …, (4 3 2)}; **mit Zurücklegen** sind Wiederholungen möglich, Ω = {(1 1 1), (1 1 2), …, (4 4 4)}.",
+       "seiten": [
+        3
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-A2-w1-a1",
+         "typ": "beispiel",
+         "frage": "Eine Urne enthält 4 nummerierte Kugeln, es wird dreimal gezogen. Welche Ergebnisfolge ist nur **mit** Zurücklegen möglich?",
+         "kategorien": [
+          "mit und ohne Zurücklegen möglich",
+          "nur mit Zurücklegen möglich"
+         ],
+         "items": [
+          {
+           "text": "(1 2 3)",
+           "kategorie": 0
+          },
+          {
+           "text": "(4 3 2)",
+           "kategorie": 0
+          },
+          {
+           "text": "(1 1 2)",
+           "kategorie": 1
+          },
+          {
+           "text": "(4 4 4)",
+           "kategorie": 1
+          },
+          {
+           "text": "(2 4 1)",
+           "kategorie": 0
+          },
+          {
+           "text": "(3 1 3)",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s5-A2-w1-a2",
+         "typ": "single",
+         "frage": "Warum kommt (1 1 2) beim Ziehen **ohne** Zurücklegen nicht vor?",
+         "richtig": [
+          "Die Kugel 1 liegt nach dem ersten Zug nicht mehr in der Urne."
+         ],
+         "falsch": [
+          "Weil die Reihenfolge egal ist.",
+          "Weil (1 1 2) unwahrscheinlich ist.",
+          "Weil nur zweimal gezogen wird."
+         ]
+        },
+        {
+         "id": "stat2-s5-A2-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält 4 durchnummerierte Kugeln. Es wird dreimal **ohne** Zurücklegen gezogen.",
+         "frage": "Wie viele Ergebnisfolgen enthält Ω?",
+         "akzeptiert": [
+          "24",
+          "4·3·2"
+         ],
+         "musterloesung": "Erster Zug 4 Möglichkeiten, zweiter 3, dritter 2: 4 · 3 · 2 = **24**."
+        },
+        {
+         "id": "stat2-s5-A2-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält 4 durchnummerierte Kugeln. Es wird dreimal **mit** Zurücklegen gezogen.",
+         "frage": "Wie viele Ergebnisfolgen enthält Ω?",
+         "akzeptiert": [
+          "64",
+          "4³",
+          "4·4·4"
+         ],
+         "musterloesung": "Bei jedem Zug 4 Möglichkeiten: 4 · 4 · 4 = **64**."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-A3",
+     "titel": "Das Pfaddiagramm",
+     "wissen": [
+      {
+       "id": "stat2-s5-A3-w1",
+       "titel": "Pfaddiagramm lesen",
+       "merke": "Ein **Pfaddiagramm** (Baumdiagramm) zeigt einen mehrstufigen Zufallsprozess: Jede Stufe verzweigt sich in die möglichen Ergebnisse, an den Ästen stehen die Wahrscheinlichkeiten. **Jeder Pfad** vom Anfang bis zum Ende ist **eine Ergebnisfolge**. Beispiel: Glücksrad mit 10 gleich großen Feldern (3 pink, 7 blau), dreimal gedreht.",
+       "seiten": [
+        4,
+        5
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-A3-w1-a1",
+         "typ": "single",
+         "frage": "Was stellt ein einzelner Pfad (vom Anfang bis zum Ende) im Pfaddiagramm dar?",
+         "richtig": [
+          "eine Ergebnisfolge"
+         ],
+         "falsch": [
+          "ein Zufallsereignis mit mehreren Ergebnissen",
+          "die Ergebnismenge Ω",
+          "den Erwartungswert"
+         ]
+        },
+        {
+         "id": "stat2-s5-A3-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird dreimal hintereinander gedreht und die Farbe notiert.",
+         "frage": "Wie viele Pfade (Ergebnisfolgen) hat das Pfaddiagramm?",
+         "akzeptiert": [
+          "8",
+          "acht",
+          "2³"
+         ],
+         "musterloesung": "Pro Stufe 2 Äste (pink, blau): 2 · 2 · 2 = **8** Pfade."
+        },
+        {
+         "id": "stat2-s5-A3-w1-a3",
+         "typ": "tabelle",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird dreimal hintereinander gedreht.",
+         "frage": "Welche Wahrscheinlichkeit steht an jedem Ast?",
+         "kopf": [
+          "Ast",
+          "Wahrscheinlichkeit"
+         ],
+         "zeilen": [
+          [
+           "pink (in jeder Stufe)",
+           {
+            "akzeptiert": [
+             "0,3",
+             "3/10"
+            ]
+           }
+          ],
+          [
+           "blau (in jeder Stufe)",
+           {
+            "akzeptiert": [
+             "0,7",
+             "7/10"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 2
+        },
+        {
+         "id": "stat2-s5-A3-w1-a4",
+         "typ": "richtigfalsch",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird dreimal hintereinander gedreht.",
+         "frage": "Stimmt das für das Pfaddiagramm?",
+         "aussagen": [
+          {
+           "text": "Das Diagramm hat drei Stufen.",
+           "richtig": true,
+           "begruendung": "Ja: eine Stufe pro Drehung."
+          },
+          {
+           "text": "In der zweiten Stufe ändern sich die Wahrscheinlichkeiten, weil schon einmal gedreht wurde.",
+           "richtig": false,
+           "begruendung": "Nein: Das Glücksrad bleibt gleich, also immer 0,3 und 0,7."
+          },
+          {
+           "text": "Von jedem Knoten gehen zwei Äste ab.",
+           "richtig": true,
+           "begruendung": "Ja: pink oder blau."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-A-mix1",
+     "titel": "Mix: Mehrstufige Zufallsprozesse",
+     "mix": [
+      "stat2-s5-A1",
+      "stat2-s5-A2",
+      "stat2-s5-A3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s5-B",
+   "titel": "Wahrscheinlichkeiten im Pfaddiagramm",
+   "farbe": 160,
+   "level": [
+    {
+     "id": "stat2-s5-B1",
+     "titel": "Pfadmultiplikationsregel",
+     "wissen": [
+      {
+       "id": "stat2-s5-B1-w1",
+       "titel": "Entlang des Pfades multiplizieren",
+       "merke": "**Pfadmultiplikationsregel:** Die Wahrscheinlichkeit einer bestimmten Ergebnisfolge (eines Pfades) ist das **Produkt der Wahrscheinlichkeiten an den Knoten des Pfades**.",
+       "seiten": [
+        6
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-B1-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Wie berechnet man die Wahrscheinlichkeit für einen Pfad im Pfaddiagramm?",
+          "Was besagt die Pfadmultiplikationsregel?"
+         ],
+         "richtig": [
+          "Man multipliziert die Wahrscheinlichkeiten entlang des Pfades."
+         ],
+         "falsch": [
+          "Man addiert die Wahrscheinlichkeiten entlang des Pfades.",
+          "Man teilt durch die Anzahl der Pfade.",
+          "Man nimmt die kleinste Wahrscheinlichkeit des Pfades."
+         ]
+        },
+        {
+         "id": "stat2-s5-B1-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink (P), sieben blau (B). Es wird dreimal hintereinander gedreht.",
+         "frage": "Wie groß ist P({(P P P)})?",
+         "akzeptiert": [
+          "0,027",
+          "27/1000"
+         ],
+         "musterloesung": "0,3 · 0,3 · 0,3 = **0,027**."
+        },
+        {
+         "id": "stat2-s5-B1-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink (P), sieben blau (B). Es wird dreimal hintereinander gedreht.",
+         "frage": "Wie groß ist P({(P B B)})?",
+         "akzeptiert": [
+          "0,147",
+          "147/1000"
+         ],
+         "musterloesung": "0,3 · 0,7 · 0,7 = **0,147**."
+        },
+        {
+         "id": "stat2-s5-B1-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält 100 Kugeln: 50 gelbe, 30 blaue und 20 rote. Es wird dreimal mit Zurücklegen gezogen.",
+         "frage": "Wie wahrscheinlich ist es, erst eine blaue, dann eine gelbe und dann eine rote Kugel zu ziehen?",
+         "akzeptiert": [
+          "0,03",
+          "3/100"
+         ],
+         "musterloesung": "0,3 · 0,5 · 0,2 = **0,03**."
+        },
+        {
+         "id": "stat2-s5-B1-w1-a5",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Die Pfad{}regel besagt: Die Wahrscheinlichkeit einer Ergebnisfolge ergibt sich durch das {} der Wahrscheinlichkeiten für die Knoten des Pfades.",
+         "luecken": [
+          [
+           "multiplikations"
+          ],
+          [
+           "Produkt"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s5-B1-w2",
+       "titel": "Gilt auch bei wechselnden Wahrscheinlichkeiten",
+       "merke": "Die Pfadmultiplikationsregel gilt auch, wenn sich die **Wahrscheinlichkeiten von Stufe zu Stufe ändern** (z. B. Ziehen **ohne Zurücklegen**) und wenn **ganz unterschiedliche Zufallsprozesse** hintereinandergeschaltet werden (z. B. erst Münzwurf, dann Glücksrad).",
+       "seiten": [
+        6
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-B1-w2-a1",
+         "typ": "multi",
+         "frage": "Wann gilt die Pfadmultiplikationsregel?",
+         "richtig": [
+          "bei gleichbleibenden Wahrscheinlichkeiten (z. B. mit Zurücklegen)",
+          "bei sich verändernden Wahrscheinlichkeiten (z. B. ohne Zurücklegen)",
+          "bei ganz unterschiedlichen Zufallsprozessen hintereinander (z. B. erst Münzwurf, dann Glücksrad)"
+         ],
+         "falsch": [
+          "nur, wenn alle Stufen denselben Zufallsprozess haben",
+          "nur beim Ziehen mit Zurücklegen"
+         ]
+        },
+        {
+         "id": "stat2-s5-B1-w2-a2",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält 4 durchnummerierte Kugeln. Es wird dreimal **ohne** Zurücklegen gezogen.",
+         "frage": "Wie groß ist P({(1 2 3)})? (als Bruch)",
+         "akzeptiert": [
+          "1/24",
+          "0,042",
+          "0,0417"
+         ],
+         "musterloesung": "1/4 · 1/3 · 1/2 = **1/24** – im zweiten und dritten Zug sind nur noch 3 bzw. 2 Kugeln in der Urne."
+        },
+        {
+         "id": "stat2-s5-B1-w2-a3",
+         "typ": "kurzfrage",
+         "kontext": "Erst wird eine faire Münze geworfen, dann ein Glücksrad mit zehn gleich großen Feldern (drei pink, sieben blau) gedreht.",
+         "frage": "Wie groß ist P(Kopf und dann pink)?",
+         "akzeptiert": [
+          "0,15",
+          "15/100",
+          "3/20"
+         ],
+         "musterloesung": "0,5 · 0,3 = **0,15**. Die Regel gilt auch für unterschiedliche Zufallsprozesse."
+        },
+        {
+         "id": "stat2-s5-B1-w2-a4",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "Beim Ziehen ohne Zurücklegen darf man die Pfadmultiplikationsregel nicht anwenden.",
+           "richtig": false,
+           "begruendung": "Doch: Sie gilt auch bei sich verändernden Wahrscheinlichkeiten."
+          },
+          {
+           "text": "Man darf Münzwurf und Glücksrad in einem Pfaddiagramm hintereinanderschalten.",
+           "richtig": true,
+           "begruendung": "Ja: Die Regel gilt auch für unterschiedliche Zufallsprozesse."
+          },
+          {
+           "text": "Beim Ziehen ohne Zurücklegen stehen in späteren Stufen andere Wahrscheinlichkeiten an den Ästen.",
+           "richtig": true,
+           "begruendung": "Ja: Es liegen weniger Kugeln in der Urne."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-B2",
+     "titel": "Zufallsereignisse bei Ergebnisfolgen",
+     "wissen": [
+      {
+       "id": "stat2-s5-B2-w1",
+       "titel": "Ereignis = Teilmenge von Ω",
+       "merke": "Auch bei mehrstufigen Zufallsprozessen sind **Zufallsereignisse Teilmengen der Ergebnismenge**, also Mengen von Ergebnisfolgen. Beispiele: A„2K“ = {(KKZ), (KZK), (ZKK)} beim dreifachen Münzwurf, A„Pasch“ = {(⚀⚀), …, (⚅⚅)} beim zweimaligen Würfeln.",
+       "seiten": [
+        7
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-B2-w1-a1",
+         "typ": "single",
+         "frage": "Was ist ein Zufallsereignis bei einem mehrstufigen Zufallsprozess?",
+         "richtig": [
+          "eine Teilmenge der Ergebnismenge, also eine Menge von Ergebnisfolgen"
+         ],
+         "falsch": [
+          "immer genau eine Ergebnisfolge",
+          "die Wahrscheinlichkeit eines Pfades",
+          "ein einzelnes Ergebnis der letzten Stufe"
+         ]
+        },
+        {
+         "id": "stat2-s5-B2-w1-a2",
+         "typ": "multi",
+         "kontext": "Dreifacher Münzwurf (K = Kopf, Z = Zahl).",
+         "frage": "Welche Ergebnisfolgen gehören zum Ereignis „genau zweimal Kopf“?",
+         "richtig": [
+          "(KKZ)",
+          "(KZK)",
+          "(ZKK)"
+         ],
+         "falsch": [
+          "(KKK)",
+          "(ZZK)",
+          "(KZZ)"
+         ],
+         "anzahlRichtig": 3,
+         "anzahlFalsch": 2
+        },
+        {
+         "id": "stat2-s5-B2-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen.",
+         "frage": "Wie viele Ergebnisfolgen enthält das Ereignis „Pasch“ (beide Würfe zeigen dieselbe Augenzahl)?",
+         "akzeptiert": [
+          "6",
+          "sechs"
+         ],
+         "musterloesung": "**6**: (⚀⚀), (⚁⚁), (⚂⚂), (⚃⚃), (⚄⚄), (⚅⚅)."
+        },
+        {
+         "id": "stat2-s5-B2-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält 4 durchnummerierte Kugeln. Es wird dreimal ohne Zurücklegen gezogen.",
+         "frage": "Wie viele Ergebnisfolgen enthält das Ereignis „keine 1“?",
+         "akzeptiert": [
+          "6",
+          "sechs"
+         ],
+         "musterloesung": "**6**: (2 3 4), (2 4 3), (3 2 4), (3 4 2), (4 2 3), (4 3 2)."
+        },
+        {
+         "id": "stat2-s5-B2-w1-a5",
+         "typ": "beispiel",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen.",
+         "frage": "Gehört die Ergebnisfolge zum Ereignis „Pasch“?",
+         "kategorien": [
+          "gehört dazu",
+          "gehört nicht dazu"
+         ],
+         "items": [
+          {
+           "text": "(⚂⚂)",
+           "kategorie": 0
+          },
+          {
+           "text": "(⚀⚅)",
+           "kategorie": 1
+          },
+          {
+           "text": "(⚅⚅)",
+           "kategorie": 0
+          },
+          {
+           "text": "(⚃⚄)",
+           "kategorie": 1
+          },
+          {
+           "text": "(⚀⚀)",
+           "kategorie": 0
+          },
+          {
+           "text": "(⚁⚂)",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-B3",
+     "titel": "Pfadadditionsregel",
+     "wissen": [
+      {
+       "id": "stat2-s5-B3-w1",
+       "titel": "Pfade eines Ereignisses addieren",
+       "merke": "**Pfadadditionsregel:** Die Wahrscheinlichkeit eines Zufallsereignisses A ist die **Summe der Wahrscheinlichkeiten der Ergebnisfolgen, die in A enthalten sind**. Sie folgt direkt aus dem **3. Kolmogorov-Axiom (Additivität)**.",
+       "seiten": [
+        8,
+        9
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-B3-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Wie berechnet man die Wahrscheinlichkeit eines Zufallsereignisses, das mehrere Pfade umfasst?",
+          "Was besagt die Pfadadditionsregel?"
+         ],
+         "richtig": [
+          "Man addiert die Wahrscheinlichkeiten der Ergebnisfolgen, die in A enthalten sind."
+         ],
+         "falsch": [
+          "Man multipliziert die Wahrscheinlichkeiten aller Pfade in A.",
+          "Man zählt die Pfade in A und teilt durch 2.",
+          "Man nimmt den wahrscheinlichsten Pfad in A."
+         ]
+        },
+        {
+         "id": "stat2-s5-B3-w1-a2",
+         "typ": "single",
+         "frage": "Aus welchem Kolmogorov-Axiom leitet sich die Pfadadditionsregel ab?",
+         "optionen": [
+          "Additivität (3. Axiom)",
+          "Positivität (1. Axiom)",
+          "Normiertheit (2. Axiom)",
+          "aus keinem Axiom"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s5-B3-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird dreimal hintereinander gedreht.",
+         "frage": "Wie groß ist P(genau zweimal pink)?",
+         "akzeptiert": [
+          "0,189",
+          "189/1000"
+         ],
+         "musterloesung": "Drei Pfade (PPB), (PBP), (BPP) mit je 0,3 · 0,3 · 0,7 = 0,063: 3 · 0,063 = **0,189**."
+        },
+        {
+         "id": "stat2-s5-B3-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird dreimal hintereinander gedreht.",
+         "frage": "Wie groß ist P(genau einmal pink)?",
+         "akzeptiert": [
+          "0,441",
+          "441/1000"
+         ],
+         "musterloesung": "Drei Pfade (PBB), (BPB), (BBP) mit je 0,3 · 0,7 · 0,7 = 0,147: 3 · 0,147 = **0,441**."
+        },
+        {
+         "id": "stat2-s5-B3-w1-a5",
+         "typ": "kurzfrage",
+         "kontext": "Eine faire Münze wird dreimal geworfen (K = Kopf, Z = Zahl).",
+         "frage": "Wie groß ist P(genau zweimal Kopf)?",
+         "akzeptiert": [
+          "0,375",
+          "3/8"
+         ],
+         "musterloesung": "A = {(KKZ), (KZK), (ZKK)}, jede Folge 0,5³ = 0,125: 3 · 0,125 = **0,375**."
+        },
+        {
+         "id": "stat2-s5-B3-w1-a6",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Die Pfad{}regel: Zur Berechnung der Wahrscheinlichkeit eines Zufallsereignisses A werden die Wahrscheinlichkeiten der Ergebnisse {}, die in A enthalten sind. Sie folgt aus dem Axiom der {}.",
+         "luecken": [
+          [
+           "additions"
+          ],
+          [
+           "addiert",
+           "summiert"
+          ],
+          [
+           "Additivität"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s5-B3-w2",
+       "titel": "Beide Regeln zusammen",
+       "merke": "Erst **innerhalb eines Pfades multiplizieren** (Wahrscheinlichkeit der Ergebnisfolge), dann **über die Pfade des Ereignisses addieren**. Beispiel Glücksrad 3 pink/7 blau, dreimal: P(mindestens einmal pink) = 0,189 + 0,441 + 0,027 = 0,657.",
+       "seiten": [
+        6,
+        9
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-B3-w2-a1",
+         "typ": "zuordnung",
+         "frage": "Ordne zu.",
+         "paare": [
+          {
+           "links": "Pfadmultiplikationsregel",
+           "rechts": "Wahrscheinlichkeit einer Ergebnisfolge"
+          },
+          {
+           "links": "Pfadadditionsregel",
+           "rechts": "Wahrscheinlichkeit eines Zufallsereignisses"
+          },
+          {
+           "links": "ein Pfad",
+           "rechts": "eine Ergebnisfolge"
+          },
+          {
+           "links": "mehrere Pfade zusammen",
+           "rechts": "ein Zufallsereignis"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s5-B3-w2-a2",
+         "typ": "reihenfolge",
+         "frage": "Bringe den Rechenweg für P(A) bei einem mehrstufigen Zufallsprozess in die richtige Reihenfolge.",
+         "elemente": [
+          "Pfaddiagramm aufstellen",
+          "Ergebnisfolgen bestimmen, die zu A gehören",
+          "Wahrscheinlichkeit jeder dieser Ergebnisfolgen durch Multiplizieren berechnen",
+          "Diese Wahrscheinlichkeiten addieren"
+         ]
+        },
+        {
+         "id": "stat2-s5-B3-w2-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird dreimal hintereinander gedreht.",
+         "frage": "Wie groß ist P(mindestens einmal pink)?",
+         "akzeptiert": [
+          "0,657",
+          "657/1000"
+         ],
+         "musterloesung": "Alle Pfade außer (BBB): 1 − 0,7³ = 1 − 0,343 = **0,657** (oder 0,441 + 0,189 + 0,027)."
+        },
+        {
+         "id": "stat2-s5-B3-w2-a4",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält 100 Kugeln: 50 gelbe, 30 blaue und 20 rote. Es wird dreimal mit Zurücklegen gezogen.",
+         "frage": "Wie wahrscheinlich ist es, **keine** blaue Kugel zu ziehen?",
+         "akzeptiert": [
+          "0,343",
+          "343/1000"
+         ],
+         "musterloesung": "In jedem Zug „nicht blau“ mit 0,7: 0,7 · 0,7 · 0,7 = **0,343** (Lösung Tutorium 5)."
+        },
+        {
+         "id": "stat2-s5-B3-w2-a5",
+         "typ": "kurzfrage",
+         "kontext": "Eine Urne enthält 100 Kugeln: 50 gelbe, 30 blaue und 20 rote. Es wird dreimal mit Zurücklegen gezogen.",
+         "frage": "Wie wahrscheinlich ist es, **mindestens zwei** rote Kugeln zu ziehen?",
+         "akzeptiert": [
+          "0,104",
+          "104/1000"
+         ],
+         "musterloesung": "Dreimal rot: 0,2³ = 0,008. Genau zweimal rot (3 Pfade, dritte Kugel gelb oder blau): 3 · 0,2 · 0,2 · 0,8 = 0,096. Summe **0,104** (Lösung Tutorium 5)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-B4",
+     "titel": "Das Jahrmarkt-Glücksrad",
+     "wissen": [
+      {
+       "id": "stat2-s5-B4-w1",
+       "titel": "Zweimal die gleiche Zahl",
+       "merke": "Glücksrad mit 8 gleich großen Feldern (4 × Zahl 2, 3 × Zahl 3, 1 × Zahl 5), zweimal gedreht. A „zweimal die gleiche Zahl“ = {(2,2), (3,3), (5,5)}: P(A) = 16/64 + 9/64 + 1/64 = 26/64 ≈ **0,406** (Übungszettel 5).",
+       "seiten": [
+        2
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s5-B4-w1-a1",
+         "typ": "tabelle",
+         "kontext": "Glücksrad mit acht gleich großen Feldern: Auf vier Feldern steht die 2, auf drei die 3, auf einem die 5. Es wird zweimal hintereinander gedreht.",
+         "frage": "Berechne die Wahrscheinlichkeiten der Ergebnisfolgen (als Bruch mit Nenner 64).",
+         "kopf": [
+          "Ergebnisfolge",
+          "Wahrscheinlichkeit"
+         ],
+         "zeilen": [
+          [
+           "(2,2)",
+           {
+            "akzeptiert": [
+             "16/64",
+             "1/4",
+             "0,25"
+            ]
+           }
+          ],
+          [
+           "(3,3)",
+           {
+            "akzeptiert": [
+             "9/64",
+             "0,141"
+            ]
+           }
+          ],
+          [
+           "(5,5)",
+           {
+            "akzeptiert": [
+             "1/64",
+             "0,016"
+            ]
+           }
+          ],
+          [
+           "(2,3)",
+           {
+            "akzeptiert": [
+             "12/64",
+             "3/16",
+             "0,1875",
+             "0,188"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s5-B4-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Glücksrad mit acht gleich großen Feldern: Auf vier Feldern steht die 2, auf drei die 3, auf einem die 5. Es wird zweimal hintereinander gedreht.",
+         "frage": "Wie wahrscheinlich ist es, zweimal hintereinander die gleiche Zahl zu drehen? (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "0,406",
+          "26/64",
+          "13/32",
+          "0,41"
+         ],
+         "musterloesung": "A = {(2,2), (3,3), (5,5)}. P(A) = 4/8 · 4/8 + 3/8 · 3/8 + 1/8 · 1/8 = 16/64 + 9/64 + 1/64 = 26/64 = **0,406**."
+        },
+        {
+         "id": "stat2-s5-B4-w1-a3",
+         "typ": "single",
+         "kontext": "Glücksrad mit acht gleich großen Feldern: Auf vier Feldern steht die 2, auf drei die 3, auf einem die 5. Es wird zweimal hintereinander gedreht.",
+         "frage": "Wie lautet das Zufallsereignis „zweimal die gleiche Zahl“?",
+         "optionen": [
+          "A = {(2,2), (3,3), (5,5)}",
+          "A = {2, 3, 5}",
+          "A = {(2,3), (3,5), (2,5)}",
+          "A = {(2,2)}"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s5-B4-w1-a4",
+         "typ": "offen",
+         "kontext": "Glücksrad mit acht gleich großen Feldern: Auf vier Feldern steht die 2, auf drei die 3, auf einem die 5. Es wird zweimal hintereinander gedreht.",
+         "frage": "Erläutere an diesem Beispiel die Pfadmultiplikationsregel und die Pfadadditionsregel.",
+         "kernpunkte": [
+          "Multiplikation: Wahrscheinlichkeit einer Folge = Produkt der Einzelwahrscheinlichkeiten, z. B. (2,2): 4/8 · 4/8",
+          "Addition: Wahrscheinlichkeit des Ereignisses = Summe der Folgen (2,2), (3,3), (5,5)"
+         ],
+         "musterloesung": "Pfadmultiplikationsregel: Die Wahrscheinlichkeit jeder Ergebnisfolge ergibt sich durch Multiplikation der Einzelwahrscheinlichkeiten, z. B. P((2,2)) = 4/8 · 4/8. Pfadadditionsregel: Die Wahrscheinlichkeit des Ereignisses ist die Summe der Wahrscheinlichkeiten seiner Ergebnisfolgen, hier P((2,2)) + P((3,3)) + P((5,5)) = 26/64 (Musterlösung 5)."
+        }
+       ]
+      },
+      {
+       "id": "stat2-s5-B4-w2",
+       "titel": "Gewinn als Zufallsvariable",
+       "merke": "Gewinn X: 2 € bei (2,2), 3 € bei (3,3), 5 € bei (5,5), sonst 0 €. Eine Zufallsvariable weist **jeder Ergebnisfolge eindeutig eine Zahl** zu. P(X = 5) = 1/64 ≈ 0,016; P(X = 0) = 38/64 ≈ 0,594.",
+       "seiten": [
+        3
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s5-B4-w2-a1",
+         "typ": "kurzfrage",
+         "kontext": "Glücksrad mit acht gleich großen Feldern: vier mit der 2, drei mit der 3, eines mit der 5. Es wird zweimal gedreht. Bei zweimal derselben Zahl bekommt man diesen Betrag in Euro, sonst nichts (X = Gewinn).",
+         "frage": "Wie groß ist P(X = 5)? (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "0,016",
+          "1/64",
+          "0,0156"
+         ],
+         "musterloesung": "Nur (5,5): 1/8 · 1/8 = 1/64 ≈ **0,016**."
+        },
+        {
+         "id": "stat2-s5-B4-w2-a2",
+         "typ": "kurzfrage",
+         "kontext": "Glücksrad mit acht gleich großen Feldern: vier mit der 2, drei mit der 3, eines mit der 5. Es wird zweimal gedreht. Bei zweimal derselben Zahl bekommt man diesen Betrag in Euro, sonst nichts (X = Gewinn).",
+         "frage": "Wie groß ist P(X = 0), also nichts zu gewinnen? (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "0,594",
+          "38/64",
+          "19/32",
+          "0,59"
+         ],
+         "musterloesung": "Alle Folgen mit verschiedenen Zahlen: (4/8 · 3/8) · 2 + (4/8 · 1/8) · 2 + (3/8 · 1/8) · 2 = 24/64 + 8/64 + 6/64 = 38/64 ≈ **0,594** (oder 1 − 26/64)."
+        },
+        {
+         "id": "stat2-s5-B4-w2-a3",
+         "typ": "tabelle",
+         "kontext": "Glücksrad mit acht gleich großen Feldern: vier mit der 2, drei mit der 3, eines mit der 5. Es wird zweimal gedreht. Bei zweimal derselben Zahl bekommt man diesen Betrag in Euro, sonst nichts.",
+         "frage": "Notiere die Zufallsvariable X = Gewinn (Zuordnungsvorschrift).",
+         "kopf": [
+          "Ergebnisfolge",
+          "X"
+         ],
+         "zeilen": [
+          [
+           "(2,2)",
+           {
+            "akzeptiert": [
+             "2"
+            ]
+           }
+          ],
+          [
+           "(3,3)",
+           {
+            "akzeptiert": [
+             "3"
+            ]
+           }
+          ],
+          [
+           "(5,5)",
+           {
+            "akzeptiert": [
+             "5"
+            ]
+           }
+          ],
+          [
+           "sonst",
+           {
+            "akzeptiert": [
+             "0"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s5-B4-w2-a4",
+         "typ": "single",
+         "frage": "Was weist eine Zufallsvariable bei einem mehrstufigen Zufallsprozess zu?",
+         "richtig": [
+          "jeder Ergebnisfolge eindeutig eine Zahl"
+         ],
+         "falsch": [
+          "jeder Ergebnisfolge zufällig eine Zahl",
+          "jedem Pfad eine Wahrscheinlichkeit",
+          "jeder Stufe eine eigene Ergebnismenge"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-B-mix1",
+     "titel": "Mix: Pfadregeln",
+     "mix": [
+      "stat2-s5-B1",
+      "stat2-s5-B2",
+      "stat2-s5-B3",
+      "stat2-s5-B4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s5-C",
+   "titel": "Zusammengesetzte Zufallsvariablen",
+   "farbe": 30,
+   "level": [
+    {
+     "id": "stat2-s5-C1",
+     "titel": "Von Ergebnis- zu Realisationsfolgen",
+     "wissen": [
+      {
+       "id": "stat2-s5-C1-w1",
+       "titel": "Realisationsfolgen erben die Wahrscheinlichkeiten",
+       "merke": "Ersetzt man die Ergebnisse der einzelnen Zufallsprozesse durch die Realisationen von Zufallsvariablen (z. B. X₁ = X₂ = Augenzahl), werden aus den Ergebnisfolgen **Realisationsfolgen** (x₁, x₂). Die Wahrscheinlichkeiten der Ergebnisfolgen werden an die Realisationsfolgen **vererbt**, beim zweimaligen Würfeln je 1/36.",
+       "seiten": [
+        10,
+        11
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-C1-w1-a1",
+         "typ": "single",
+         "frage": "Was wird aus den Ergebnisfolgen, wenn man die Ergebnisse durch die Realisationen von Zufallsvariablen ersetzt?",
+         "richtig": [
+          "Realisationsfolgen"
+         ],
+         "falsch": [
+          "Zufallsereignisse",
+          "Verteilungsfunktionen",
+          "Ergebnismengen"
+         ]
+        },
+        {
+         "id": "stat2-s5-C1-w1-a2",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Aus den Ergebnisfolgen werden {}. Die Wahrscheinlichkeiten der Ergebnisfolgen werden an die Realisationsfolgen {}.",
+         "luecken": [
+          [
+           "Realisationsfolgen",
+           "Realisationsfolge"
+          ],
+          [
+           "vererbt",
+           "weitergegeben"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s5-C1-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen; X₁ = Augenzahl im ersten, X₂ = Augenzahl im zweiten Wurf.",
+         "frage": "Wie groß ist P(X₁ = 3, X₂ = 5)? (als Bruch)",
+         "akzeptiert": [
+          "1/36",
+          "0,028",
+          "0,0278"
+         ],
+         "musterloesung": "Die Ergebnisfolge (⚂⚄) hat 1/6 · 1/6 = **1/36**; das wird an die Realisationsfolge (3, 5) vererbt."
+        },
+        {
+         "id": "stat2-s5-C1-w1-a4",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "Beim zweimaligen Würfeln hat jede Realisationsfolge (x₁, x₂) die Wahrscheinlichkeit 1/36.",
+           "richtig": true,
+           "begruendung": "Ja: Sie erbt die Wahrscheinlichkeit der Ergebnisfolge."
+          },
+          {
+           "text": "Die Realisationsfolgen haben andere Wahrscheinlichkeiten als die zugehörigen Ergebnisfolgen.",
+           "richtig": false,
+           "begruendung": "Nein: Die Wahrscheinlichkeiten werden vererbt."
+          },
+          {
+           "text": "(2, 6) und (6, 2) sind verschiedene Realisationsfolgen.",
+           "richtig": true,
+           "begruendung": "Ja: Die Reihenfolge der Würfe zählt."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-C2",
+     "titel": "Die Augensumme Y = X₁ + X₂",
+     "wissen": [
+      {
+       "id": "stat2-s5-C2-w1",
+       "titel": "Verteilung der Augensumme",
+       "merke": "Y = X₁ + X₂ (Augensumme zweier Würfel) hat die Realisationen **2 bis 12**. P(Y = y) = Anzahl zugehöriger Realisationsfolgen / 36: P(Y = 2) = 1/36, P(Y = 7) = 6/36 (am größten), P(Y = 12) = 1/36.",
+       "seiten": [
+        12
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-C2-w1-a1",
+         "typ": "tabelle",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen. Y = X₁ + X₂ ist die Summe der beiden Augenzahlen.",
+         "frage": "Ergänze die Wahrscheinlichkeiten (Nenner 36).",
+         "kopf": [
+          "y",
+          "zugehörige Realisationsfolgen",
+          "P(Y = y)"
+         ],
+         "zeilen": [
+          [
+           "2",
+           "(1,1)",
+           {
+            "akzeptiert": [
+             "1/36"
+            ]
+           }
+          ],
+          [
+           "3",
+           "(1,2) (2,1)",
+           {
+            "akzeptiert": [
+             "2/36",
+             "1/18"
+            ]
+           }
+          ],
+          [
+           "4",
+           "(1,3) (2,2) (3,1)",
+           {
+            "akzeptiert": [
+             "3/36",
+             "1/12"
+            ]
+           }
+          ],
+          [
+           "7",
+           "(1,6) (2,5) (3,4) (4,3) (5,2) (6,1)",
+           {
+            "akzeptiert": [
+             "6/36",
+             "1/6"
+            ]
+           }
+          ],
+          [
+           "11",
+           "(5,6) (6,5)",
+           {
+            "akzeptiert": [
+             "2/36",
+             "1/18"
+            ]
+           }
+          ],
+          [
+           "12",
+           "(6,6)",
+           {
+            "akzeptiert": [
+             "1/36"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s5-C2-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen. Y = X₁ + X₂ ist die Summe der beiden Augenzahlen.",
+         "frage": "Wie viele Realisationen hat Y?",
+         "akzeptiert": [
+          "11",
+          "elf"
+         ],
+         "musterloesung": "Y(Ω) = {2, 3, …, 12}: **11** Realisationen (X hat nur 6)."
+        },
+        {
+         "id": "stat2-s5-C2-w1-a3",
+         "typ": "single",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen. Y = X₁ + X₂ ist die Summe der beiden Augenzahlen.",
+         "frage": "Welche Realisation von Y ist am wahrscheinlichsten?",
+         "optionen": [
+          "7",
+          "12",
+          "2",
+          "Alle sind gleich wahrscheinlich."
+         ],
+         "loesung": 0,
+         "erklaerung": "Zu y = 7 gehören 6 Realisationsfolgen: P = 6/36."
+        },
+        {
+         "id": "stat2-s5-C2-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen. Y = X₁ + X₂ ist die Summe der beiden Augenzahlen.",
+         "frage": "Wie groß ist P(Y = 10)? (als Bruch)",
+         "akzeptiert": [
+          "3/36",
+          "1/12",
+          "0,083"
+         ],
+         "musterloesung": "(4,6), (5,5), (6,4): **3/36**."
+        },
+        {
+         "id": "stat2-s5-C2-w1-a5",
+         "typ": "kurzfrage",
+         "kontext": "Ein normaler Würfel wird zweimal geworfen. Y = X₁ + X₂ ist die Summe der beiden Augenzahlen.",
+         "frage": "Wie groß ist P(Y ≤ 4)? (als Bruch)",
+         "akzeptiert": [
+          "6/36",
+          "1/6",
+          "0,167"
+         ],
+         "musterloesung": "P(Y = 2) + P(Y = 3) + P(Y = 4) = 1/36 + 2/36 + 3/36 = **6/36**."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-C3",
+     "titel": "Was zusammengesetzte ZV ausmacht",
+     "wissen": [
+      {
+       "id": "stat2-s5-C3-w1",
+       "titel": "Folge von ZV plus mathematische Funktion",
+       "merke": "Basis einer **zusammengesetzten Zufallsvariable** ist eine **Folge von Zufallsvariablen X₁ … Xₙ**, meist **unabhängige, identische** ZV. Darauf wird eine **mathematische Funktion** angewendet (z. B. Maximum, Summe, Mittelwert). Das Ergebnis ist wieder eine Zufallsvariable.",
+       "seiten": [
+        13
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-C3-w1-a1",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken (Übungszettel 5, Aufgabe 2).",
+         "text": "Die Basis von „zusammengesetzten“ Zufallsvariablen ist stets eine Folge von {} X₁…Xₙ. Auf diese Folge wird eine {} {} angewendet. Es resultiert wieder eine Zufallsvariable (= Menge möglicher Realisationen und die zugehörigen {}).",
+         "luecken": [
+          [
+           "Zufallsvariablen",
+           "ZV",
+           "ZVen"
+          ],
+          [
+           "mathematische"
+          ],
+          [
+           "Funktion"
+          ],
+          [
+           "Wahrscheinlichkeiten"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s5-C3-w1-a2",
+         "typ": "multi",
+         "frage": "Welche mathematischen Funktionen nennt die Vorlesung als Beispiele für zusammengesetzte Zufallsvariablen?",
+         "richtig": [
+          "das Maximum bestimmen",
+          "die Summe berechnen",
+          "den Mittelwert berechnen"
+         ],
+         "falsch": [
+          "eine Konstante addieren",
+          "mit einer Konstanten multiplizieren"
+         ]
+        },
+        {
+         "id": "stat2-s5-C3-w1-a3",
+         "typ": "single",
+         "frage": "Welche Zufallsvariablen betrachtet man in der Regel als Basis einer zusammengesetzten Zufallsvariable?",
+         "richtig": [
+          "unabhängige, identische Zufallsvariablen"
+         ],
+         "falsch": [
+          "abhängige Zufallsvariablen mit verschiedenen Verteilungen",
+          "eine einzige Zufallsvariable",
+          "nur bernoulliverteilte Zufallsvariablen"
+         ]
+        },
+        {
+         "id": "stat2-s5-C3-w1-a4",
+         "typ": "definition",
+         "frage": "Was ist eine zusammengesetzte Zufallsvariable?",
+         "kernpunkte": [
+          "Basis: Folge von Zufallsvariablen X₁ … Xₙ (meist unabhängig, identisch)",
+          "darauf wird eine mathematische Funktion angewendet (Summe, Mittelwert, Maximum)",
+          "Ergebnis ist wieder eine Zufallsvariable"
+         ],
+         "musterloesung": "Eine zusammengesetzte Zufallsvariable entsteht, indem auf eine Folge von (meist unabhängigen, identischen) Zufallsvariablen X₁ … Xₙ eine mathematische Funktion angewendet wird, z. B. Summe, Mittelwert oder Maximum. Es resultiert wieder eine Zufallsvariable, also eine Menge möglicher Realisationen mit zugehörigen Wahrscheinlichkeiten."
+        }
+       ]
+      },
+      {
+       "id": "stat2-s5-C3-w2",
+       "titel": "Anders als bei Transformationen",
+       "merke": "Im Gegensatz zu **transformierten** ZV (z. B. 2·X) kann sich bei zusammengesetzten ZV (z. B. X₁ + X₂) die **Anzahl der Realisationen ändern**. Die **Wahrscheinlichkeiten** müssen auf Basis der zugehörigen **Ergebnis-/Realisationsfolgen neu bestimmt** werden.",
+       "seiten": [
+        13
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-C3-w2-a1",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken (Übungszettel 5, Aufgabe 2).",
+         "text": "Im Gegensatz zu den „transformierten“ Zufallsvariablen kann sich die Anzahl der {} verändern. Die Wahrscheinlichkeiten müssen dann auf Basis der zugehörigen {} neu bestimmt werden.",
+         "luecken": [
+          [
+           "Realisationen"
+          ],
+          [
+           "Ergebnis-/Realisationsfolgen",
+           "Realisationsfolgen",
+           "Ergebnisfolgen"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s5-C3-w2-a2",
+         "typ": "beispiel",
+         "frage": "Transformation oder zusammengesetzte Zufallsvariable?",
+         "kategorien": [
+          "Transformation",
+          "zusammengesetzte ZV"
+         ],
+         "items": [
+          {
+           "text": "Y = 2 · X",
+           "kategorie": 0
+          },
+          {
+           "text": "Y = X₁ + X₂",
+           "kategorie": 1
+          },
+          {
+           "text": "Y = X + 10",
+           "kategorie": 0
+          },
+          {
+           "text": "Y = Maximum von X₁, X₂, X₃",
+           "kategorie": 1
+          },
+          {
+           "text": "Y = (X₁ + X₂ + X₃)/3",
+           "kategorie": 1
+          },
+          {
+           "text": "Y = (X − μ)/σ",
+           "kategorie": 0
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s5-C3-w2-a3",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "Bei einer zusammengesetzten ZV kann sich die Anzahl der Realisationen gegenüber Xᵢ ändern.",
+           "richtig": true,
+           "begruendung": "Ja: z. B. 6 Augenzahlen → 11 Augensummen."
+          },
+          {
+           "text": "Bei einer zusammengesetzten ZV kann man die Wahrscheinlichkeiten einfach von X übernehmen.",
+           "richtig": false,
+           "begruendung": "Nein: Sie müssen über die zugehörigen Realisationsfolgen neu bestimmt werden."
+          },
+          {
+           "text": "Bei einer Transformation wie 2·X bleiben die Wahrscheinlichkeiten gleich.",
+           "richtig": true,
+           "begruendung": "Ja: Sie werden von X vererbt."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s5-C3-w2-a4",
+         "typ": "offen",
+         "frage": "Worin unterscheidet sich eine zusammengesetzte Zufallsvariable wie X₁ + X₂ von einer transformierten Zufallsvariable wie 2 · X?",
+         "kernpunkte": [
+          "Transformation: eine ZV wird verändert, Anzahl der Realisationen und Wahrscheinlichkeiten bleiben",
+          "zusammengesetzt: mehrere ZV werden einbezogen, Anzahl der Realisationen kann sich ändern",
+          "Wahrscheinlichkeiten müssen über die Realisationsfolgen neu berechnet werden"
+         ],
+         "musterloesung": "Bei einer Transformation (2 · X) wird eine einzige Zufallsvariable verändert: Die Anzahl der Realisationen bleibt gleich, die Wahrscheinlichkeiten werden von X vererbt. Bei einer zusammengesetzten ZV (X₁ + X₂) werden mehrere Zufallsvariablen einbezogen: Die Anzahl der Realisationen kann sich ändern, und die Wahrscheinlichkeiten müssen auf Basis der zugehörigen Ergebnis-/Realisationsfolgen neu bestimmt werden."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-C-mix1",
+     "titel": "Mix: Zusammengesetzte ZV",
+     "mix": [
+      "stat2-s5-C1",
+      "stat2-s5-C2",
+      "stat2-s5-C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s5-D",
+   "titel": "Kennwerte von Summen",
+   "farbe": 300,
+   "level": [
+    {
+     "id": "stat2-s5-D1",
+     "titel": "E und Var der Augensumme",
+     "wissen": [
+      {
+       "id": "stat2-s5-D1-w1",
+       "titel": "Kennwerte addieren sich",
+       "merke": "Für die Summe zweier unabhängiger, identischer ZV gilt **E(X₁ + X₂) = E(X₁) + E(X₂)** und **Var(X₁ + X₂) = Var(X₁) + Var(X₂)**. Augensumme zweier Würfel (Xᵢ ~ U(6)): E(Y) = 3,5 + 3,5 = 7; Var(Y) = 2,917 + 2,917 ≈ 5,833.",
+       "seiten": [
+        14
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-D1-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Zwei faire Würfel: X₁ ~ U(6) und X₂ ~ U(6), jeweils mit E(Xᵢ) = 3,5 und Var(Xᵢ) = 2,917. Y = X₁ + X₂.",
+         "frage": "Berechne E(Y).",
+         "akzeptiert": [
+          "7"
+         ],
+         "musterloesung": "E(Y) = E(X₁) + E(X₂) = 3,5 + 3,5 = **7**."
+        },
+        {
+         "id": "stat2-s5-D1-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Zwei faire Würfel: X₁ ~ U(6) und X₂ ~ U(6), jeweils mit E(Xᵢ) = 3,5 und Var(Xᵢ) = 2,917. Y = X₁ + X₂.",
+         "frage": "Berechne Var(Y). (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "5,833",
+          "5,834",
+          "5,83",
+          "35/6"
+         ],
+         "musterloesung": "Var(Y) = Var(X₁) + Var(X₂) = 2,917 + 2,917 ≈ **5,833**."
+        },
+        {
+         "id": "stat2-s5-D1-w1-a3",
+         "typ": "single",
+         "frage": "Welche Regel gilt für die Varianz der Summe zweier unabhängiger, identischer Zufallsvariablen?",
+         "optionen": [
+          "Var(X₁ + X₂) = Var(X₁) + Var(X₂)",
+          "Var(X₁ + X₂) = 4 · Var(X₁)",
+          "Var(X₁ + X₂) = Var(X₁) · Var(X₂)",
+          "Var(X₁ + X₂) = Var(X₁)"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s5-D1-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "X₁ und X₂ sind unabhängig und identisch verteilt mit E(Xᵢ) = 7 und Var(Xᵢ) = 45. Y₃ = X₁ + X₂.",
+         "frage": "Berechne E(Y₃) und Var(Y₃). Gib Var(Y₃) an.",
+         "akzeptiert": [
+          "90"
+         ],
+         "musterloesung": "E(Y₃) = 7 + 7 = 14; Var(Y₃) = 45 + 45 = **90** (Übungszettel 5, Aufgabe 4c)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-D2",
+     "titel": "2 · X oder X₁ + X₂?",
+     "wissen": [
+      {
+       "id": "stat2-s5-D2-w1",
+       "titel": "Gleicher Erwartungswert, andere Varianz",
+       "merke": "Würfel: **2·X** und **X₁ + X₂** haben beide E = 2 · E(X) = 7 und reichen von 2·x_min bis 2·x_max. Aber **Var(2·X) = 4 · Var(X) ≈ 11,667**, **Var(X₁ + X₂) = 2 · Var(X) ≈ 5,833**. Die Summe streut also weniger.",
+       "seiten": [
+        15,
+        16
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-D2-w1-a1",
+         "typ": "tabelle",
+         "kontext": "X = Augenzahl eines fairen Würfels mit E(X) = 3,5 und Var(X) = 2,917. Verglichen werden Y* = 2 · X (einmal würfeln, verdoppeln) und Y⁺ = X₁ + X₂ (zweimal würfeln, addieren).",
+         "frage": "Ergänze.",
+         "kopf": [
+          "",
+          "Y* = 2 · X",
+          "Y⁺ = X₁ + X₂"
+         ],
+         "zeilen": [
+          [
+           "E",
+           {
+            "akzeptiert": [
+             "7"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "7"
+            ]
+           }
+          ],
+          [
+           "Var",
+           {
+            "akzeptiert": [
+             "11,667",
+             "11,668",
+             "11,67"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "5,833",
+             "5,834",
+             "5,83"
+            ]
+           }
+          ],
+          [
+           "Anzahl Realisationen",
+           {
+            "akzeptiert": [
+             "6"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "11"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s5-D2-w1-a2",
+         "typ": "zuordnung",
+         "frage": "Ordne zu: Vergleich von 2 · X und X₁ + X₂ (identische ZV).",
+         "paare": [
+          {
+           "links": "Anzahl Realisationen bei 2 · X",
+           "rechts": "wie bei X"
+          },
+          {
+           "links": "Anzahl Realisationen bei X₁ + X₂",
+           "rechts": "mehr als bei X"
+          },
+          {
+           "links": "Punktwahrscheinlichkeiten bei 2 · X",
+           "rechts": "werden von X vererbt"
+          },
+          {
+           "links": "Punktwahrscheinlichkeiten bei X₁ + X₂",
+           "rechts": "müssen neu berechnet werden"
+          },
+          {
+           "links": "Varianz von 2 · X",
+           "rechts": "4 · Var(X)"
+          },
+          {
+           "links": "Varianz von X₁ + X₂",
+           "rechts": "2 · Var(X)"
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s5-D2-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das für 2 · X und X₁ + X₂ (identische ZV)?",
+         "aussagen": [
+          {
+           "text": "Beide haben den Erwartungswert 2 · E(X).",
+           "richtig": true,
+           "begruendung": "Ja."
+          },
+          {
+           "text": "Beide haben dieselbe kleinste und größte Realisation (2·x_min bzw. 2·x_max).",
+           "richtig": true,
+           "begruendung": "Ja."
+          },
+          {
+           "text": "Beide haben die Varianz 4 · Var(X).",
+           "richtig": false,
+           "begruendung": "Nein: nur 2 · X; X₁ + X₂ hat 2 · Var(X)."
+          },
+          {
+           "text": "X₁ + X₂ streut weniger als 2 · X.",
+           "richtig": true,
+           "begruendung": "Ja: 2 · Var(X) < 4 · Var(X)."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s5-D2-w1-a4",
+         "typ": "single",
+         "frage": "Welche „empirische“ Verteilung entspricht der Zufallsvariable X₁ + X₂ beim Würfeln?",
+         "richtig": [
+          "Die Verteilung, die sich ergäbe, wenn man unendlich oft mit zwei Würfeln würfelt und stets die Summe der Augenzahlen notiert."
+         ],
+         "falsch": [
+          "Die Verteilung, die sich ergäbe, wenn man unendlich oft mit einem Würfel würfelt und stets das Doppelte der Augenzahl notiert.",
+          "Die Verteilung, die sich ergäbe, wenn man zweimal würfelt und das Maximum notiert.",
+          "Die Verteilung der Augenzahl eines einzelnen Würfels."
+         ]
+        },
+        {
+         "id": "stat2-s5-D2-w1-a5",
+         "typ": "offen",
+         "frage": "Vergleiche 2 · X und X₁ + X₂ (X = Augenzahl eines Würfels) hinsichtlich Realisationen, Wahrscheinlichkeiten, Erwartungswert und Varianz.",
+         "kernpunkte": [
+          "2 · X: 6 Realisationen (2, 4, …, 12), Wahrscheinlichkeiten von X vererbt",
+          "X₁ + X₂: 11 Realisationen (2 … 12), Wahrscheinlichkeiten neu berechnen",
+          "beide E = 2 · E(X) = 7",
+          "Var(2 · X) = 4 · Var(X) ≈ 11,667; Var(X₁ + X₂) = 2 · Var(X) ≈ 5,833"
+         ],
+         "musterloesung": "2 · X hat so viele Realisationen wie X (2, 4, …, 12), die Wahrscheinlichkeiten (je 1/6) werden von X vererbt. X₁ + X₂ hat mehr Realisationen (2, 3, …, 12), die Wahrscheinlichkeiten müssen über die Realisationsfolgen neu berechnet werden. Kleinste und größte Realisation sind bei beiden gleich. Beide haben E = 2 · E(X) = 7. Die Varianz ist bei 2 · X = 4 · Var(X) ≈ 11,667, bei X₁ + X₂ = 2 · Var(X) ≈ 5,833."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-D3",
+     "titel": "Summe von n ZV",
+     "wissen": [
+      {
+       "id": "stat2-s5-D3-w1",
+       "titel": "E(Y) = n · μ und Var(Y) = n · σ²",
+       "merke": "Für die Summe **Y = X₁ + … + Xₙ** von n unabhängigen, identischen ZV mit E(X) = μ und Var(X) = σ² gilt **E(Y) = n · μ** und **Var(Y) = n · σ²**.",
+       "seiten": [
+        17
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s5-D3-w1-a1",
+         "typ": "zuordnung",
+         "frage": "Ordne zu (Y = X₁ + … + Xₙ, unabhängig und identisch, E(X) = μ, Var(X) = σ²).",
+         "paare": [
+          {
+           "links": "E(Y)",
+           "rechts": "n · μ"
+          },
+          {
+           "links": "Var(Y)",
+           "rechts": "n · σ²"
+          },
+          {
+           "links": "E(2 · X)",
+           "rechts": "2 · μ"
+          },
+          {
+           "links": "Var(2 · X)",
+           "rechts": "4 · σ²"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s5-D3-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein fairer Würfel wird dreimal geworfen. X = Augenzahl mit E(X) = 3,5 und Var(X) = 2,917. Y = X₁ + X₂ + X₃.",
+         "frage": "Berechne E(Y).",
+         "akzeptiert": [
+          "10,5"
+         ],
+         "musterloesung": "E(Y) = 3 · 3,5 = **10,5** (Lösung Tutorium 5)."
+        },
+        {
+         "id": "stat2-s5-D3-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein fairer Würfel wird dreimal geworfen. X = Augenzahl mit E(X) = 3,5 und Var(X) = 2,917. Y = X₁ + X₂ + X₃.",
+         "frage": "Berechne Var(Y). (auf zwei Nachkommastellen)",
+         "akzeptiert": [
+          "8,75",
+          "8,751"
+         ],
+         "musterloesung": "Var(Y) = 3 · 2,917 ≈ **8,75** (Lösung Tutorium 5: 8,751)."
+        },
+        {
+         "id": "stat2-s5-D3-w1-a4",
+         "typ": "single",
+         "kontext": "Ein fairer Würfel wird dreimal geworfen. Y = Summe der drei Augenzahlen.",
+         "frage": "Welche Realisationen hat Y?",
+         "optionen": [
+          "3, 4, …, 18",
+          "1, 2, …, 18",
+          "3, 6, …, 18",
+          "1, 2, …, 6"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s5-D3-w1-a5",
+         "typ": "kurzfrage",
+         "kontext": "Y ist die Summe von 10 unabhängigen, identischen Zufallsvariablen mit E(Xᵢ) = 2 und Var(Xᵢ) = 0,5.",
+         "frage": "Berechne Var(Y).",
+         "akzeptiert": [
+          "5"
+         ],
+         "musterloesung": "Var(Y) = n · σ² = 10 · 0,5 = **5** (E(Y) = 10 · 2 = 20)."
+        },
+        {
+         "id": "stat2-s5-D3-w1-a6",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Für die Summe Y von n unabhängigen, identischen Zufallsvariablen mit E(X) = μ und Var(X) = σ² gilt E(Y) = {} und Var(Y) = {}.",
+         "luecken": [
+          [
+           "n · μ",
+           "n·μ",
+           "nμ",
+           "n*μ"
+          ],
+          [
+           "n · σ²",
+           "n·σ²",
+           "nσ²",
+           "n*σ²"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-D4",
+     "titel": "Anwendung: Glücksrad und Bücherpreise",
+     "wissen": [
+      {
+       "id": "stat2-s5-D4-w1",
+       "titel": "Glücksrad 1–4: 2·X oder X₁ + X₂",
+       "merke": "Glücksrad mit 4 gleich großen Feldern 1–4: X ~ U(4), E(X) = 2,5, Var(X) = 1,25. **A = 2·X**: Realisationen {2, 4, 6, 8}, E = 5, Var = 4 · 1,25 = 5. **B = X₁ + X₂** (zweimal drehen): Realisationen {2, …, 8}, E = 5, Var = 2 · 1,25 = 2,5 (Tutorium 5).",
+       "seiten": [
+        12
+       ],
+       "quelleNr": 2,
+       "aufgaben": [
+        {
+         "id": "stat2-s5-D4-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat vier gleich große Felder mit den Zahlen 1 bis 4; X = gedrehte Zahl, E(X) = 2,5, Var(X) = 1,25. A = 2 · X.",
+         "frage": "Berechne Var(A).",
+         "akzeptiert": [
+          "5"
+         ],
+         "musterloesung": "Var(A) = 4 · Var(X) = 4 · 1,25 = **5** (E(A) = 5)."
+        },
+        {
+         "id": "stat2-s5-D4-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad hat vier gleich große Felder mit den Zahlen 1 bis 4; X = gedrehte Zahl, E(X) = 2,5, Var(X) = 1,25. Es wird zweimal gedreht: B = X₁ + X₂.",
+         "frage": "Berechne Var(B).",
+         "akzeptiert": [
+          "2,5"
+         ],
+         "musterloesung": "Var(B) = 2 · Var(X) = 2 · 1,25 = **2,5** (E(B) = 5)."
+        },
+        {
+         "id": "stat2-s5-D4-w1-a3",
+         "typ": "beispiel",
+         "kontext": "Ein Glücksrad hat vier gleich große Felder mit den Zahlen 1 bis 4. A = 2 · X (einmal drehen, verdoppeln), B = X₁ + X₂ (zweimal drehen, addieren).",
+         "frage": "Welche Zahl ist eine mögliche Realisation von A, welche nur von B?",
+         "kategorien": [
+          "Realisation von A und B",
+          "nur Realisation von B"
+         ],
+         "items": [
+          {
+           "text": "2",
+           "kategorie": 0
+          },
+          {
+           "text": "3",
+           "kategorie": 1
+          },
+          {
+           "text": "4",
+           "kategorie": 0
+          },
+          {
+           "text": "5",
+           "kategorie": 1
+          },
+          {
+           "text": "8",
+           "kategorie": 0
+          },
+          {
+           "text": "7",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s5-D4-w1-a4",
+         "typ": "multi",
+         "kontext": "Ein Glücksrad hat vier gleich große Felder mit den Zahlen 1 bis 4. A = 2 · X (einmal drehen, verdoppeln), B = X₁ + X₂ (zweimal drehen, addieren).",
+         "frage": "Welche Aussagen stimmen?",
+         "richtig": [
+          "A und B haben denselben Erwartungswert 5.",
+          "A hat die größere Varianz.",
+          "B hat mehr Realisationen als A."
+         ],
+         "falsch": [
+          "A und B haben dieselbe Varianz.",
+          "A hat mehr Realisationen als B."
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s5-D4-w2",
+       "titel": "Bücherpreis: vor oder nach 16 Uhr?",
+       "merke": "Würfel mit den Seiten 1, 2, 3 (je zweimal): X ~ U(3), E(X) = 2, Var(X) ≈ 0,667. **Vor 16 Uhr** Y₁ = X₁ + X₂: E = 4, Var ≈ 1,333. **Nach 16 Uhr** Y₂ = 2·X: E = 4, Var ≈ 2,667. Gleicher Erwartungswert, aber nach 16 Uhr größeres Risiko (und größere Chance) – sicherheitsorientiert also vor 16 Uhr kaufen.",
+       "seiten": [
+        4,
+        5
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s5-D4-w2-a1",
+         "typ": "kurzfrage",
+         "kontext": "Ein Würfel hat nur die Seiten 1, 2 und 3 (jede zweimal). X = Augenzahl beim einmaligen Würfeln, X ~ U(3).",
+         "frage": "Berechne E(X) und Var(X). Gib Var(X) auf drei Nachkommastellen an.",
+         "akzeptiert": [
+          "0,667",
+          "2/3",
+          "8/12",
+          "0,67"
+         ],
+         "musterloesung": "E(X) = (3 + 1)/2 = 2; Var(X) = (3² − 1)/12 = 8/12 ≈ **0,667**."
+        },
+        {
+         "id": "stat2-s5-D4-w2-a2",
+         "typ": "kurzfrage",
+         "kontext": "Ein Würfel hat nur die Seiten 1, 2 und 3 (jede zweimal); X = Augenzahl, E(X) = 2, Var(X) = 0,667. Vor 16 Uhr würfelt man zweimal und zahlt pro Buch die Augensumme Y₁ = X₁ + X₂.",
+         "frage": "Berechne Var(Y₁). (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "1,333",
+          "1,334",
+          "4/3",
+          "1,33"
+         ],
+         "musterloesung": "Var(Y₁) = Var(X₁) + Var(X₂) = 0,667 + 0,667 ≈ **1,333** (E(Y₁) = 4)."
+        },
+        {
+         "id": "stat2-s5-D4-w2-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein Würfel hat nur die Seiten 1, 2 und 3 (jede zweimal); X = Augenzahl, E(X) = 2, Var(X) = 0,667. Nach 16 Uhr würfelt man einmal und zahlt pro Buch das Doppelte der Augenzahl, Y₂ = 2 · X.",
+         "frage": "Berechne Var(Y₂). (auf drei Nachkommastellen)",
+         "akzeptiert": [
+          "2,667",
+          "2,668",
+          "8/3",
+          "2,67"
+         ],
+         "musterloesung": "Var(Y₂) = 4 · Var(X) = 4 · 0,667 ≈ **2,667** (E(Y₂) = 4).",
+         "erklaerung": "In der Musterlösung 5 steht hier 1,667 – das ist ein Tippfehler, denn 4 · 0,667 = 2,667."
+        },
+        {
+         "id": "stat2-s5-D4-w2-a4",
+         "typ": "tabelle",
+         "kontext": "Ein Würfel hat nur die Seiten 1, 2 und 3 (jede zweimal). Y₁ = X₁ + X₂ (zweimal würfeln, addieren), Y₂ = 2 · X (einmal würfeln, verdoppeln).",
+         "frage": "Ergänze die Wertebereiche.",
+         "kopf": [
+          "Zufallsvariable",
+          "Wertebereich",
+          "Anzahl Ergebnisfolgen bzw. Ergebnisse in Ω"
+         ],
+         "zeilen": [
+          [
+           "Y₁",
+           {
+            "akzeptiert": [
+             "{2, 3, 4, 5, 6}",
+             "2, 3, 4, 5, 6",
+             "2 bis 6"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "9"
+            ]
+           }
+          ],
+          [
+           "Y₂",
+           {
+            "akzeptiert": [
+             "{2, 4, 6}",
+             "2, 4, 6"
+            ]
+           },
+           {
+            "akzeptiert": [
+             "3"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 2
+        },
+        {
+         "id": "stat2-s5-D4-w2-a5",
+         "typ": "single",
+         "kontext": "Bücherpreis: Vor 16 Uhr zahlt man Y₁ = X₁ + X₂ (E = 4, Var ≈ 1,333), nach 16 Uhr Y₂ = 2 · X (E = 4, Var ≈ 2,667).",
+         "frage": "Wann sollte eine sicherheitsorientierte Person ein Buch kaufen?",
+         "richtig": [
+          "Vor 16 Uhr: gleicher Erwartungswert, aber kleinere Varianz."
+         ],
+         "falsch": [
+          "Nach 16 Uhr: dort ist der Preis im Mittel niedriger.",
+          "Egal: Erwartungswert und Varianz sind gleich.",
+          "Nach 16 Uhr: dort ist die Varianz kleiner."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s5-D-mix1",
+     "titel": "Mix: Kennwerte von Summen",
+     "mix": [
+      "stat2-s5-D1",
+      "stat2-s5-D2",
+      "stat2-s5-D3",
+      "stat2-s5-D4"
+     ]
+    }
+   ]
+  }
+ ],
+ "arbeitsblatt": {
+  "titel": "Übungszettel 5 (Sitzung 5)",
+  "aufgaben": [
+   {
+    "id": "stat2-s5-ab1",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Auf einem Jahrmarkt gibt es ein Gewinnspiel. An einem Glücksrad mit acht gleich großen Feldern wird zweimal hintereinander gedreht. Auf vier der Feldern steht die Zahl 2, auf dreien die Zahl 3 und auf einem die Zahl 5. b) Wie wahrscheinlich ist es, zweimal hintereinander die gleiche Zahl zu drehen? Notiere das zugehörige Zufallsereignis und berechne die Wahrscheinlichkeit. c) Erläutere an diesem Beispiel kurz die Pfadmultiplikationsregel und die Pfadadditionsregel.",
+    "wissen": [
+     "stat2-s5-B4-w1",
+     "stat2-s5-B1-w1",
+     "stat2-s5-B3-w1"
+    ],
+    "kernpunkte": [
+     "A = {(2,2), (3,3), (5,5)}",
+     "P(A) = 16/64 + 9/64 + 1/64 = 26/64 ≈ 0,406",
+     "Multiplikation: Wahrscheinlichkeit jeder Folge, z. B. 4/8 · 4/8",
+     "Addition: Summe der Wahrscheinlichkeiten der Folgen in A"
+    ],
+    "musterloesung": "b) A = {(2,2), (3,3), (5,5)}. P(A) = P({(2,2)}) + P({(3,3)}) + P({(5,5)}) = 4/8 · 4/8 + 3/8 · 3/8 + 1/8 · 1/8 = 16/64 + 9/64 + 1/64 = 26/64 = 13/32 ≈ 0,406. c) Pfadmultiplikationsregel: Die Wahrscheinlichkeit einer Ergebnisfolge ergibt sich durch Multiplikation der Wahrscheinlichkeiten für die einzelnen Ergebnisse, z. B. (2,2): 4/8 · 4/8. Pfadadditionsregel: Die Wahrscheinlichkeit eines Zufallsereignisses ist die Summe der Wahrscheinlichkeiten seiner Ergebnisfolgen; hier werden (2,2), (3,3) und (5,5) addiert."
+   },
+   {
+    "id": "stat2-s5-ab2",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Dreht man zweimal hintereinander die gleiche Zahl, bekommt man den Betrag der gedrehten Zahl in Euro ausbezahlt. Dreht man unterschiedliche Zahlen, bekommt man nichts. d) Notiere die Zufallsvariable. e) Wie hoch ist die Wahrscheinlichkeit, 5 Euro zu gewinnen? f) Wie hoch ist die Wahrscheinlichkeit, nichts zu gewinnen?",
+    "wissen": [
+     "stat2-s5-B4-w2"
+    ],
+    "kernpunkte": [
+     "X = 2 bei (2,2), 3 bei (3,3), 5 bei (5,5), 0 sonst",
+     "P(X = 5) = 1/64 ≈ 0,016",
+     "P(X = 0) = 38/64 ≈ 0,594"
+    ],
+    "musterloesung": "d) X = 2, wenn (2,2) gedreht wird; 3, wenn (3,3); 5, wenn (5,5); 0 sonst. e) P(X = 5) = 1/8 · 1/8 = 1/64 ≈ 0,016. f) P(X = 0) = (4/8 · 3/8) · 2 + (4/8 · 1/8) · 2 + (3/8 · 1/8) · 2 = 38/64 ≈ 0,594."
+   },
+   {
+    "id": "stat2-s5-ab3",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Fülle die Lücken sinnvoll aus: Die Basis von „zusammengesetzten“ Zufallsvariablen ist stets eine Folge von ___ X1…Xn. Auf diese Folge wird eine ___ ___ angewendet. Es resultiert wieder eine Zufallsvariable (= Menge möglicher Realisationen und die zugehörigen ___). Im Gegensatz zu den „transformierten“ Zufallsvariablen kann sich die Anzahl der ___ verändern. Die Wahrscheinlichkeiten müssen dann auf Basis der zugehörigen ___ neu bestimmt werden.",
+    "wissen": [
+     "stat2-s5-C3-w1",
+     "stat2-s5-C3-w2"
+    ],
+    "kernpunkte": [
+     "Zufallsvariablen",
+     "mathematische Funktion",
+     "Wahrscheinlichkeiten",
+     "Realisationen",
+     "Ergebnis-/Realisationsfolgen"
+    ],
+    "musterloesung": "Zufallsvariablen – mathematische Funktion – Wahrscheinlichkeiten – Realisationen – Ergebnis-/Realisationsfolgen."
+   },
+   {
+    "id": "stat2-s5-ab4",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Auf dem Promenadenflohmarkt locken zwei Studierende die Kund*innen mit einer Würfelaktion an ihren Bücherstand, wo der Preis pro Buch ausgewürfelt wird. Gewürfelt wird mit einem Würfel, der lediglich die Seiten ⚀, ⚁ und ⚂ (jeweils in zweifacher Ausführung) aufweist. Vor 16 Uhr würfeln die Kund*innen zweimal und bezahlen pro Buch die Summe der Augenzahl (Y1 = X1 + X2). Nach 16 Uhr würfeln die Kund*innen einmal und bezahlen das Doppelte der Augenzahl (Y2 = 2*X). a) Welcher Verteilung folgt X = Augenzahl beim einmaligen Würfeln? Berechne Erwartungswert und Varianz. b) Notiere Definitionsmenge und Ergebnismenge für Y1 und Y2. c) Bestimme Erwartungswert und Varianz der neuen Zufallsvariablen. d) Solltest du besser vor oder nach 16 Uhr ein Buch kaufen?",
+    "wissen": [
+     "stat2-s5-D4-w2",
+     "stat2-s5-D2-w1",
+     "stat2-s5-D1-w1"
+    ],
+    "kernpunkte": [
+     "a) X ~ U(3), E(X) = 2, Var(X) = 8/12 ≈ 0,667",
+     "b) Ω₁ = 9 Folgen (⚀⚀) … (⚂⚂), Y1(Ω₁) = {2, 3, 4, 5, 6}; Ω₂ = {⚀, ⚁, ⚂}, Y2(Ω₂) = {2, 4, 6}",
+     "c) E(Y1) = 4, Var(Y1) ≈ 1,333; E(Y2) = 4, Var(Y2) ≈ 2,667",
+     "d) gleicher Erwartungswert; risikofreudig nach, sicherheitsorientiert vor 16 Uhr"
+    ],
+    "musterloesung": "a) X ~ U(3). E(X) = (m + 1)/2 = 2; Var(X) = (m² − 1)/12 = 8/12 ≈ 0,667. b) Y1: Ω₁ = {(⚀⚀), (⚀⚁), (⚀⚂), (⚁⚀), (⚁⚁), (⚁⚂), (⚂⚀), (⚂⚁), (⚂⚂)}, Y1(Ω₁) = {2, 3, 4, 5, 6}. Y2: Ω₂ = {⚀, ⚁, ⚂}, Y2(Ω₂) = {2, 4, 6}. c) E(Y1) = E(X1) + E(X2) = 4; Var(Y1) = 0,667 + 0,667 ≈ 1,333. E(Y2) = 2 · E(X) = 4; Var(Y2) = 4 · Var(X) ≈ 2,667 (in der Musterlösung steht durch einen Tippfehler 1,667). d) Der Erwartungswert ist gleich, die Varianz unterscheidet sich: Wer risikofreudig ist, kauft nach 16 Uhr (höhere Chance auf einen besonders günstigen, aber auch auf einen besonders teuren Preis); wer sicherheitsorientiert ist, kauft vor 16 Uhr."
+   },
+   {
+    "id": "stat2-s5-ab5",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Bestimme den Erwartungswert und die Varianz: a) Y1 = X – 21 mit E(X) = 19 und Var(X) = 7. b) Y2 = 5/8 * X mit E(X) = 192 und Var(X) = 102. c) Y3 = X1 + X2 mit E(Xi) = 7 und Var(Xi) = 45. d) Y4 = 1/3 * (X1 + X2 + X3) mit E(Xi) = 11 und Var(Xi) = 23.",
+    "wissen": [
+     "stat2-s5-D1-w1",
+     "stat2-s5-D3-w1"
+    ],
+    "kernpunkte": [
+     "a) E = −2, Var = 7",
+     "b) E = 120, Var = (5/8)² · 102 ≈ 39,844",
+     "c) E = 14, Var = 90",
+     "d) E = 11, Var = 23/3 ≈ 7,667"
+    ],
+    "musterloesung": "a) E(Y1) = 19 − 21 = −2; Var(Y1) = Var(X) = 7. b) E(Y2) = 5/8 · 192 = 120; Var(Y2) = (5/8)² · 102 ≈ 39,844. c) E(Y3) = 7 + 7 = 14; Var(Y3) = 45 + 45 = 90. d) E(Y4) = 1/3 · (11 + 11 + 11) = 11; Var(Y4) = (1/3)² · (23 + 23 + 23) = 1/9 · 3 · 23 = 23/3 ≈ 7,667."
+   }
+  ]
+ },
+ "probeklausur": {
+  "titel": "Probeklausur Statistik 2, Sitzung 5",
+  "bestehenProzent": 50,
+  "anzahl": 14,
+  "aufgaben": [
+   {
+    "id": "stat2-s5-pk1",
+    "typ": "single",
+    "frage": "Wie heißt die Ergebnismenge eines mehrstufigen Zufallsprozesses, und was enthält sie?",
+    "richtig": [
+     "Ω; sie enthält alle möglichen Ergebnisfolgen."
+    ],
+    "falsch": [
+     "X(Ω); sie enthält alle Realisationen.",
+     "Ω; sie enthält nur die Ergebnisse der letzten Stufe.",
+     "A; sie enthält alle Zufallsereignisse."
+    ],
+    "wissen": [
+     "stat2-s5-A1-w2"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk2",
+    "typ": "kurzfrage",
+    "kontext": "Eine Urne enthält 5 durchnummerierte Kugeln. Es wird zweimal ohne Zurücklegen gezogen.",
+    "frage": "Wie viele Ergebnisfolgen enthält Ω?",
+    "akzeptiert": [
+     "20",
+     "5·4"
+    ],
+    "musterloesung": "5 · 4 = **20**.",
+    "wissen": [
+     "stat2-s5-A2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk3",
+    "typ": "kurzfrage",
+    "kontext": "Eine Urne enthält 100 Kugeln: 50 gelbe, 30 blaue und 20 rote. Es wird dreimal mit Zurücklegen gezogen.",
+    "frage": "Wie wahrscheinlich ist es, dreimal eine gelbe Kugel zu ziehen?",
+    "akzeptiert": [
+     "0,125",
+     "1/8"
+    ],
+    "musterloesung": "0,5 · 0,5 · 0,5 = **0,125**.",
+    "wissen": [
+     "stat2-s5-B1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk4",
+    "typ": "kurzfrage",
+    "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird dreimal hintereinander gedreht.",
+    "frage": "Wie groß ist P(dreimal blau)?",
+    "akzeptiert": [
+     "0,343",
+     "343/1000"
+    ],
+    "musterloesung": "0,7³ = **0,343**.",
+    "wissen": [
+     "stat2-s5-B1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk5",
+    "typ": "kurzfrage",
+    "kontext": "Ein Glücksrad hat zehn gleich große Felder: drei pink, sieben blau. Es wird zweimal hintereinander gedreht.",
+    "frage": "Wie groß ist P(genau einmal pink)?",
+    "akzeptiert": [
+     "0,42",
+     "42/100"
+    ],
+    "musterloesung": "(P B) und (B P): 0,3 · 0,7 + 0,7 · 0,3 = **0,42**.",
+    "wissen": [
+     "stat2-s5-B3-w1",
+     "stat2-s5-B3-w2"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk6",
+    "typ": "single",
+    "frage": "Die Pfadadditionsregel folgt aus …",
+    "optionen": [
+     "dem Axiom der Additivität",
+     "dem Axiom der Positivität",
+     "dem Axiom der Normiertheit",
+     "der Regel von Laplace"
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s5-B3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk7",
+    "typ": "multi",
+    "frage": "Welche Aussagen über die Pfadmultiplikationsregel stimmen?",
+    "richtig": [
+     "Sie gilt auch beim Ziehen ohne Zurücklegen.",
+     "Sie gilt auch, wenn erst eine Münze geworfen und dann ein Glücksrad gedreht wird.",
+     "Sie liefert die Wahrscheinlichkeit einer Ergebnisfolge."
+    ],
+    "falsch": [
+     "Sie liefert die Wahrscheinlichkeit eines Ereignisses mit mehreren Pfaden.",
+     "Man addiert die Wahrscheinlichkeiten entlang des Pfades."
+    ],
+    "wissen": [
+     "stat2-s5-B1-w1",
+     "stat2-s5-B1-w2"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk8",
+    "typ": "kurzfrage",
+    "kontext": "Ein normaler Würfel wird zweimal geworfen. Y = Summe der beiden Augenzahlen.",
+    "frage": "Wie groß ist P(Y = 5)? (als Bruch)",
+    "akzeptiert": [
+     "4/36",
+     "1/9",
+     "0,111"
+    ],
+    "musterloesung": "(1,4), (2,3), (3,2), (4,1): **4/36**.",
+    "wissen": [
+     "stat2-s5-C2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk9",
+    "typ": "lueckentext",
+    "frage": "Fülle die Lücken.",
+    "text": "Eine zusammengesetzte Zufallsvariable entsteht, indem auf eine Folge von Zufallsvariablen eine mathematische {} angewendet wird. Anders als bei Transformationen kann sich die Anzahl der {} ändern.",
+    "luecken": [
+     [
+      "Funktion"
+     ],
+     [
+      "Realisationen"
+     ]
+    ],
+    "wissen": [
+     "stat2-s5-C3-w1",
+     "stat2-s5-C3-w2"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk10",
+    "typ": "beispiel",
+    "frage": "Transformation oder zusammengesetzte Zufallsvariable?",
+    "kategorien": [
+     "Transformation",
+     "zusammengesetzte ZV"
+    ],
+    "items": [
+     {
+      "text": "Y = 3 · X − 2",
+      "kategorie": 0
+     },
+     {
+      "text": "Y = X₁ + X₂ + X₃ + X₄",
+      "kategorie": 1
+     },
+     {
+      "text": "Y = größte Augenzahl aus zwei Würfen",
+      "kategorie": 1
+     },
+     {
+      "text": "Y = X / 4",
+      "kategorie": 0
+     }
+    ],
+    "zeigen": 4,
+    "wissen": [
+     "stat2-s5-C3-w2"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk11",
+    "typ": "kurzfrage",
+    "kontext": "X₁ und X₂ sind unabhängig und identisch verteilt mit E(Xᵢ) = 4 und Var(Xᵢ) = 3.",
+    "frage": "Berechne Var(X₁ + X₂).",
+    "akzeptiert": [
+     "6"
+    ],
+    "musterloesung": "3 + 3 = **6**.",
+    "wissen": [
+     "stat2-s5-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk12",
+    "typ": "kurzfrage",
+    "kontext": "X hat E(X) = 4 und Var(X) = 3.",
+    "frage": "Berechne Var(2 · X).",
+    "akzeptiert": [
+     "12"
+    ],
+    "musterloesung": "4 · 3 = **12**.",
+    "wissen": [
+     "stat2-s5-D2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk13",
+    "typ": "tabelle",
+    "kontext": "Y ist die Summe von n unabhängigen, identischen Zufallsvariablen mit E(Xᵢ) = μ und Var(Xᵢ) = σ².",
+    "frage": "Ergänze.",
+    "kopf": [
+     "n",
+     "μ",
+     "σ²",
+     "E(Y)",
+     "Var(Y)"
+    ],
+    "zeilen": [
+     [
+      "4",
+      "2",
+      "1",
+      {
+       "akzeptiert": [
+        "8"
+       ]
+      },
+      {
+       "akzeptiert": [
+        "4"
+       ]
+      }
+     ],
+     [
+      "5",
+      "10",
+      "3",
+      {
+       "akzeptiert": [
+        "50"
+       ]
+      },
+      {
+       "akzeptiert": [
+        "15"
+       ]
+      }
+     ]
+    ],
+    "zeigen": 3,
+    "wissen": [
+     "stat2-s5-D3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk14",
+    "typ": "richtigfalsch",
+    "frage": "Richtig oder falsch?",
+    "aussagen": [
+     {
+      "text": "2 · X und X₁ + X₂ haben bei identischen ZV denselben Erwartungswert.",
+      "richtig": true,
+      "begruendung": "Ja: beide 2 · E(X)."
+     },
+     {
+      "text": "2 · X und X₁ + X₂ haben dieselbe Varianz.",
+      "richtig": false,
+      "begruendung": "Nein: 4 · Var(X) gegenüber 2 · Var(X)."
+     },
+     {
+      "text": "Bei 2 · X werden die Wahrscheinlichkeiten von X vererbt.",
+      "richtig": true,
+      "begruendung": "Ja."
+     },
+     {
+      "text": "X₁ + X₂ hat genauso viele Realisationen wie X.",
+      "richtig": false,
+      "begruendung": "Nein: mehr (beim Würfel 11 statt 6)."
+     }
+    ],
+    "zeigen": 4,
+    "wissen": [
+     "stat2-s5-D2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk15",
+    "typ": "fall",
+    "fall": "Ein Glücksrad hat vier gleich große Felder mit den Zahlen 1 bis 4 (X ~ U(4), E(X) = 2,5, Var(X) = 1,25). Variante A: einmal drehen, die Zahl wird verdoppelt. Variante B: zweimal drehen, die Zahlen werden addiert. Der Betrag wird in Euro ausgezahlt.",
+    "frage": "Gib für beide Varianten die Realisationen, E und Var an und entscheide, welche Variante für eine sicherheitsorientierte Person besser ist.",
+    "kernpunkte": [
+     "A = 2 · X: {2, 4, 6, 8}, E = 5, Var = 5",
+     "B = X₁ + X₂: {2, …, 8}, E = 5, Var = 2,5",
+     "gleicher Erwartungswert, B streut weniger → B für Sicherheitsorientierte"
+    ],
+    "musterloesung": "A = 2 · X: Realisationen {2, 4, 6, 8}, E(A) = 2 · 2,5 = 5, Var(A) = 4 · 1,25 = 5. B = X₁ + X₂: Realisationen {2, 3, …, 8}, E(B) = 2,5 + 2,5 = 5, Var(B) = 1,25 + 1,25 = 2,5. Der Erwartungswert ist gleich; B hat die kleinere Varianz und ist daher für eine sicherheitsorientierte Person besser.",
+    "wissen": [
+     "stat2-s5-D4-w1",
+     "stat2-s5-D2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk16",
+    "typ": "offen",
+    "frage": "Erkläre die Pfadmultiplikations- und die Pfadadditionsregel und wann man welche braucht.",
+    "kernpunkte": [
+     "Multiplikation: Wahrscheinlichkeit eines Pfades = Produkt der Wahrscheinlichkeiten an den Knoten",
+     "gilt auch bei wechselnden Wahrscheinlichkeiten und unterschiedlichen Prozessen",
+     "Addition: Wahrscheinlichkeit eines Ereignisses = Summe der Wahrscheinlichkeiten seiner Ergebnisfolgen",
+     "Addition folgt aus dem Axiom der Additivität"
+    ],
+    "musterloesung": "Die Pfadmultiplikationsregel liefert die Wahrscheinlichkeit einer einzelnen Ergebnisfolge (eines Pfades): Man multipliziert die Wahrscheinlichkeiten an den Knoten des Pfades. Sie gilt auch bei sich verändernden Wahrscheinlichkeiten (ohne Zurücklegen) und bei unterschiedlichen Zufallsprozessen. Die Pfadadditionsregel liefert die Wahrscheinlichkeit eines Zufallsereignisses: Man addiert die Wahrscheinlichkeiten der Ergebnisfolgen, die zum Ereignis gehören. Sie folgt aus dem 3. Kolmogorov-Axiom (Additivität).",
+    "wissen": [
+     "stat2-s5-B1-w1",
+     "stat2-s5-B1-w2",
+     "stat2-s5-B3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s5-pk17",
+    "typ": "kurzfrage",
+    "kontext": "Ein fairer Würfel (E(X) = 3,5, Var(X) = 2,917) wird viermal geworfen. Y = Summe der vier Augenzahlen.",
+    "frage": "Berechne E(Y).",
+    "akzeptiert": [
+     "14"
+    ],
+    "musterloesung": "4 · 3,5 = **14** (Var(Y) = 4 · 2,917 ≈ 11,667).",
+    "wissen": [
+     "stat2-s5-D3-w1"
+    ]
+   }
+  ]
+ }
+}
