@@ -614,9 +614,9 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, Kriminalität liegt „oberhalb der Linie“.",
-                                 "richtig": true,
-                                 "text": "Im Modell liegen unterhalb der Linie Ereignisse, die nicht als Kriminalität zu bewerten sind."
+                                 "begruendung": "Nein, Kriminalität gibt es im Hell- und im Dunkelfeld.",
+                                 "richtig": false,
+                                 "text": "Kriminalität umfasst nur die Taten, die im Hellfeld registriert werden."
                               },
                               {
                                  "begruendung": "Ja, StGB und strafrechtliche Nebengesetze.",
@@ -624,9 +624,9 @@
                                  "text": "Auch Verstöße gegen strafrechtliche Nebengesetze zählen zur Kriminalität."
                               },
                               {
-                                 "begruendung": "Nein, Kriminalität gibt es im Hell- und im Dunkelfeld.",
-                                 "richtig": false,
-                                 "text": "Kriminalität umfasst nur die Taten, die im Hellfeld registriert werden."
+                                 "begruendung": "Ja, Kriminalität liegt „oberhalb der Linie“; darunter liegt z. B. ein Tatverdacht, der sich später nicht bestätigt.",
+                                 "richtig": true,
+                                 "text": "Im Modell liegen unterhalb der Linie Ereignisse, die nicht als „Kriminalität“ zu bewerten sind."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
@@ -2848,12 +2848,12 @@
                            "frage": "Warum lassen sich die deutschen Kriminal- und Rechtspflegestatistiken schlecht miteinander verbinden?",
                            "id": "krim-s3-B8-w2-a3",
                            "kernpunkte": [
-                              "verschiedene Herausgeber und Erhebungseinheiten (Fälle/Tatverdächtige, Verfahren, Personen)",
-                              "Aggregatdaten und Einzeldaten; Verlaufs- und Stichtagsstatistik",
-                              "unterschiedliche Deliktszuordnung",
-                              "eher Arbeitsdaten der Institutionen; RatSWD fordert Weiterentwicklung"
+                              "jede Statistik hat eigene Erhebungsregeln (PKS: Schlüssel; StA: grobe Sachgebiete; Strafverfolgungsstatistik: nur schwerstes Delikt; Strafvollzug: Stichtag)",
+                              "unterschiedliche Zähleinheiten (Fälle/Tatverdächtige, Verfahren, Personen) und Herausgeber",
+                              "eher Arbeitsnachweise der jeweiligen Institution",
+                              "eine Person lässt sich nicht durch das ganze Verfahren verfolgen"
                            ],
-                           "musterloesung": "Jede Statistik wird von einer anderen Stelle mit eigener Logik erstellt: Die PKS zählt Fälle und Tatverdächtige (Aggregatdaten, BKA/LKÄ), die Strafverfolgungsstatistik Personen nach dem schwersten Paragrafen (Einzeldaten, Statistisches Bundesamt), die Strafvollzugsstatistik Gefangene zu einem Stichtag. Die Daten sind eher Arbeitsnachweise der Institutionen und lassen sich nicht verknüpfen; der RatSWD empfiehlt deshalb eine Weiterentwicklung.",
+                           "musterloesung": "Jede Statistik hat eigene Erhebungsregeln: Die PKS ordnet über Schlüsselzahlen zu, die Staatsanwaltschaftsstatistik nur nach groben Sachgebieten, die Strafverfolgungsstatistik erfasst nur das schwerste Delikt, die Strafvollzugsstatistik zählt an einem Stichtag. Dazu zählen sie Verschiedenes (Fälle und Tatverdächtige, Verfahren, Personen) und stammen von verschiedenen Stellen (BKA/LKÄ, Statistisches Bundesamt). Die Zahlen sind eher Arbeitsnachweise der Institutionen; eine Person lässt sich nicht durch das ganze Verfahren verfolgen. Deshalb wird eine Weiterentwicklung der Statistiken gefordert.",
                            "typ": "offen"
                         }
                      ],
@@ -3427,18 +3427,19 @@
                         },
                         {
                            "falsch": [
-                              "Das Gericht verurteilt dann immer wegen Mordes.",
+                              "Die PKS zeigt, wofür später verurteilt wurde.",
                               "Die PKS korrigiert den Eintrag nach dem Urteil.",
                               "Die Tat wird gar nicht registriert.",
-                              "Es handelt sich um einen Erfassungsfehler, der verboten ist."
+                              "Es handelt sich um einen verbotenen Erfassungsfehler."
                            ],
                            "fragen": [
-                              "Warum gibt die Polizei oft zunächst den schweren Tatverdacht an?",
-                              "Was bedeutet es, wenn eine schwere Körperverletzung zunächst als versuchter Mord registriert wird?"
+                              "Was zeigt dieses Beispiel über die PKS?",
+                              "Was bildet die PKS in diesem Fall ab?"
                            ],
                            "id": "krim-s3-C2-w2-a3",
+                           "kontext": "Die Polizei registriert eine schwere Verletzung zunächst als **versuchten Totschlag**. Das Gericht verurteilt später wegen **gefährlicher Körperverletzung**. Die PKS wird nicht nachträglich korrigiert.",
                            "richtig": [
-                              "Die polizeiliche Bewertung wird später oft nicht bestätigt – die PKS bildet die Registrierung ab, nicht das Urteil."
+                              "Die polizeiliche Bewertung wird später oft nicht bestätigt – die PKS bildet die Registrierung ab, nicht das Urteil (Logbuch der Registrierungstätigkeit)."
                            ],
                            "typ": "single"
                         }

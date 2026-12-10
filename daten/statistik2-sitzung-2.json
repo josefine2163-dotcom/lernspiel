@@ -1625,14 +1625,16 @@
         {
          "id": "stat2-s2-C6-w1-a2",
          "typ": "single",
-         "frage": "Welches Axiom verletzt Marias Keks-Regel?",
+         "kontext": "Maria ordnet den Ereignissen beim Ziehen eines Kekses (Schoko, Rosinen, Haselnuss) diese Werte zu:\n{ } → 0 · {Rosinen} → 0,17 · {Schoko} → 0,24 · {Haselnuss} → 0,1\n{Rosinen, Schoko} → 0,41 · {Rosinen, Haselnuss} → 0,27 · {Schoko, Haselnuss} → 0,7 · Ω → 1\nEin Wahrscheinlichkeitsmaß muss drei Axiome erfüllen: **Positivität** (alle Werte ≥ 0), **Normiertheit** (P(Ω) = 1), **Additivität** (P(A₁ ∪ A₂) = P(A₁) + P(A₂) für disjunkte A₁, A₂).",
+         "frage": "Welches Axiom verletzt Marias Regel?",
          "optionen": [
           "Additivität",
           "Positivität",
           "Normiertheit",
           "keines – es ist ein Wahrscheinlichkeitsmaß"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "erklaerung": "P({Schoko}) + P({Haselnuss}) = 0,24 + 0,1 = 0,34, aber P({Schoko, Haselnuss}) = 0,7."
         },
         {
          "id": "stat2-s2-C6-w1-a3",
@@ -1939,13 +1941,14 @@
         {
          "id": "stat2-s2-C8-w1-a4",
          "typ": "kurzfrage",
-         "frage": "Würfel, A₁ = {1, 2}, A₂ = {4, 5, 6}. Berechne P(A₁ ∪ A₂) mit Laplace (als Bruch).",
+         "kontext": "Einfacher Würfelwurf: Ω = {1, 2, 3, 4, 5, 6}.\nLaplace-Regel: P(A) = n(A) / n(Ω), also Anzahl der Elemente in A geteilt durch die Anzahl der Elemente in Ω.\nA₁ = {1, 2} und A₂ = {4, 5, 6} haben keine gemeinsamen Elemente.",
+         "frage": "Berechne P(A₁ ∪ A₂) mit der Laplace-Regel (als Bruch).",
          "akzeptiert": [
           "5/6",
           "0,833",
           "0,83"
          ],
-         "musterloesung": "A₁ ∪ A₂ = {1, 2, 4, 5, 6} → 5/6 = 2/6 + 3/6 ✔."
+         "musterloesung": "A₁ ∪ A₂ = {1, 2, 4, 5, 6} hat 5 Elemente, Ω hat 6 → P = **5/6**. Das ist dasselbe wie P(A₁) + P(A₂) = 2/6 + 3/6 – die Additivität gilt hier."
         }
        ],
        "seiten": [
@@ -1964,12 +1967,13 @@
         {
          "id": "stat2-s2-C8-w2-a1",
          "typ": "richtigfalsch",
-         "frage": "F(A) = 0 (n(A) = 0), ½ (n(A) ungerade), 1 (n(A) gerade). Stimmt das?",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\nIst F ein Wahrscheinlichkeitsmaß? Dafür müssen **Positivität** (F(A) ≥ 0), **Normiertheit** (F(Ω) = 1) und **Additivität** (F(A₁ ∪ A₂) = F(A₁) + F(A₂) für disjunkte A₁, A₂) gelten.",
+         "frage": "Prüfe die drei Axiome für F. Richtig oder falsch?",
          "aussagen": [
           {
            "text": "Die Positivität ist erfüllt.",
            "richtig": true,
-           "begruendung": "Ja: nur die Werte 0, ½ und 1."
+           "begruendung": "Ja: F nimmt nur die Werte 0, ½ und 1 an."
           },
           {
            "text": "Die Normiertheit ist immer erfüllt.",
@@ -1986,31 +1990,35 @@
         {
          "id": "stat2-s2-C8-w2-a2",
          "typ": "single",
-         "frage": "Ω hat 3 Elemente. Welchen Wert hat F(Ω)?",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist",
+         "frage": "Ω = {R, G, B} hat 3 Elemente. Welchen Wert hat F(Ω) – und ist die Normiertheit damit erfüllt?",
          "optionen": [
-          "½",
-          "1",
-          "0",
-          "1,5"
+          "½ – Normiertheit verletzt",
+          "1 – Normiertheit erfüllt",
+          "0 – Normiertheit verletzt",
+          "1,5 – Normiertheit verletzt"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "erklaerung": "3 ist ungerade, also F(Ω) = ½. Für ein Wahrscheinlichkeitsmaß müsste F(Ω) = 1 sein."
         },
         {
          "id": "stat2-s2-C8-w2-a3",
          "typ": "kurzfrage",
-         "frage": "F wie oben. A₁ hat 2 Elemente, A₂ hat 1 Element, disjunkt. Wie groß ist F(A₁) + F(A₂)?",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\nΩ = {R, G, B}; A₁ = {R, B} (2 Elemente) und A₂ = {G} (1 Element) sind disjunkt.",
+         "frage": "Wie groß ist F(A₁) + F(A₂)?",
          "akzeptiert": [
           "1,5",
           "1.5",
           "3/2"
          ],
-         "musterloesung": "F(A₁) + F(A₂) = 1 + ½ = **1,5**, aber F(A₁ ∪ A₂) = ½ (3 Elemente) → Additivität verletzt.",
+         "musterloesung": "F(A₁) = 1 (2 ist gerade), F(A₂) = ½ (1 ist ungerade) → F(A₁) + F(A₂) = **1,5**. Aber A₁ ∪ A₂ = Ω hat 3 Elemente, also F(A₁ ∪ A₂) = ½ ≠ 1,5 → Additivität verletzt.",
          "schwere": 2
         },
         {
          "id": "stat2-s2-C8-w2-a4",
          "typ": "offen",
-         "frage": "F(A) = 0 bei n(A) = 0, ½ bei ungeradem n(A), 1 bei geradem n(A). Zeige mit einem Gegenbeispiel, dass F die Additivität verletzt.",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\n**Additivität** heißt: Für disjunkte Ereignisse A₁, A₂ gilt F(A₁ ∪ A₂) = F(A₁) + F(A₂).",
+         "frage": "Zeige mit einem Gegenbeispiel, dass F die Additivität verletzt.",
          "kernpunkte": [
           "A₁ mit gerader, A₂ mit ungerader Anzahl, disjunkt",
           "F(A₁) + F(A₂) = 1 + ½ = 1,5",

@@ -317,12 +317,13 @@
         {
          "id": "stat2-s3-A2-w1-a2",
          "typ": "single",
+         "kontext": "In einer Urne liegen 100 Kugeln: 20 rote, 10 gelbe und 70 blaue. Jemand setzt Ω = {rot, gelb, blau} und rechnet mit der Laplace-Regel P(rot) = 1/3.",
          "fragen": [
-          "Warum ist P(rot) = 1/3 bei 20 roten, 10 gelben, 70 blauen Kugeln falsch?",
-          "Was ist an Ω = {r, g, b} mit P(rot) = 1/3 falsch?"
+          "Warum ist diese Rechnung falsch?",
+          "Was ist an Ω = {rot, gelb, blau} mit P(rot) = 1/3 falsch?"
          ],
          "richtig": [
-          "Die Farben sind nicht gleichwahrscheinlich – Laplace muss auf die einzelnen Kugeln angewendet werden."
+          "Die Farben sind nicht gleichwahrscheinlich – Laplace muss auf die einzelnen Kugeln angewendet werden (P(rot) = 20/100)."
          ],
          "falsch": [
           "Weil es mehr als drei Farben gibt.",

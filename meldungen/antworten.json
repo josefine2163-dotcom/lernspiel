@@ -29,6 +29,56 @@
    "datum": "2026-11-25",
    "text": "Inhaltlich stimmt die Zuordnung (Folie 29, Lombroso 1887): Diebe haben „sehr bewegliche Gesichtszüge und Hände“, Unzüchtige ein „feines Gesicht und schwellende Lippen“, Mörder einen glasigen, starren Blick. Aber die App hatte bei „Beispiel zuordnen“ einen Fehler: Viele Aufgaben dieses Typs (Kriminologie und JuJ) wurden immer als falsch gewertet, auch wenn du richtig zugeordnet hast. Das ist jetzt behoben.",
    "wiederEinblenden": true
+  },
+  "8dbb2d17-ca90-40cb-a8e9-5d69c36d614d": {
+   "datum": "2026-12-10",
+   "text": "„Kriminalität“ steht in der dritten Aussage jetzt in Anführungszeichen. Die Aussage stimmt übrigens: Unterhalb der Linie liegen im Modell Ereignisse, die nicht als Kriminalität zu bewerten sind, z. B. ein Tatverdacht, der sich später nicht bestätigt (PDF S. 5).",
+   "wiederEinblenden": true
+  },
+  "da8a9295-414a-4708-bfbf-e909435cdb72": {
+   "datum": "2026-12-10",
+   "text": "Die Frage passte nicht zur Antwort: Sie fragte „warum“, die Lösung sagte aber, was das für die PKS bedeutet. Jetzt steht das Beispiel (versuchter Totschlag → gefährliche Körperverletzung) als Ausgangslage über der Frage, und gefragt wird, was es über die PKS zeigt: Sie bildet die Registrierung ab, nicht das Urteil (Logbuch der Registrierungstätigkeit, PDF S. 16). Das „versuchter Mord“ war falsch, auf der Folie steht versuchter Totschlag.",
+   "wiederEinblenden": true
+  },
+  "8f632bd8-5e0c-4132-8b52-6a6fb20fd83b": {
+   "datum": "2026-12-10",
+   "text": "Die Musterlösung folgt jetzt der Erklärung aus der Vorlesung: Jede Statistik hat eigene Erhebungsregeln (PKS Schlüsselzahlen, Staatsanwaltschaft grobe Sachgebiete, Strafverfolgungsstatistik nur das schwerste Delikt, Strafvollzug Stichtag), zählt etwas anderes und stammt von einer anderen Stelle. Darum sind die Zahlen eher Arbeitsnachweise, und eine Person lässt sich nicht durchs Verfahren verfolgen (PDF S. 24 und Vorlesungsskript).",
+   "wiederEinblenden": true
+  },
+  "69c53ff2-2f97-4710-a63b-cbcd455a1c1b": {
+   "datum": "2026-12-10",
+   "text": "Neu: Über der Frage steht jetzt ein Kasten „Ausgangslage“ mit Marias kompletter Regel und den drei Axiomen. Damit lässt sich die Frage ohne das Beispiel aus der Übung lösen.",
+   "wiederEinblenden": true
+  },
+  "1b72426b-1b7f-426b-bcb7-89543e91987a": {
+   "datum": "2026-12-10",
+   "text": "Die Regel F steht jetzt ausführlich in der Ausgangslage (was F(A) je nach Anzahl der Elemente ist) zusammen mit den drei Axiomen. Darunter folgen die drei Aussagen zum Prüfen.",
+   "wiederEinblenden": true
+  },
+  "c735befe-ec1b-4c0d-89af-285f25a97ee0": {
+   "datum": "2026-12-10",
+   "text": "„F wie oben“ ist weg. Die Ausgangslage erklärt jetzt die Regel F und nennt konkrete Mengen: A₁ = {R, B}, A₂ = {G}. Gemeint war nicht die Anzahl der Elemente (2 + 1 = 3), sondern die Werte von F: F(A₁) = 1, F(A₂) = ½, zusammen 1,5.",
+   "wiederEinblenden": true
+  },
+  "64ce643e-ba67-46f1-b788-f8f59ab21b47": {
+   "datum": "2026-12-10",
+   "text": "In der Ausgangslage stehen jetzt Ω = {1, …, 6} beim Würfelwurf und die Laplace-Regel P(A) = n(A)/n(Ω). Damit ist die Aufgabe ohne die Folie lösbar: 5 von 6 Augenzahlen → 5/6.",
+   "wiederEinblenden": true
+  },
+  "d5a8a6c2-11b1-455a-b5bd-e4796b9c2f70": {
+   "datum": "2026-12-10",
+   "text": "Die Regel F steht jetzt in der Ausgangslage, und Ω ist konkret: {R, G, B}. Die Antworten sagen zusätzlich, ob die Normiertheit erfüllt ist (3 ist ungerade → F(Ω) = ½ ≠ 1).",
+   "wiederEinblenden": true
+  },
+  "a36c9c3e-91ea-42f5-88a2-466b8976b81d": {
+   "datum": "2026-12-10",
+   "text": "Die Ausgangslage erklärt jetzt die Regel F Schritt für Schritt und was Additivität bedeutet. Die Frage darunter ist nur noch der Auftrag: ein Gegenbeispiel finden.",
+   "wiederEinblenden": true
+  },
+  "729d7a32-1e3d-4cd5-b15a-9ca4b35f7cb7": {
+   "datum": "2026-12-10",
+   "text": "Die Ausgangslage nennt jetzt die Urne (20 rote, 10 gelbe, 70 blaue Kugeln) und die falsche Rechnung. Vorher fehlten bei einer Fragevariante die Kugelzahlen.",
+   "wiederEinblenden": true
   }
  }
 }

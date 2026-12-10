@@ -438,6 +438,7 @@ export function aufgabeKarte(a, st, opts = {}) {
     fuelle(karte,
       kopf(a, opts),
       opts.thema ? h("div", { class: "aufgabe-thema", title: "Aus diesem Thema stammt die Frage" }, "📍 ", opts.thema) : null,
+      a.kontext ? h("div", { class: "fall-box kontext-box" }, h("div", { class: "klein" }, "Ausgangslage"), fmt(a.kontext, "p")) : null,
       a.typ === "fall" ? h("div", { class: "fall-box" }, h("div", { class: "klein" }, "Fall"), fmt(a.fall, "p")) : null,
       fmt(a.frage || (a.typ === "zitat" ? "Wer hat’s gesagt?" : ""), "h3", "frage"),
       ui,
