@@ -87,7 +87,7 @@ Schema: Dokument `krim-s1` · Welt `krim-s1-A` · Level `krim-s1-A1` · Mischlev
 
 `id`, `typ`, `frage` oder `fragen` (Liste, eine wird zufällig gewählt), optional `erklaerung`, `pruefen`, `punkte` (sonst rechnet die App), `schwere` (überschreibt die Stufe).
 
-Optional `kontext`: allgemeine Angaben, die man zum Lösen braucht (Ausgangslage, Definition der Regel, Zahlen), erscheinen in einem Kasten „Ausgangslage“ über der Frage (`aufgabeKarte()` in `aufgaben.js`). Die Nutzerin wünscht sich das besonders in Statistik 2: Jede Aufgabe muss **für sich allein lösbar** sein, also nie „wie oben“ oder Beispiele aus den Folien voraussetzen; Teilfragen darunter kurz und konkret (z. B. als `richtigfalsch`-Aussagen oder `tabelle`).
+Optional `kontext`: allgemeine Angaben, die man zum Lösen braucht (Ausgangslage, Definition der Regel, Zahlen), erscheinen in einem Kasten „Ausgangslage“ über der Frage (`aufgabeKarte()` in `aufgaben.js`). Die Nutzerin wünscht sich das besonders in Statistik 2: Jede Aufgabe muss **für sich allein lösbar** sein, also nie „wie oben“ oder Beispiele aus den Folien voraussetzen. Im Kasten stehen nur die Angaben der Aufgabe (Ω, Zahlen, die zu prüfende Vorschrift, was X bedeutet), **keine Formeln oder Definitionen, die sie selbst können soll** (z. B. Laplace-Regel, Axiome, E- und Var-Formeln); Teilfragen darunter kurz und konkret (z. B. als `richtigfalsch`-Aussagen oder `tabelle`).
 
 | typ | Felder | Schwere |
 |---|---|---|

@@ -1488,7 +1488,7 @@
         {
          "id": "stat2-s2-C5b-w1-a1",
          "typ": "single",
-         "frage": "P({a}) = 0,3, P({b}) = 0,3, P({a, b}) = 0,5. Welches Axiom ist verletzt?",
+         "frage": "Welches Axiom ist verletzt?",
          "optionen": [
           "Additivität",
           "Positivität",
@@ -1496,7 +1496,8 @@
           "keines"
          ],
          "loesung": 0,
-         "erklaerung": "0,3 + 0,3 = 0,6 ≠ 0,5."
+         "erklaerung": "0,3 + 0,3 = 0,6 ≠ 0,5.",
+         "kontext": "Ω = {a, b, c}. Eine Vorschrift P ordnet unter anderem zu: P({ }) = 0, P({a}) = 0,3, P({b}) = 0,3, P({a, b}) = 0,5 und P(Ω) = 1."
         },
         {
          "id": "stat2-s2-C5b-w1-a2",
@@ -1625,7 +1626,7 @@
         {
          "id": "stat2-s2-C6-w1-a2",
          "typ": "single",
-         "kontext": "Maria ordnet den Ereignissen beim Ziehen eines Kekses (Schoko, Rosinen, Haselnuss) diese Werte zu:\n{ } → 0 · {Rosinen} → 0,17 · {Schoko} → 0,24 · {Haselnuss} → 0,1\n{Rosinen, Schoko} → 0,41 · {Rosinen, Haselnuss} → 0,27 · {Schoko, Haselnuss} → 0,7 · Ω → 1\nEin Wahrscheinlichkeitsmaß muss drei Axiome erfüllen: **Positivität** (alle Werte ≥ 0), **Normiertheit** (P(Ω) = 1), **Additivität** (P(A₁ ∪ A₂) = P(A₁) + P(A₂) für disjunkte A₁, A₂).",
+         "kontext": "Maria ordnet den Ereignissen beim Ziehen eines Kekses (Schoko, Rosinen, Haselnuss) diese Werte zu:\n{ } → 0 · {Rosinen} → 0,17 · {Schoko} → 0,24 · {Haselnuss} → 0,1\n{Rosinen, Schoko} → 0,41 · {Rosinen, Haselnuss} → 0,27 · {Schoko, Haselnuss} → 0,7 · Ω → 1",
          "frage": "Welches Axiom verletzt Marias Regel?",
          "optionen": [
           "Additivität",
@@ -1757,14 +1758,15 @@
         {
          "id": "stat2-s2-C7-w1-a3",
          "typ": "single",
-         "frage": "Welche Axiome verletzt B(A) = 1/(n(A) + 1)?",
+         "frage": "Welche Axiome verletzt B?",
          "optionen": [
           "Normiertheit und Additivität",
           "nur die Positivität",
           "nur die Additivität",
           "keines"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "Glücksrad mit drei gleich großen Feldern: Ω = {R, B, G}. Vorschrift: B(A) = 1/(n(A) + 1)."
         },
         {
          "id": "stat2-s2-C7-w1-a4",
@@ -1941,7 +1943,7 @@
         {
          "id": "stat2-s2-C8-w1-a4",
          "typ": "kurzfrage",
-         "kontext": "Einfacher Würfelwurf: Ω = {1, 2, 3, 4, 5, 6}.\nLaplace-Regel: P(A) = n(A) / n(Ω), also Anzahl der Elemente in A geteilt durch die Anzahl der Elemente in Ω.\nA₁ = {1, 2} und A₂ = {4, 5, 6} haben keine gemeinsamen Elemente.",
+         "kontext": "Einfacher Würfelwurf: Ω = {1, 2, 3, 4, 5, 6}. A₁ = {1, 2} und A₂ = {4, 5, 6}.",
          "frage": "Berechne P(A₁ ∪ A₂) mit der Laplace-Regel (als Bruch).",
          "akzeptiert": [
           "5/6",
@@ -1967,7 +1969,7 @@
         {
          "id": "stat2-s2-C8-w2-a1",
          "typ": "richtigfalsch",
-         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\nIst F ein Wahrscheinlichkeitsmaß? Dafür müssen **Positivität** (F(A) ≥ 0), **Normiertheit** (F(Ω) = 1) und **Additivität** (F(A₁ ∪ A₂) = F(A₁) + F(A₂) für disjunkte A₁, A₂) gelten.",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\nIst F ein Wahrscheinlichkeitsmaß?",
          "frage": "Prüfe die drei Axiome für F. Richtig oder falsch?",
          "aussagen": [
           {
@@ -2017,7 +2019,7 @@
         {
          "id": "stat2-s2-C8-w2-a4",
          "typ": "offen",
-         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\n**Additivität** heißt: Für disjunkte Ereignisse A₁, A₂ gilt F(A₁ ∪ A₂) = F(A₁) + F(A₂).",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist",
          "frage": "Zeige mit einem Gegenbeispiel, dass F die Additivität verletzt.",
          "kernpunkte": [
           "A₁ mit gerader, A₂ mit ungerader Anzahl, disjunkt",

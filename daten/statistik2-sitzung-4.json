@@ -30,21 +30,23 @@
         {
          "id": "stat2-s4-A1-w1-a1",
          "typ": "kurzfrage",
-         "frage": "X: x = 10, 15, 20, 25, 30, 35, 40 mit P = 0,02; 0,03; 0,1; 0,4; 0,25; 0,15; 0,05. E(X) = ?",
+         "frage": "Berechne E(X).",
          "akzeptiert": [
           "27,4"
          ],
          "musterloesung": "0,2 + 0,45 + 2 + 10 + 7,5 + 5,25 + 2 = **27,4**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat die Realisationen 10, 15, 20, 25, 30, 35, 40 mit den Wahrscheinlichkeiten 0,02; 0,03; 0,1; 0,4; 0,25; 0,15; 0,05."
         },
         {
          "id": "stat2-s4-A1-w1-a2",
          "typ": "kurzfrage",
-         "frage": "Gleiche Verteilung, μ = 27,4. Var(X) = ?",
+         "frage": "Berechne Var(X).",
          "akzeptiert": [
           "36,74"
          ],
-         "musterloesung": "6,0552 + 4,6128 + 5,476 + 2,304 + 1,69 + 8,664 + 7,938 = **36,74**."
+         "musterloesung": "6,0552 + 4,6128 + 5,476 + 2,304 + 1,69 + 8,664 + 7,938 = **36,74**.",
+         "kontext": "X hat die Realisationen 10, 15, 20, 25, 30, 35, 40 mit den Wahrscheinlichkeiten 0,02; 0,03; 0,1; 0,4; 0,25; 0,15; 0,05. Der Erwartungswert ist μ = 27,4."
         },
         {
          "id": "stat2-s4-A1-w1-a3",
@@ -488,35 +490,38 @@
         {
          "id": "stat2-s4-A4-w1-a2",
          "typ": "kurzfrage",
-         "frage": "Bäckertüten, X ~ U(4). E(X) = ?",
+         "frage": "E(X) = ?",
          "akzeptiert": [
           "2,5"
          ],
          "musterloesung": "(4 + 1)/2 = **2,5**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "Chiara greift zufällig eine von vier Tüten: Brezeln (X = 1), Laugenstangen (X = 2), Croissants (X = 3), Brötchen (X = 4). X ~ U(4)."
         },
         {
          "id": "stat2-s4-A4-w1-a3",
          "typ": "kurzfrage",
-         "frage": "Bäckertüten, X ~ U(4). Var(X) = ?",
+         "frage": "Var(X) = ?",
          "akzeptiert": [
           "1,25",
           "15/12"
          ],
          "musterloesung": "(16 − 1)/12 = **1,25**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "Chiara greift zufällig eine von vier Tüten: Brezeln (X = 1), Laugenstangen (X = 2), Croissants (X = 3), Brötchen (X = 4). X ~ U(4)."
         },
         {
          "id": "stat2-s4-A4-w1-a4",
          "typ": "single",
-         "frage": "Sind E(X) = 2,5 und Var(X) = 1,25 bei den Bäckertüten inhaltlich interpretierbar?",
+         "frage": "Sind E(X) = 2,5 und Var(X) = 1,25 hier inhaltlich interpretierbar?",
          "optionen": [
           "Nein, X ist nominalskaliert – Backwaren haben keine logische Reihenfolge.",
           "Ja, im Mittel bekommt man Laugenstangen oder Croissants.",
           "Ja, weil X gleichverteilt ist.",
           "Nur der Erwartungswert."
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "Chiara greift zufällig eine von vier Tüten: Brezeln (X = 1), Laugenstangen (X = 2), Croissants (X = 3), Brötchen (X = 4). X ~ U(4)."
         },
         {
          "id": "stat2-s4-A4-w1-a5",
@@ -892,7 +897,7 @@
         {
          "id": "stat2-s4-B2-w2-a3",
          "typ": "single",
-         "frage": "Wie kann man E(X) = 0,15 bei der Losurne (15 Gewinne bei 100 Losen) interpretieren?",
+         "frage": "Wie kann man E(X) = 0,15 interpretieren?",
          "richtig": [
           "Der Erwartungswert entspricht genau der Gewinnwahrscheinlichkeit; X zählt die Gewinne beim einmaligen Ziehen."
          ],
@@ -900,7 +905,8 @@
           "Man gewinnt 15 Lose.",
           "Man verliert 15 % seines Einsatzes.",
           "Er ist nicht interpretierbar."
-         ]
+         ],
+         "kontext": "Urne mit 100 Losen, davon 15 Gewinne. Es wird ein Los gezogen; X = 1 bei Gewinn, X = 0 bei Niete. Es gilt E(X) = 0,15."
         },
         {
          "id": "stat2-s4-B2-w2-a4",

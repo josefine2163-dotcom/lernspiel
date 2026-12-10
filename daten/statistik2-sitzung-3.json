@@ -2282,14 +2282,15 @@
         {
          "id": "stat2-s3-D3-w2-a2",
          "typ": "single",
-         "frage": "E(X) = −0,33 Bonbons pro Runde. Lohnt sich das Spiel?",
+         "frage": "Lohnt sich das Spiel?",
          "optionen": [
           "Nein, auf lange Sicht verliert man im Mittel 0,33 Bonbons pro Runde.",
           "Ja, man gewinnt 0,33 Bonbons.",
           "Man kann es nicht sagen.",
           "Ja, weil blau am wahrscheinlichsten ist."
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "Glücksrad mit Bonbons: X = Anzahl der Bonbons, die man in einer Runde erhält (negative Werte: Bonbons abgeben). Für das Spiel gilt E(X) = −0,33."
         },
         {
          "id": "stat2-s3-D3-w2-a3",
@@ -2368,7 +2369,7 @@
         {
          "id": "stat2-s3-D3-w2-a5",
          "typ": "multi",
-         "frage": "Glücksrad mit E(X) = −0,33 Bonbons. Welche Aussagen stimmen?",
+         "frage": "Welche Aussagen stimmen?",
          "richtig": [
           "Auf lange Sicht verliert man im Mittel 0,33 Bonbons pro Runde.",
           "Mitmachen lohnt sich nicht.",
@@ -2377,7 +2378,8 @@
          "falsch": [
           "Man verliert in jeder Runde genau 0,33 Bonbons.",
           "Mitmachen lohnt sich."
-         ]
+         ],
+         "kontext": "Glücksrad mit Bonbons: X = Anzahl der Bonbons, die man in einer Runde erhält (negative Werte: Bonbons abgeben). Für das Spiel gilt E(X) = −0,33."
         }
        ],
        "seiten": [
