@@ -1,0 +1,1815 @@
+{
+ "format": 1,
+ "id": "stat2-s7",
+ "fach": "Statistik 2",
+ "titel": "Stetige Zufallsvariablen, Dichtefunktion und Standardnormalverteilung",
+ "kurztitel": "Sitzung 7",
+ "quelle": [
+  "Statistik 2/S2_Sitzung07_StetigeZV.pdf",
+  "Statistik 2/Übungsaufgaben + Lösungen/Musterlösung 7.pdf",
+  "Statistik 2/tutorium/Tutorium_S2_7.pdf",
+  "Statistik 2/StatistischeVerteilungenTabelle 1.pdf",
+  "Statistik 2/tutorium/Tutorium_S2_6.pdf"
+ ],
+ "verarbeitet": "2026-12-10",
+ "sprache": "de",
+ "welten": [
+  {
+   "id": "stat2-s7-A",
+   "titel": "Der Übergang zu stetigen Zufallsvariablen",
+   "farbe": 190,
+   "level": [
+    {
+     "id": "stat2-s7-A1",
+     "titel": "Glücksrad mit immer mehr Feldern",
+     "wissen": [
+      {
+       "id": "stat2-s7-A1-w1",
+       "titel": "Punktwahrscheinlichkeiten werden null",
+       "merke": "Ein Glücksrad mit n gleich breiten Feldern: Jedes Feld hat die Wahrscheinlichkeit 1/n. Wird n immer größer (**n → ∞**), wird die **Punktwahrscheinlichkeit** (die Wahrscheinlichkeit, dass genau ein Feld angezeigt wird) für alle Felder **null**. Die Wahrscheinlichkeitsverteilung kann dann **nicht mehr sinnvoll dargestellt** werden.",
+       "seiten": [
+        2,
+        4
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-A1-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Ein Glücksrad ist in n = 12 durchnummerierte Felder gleicher Breite unterteilt.",
+         "frage": "Wie hoch ist die Wahrscheinlichkeit, dass genau ein bestimmtes Feld angezeigt wird? (als Bruch)",
+         "akzeptiert": [
+          "1/12",
+          "0,083"
+         ],
+         "musterloesung": "**1/12** – bei n Feldern jeweils 1/n."
+        },
+        {
+         "id": "stat2-s7-A1-w1-a2",
+         "typ": "single",
+         "kontext": "Ein Glücksrad ist in n durchnummerierte Felder gleicher Breite unterteilt; n wird immer größer.",
+         "frage": "Was passiert mit der Wahrscheinlichkeit, dass genau ein bestimmtes Feld angezeigt wird, wenn n → ∞?",
+         "richtig": [
+          "Sie wird für alle Felder null."
+         ],
+         "falsch": [
+          "Sie wird für alle Felder 1.",
+          "Sie bleibt bei 1/4.",
+          "Sie wird für das mittlere Feld am größten."
+         ]
+        },
+        {
+         "id": "stat2-s7-A1-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das für ein Glücksrad mit unendlich vielen Feldern?",
+         "aussagen": [
+          {
+           "text": "Die Wahrscheinlichkeitsverteilung kann nicht mehr sinnvoll dargestellt werden.",
+           "richtig": true,
+           "begruendung": "Ja: Alle Punktwahrscheinlichkeiten wären null."
+          },
+          {
+           "text": "Jedes einzelne Feld hat eine positive Wahrscheinlichkeit.",
+           "richtig": false,
+           "begruendung": "Nein: Die Punktwahrscheinlichkeit ist null."
+          },
+          {
+           "text": "Die Verteilungsfunktion lässt sich weiterhin darstellen.",
+           "richtig": true,
+           "begruendung": "Ja: Sie wird eine Gerade."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-A1-w1-a4",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Würde das Glücksrad in unendlich viele Felder unterteilt, wäre die {} für alle Felder null. Die {} könnte dann nicht mehr sinnvoll dargestellt werden.",
+         "luecken": [
+          [
+           "Punktwahrscheinlichkeit"
+          ],
+          [
+           "Wahrscheinlichkeitsverteilung"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s7-A1-w2",
+       "titel": "Die Verteilungsfunktion wird eine Gerade",
+       "merke": "Die Verteilungsfunktion (Wahrscheinlichkeit, dass ein Feld **oder ein davor liegendes** angezeigt wird) ist beim Glücksrad mit n Feldern eine Treppe mit gleich hohen Stufen. Für **n → ∞** wird sie eine **Gerade**: eine **stetige Funktion mit konstanter Steigung** (stetige Gleichverteilung).",
+       "seiten": [
+        3,
+        4
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-A1-w2-a1",
+         "typ": "single",
+         "frage": "Wie sieht die Verteilungsfunktion eines Glücksrads mit unendlich vielen gleich breiten Feldern aus?",
+         "richtig": [
+          "eine Gerade, also eine stetige Funktion mit konstanter Steigung"
+         ],
+         "falsch": [
+          "eine Treppenfunktion mit gleich hohen Stufen",
+          "eine an den Rändern abflachende S-Kurve",
+          "eine waagerechte Linie bei 0"
+         ]
+        },
+        {
+         "id": "stat2-s7-A1-w2-a2",
+         "typ": "zuordnung",
+         "frage": "Ordne die Verteilungsfunktion ihrer Form zu.",
+         "paare": [
+          {
+           "links": "diskrete Gleichverteilung",
+           "rechts": "Treppe mit gleich hohen Stufen"
+          },
+          {
+           "links": "stetige Gleichverteilung",
+           "rechts": "Gerade mit konstanter Steigung"
+          },
+          {
+           "links": "diskrete Binomialverteilung",
+           "rechts": "Treppe mit unterschiedlich hohen Stufen"
+          },
+          {
+           "links": "Grenzfall von 1/n · X mit X ~ Bin(n; 0,5), n → ∞",
+           "rechts": "an den Rändern abflachende Kurve, in der Mitte am steilsten"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-A1-w2-a3",
+         "typ": "kurzfrage",
+         "kontext": "Die Verteilungsfunktion einer stetigen Gleichverteilung auf dem Intervall [0, 1] lautet: F(x) = 0 für x < 0; F(x) = x für 0 ≤ x ≤ 1; F(x) = 1 für x > 1.",
+         "frage": "Wie groß ist P(X ≤ 0,3)?",
+         "akzeptiert": [
+          "0,3"
+         ],
+         "musterloesung": "F(0,3) = **0,3** (Tutorium 6)."
+        },
+        {
+         "id": "stat2-s7-A1-w2-a4",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "Bei einer stetigen Verteilungsfunktion gibt es keine Sprünge mehr.",
+           "richtig": true,
+           "begruendung": "Ja: Aus der Treppenfunktion wird eine stetige, monoton wachsende Funktion."
+          },
+          {
+           "text": "Die Verteilungsfunktion des Glücksrads mit n Feldern gibt die Wahrscheinlichkeit an, dass ein Feld oder ein davor liegendes angezeigt wird.",
+           "richtig": true,
+           "begruendung": "Ja: F(x) = P(X ≤ x)."
+          },
+          {
+           "text": "Bei n → ∞ fällt die Verteilungsfunktion des Glücksrads am Ende wieder ab.",
+           "richtig": false,
+           "begruendung": "Nein: Eine Verteilungsfunktion ist monoton wachsend."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-A2",
+     "titel": "Viele Bernoulli-Prozesse",
+     "wissen": [
+      {
+       "id": "stat2-s7-A2-w1",
+       "titel": "1/n · X mit X ~ Bin(n; 0,5)",
+       "merke": "Betrachtet man 1/n · X mit X ~ Bin(n; 0,5), liegen die Realisationen **zwischen 0 und 1** in Schritten von **1/n**. Für **n → ∞** werden alle Punktwahrscheinlichkeiten null, und die Verteilungsfunktion wird eine **an den Rändern abflachende Kurve mit maximaler Steigung im mittleren Bereich** (stetig, monoton wachsend).",
+       "seiten": [
+        5,
+        6,
+        7
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-A2-w1-a1",
+         "typ": "single",
+         "frage": "Wie sieht die Verteilungsfunktion von 1/n · X mit X ~ Bin(n; 0,5) für n → ∞ aus?",
+         "richtig": [
+          "eine an den Rändern abflachende Kurve mit maximaler Steigung im mittleren Bereich"
+         ],
+         "falsch": [
+          "eine Gerade mit konstanter Steigung",
+          "eine Treppenfunktion",
+          "eine in der Mitte waagerechte Kurve"
+         ]
+        },
+        {
+         "id": "stat2-s7-A2-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "X ~ Bin(4; 0,5) mit den Realisationen 0, 1, 2, 3, 4. Betrachtet wird Y = 1/4 · X.",
+         "frage": "Welche Schrittgröße haben die Realisationen von Y?",
+         "akzeptiert": [
+          "0,25",
+          "1/4"
+         ],
+         "musterloesung": "Realisationen 0; 0,25; 0,5; 0,75; 1 – Schrittgröße **1/n = 0,25**."
+        },
+        {
+         "id": "stat2-s7-A2-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das für 1/n · X mit X ~ Bin(n; 0,5)?",
+         "aussagen": [
+          {
+           "text": "Die Realisationen liegen immer zwischen 0 und 1.",
+           "richtig": true,
+           "begruendung": "Ja: X liegt zwischen 0 und n."
+          },
+          {
+           "text": "Für n → ∞ werden die Punktwahrscheinlichkeiten null.",
+           "richtig": true,
+           "begruendung": "Ja."
+          },
+          {
+           "text": "Für n → ∞ ist die Verteilungsfunktion eine Gerade.",
+           "richtig": false,
+           "begruendung": "Nein: Das gilt für die Gleichverteilung; hier flacht die Kurve an den Rändern ab."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-A2-w1-a4",
+         "typ": "single",
+         "frage": "Wo ist die Verteilungsfunktion von 1/n · X (X ~ Bin(n; 0,5), n → ∞) am steilsten?",
+         "optionen": [
+          "im mittleren Bereich",
+          "an den Rändern",
+          "überall gleich",
+          "nirgends, sie ist waagerecht"
+         ],
+         "loesung": 0,
+         "erklaerung": "Dort liegen die meisten Realisationen."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-A3",
+     "titel": "Intervall- statt Punktwahrscheinlichkeiten",
+     "wissen": [
+      {
+       "id": "stat2-s7-A3-w1",
+       "titel": "Stetige ZV: P(X = x) = 0",
+       "merke": "Eine **stetige Zufallsvariable** hat **unendlich viele** verschiedene Realisationen. Ihre **Punktwahrscheinlichkeiten P(X = x) sind immer null**. Deshalb betrachtet man im stetigen Fall **Intervallwahrscheinlichkeiten P(xᵤ ≤ X ≤ xₒ)**.",
+       "seiten": [
+        3
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s7-A3-w1-a1",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 7)",
+         "aussagen": [
+          {
+           "text": "Für stetige Zufallsvariablen können Punktwahrscheinlichkeiten betrachtet werden.",
+           "richtig": false,
+           "begruendung": "Falsch: Eine stetige ZV hat unendlich viele Realisationen; P(X = x) ist immer null. Man betrachtet Intervallwahrscheinlichkeiten."
+          },
+          {
+           "text": "Eine stetige Zufallsvariable hat unendlich viele verschiedene Realisationen.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Bei stetigen ZV betrachtet man Wahrscheinlichkeiten für Intervalle.",
+           "richtig": true,
+           "begruendung": "Richtig: P(xᵤ ≤ X ≤ xₒ)."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-A3-w1-a2",
+         "typ": "single",
+         "frage": "Warum betrachtet man bei stetigen Zufallsvariablen Intervallwahrscheinlichkeiten?",
+         "richtig": [
+          "Weil jede Punktwahrscheinlichkeit P(X = x) null ist."
+         ],
+         "falsch": [
+          "Weil die Punktwahrscheinlichkeiten zu groß sind.",
+          "Weil stetige ZV nur endlich viele Realisationen haben.",
+          "Weil es keine Verteilungsfunktion gibt."
+         ]
+        },
+        {
+         "id": "stat2-s7-A3-w1-a3",
+         "typ": "offen",
+         "frage": "Warum ist für eine stetige Zufallsvariable die Wahrscheinlichkeitsverteilung nicht mehr sinnvoll darstellbar, und wie trifft man trotzdem Aussagen über Wahrscheinlichkeiten?",
+         "kernpunkte": [
+          "unendlich viele Realisationen",
+          "Punktwahrscheinlichkeiten alle null",
+          "Intervallwahrscheinlichkeiten über die Verteilungsfunktion bzw. Fläche unter der Dichtefunktion"
+         ],
+         "musterloesung": "Eine stetige Zufallsvariable hat unendlich viele Realisationen; jede Punktwahrscheinlichkeit P(X = x) ist null, die Wahrscheinlichkeitsverteilung „verschwindet“. Aussagen über Wahrscheinlichkeiten trifft man über Intervalle: mit der Verteilungsfunktion F(x) = P(X ≤ x) bzw. als Fläche unter der Dichtefunktion über dem Intervall."
+        },
+        {
+         "id": "stat2-s7-A3-w1-a4",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Bei stetigen Zufallsvariablen sind die Punktwahrscheinlichkeiten immer {}. Deshalb betrachtet man {}wahrscheinlichkeiten P(xᵤ ≤ X ≤ xₒ).",
+         "luecken": [
+          [
+           "null",
+           "0"
+          ],
+          [
+           "Intervall"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s7-A3-w2",
+       "titel": "Verteilungsfunktion: vollständig, aber schwer lesbar",
+       "merke": "Die **Verteilungsfunktion** enthält grundsätzlich **alle Informationen** über die Zufallsvariable, ist aber **weniger gut „lesbar“** als die Wahrscheinlichkeitsverteilung. Gesucht ist daher ein „Pendant“ zur Wahrscheinlichkeitsverteilung für stetige ZV, obwohl dort die Punktwahrscheinlichkeiten null sind.",
+       "seiten": [
+        8
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-A3-w2-a1",
+         "typ": "single",
+         "frage": "Was gilt für die Verteilungsfunktion einer stetigen Zufallsvariable?",
+         "richtig": [
+          "Sie enthält alle Informationen über die ZV, ist aber weniger gut lesbar als eine Wahrscheinlichkeitsverteilung."
+         ],
+         "falsch": [
+          "Sie enthält nur einen Teil der Informationen.",
+          "Sie ist bei stetigen ZV nicht definiert.",
+          "Sie ist leichter zu lesen als die Wahrscheinlichkeitsverteilung."
+         ]
+        },
+        {
+         "id": "stat2-s7-A3-w2-a2",
+         "typ": "richtigfalsch",
+         "frage": "Stimmt das?",
+         "aussagen": [
+          {
+           "text": "Für stetige ZV sucht man ein „Pendant“ zur Wahrscheinlichkeitsverteilung.",
+           "richtig": true,
+           "begruendung": "Ja: die Dichtefunktion."
+          },
+          {
+           "text": "Die Verteilungsfunktion einer stetigen ZV ist eine Treppenfunktion.",
+           "richtig": false,
+           "begruendung": "Nein: Sie ist stetig und monoton wachsend."
+          },
+          {
+           "text": "Aus der Verteilungsfunktion lässt sich nicht ablesen, wo sich die Realisationen ballen.",
+           "richtig": false,
+           "begruendung": "Doch, grundsätzlich schon (an steilen Stellen), sie ist nur schwerer lesbar."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-A3-w2-a3",
+         "typ": "begriff",
+         "frage": "Wie heißt das „Pendant“ zur Wahrscheinlichkeitsverteilung bei stetigen Zufallsvariablen?",
+         "akzeptiert": [
+          "Dichtefunktion",
+          "Dichte"
+         ],
+         "musterloesung": "Die **Dichtefunktion** f(x)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-A-mix1",
+     "titel": "Mix: Übergang zu stetigen ZV",
+     "mix": [
+      "stat2-s7-A1",
+      "stat2-s7-A2",
+      "stat2-s7-A3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s7-B",
+   "titel": "Die Dichtefunktion",
+   "farbe": 100,
+   "level": [
+    {
+     "id": "stat2-s7-B1",
+     "titel": "Steilheit und Ableitung",
+     "wissen": [
+      {
+       "id": "stat2-s7-B1-w1",
+       "titel": "F'(x) = f(x)",
+       "merke": "Im diskreten Fall gilt: An **steilen** Stellen der kumulierten Verteilung hat die Wahrscheinlichkeitsverteilung **hohe** Werte, an **flachen** Stellen **geringe**. Bei stetigen Funktionen betrachtet man die **Steigung im Punkt x**, also die **Ableitung: F'(x) = f(x)**.",
+       "seiten": [
+        9,
+        10
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-B1-w1-a1",
+         "typ": "single",
+         "frage": "Was gilt im diskreten Fall an „steilen“ Stellen der kumulierten Verteilung?",
+         "richtig": [
+          "Dort hat die Wahrscheinlichkeitsverteilung hohe Werte."
+         ],
+         "falsch": [
+          "Dort hat die Wahrscheinlichkeitsverteilung geringe Werte.",
+          "Dort ist die Wahrscheinlichkeit null.",
+          "Dort liegt immer der Erwartungswert."
+         ]
+        },
+        {
+         "id": "stat2-s7-B1-w1-a2",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Die Steigung von F im Punkt x bestimmt man über die {} von F an der Stelle x: F'(x) = {}.",
+         "luecken": [
+          [
+           "Ableitung"
+          ],
+          [
+           "f(x)"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s7-B1-w1-a3",
+         "typ": "beispiel",
+         "frage": "Steile oder flache Stelle der Verteilungsfunktion?",
+         "kategorien": [
+          "steile Stelle",
+          "flache Stelle"
+         ],
+         "items": [
+          {
+           "text": "Viele Realisationen liegen dicht beieinander.",
+           "kategorie": 0
+          },
+          {
+           "text": "Die Dichtefunktion hat dort einen hohen Wert.",
+           "kategorie": 0
+          },
+          {
+           "text": "Kaum Realisationen in diesem Bereich.",
+           "kategorie": 1
+          },
+          {
+           "text": "Die Dichtefunktion ist dort fast null.",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        },
+        {
+         "id": "stat2-s7-B1-w1-a4",
+         "typ": "single",
+         "frage": "Wie hängen Dichtefunktion f und Verteilungsfunktion F zusammen?",
+         "optionen": [
+          "f ist die Ableitung von F.",
+          "F ist die Ableitung von f.",
+          "f = 1 − F",
+          "f und F sind gleich."
+         ],
+         "loesung": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-B2",
+     "titel": "Dichte ist keine Wahrscheinlichkeit",
+     "wissen": [
+      {
+       "id": "stat2-s7-B2-w1",
+       "titel": "Ballung der Realisationen",
+       "merke": "Die Ableitung der Verteilungsfunktion heißt **Dichtefunktion f(x)**. Ihre Werte sind **keine Wahrscheinlichkeiten**! Sie informieren über die **„Ballung“ oder „Dichte“** der Realisationen: Je höher f(x), desto dichter sind die Realisationen an dieser Stelle geballt.",
+       "seiten": [
+        11
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-B2-w1-a1",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 7)",
+         "aussagen": [
+          {
+           "text": "Aus der Dichtefunktion können die Wahrscheinlichkeiten von einzelnen Realisationen abgelesen werden.",
+           "richtig": false,
+           "begruendung": "Falsch: Die Werte informieren über die Ballung bzw. Dichte der Realisationen; die Punktwahrscheinlichkeiten sind bei stetigen ZV null."
+          },
+          {
+           "text": "Je höher der Wert der Dichtefunktion an einer Stelle, desto dichter sind dort die Realisationen geballt.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Die Dichtefunktion gibt einen direkten Eindruck, in welchem Bereich Realisationen mit hoher bzw. geringer Wahrscheinlichkeit vorkommen.",
+           "richtig": true,
+           "begruendung": "Richtig: Sie bildet die Steigung der Verteilungsfunktion ab."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-B2-w1-a2",
+         "typ": "single",
+         "frage": "Was geben die Werte f(x) der Dichtefunktion an?",
+         "richtig": [
+          "die „Ballung“ bzw. „Dichte“ der Realisationen an der Stelle x"
+         ],
+         "falsch": [
+          "die Wahrscheinlichkeit P(X = x)",
+          "die Wahrscheinlichkeit P(X ≤ x)",
+          "den Erwartungswert an der Stelle x"
+         ]
+        },
+        {
+         "id": "stat2-s7-B2-w1-a3",
+         "typ": "begriff",
+         "frage": "Wie heißt die Funktion f(x), die für jeden Wert x einer stetigen ZV die Ableitung der Verteilungsfunktion angibt?",
+         "akzeptiert": [
+          "Dichtefunktion",
+          "Dichte"
+         ],
+         "musterloesung": "**Dichtefunktion**."
+        },
+        {
+         "id": "stat2-s7-B2-w1-a4",
+         "typ": "fehler",
+         "frage": "In dieser Aussage steckt ein Fehler.",
+         "segmente": [
+          {
+           "text": "Die Dichtefunktion ist die Ableitung der Verteilungsfunktion."
+          },
+          {
+           "text": " Ihre Werte sind die Wahrscheinlichkeiten der einzelnen Realisationen.",
+           "fehler": true,
+           "korrektur": " Ihre Werte sind keine Wahrscheinlichkeiten, sondern geben die Dichte (Ballung) der Realisationen an."
+          },
+          {
+           "text": " Wahrscheinlichkeiten erhält man über Flächen unter der Kurve."
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-B3",
+     "titel": "Fläche = Wahrscheinlichkeit",
+     "wissen": [
+      {
+       "id": "stat2-s7-B3-w1",
+       "titel": "F(x) als Integral",
+       "merke": "Die Verteilungsfunktion ergibt sich durch **Integration** der Dichtefunktion: **F(x) = P(X ≤ x) = ∫ f(t) dt von −∞ bis x**. Der Wert der Verteilungsfunktion ist die **Fläche unter der Dichtefunktion** links von x.",
+       "seiten": [
+        12,
+        13
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-B3-w1-a1",
+         "typ": "single",
+         "frage": "Wie erhält man F(x) = P(X ≤ x) aus der Dichtefunktion?",
+         "richtig": [
+          "als Fläche unter der Dichtefunktion von −∞ bis x (Integral)"
+         ],
+         "falsch": [
+          "als Wert f(x) an der Stelle x",
+          "als Ableitung von f an der Stelle x",
+          "als Fläche von x bis +∞"
+         ]
+        },
+        {
+         "id": "stat2-s7-B3-w1-a2",
+         "typ": "zuordnung",
+         "frage": "Ordne zu.",
+         "paare": [
+          {
+           "links": "Dichtefunktion → Verteilungsfunktion",
+           "rechts": "integrieren"
+          },
+          {
+           "links": "Verteilungsfunktion → Dichtefunktion",
+           "rechts": "ableiten"
+          },
+          {
+           "links": "F(x)",
+           "rechts": "Fläche unter f von −∞ bis x"
+          }
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s7-B3-w1-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Die Verteilungsfunktion wird durch {} aus der Dichtefunktion berechnet. F(x) ist die {} unter der Dichtefunktion im Bereich von −∞ bis x.",
+         "luecken": [
+          [
+           "Integration",
+           "Integrieren"
+          ],
+          [
+           "Fläche"
+          ]
+         ]
+        }
+       ]
+      },
+      {
+       "id": "stat2-s7-B3-w2",
+       "titel": "Intervallwahrscheinlichkeit = Fläche über dem Intervall",
+       "merke": "Die Wahrscheinlichkeit für einen Realisationsbereich ist die **Fläche unter der Dichtefunktion über diesem Intervall** (Integration über den interessierenden Bereich), z. B. P(−1 ≤ X ≤ 1) = ∫ f(t) dt von −1 bis 1.",
+       "seiten": [
+        11,
+        14
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-B3-w2-a1",
+         "typ": "single",
+         "frage": "Wie bestimmt man aus der Dichtefunktion die Wahrscheinlichkeit P(a ≤ X ≤ b)?",
+         "richtig": [
+          "als Fläche unter der Dichtefunktion über dem Intervall von a bis b"
+         ],
+         "falsch": [
+          "als f(b) − f(a)",
+          "als Höhe der Dichtefunktion in der Mitte des Intervalls",
+          "als f(a) · f(b)"
+         ]
+        },
+        {
+         "id": "stat2-s7-B3-w2-a2",
+         "typ": "multi",
+         "frage": "Welche Aussagen stimmen?",
+         "richtig": [
+          "P(X ≤ −1) ist die Fläche unter f links von −1.",
+          "P(−1 ≤ X ≤ 1) ist die Fläche unter f zwischen −1 und 1.",
+          "Intervallwahrscheinlichkeiten erhält man durch Integration."
+         ],
+         "falsch": [
+          "P(−1 ≤ X ≤ 1) = f(1) − f(−1)",
+          "f(0) ist die Wahrscheinlichkeit, dass X = 0 ist."
+         ]
+        },
+        {
+         "id": "stat2-s7-B3-w2-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ein Kind wächst gleichmäßig von 50 cm auf 150 cm; X = Körpergröße zu einem zufälligen Zeitpunkt, stetig auf [50, 150], Teilintervalle gleicher Länge sind gleich wahrscheinlich.",
+         "frage": "Wie groß ist P(50 ≤ X ≤ 100)?",
+         "akzeptiert": [
+          "0,5",
+          "1/2",
+          "50 %"
+         ],
+         "musterloesung": "Das Intervall ist die Hälfte des Trägers [50, 150]: Fläche **0,5**."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-B4",
+     "titel": "Eigenschaften einer Dichtefunktion",
+     "wissen": [
+      {
+       "id": "stat2-s7-B4-w1",
+       "titel": "Fläche 1, nicht negativ, −∞ bis +∞",
+       "merke": "Jede Dichtefunktion: **Gesamtfläche = 1** (2. Axiom, Normiertheit); **alle Funktionswerte ≥ 0**, weil die Verteilungsfunktion monoton wachsend ist (1. Axiom, Positivität); **definiert von −∞ bis +∞**. Den Bereich, in dem f wirklich größer als null ist, nennt man **Träger**.",
+       "seiten": [
+        15
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-B4-w1-a1",
+         "typ": "multi",
+         "frage": "Welche Eigenschaften hat jede Dichtefunktion?",
+         "richtig": [
+          "Die Gesamtfläche unter ihr ist 1.",
+          "Alle Funktionswerte sind größer oder gleich 0.",
+          "Sie ist für x-Werte von −∞ bis +∞ definiert."
+         ],
+         "falsch": [
+          "Ihr höchster Wert ist 1.",
+          "Sie ist nur für x ≥ 0 definiert."
+         ]
+        },
+        {
+         "id": "stat2-s7-B4-w1-a2",
+         "typ": "zuordnung",
+         "frage": "Ordne die Eigenschaft ihrer Begründung zu.",
+         "paare": [
+          {
+           "links": "Gesamtfläche = 1",
+           "rechts": "2. Axiom (Normiertheit)"
+          },
+          {
+           "links": "f(x) ≥ 0",
+           "rechts": "Verteilungsfunktion ist monoton wachsend (1. Axiom, Positivität)"
+          },
+          {
+           "links": "Bereich mit f(x) > 0",
+           "rechts": "Träger der Zufallsvariable"
+          }
+         ],
+         "zeigen": 3
+        },
+        {
+         "id": "stat2-s7-B4-w1-a3",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 7)",
+         "aussagen": [
+          {
+           "text": "Die Gesamtfläche unter der Dichtefunktion ist immer 1.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Die Dichtefunktion ist grundsätzlich für x-Werte von 0 bis +∞ definiert.",
+           "richtig": false,
+           "begruendung": "Falsch: von −∞ bis +∞."
+          },
+          {
+           "text": "Eine Dichtefunktion kann an einzelnen Stellen negative Werte haben.",
+           "richtig": false,
+           "begruendung": "Falsch: Alle Werte sind ≥ 0."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-B4-w1-a4",
+         "typ": "begriff",
+         "frage": "Wie heißt der Bereich, in dem die Dichtefunktion wirklich größer als null ist?",
+         "akzeptiert": [
+          "Träger",
+          "Träger der Zufallsvariable"
+         ],
+         "musterloesung": "**Träger** der Zufallsvariable."
+        },
+        {
+         "id": "stat2-s7-B4-w1-a5",
+         "typ": "offen",
+         "frage": "Nenne die drei zentralen Eigenschaften einer Dichtefunktion und begründe sie.",
+         "kernpunkte": [
+          "Gesamtfläche 1: Wahrscheinlichkeit, dass irgendeine Realisation eintritt; Normiertheit",
+          "f(x) ≥ 0: Verteilungsfunktion monoton wachsend; Positivität",
+          "definiert von −∞ bis +∞; Träger kann kleiner sein"
+         ],
+         "musterloesung": "1. Die Gesamtfläche ist 1: Sie gibt die Wahrscheinlichkeit an, dass irgendeine Realisation eintritt – nach dem 2. Kolmogorov-Axiom (Normiertheit) genau 1. 2. Alle Funktionswerte sind ≥ 0: Die Verteilungsfunktion ist monoton wachsend (Folge des 1. Axioms, Positivität), ihre Steigung also nie negativ. 3. Sie ist für x von −∞ bis +∞ definiert; nur in einem kleineren Bereich, dem Träger, kann sie wirklich größer als null sein."
+        }
+       ]
+      },
+      {
+       "id": "stat2-s7-B4-w2",
+       "titel": "Was ist eine Dichtefunktion?",
+       "merke": "**Jede Funktion mit nicht-negativen Werten und Flächeninhalt 1** ist eine Dichtefunktion. Bestimmte Funktionen haben sich zur Modellierung stetiger ZV als besonders sinnvoll erwiesen: **Chi-Quadrat-, t-, F-Verteilung** und die **(Standard-)Normalverteilung**.",
+       "seiten": [
+        16
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-B4-w2-a1",
+         "typ": "single",
+         "frage": "Wann ist eine Funktion eine Dichtefunktion?",
+         "richtig": [
+          "wenn alle Funktionswerte nicht negativ sind und der Flächeninhalt 1 ist"
+         ],
+         "falsch": [
+          "wenn sie glockenförmig ist",
+          "wenn ihr Maximum bei 0 liegt",
+          "wenn alle Funktionswerte zwischen 0 und 1 liegen"
+         ]
+        },
+        {
+         "id": "stat2-s7-B4-w2-a2",
+         "typ": "wasPasstNicht",
+         "frage": "Was passt nicht? (wichtige stetige Verteilungen in der Statistik)",
+         "gehoert": [
+          "Chi-Quadrat-Verteilung",
+          "t-Verteilung",
+          "F-Verteilung",
+          "Normalverteilung",
+          "Standardnormalverteilung"
+         ],
+         "ausreisser": [
+          "Bernoulliverteilung",
+          "Binomialverteilung",
+          "diskrete Gleichverteilung"
+         ]
+        },
+        {
+         "id": "stat2-s7-B4-w2-a3",
+         "typ": "multi",
+         "frage": "Welche Verteilungen nennt die Vorlesung als wichtige stetige Verteilungen?",
+         "richtig": [
+          "Chi-Quadrat-Verteilung",
+          "t-Verteilung",
+          "F-Verteilung",
+          "(Standard-)Normalverteilung"
+         ],
+         "falsch": [
+          "Bernoulliverteilung",
+          "Binomialverteilung"
+         ],
+         "anzahlRichtig": 3
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-B-mix1",
+     "titel": "Mix: Dichtefunktion",
+     "mix": [
+      "stat2-s7-B1",
+      "stat2-s7-B2",
+      "stat2-s7-B3",
+      "stat2-s7-B4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s7-C",
+   "titel": "Die Standardnormalverteilung",
+   "farbe": 330,
+   "level": [
+    {
+     "id": "stat2-s7-C1",
+     "titel": "N(0, 1)",
+     "wissen": [
+      {
+       "id": "stat2-s7-C1-w1",
+       "titel": "Erwartungswert 0, Varianz 1",
+       "merke": "Eine **Normalverteilung mit Erwartungswert 0 und Varianz 1** heißt **Standardnormalverteilung**: Z ~ N(0, 1). Sie ist **symmetrisch und glockenförmig**. Die Zufallsvariable heißt üblicherweise **Z**, ihre Realisationen **z**.",
+       "seiten": [
+        17
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-C1-w1-a1",
+         "typ": "single",
+         "fragen": [
+          "Was ist eine Standardnormalverteilung?",
+          "Z ~ N(0, 1) bedeutet …"
+         ],
+         "richtig": [
+          "eine Normalverteilung mit Erwartungswert 0 und Varianz 1"
+         ],
+         "falsch": [
+          "eine Normalverteilung mit Erwartungswert 1 und Varianz 0",
+          "eine Gleichverteilung zwischen 0 und 1",
+          "eine Binomialverteilung mit n = 0 und p₁ = 1"
+         ]
+        },
+        {
+         "id": "stat2-s7-C1-w1-a2",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 7)",
+         "aussagen": [
+          {
+           "text": "Bei einer Standardnormalverteilung ist die Varianz immer 0 und der Erwartungswert immer 1.",
+           "richtig": false,
+           "begruendung": "Falsch: Erwartungswert 0, Varianz 1."
+          },
+          {
+           "text": "Die Standardnormalverteilung ist symmetrisch und glockenförmig.",
+           "richtig": true,
+           "begruendung": "Richtig."
+          },
+          {
+           "text": "Eine standardnormalverteilte Zufallsvariable wird üblicherweise mit Z bezeichnet.",
+           "richtig": true,
+           "begruendung": "Richtig; ihre Realisationen mit z."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-C1-w1-a3",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "Eine Normalverteilung mit Erwartungswert {} und Varianz {} heißt Standardnormalverteilung. Die Zufallsvariable bezeichnet man mit {}.",
+         "luecken": [
+          [
+           "0",
+           "null"
+          ],
+          [
+           "1",
+           "eins"
+          ],
+          [
+           "Z"
+          ]
+         ]
+        },
+        {
+         "id": "stat2-s7-C1-w1-a4",
+         "typ": "definition",
+         "frage": "Gib die Eigenschaften einer Standardnormalverteilung an.",
+         "kernpunkte": [
+          "symmetrisch, glockenförmig",
+          "Erwartungswert 0, Varianz 1: N(0, 1)",
+          "Zufallsvariable Z, Realisationen z",
+          "Verteilungsfunktion Φ(z) = P(Z ≤ z), Dichtefunktion φ(z)"
+         ],
+         "musterloesung": "Die Standardnormalverteilung ist eine symmetrische, glockenförmige Verteilung mit Erwartungswert 0 und Varianz 1, N(0, 1). Die Zufallsvariable heißt üblicherweise Z, ihre Realisationen z. Ihre Verteilungsfunktion wird mit Φ (Phi) bezeichnet, Φ(z) = P(Z ≤ z); ihre Dichtefunktion mit φ (phi), φ(z) = 1/√(2π) · e^(−z²/2) (Musterlösung 7)."
+        }
+       ]
+      },
+      {
+       "id": "stat2-s7-C1-w2",
+       "titel": "Φ und φ",
+       "merke": "Die **Verteilungsfunktion** von N(0, 1) heißt **Φ (großes Phi)**: **Φ(z) = P(Z ≤ z)**. Die **Dichtefunktion** heißt **φ (kleines phi)**: φ(z) = 1/√(2π) · e^(−z²/2).",
+       "seiten": [
+        17
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-C1-w2-a1",
+         "typ": "zuordnung",
+         "frage": "Ordne zu.",
+         "paare": [
+          {
+           "links": "Φ(z)",
+           "rechts": "Verteilungsfunktion der N(0, 1): P(Z ≤ z)"
+          },
+          {
+           "links": "φ(z)",
+           "rechts": "Dichtefunktion der N(0, 1)"
+          },
+          {
+           "links": "Z",
+           "rechts": "standardnormalverteilte Zufallsvariable"
+          },
+          {
+           "links": "z",
+           "rechts": "Realisation von Z"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-C1-w2-a2",
+         "typ": "single",
+         "frage": "Wofür steht Φ(1,5)?",
+         "optionen": [
+          "P(Z ≤ 1,5)",
+          "P(Z = 1,5)",
+          "P(Z ≥ 1,5)",
+          "den Wert der Dichtefunktion an der Stelle 1,5"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s7-C1-w2-a3",
+         "typ": "begriff",
+         "frage": "Mit welchem griechischen Buchstaben bezeichnet man die Verteilungsfunktion der Standardnormalverteilung?",
+         "akzeptiert": [
+          "Φ",
+          "Phi",
+          "großes Phi"
+         ],
+         "musterloesung": "**Φ** (großes Phi)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-C2",
+     "titel": "Die N(0,1)-Tabelle",
+     "wissen": [
+      {
+       "id": "stat2-s7-C2-w1",
+       "titel": "Tabelle statt Integral",
+       "merke": "Statt das Integral auszurechnen, liest man **Φ(z) = P(Z ≤ z)** aus der **N(0,1)-Tabelle** ab (Fläche unter der Dichte von −∞ bis z). **Randspalte + Randzeile = z**, z. B. 1,7 + 0,05 → Φ(1,75) = 0,9599. Tabelliert ist z ≥ 0; ab etwa z > 3,59 ist Φ(z) ≈ 1.",
+       "seiten": [
+        18,
+        19
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-C2-w1-a1",
+         "typ": "single",
+         "frage": "Was steht in den Zellen der N(0,1)-Tabelle?",
+         "richtig": [
+          "Werte der Verteilungsfunktion Φ(z) = P(Z ≤ z)"
+         ],
+         "falsch": [
+          "Werte der Dichtefunktion φ(z)",
+          "Punktwahrscheinlichkeiten P(Z = z)",
+          "z-Werte zu gegebenen Wahrscheinlichkeiten P(Z ≥ z)"
+         ]
+        },
+        {
+         "id": "stat2-s7-C2-w1-a2",
+         "typ": "single",
+         "frage": "In der Tabelle steht in der Randspalte 1,2 und in der Randzeile 0,04. Für welches z gilt der Zellenwert?",
+         "optionen": [
+          "z = 1,24",
+          "z = 1,204",
+          "z = 0,048",
+          "z = 1,6"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s7-C2-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Ausschnitt aus der N(0,1)-Tabelle (Zeile 0,8): 0,00 → 0,7881; 0,05 → 0,8023; 0,07 → 0,8078; 0,09 → 0,8133.",
+         "frage": "Lies Φ(0,87) ab.",
+         "akzeptiert": [
+          "0,8078"
+         ],
+         "musterloesung": "Zeile 0,8, Spalte 0,07: **Φ(0,87) = 0,8078**."
+        },
+        {
+         "id": "stat2-s7-C2-w1-a4",
+         "typ": "kurzfrage",
+         "frage": "Wie groß ist Φ(4) ungefähr?",
+         "akzeptiert": [
+          "1",
+          "≈ 1",
+          "0,9999"
+         ],
+         "musterloesung": "Für z > 3,59 ist P(Z ≤ z) praktisch **1**."
+        },
+        {
+         "id": "stat2-s7-C2-w1-a5",
+         "typ": "lueckentext",
+         "frage": "Fülle die Lücken.",
+         "text": "In der N(0,1)-Tabelle ergibt sich die Realisation z aus der {} des Wertes in der Randzeile und des Wertes in der Randspalte. In der Zelle steht dann {}.",
+         "luecken": [
+          [
+           "Summe"
+          ],
+          [
+           "Φ(z)",
+           "Phi(z)",
+           "P(Z ≤ z)"
+          ]
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-C-mix1",
+     "titel": "Mix: Standardnormalverteilung",
+     "mix": [
+      "stat2-s7-C1",
+      "stat2-s7-C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stat2-s7-D",
+   "titel": "Wahrscheinlichkeiten mit der N(0,1)-Tabelle",
+   "farbe": 40,
+   "level": [
+    {
+     "id": "stat2-s7-D1",
+     "titel": "Kleiner oder größer als z",
+     "wissen": [
+      {
+       "id": "stat2-s7-D1-w1",
+       "titel": "P(Z ≤ z) und P(Z ≥ z)",
+       "merke": "**P(Z ≤ z) = Φ(z)** (direkt ablesen). **P(Z ≥ z) = 1 − Φ(z)**, denn die Gesamtfläche ist 1. Beispiel: P(Z ≥ 0,24) = 1 − 0,5948 = 0,4052.",
+       "seiten": [
+        20
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-D1-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(0,24) = 0,5948.",
+         "frage": "Berechne P(Z ≥ 0,24).",
+         "akzeptiert": [
+          "0,4052"
+         ],
+         "musterloesung": "1 − 0,5948 = **0,4052** (Musterlösung 7)."
+        },
+        {
+         "id": "stat2-s7-D1-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(2,22) = 0,9868.",
+         "frage": "Berechne P(Z ≥ 2,22).",
+         "akzeptiert": [
+          "0,0132"
+         ],
+         "musterloesung": "1 − 0,9868 = **0,0132** (Musterlösung 7)."
+        },
+        {
+         "id": "stat2-s7-D1-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(1,46) = 0,9279.",
+         "frage": "Berechne P(Z ≥ 1,46).",
+         "akzeptiert": [
+          "0,0721"
+         ],
+         "musterloesung": "1 − 0,9279 = **0,0721**."
+        },
+        {
+         "id": "stat2-s7-D1-w1-a4",
+         "typ": "zuordnung",
+         "frage": "Ordne zu.",
+         "paare": [
+          {
+           "links": "P(Z ≤ z)",
+           "rechts": "Φ(z)"
+          },
+          {
+           "links": "P(Z ≥ z)",
+           "rechts": "1 − Φ(z)"
+          },
+          {
+           "links": "P(Z ≤ −z)",
+           "rechts": "1 − Φ(z)"
+          },
+          {
+           "links": "P(Z ≥ −z)",
+           "rechts": "Φ(z)"
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-D1-w1-a5",
+         "typ": "single",
+         "frage": "Warum gilt P(Z ≥ z) = 1 − Φ(z)?",
+         "richtig": [
+          "Weil die Gesamtfläche unter der Dichtefunktion 1 ist und Φ(z) die Fläche links von z angibt."
+         ],
+         "falsch": [
+          "Weil die Dichtefunktion an der Stelle z den Wert 1 hat.",
+          "Weil Φ(z) immer kleiner als 0,5 ist.",
+          "Weil Z nur positive Werte annimmt."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-D2",
+     "titel": "Negative z-Werte",
+     "wissen": [
+      {
+       "id": "stat2-s7-D2-w1",
+       "titel": "Symmetrie nutzen",
+       "merke": "Die Dichte φ ist **symmetrisch um 0**. Deshalb gilt für negative z: **Φ(−z) = P(Z ≤ −z) = 1 − Φ(z)** und **P(Z ≥ −z) = Φ(z)**. Beispiel: Φ(−0,56) = 1 − 0,7123 = 0,2877.",
+       "seiten": [
+        20
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-D2-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(0,56) = 0,7123.",
+         "frage": "Bestimme Φ(−0,56).",
+         "akzeptiert": [
+          "0,2877"
+         ],
+         "musterloesung": "1 − 0,7123 = **0,2877** (Musterlösung 7)."
+        },
+        {
+         "id": "stat2-s7-D2-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(1,58) = 0,9429.",
+         "frage": "Berechne P(Z ≤ −1,58).",
+         "akzeptiert": [
+          "0,0571"
+         ],
+         "musterloesung": "1 − 0,9429 = **0,0571** (Musterlösung 7)."
+        },
+        {
+         "id": "stat2-s7-D2-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(1,03) = 0,8485.",
+         "frage": "Berechne P(Z ≥ −1,03).",
+         "akzeptiert": [
+          "0,8485"
+         ],
+         "musterloesung": "P(Z ≥ −z) = Φ(z) = **0,8485**."
+        },
+        {
+         "id": "stat2-s7-D2-w1-a4",
+         "typ": "richtigfalsch",
+         "frage": "Richtig oder falsch? (Übungszettel 7)",
+         "aussagen": [
+          {
+           "text": "Der Wert Φ(z) kann nur für z > 0 bestimmt werden.",
+           "richtig": false,
+           "begruendung": "Falsch: Bei z < 0 nutzt man die Symmetrie: Φ(−z) = 1 − Φ(z)."
+          },
+          {
+           "text": "Φ(0) = 0,5.",
+           "richtig": true,
+           "begruendung": "Ja: Die Verteilung ist symmetrisch um 0."
+          },
+          {
+           "text": "Φ(−1) = −Φ(1).",
+           "richtig": false,
+           "begruendung": "Falsch: Φ(−1) = 1 − Φ(1) = 0,1587."
+          }
+         ]
+        },
+        {
+         "id": "stat2-s7-D2-w1-a5",
+         "typ": "single",
+         "frage": "Warum gilt Φ(−z) = 1 − Φ(z)?",
+         "richtig": [
+          "Weil die Dichtefunktion φ symmetrisch um den Erwartungswert 0 ist."
+         ],
+         "falsch": [
+          "Weil die Varianz 1 ist.",
+          "Weil die Tabelle nur positive Werte enthält.",
+          "Weil Φ eine Gerade ist."
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-D3",
+     "titel": "Intervalle",
+     "wissen": [
+      {
+       "id": "stat2-s7-D3-w1",
+       "titel": "Φ(zₒ) − Φ(zᵤ)",
+       "merke": "Die Wahrscheinlichkeit, dass eine Realisation im Intervall [zᵤ, zₒ] liegt: **P(zᵤ ≤ Z ≤ zₒ) = Φ(zₒ) − Φ(zᵤ)**. Außerhalb des Intervalls: P(Z ≤ zᵤ oder Z ≥ zₒ) = Φ(zᵤ) + (1 − Φ(zₒ)).",
+       "seiten": [
+        20
+       ],
+       "aufgaben": [
+        {
+         "id": "stat2-s7-D3-w1-a1",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(0,63) = 0,7357; Φ(0,98) = 0,8365.",
+         "frage": "Berechne P(0,63 ≤ Z ≤ 0,98).",
+         "akzeptiert": [
+          "0,1008"
+         ],
+         "musterloesung": "0,8365 − 0,7357 = **0,1008** (Musterlösung 7)."
+        },
+        {
+         "id": "stat2-s7-D3-w1-a2",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(1) = 0,8413.",
+         "frage": "Berechne P(−1 ≤ Z ≤ 1).",
+         "akzeptiert": [
+          "0,6826"
+         ],
+         "musterloesung": "Φ(1) − Φ(−1) = 0,8413 − (1 − 0,8413) = 0,8413 − 0,1587 = **0,6826**."
+        },
+        {
+         "id": "stat2-s7-D3-w1-a3",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(0,77) = 0,7794; Φ(3,01) = 0,9987.",
+         "frage": "Berechne P(−0,77 ≤ Z ≤ 3,01).",
+         "akzeptiert": [
+          "0,7781"
+         ],
+         "musterloesung": "Φ(3,01) − Φ(−0,77) = 0,9987 − (1 − 0,7794) = 0,9987 − 0,2206 = **0,7781**."
+        },
+        {
+         "id": "stat2-s7-D3-w1-a4",
+         "typ": "kurzfrage",
+         "kontext": "Aus der N(0,1)-Tabelle: Φ(2,21) = 0,9864; Φ(0,55) = 0,7088.",
+         "frage": "Berechne P(Z ≤ −2,21 oder Z ≥ 0,55).",
+         "akzeptiert": [
+          "0,3048"
+         ],
+         "musterloesung": "Φ(−2,21) + (1 − Φ(0,55)) = 0,0136 + 0,2912 = **0,3048**."
+        },
+        {
+         "id": "stat2-s7-D3-w1-a5",
+         "typ": "reihenfolge",
+         "frage": "Bringe den Rechenweg für P(−0,5 ≤ Z ≤ 1,2) in die richtige Reihenfolge.",
+         "elemente": [
+          "Fläche skizzieren: zwischen −0,5 und 1,2",
+          "Ansatz: Φ(1,2) − Φ(−0,5)",
+          "Φ(−0,5) über die Symmetrie: 1 − Φ(0,5)",
+          "Werte aus der Tabelle einsetzen und subtrahieren"
+         ]
+        },
+        {
+         "id": "stat2-s7-D3-w1-a6",
+         "typ": "single",
+         "frage": "Wie berechnet man P(zᵤ ≤ Z ≤ zₒ)?",
+         "optionen": [
+          "Φ(zₒ) − Φ(zᵤ)",
+          "Φ(zᵤ) − Φ(zₒ)",
+          "Φ(zₒ) + Φ(zᵤ)",
+          "1 − Φ(zₒ) · Φ(zᵤ)"
+         ],
+         "loesung": 0
+        }
+       ]
+      },
+      {
+       "id": "stat2-s7-D3-w2",
+       "titel": "Tabellenwerte sicher ablesen",
+       "merke": "Übungszettel 7: Φ(3,2) = 0,9993; Φ(0,87) = 0,8078; Φ(1,24) = 0,8925; Φ(2,93) = 0,9983; Φ(−1,27) = 1 − 0,8980 = 0,102; P(Z ≤ 0,97) = 0,8340; P(Z ≤ 1,41) = 0,9207; P(Z ≥ −3,31) = Φ(3,31) = 0,9995.",
+       "seiten": [
+        5
+       ],
+       "quelleNr": 1,
+       "aufgaben": [
+        {
+         "id": "stat2-s7-D3-w2-a1",
+         "typ": "tabelle",
+         "kontext": "Werte aus der N(0,1)-Tabelle: Φ(0,97) = 0,8340; Φ(1,27) = 0,8980; Φ(1,41) = 0,9207; Φ(3,31) = 0,9995.",
+         "frage": "Bestimme die Wahrscheinlichkeiten.",
+         "kopf": [
+          "gesucht",
+          "Wert"
+         ],
+         "zeilen": [
+          [
+           "P(Z ≤ 0,97)",
+           {
+            "akzeptiert": [
+             "0,8340",
+             "0,834"
+            ]
+           }
+          ],
+          [
+           "Φ(−1,27)",
+           {
+            "akzeptiert": [
+             "0,1020",
+             "0,102"
+            ]
+           }
+          ],
+          [
+           "P(Z ≤ 1,41)",
+           {
+            "akzeptiert": [
+             "0,9207"
+            ]
+           }
+          ],
+          [
+           "P(Z ≥ −3,31)",
+           {
+            "akzeptiert": [
+             "0,9995"
+            ]
+           }
+          ]
+         ],
+         "zeigen": 2
+        },
+        {
+         "id": "stat2-s7-D3-w2-a2",
+         "typ": "single",
+         "kontext": "Werte aus der N(0,1)-Tabelle: Φ(1,64) = 0,9495.",
+         "frage": "Wie groß ist Φ(−1,64)?",
+         "optionen": [
+          "0,0505",
+          "0,9495",
+          "−0,9495",
+          "0,5"
+         ],
+         "loesung": 0
+        },
+        {
+         "id": "stat2-s7-D3-w2-a3",
+         "typ": "beispiel",
+         "frage": "Direkt ablesen oder umrechnen?",
+         "kategorien": [
+          "direkt aus der Tabelle ablesen",
+          "mit 1 − Φ(…) umrechnen"
+         ],
+         "items": [
+          {
+           "text": "P(Z ≤ 1,04)",
+           "kategorie": 0
+          },
+          {
+           "text": "P(Z ≥ 1,04)",
+           "kategorie": 1
+          },
+          {
+           "text": "P(Z ≤ −0,21)",
+           "kategorie": 1
+          },
+          {
+           "text": "P(Z ≥ −0,21)",
+           "kategorie": 0
+          },
+          {
+           "text": "Φ(2,67)",
+           "kategorie": 0
+          },
+          {
+           "text": "Φ(−2,79)",
+           "kategorie": 1
+          }
+         ],
+         "zeigen": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "stat2-s7-D-mix1",
+     "titel": "Mix: Tabelle anwenden",
+     "mix": [
+      "stat2-s7-D1",
+      "stat2-s7-D2",
+      "stat2-s7-D3"
+     ]
+    }
+   ]
+  }
+ ],
+ "arbeitsblatt": {
+  "titel": "Übungszettel 7 (Sitzung 7)",
+  "aufgaben": [
+   {
+    "id": "stat2-s7-ab1",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Richtig oder falsch? Begründe (wenn falsch). 1. Aus der Dichtefunktion können die Wahrscheinlichkeiten von einzelnen Realisationen abgelesen werden. 2. Bei einer Standardnormalverteilung ist die Varianz immer 0 und der Erwartungswert immer 1. 3. Die Gesamtfläche unter der Dichtefunktion ist immer 1. 4. Die Dichtefunktion ist grundsätzlich für x-Werte von 0 bis +∞ definiert. 5. Für stetige Zufallsvariablen können Punktwahrscheinlichkeiten betrachtet werden. 6. Der Wert Φ(z) kann nur für z > 0 bestimmt werden.",
+    "wissen": [
+     "stat2-s7-B2-w1",
+     "stat2-s7-C1-w1",
+     "stat2-s7-B4-w1",
+     "stat2-s7-A3-w1",
+     "stat2-s7-D2-w1"
+    ],
+    "kernpunkte": [
+     "1. falsch: Dichte = Ballung, Punktwahrscheinlichkeit null",
+     "2. falsch: E = 0, Var = 1",
+     "3. richtig",
+     "4. falsch: −∞ bis +∞",
+     "5. falsch: Punktwahrscheinlichkeiten immer null, Intervallwahrscheinlichkeiten",
+     "6. falsch: Φ(−z) = 1 − Φ(z)"
+    ],
+    "musterloesung": "1. Falsch: Für stetige ZV ist die Punktwahrscheinlichkeit immer null; die Werte der Dichtefunktion informieren über die Ballung bzw. Dichte der Realisationen. 2. Falsch: Erwartungswert 0, Varianz 1. 3. Richtig. 4. Falsch: von −∞ bis +∞. 5. Falsch: Eine stetige ZV hat unendlich viele Realisationen, P(X = x) ist immer null; man betrachtet Intervallwahrscheinlichkeiten P(xᵤ ≤ X ≤ xₒ). 6. Falsch: Bei z < 0 nutzt man die Symmetrie: Φ(−z) = P(Z ≤ −z) = P(Z ≥ z) = 1 − Φ(z)."
+   },
+   {
+    "id": "stat2-s7-ab2",
+    "typ": "offen",
+    "ab": true,
+    "frage": "a) Gib die Eigenschaften einer Standardnormalverteilung an. b) Lies folgende Werte aus der Standardnormalverteilungstabelle ab: Ф(3,2), Ф(0,87), Ф(1,24), Ф(2,93), Ф(−0,56), Ф(−1,27).",
+    "wissen": [
+     "stat2-s7-C1-w1",
+     "stat2-s7-C1-w2",
+     "stat2-s7-C2-w1",
+     "stat2-s7-D2-w1"
+    ],
+    "kernpunkte": [
+     "a) symmetrisch, glockenförmig, E = 0, Var = 1, Z/z, Φ und φ",
+     "b) 0,9993; 0,8078; 0,8925; 0,9983; 0,2877; 0,102"
+    ],
+    "musterloesung": "a) Symmetrische, glockenförmige Verteilung mit Erwartungswert 0 und Varianz 1, N(0, 1); Dichtefunktion φ(z) = 1/√(2π) · e^(−z²/2); Zufallsvariable Z, Realisationen z; Verteilungsfunktion Φ(z) = P(Z ≤ z). b) Φ(3,2) = 0,9993; Φ(0,87) = 0,8078; Φ(1,24) = 0,8925; Φ(2,93) = 0,9983; Φ(−0,56) = 1 − 0,7123 = 0,2877; Φ(−1,27) = 1 − 0,8980 = 0,102."
+   },
+   {
+    "id": "stat2-s7-ab3",
+    "typ": "offen",
+    "ab": true,
+    "frage": "Eine Zufallsvariable Z sei standardnormalverteilt mit Z ~ N(0,1). Bestimme mithilfe der Standardnormalverteilungstabelle die Wahrscheinlichkeiten: P(Z ≤ −1,58), P(Z ≤ 0,97), P(Z ≥ 0,24), P(Z ≤ 1,41), P(0,63 ≤ Z ≤ 0,98), P(Z ≥ −3,31), P(Z ≥ 2,22).",
+    "wissen": [
+     "stat2-s7-D1-w1",
+     "stat2-s7-D2-w1",
+     "stat2-s7-D3-w1"
+    ],
+    "kernpunkte": [
+     "0,0571",
+     "0,8340",
+     "0,4052",
+     "0,9207",
+     "0,1008",
+     "0,9995",
+     "0,0132"
+    ],
+    "musterloesung": "P(Z ≤ −1,58) = 1 − 0,9429 = 0,0571; P(Z ≤ 0,97) = 0,8340; P(Z ≥ 0,24) = 1 − 0,5948 = 0,4052; P(Z ≤ 1,41) = 0,9207; P(0,63 ≤ Z ≤ 0,98) = 0,8365 − 0,7357 = 0,1008; P(Z ≥ −3,31) = Φ(3,31) = 0,9995; P(Z ≥ 2,22) = 1 − 0,9868 = 0,0132."
+   }
+  ]
+ },
+ "probeklausur": {
+  "titel": "Probeklausur Statistik 2, Sitzung 7",
+  "bestehenProzent": 50,
+  "anzahl": 14,
+  "aufgaben": [
+   {
+    "id": "stat2-s7-pk1",
+    "typ": "single",
+    "frage": "Was passiert mit den Punktwahrscheinlichkeiten eines Glücksrads, wenn man es in unendlich viele gleich breite Felder unterteilt?",
+    "richtig": [
+     "Sie werden alle null."
+    ],
+    "falsch": [
+     "Sie werden alle 1.",
+     "Sie bleiben gleich.",
+     "Sie werden in der Mitte größer."
+    ],
+    "wissen": [
+     "stat2-s7-A1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk2",
+    "typ": "single",
+    "frage": "Wie sieht die Verteilungsfunktion einer stetigen Gleichverteilung aus?",
+    "optionen": [
+     "eine Gerade mit konstanter Steigung",
+     "eine Treppe mit gleich hohen Stufen",
+     "eine S-förmige Kurve",
+     "eine Glockenkurve"
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s7-A1-w2"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk3",
+    "typ": "richtigfalsch",
+    "frage": "Richtig oder falsch?",
+    "aussagen": [
+     {
+      "text": "Bei stetigen ZV ist P(X = x) immer null.",
+      "richtig": true,
+      "begruendung": "Ja."
+     },
+     {
+      "text": "Die Werte der Dichtefunktion sind Wahrscheinlichkeiten.",
+      "richtig": false,
+      "begruendung": "Nein: Sie geben die Dichte (Ballung) der Realisationen an."
+     },
+     {
+      "text": "Die Dichtefunktion ist die Ableitung der Verteilungsfunktion.",
+      "richtig": true,
+      "begruendung": "Ja: F'(x) = f(x)."
+     },
+     {
+      "text": "Die Fläche unter einer Dichtefunktion kann größer als 1 sein.",
+      "richtig": false,
+      "begruendung": "Nein: Sie ist immer genau 1."
+     }
+    ],
+    "zeigen": 4,
+    "wissen": [
+     "stat2-s7-A3-w1",
+     "stat2-s7-B2-w1",
+     "stat2-s7-B1-w1",
+     "stat2-s7-B4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk4",
+    "typ": "lueckentext",
+    "frage": "Fülle die Lücken.",
+    "text": "Aus der Dichtefunktion berechnet man Intervallwahrscheinlichkeiten durch {}, also als {} unter der Kurve über dem Intervall.",
+    "luecken": [
+     [
+      "Integration",
+      "Integrieren"
+     ],
+     [
+      "Fläche"
+     ]
+    ],
+    "wissen": [
+     "stat2-s7-B3-w2"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk5",
+    "typ": "zuordnung",
+    "frage": "Ordne zu.",
+    "paare": [
+     {
+      "links": "Normiertheit",
+      "rechts": "Fläche unter der Dichtefunktion = 1"
+     },
+     {
+      "links": "Positivität",
+      "rechts": "Dichtefunktion nie negativ"
+     },
+     {
+      "links": "Träger",
+      "rechts": "Bereich, in dem die Dichte größer als 0 ist"
+     }
+    ],
+    "zeigen": 3,
+    "wissen": [
+     "stat2-s7-B4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk6",
+    "typ": "multi",
+    "frage": "Welche Aussagen über die Standardnormalverteilung stimmen?",
+    "richtig": [
+     "Sie hat Erwartungswert 0 und Varianz 1.",
+     "Ihre Verteilungsfunktion heißt Φ.",
+     "Sie ist symmetrisch um 0."
+    ],
+    "falsch": [
+     "Ihre Dichtefunktion heißt Φ.",
+     "Sie ist rechtsschief."
+    ],
+    "wissen": [
+     "stat2-s7-C1-w1",
+     "stat2-s7-C1-w2"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk7",
+    "typ": "kurzfrage",
+    "kontext": "Aus der N(0,1)-Tabelle: Φ(1,24) = 0,8925.",
+    "frage": "Berechne P(Z ≥ 1,24).",
+    "akzeptiert": [
+     "0,1075"
+    ],
+    "musterloesung": "1 − 0,8925 = **0,1075**.",
+    "wissen": [
+     "stat2-s7-D1-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk8",
+    "typ": "kurzfrage",
+    "kontext": "Aus der N(0,1)-Tabelle: Φ(0,48) = 0,6844.",
+    "frage": "Bestimme Φ(−0,48).",
+    "akzeptiert": [
+     "0,3156"
+    ],
+    "musterloesung": "1 − 0,6844 = **0,3156**.",
+    "wissen": [
+     "stat2-s7-D2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk9",
+    "typ": "kurzfrage",
+    "kontext": "Aus der N(0,1)-Tabelle: Φ(0,21) = 0,5832.",
+    "frage": "Berechne P(Z ≤ −0,21).",
+    "akzeptiert": [
+     "0,4168"
+    ],
+    "musterloesung": "1 − 0,5832 = **0,4168**.",
+    "wissen": [
+     "stat2-s7-D2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk10",
+    "typ": "kurzfrage",
+    "kontext": "Aus der N(0,1)-Tabelle: Φ(0,5) = 0,6915; Φ(2) = 0,9772.",
+    "frage": "Berechne P(0,5 ≤ Z ≤ 2).",
+    "akzeptiert": [
+     "0,2857"
+    ],
+    "musterloesung": "0,9772 − 0,6915 = **0,2857**.",
+    "wissen": [
+     "stat2-s7-D3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk11",
+    "typ": "kurzfrage",
+    "kontext": "Aus der N(0,1)-Tabelle: Φ(2) = 0,9772.",
+    "frage": "Berechne P(−2 ≤ Z ≤ 2).",
+    "akzeptiert": [
+     "0,9544"
+    ],
+    "musterloesung": "0,9772 − (1 − 0,9772) = 0,9772 − 0,0228 = **0,9544**.",
+    "wissen": [
+     "stat2-s7-D3-w1",
+     "stat2-s7-D2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk12",
+    "typ": "single",
+    "frage": "Was ist das „Pendant“ zur Wahrscheinlichkeitsverteilung bei stetigen Zufallsvariablen?",
+    "optionen": [
+     "die Dichtefunktion",
+     "die Verteilungsfunktion",
+     "die Punktwahrscheinlichkeit",
+     "der Träger"
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s7-A3-w2"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk13",
+    "typ": "offen",
+    "frage": "Erkläre, wie Dichtefunktion und Verteilungsfunktion zusammenhängen und was die Werte der Dichtefunktion aussagen.",
+    "kernpunkte": [
+     "Dichtefunktion = Ableitung der Verteilungsfunktion (Steigung von F)",
+     "Verteilungsfunktion = Integral (Fläche) der Dichtefunktion von −∞ bis x",
+     "Werte der Dichte sind keine Wahrscheinlichkeiten, sondern Ballung/Dichte der Realisationen"
+    ],
+    "musterloesung": "Die Dichtefunktion ist die Ableitung der Verteilungsfunktion: f(x) = F'(x) gibt die Steigung von F an der Stelle x an. Umgekehrt erhält man F durch Integration: F(x) = ∫ f(t) dt von −∞ bis x, also als Fläche unter der Dichte. Die Werte von f sind keine Wahrscheinlichkeiten, sondern zeigen, wie dicht die Realisationen an einer Stelle geballt sind; Wahrscheinlichkeiten sind Flächen.",
+    "wissen": [
+     "stat2-s7-B1-w1",
+     "stat2-s7-B2-w1",
+     "stat2-s7-B3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk14",
+    "typ": "fall",
+    "fall": "Ein Kind kommt mit 50 cm zur Welt und wächst 16 Jahre lang gleichmäßig (ohne Wachstumsschübe) auf 150 cm. X = Körpergröße zu einem zufälligen Zeitpunkt in diesen 16 Jahren; X nimmt alle Werte in [50, 150] an, Teilintervalle gleicher Länge sind gleich wahrscheinlich.",
+    "frage": "Beschreibe die Verteilungsfunktion und die Dichtefunktion von X und wie sie zusammenhängen.",
+    "kernpunkte": [
+     "Verteilungsfunktion: 0 unterhalb von 50, Gerade von 0 auf 1 zwischen 50 und 150, danach 1",
+     "Dichtefunktion: konstant (waagerecht) über [50, 150], sonst 0; Fläche 1",
+     "Dichte = Ableitung (Steigung) der Verteilungsfunktion; F = Fläche unter der Dichte"
+    ],
+    "musterloesung": "Es liegt eine stetige Gleichverteilung vor. Die Verteilungsfunktion ist links von 50 null, steigt zwischen 50 und 150 als Gerade mit konstanter Steigung von 0 auf 1 und bleibt danach bei 1. Die Dichtefunktion ist im Träger [50, 150] konstant (waagerecht, Höhe 1/100, damit die Fläche 1 ist) und sonst 0. Die Dichte ist die Ableitung, also die konstante Steigung der Verteilungsfunktion; umgekehrt ist F(x) die Fläche unter der Dichte links von x.",
+    "wissen": [
+     "stat2-s7-A1-w2",
+     "stat2-s7-B1-w1",
+     "stat2-s7-B4-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk15",
+    "typ": "kurzfrage",
+    "kontext": "Aus der N(0,1)-Tabelle: Φ(1,64) = 0,9495.",
+    "frage": "Berechne P(Z ≥ −1,64).",
+    "akzeptiert": [
+     "0,9495"
+    ],
+    "musterloesung": "P(Z ≥ −z) = Φ(z) = **0,9495**.",
+    "wissen": [
+     "stat2-s7-D2-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk16",
+    "typ": "beispiel",
+    "frage": "Diskret oder stetig?",
+    "kategorien": [
+     "diskrete Zufallsvariable",
+     "stetige Zufallsvariable"
+    ],
+    "items": [
+     {
+      "text": "Anzahl Kopf bei 10 Münzwürfen",
+      "kategorie": 0
+     },
+     {
+      "text": "Z ~ N(0, 1)",
+      "kategorie": 1
+     },
+     {
+      "text": "Augensumme zweier Würfel",
+      "kategorie": 0
+     },
+     {
+      "text": "Körpergröße eines gleichmäßig wachsenden Kindes",
+      "kategorie": 1
+     }
+    ],
+    "zeigen": 4,
+    "wissen": [
+     "stat2-s7-A3-w1"
+    ]
+   },
+   {
+    "id": "stat2-s7-pk17",
+    "typ": "single",
+    "frage": "Welche Fläche gibt Φ(z) an?",
+    "optionen": [
+     "die Fläche unter der Dichtefunktion von −∞ bis z",
+     "die Fläche von z bis +∞",
+     "die Fläche zwischen −z und z",
+     "die Höhe der Dichte bei z"
+    ],
+    "loesung": 0,
+    "wissen": [
+     "stat2-s7-C2-w1",
+     "stat2-s7-B3-w1"
+    ]
+   }
+  ]
+ }
+}
