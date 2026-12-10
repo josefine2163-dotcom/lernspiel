@@ -561,7 +561,8 @@
    },
    "quelle": [
       "Kriminologie/Vorlesungen Krimi 2627/3_KrimI_Hell- und Dunkelfeld_WS26_27.pdf",
-      "Kriminologie/Lernapp/Lernapp_Sitzung_3_Skript-Ergaenzungen.md"
+      "Kriminologie/Lernapp/Lernapp_Sitzung_3_Skript-Ergaenzungen.md",
+      "Kriminologie/Lernapp/Skript_Sitzung_3_Hell-_und_Dunkelfeld.md"
    ],
    "sprache": "de",
    "titel": "Messung von Kriminalität: Hell- und Dunkelfeld",
@@ -3252,6 +3253,71 @@
                      "merke": "Weil die Statistiken nicht verknüpfbar sind, gelten sie eher als **Arbeitsnachweis** der jeweiligen Institution. Gefordert wird eine **Verlaufsstatistik**, die eine Person (anonymisiert) durch das **ganze Verfahren** verfolgt – das wäre aber sehr **aufwendig und teuer**.",
                      "quelleNr": 1,
                      "titel": "Verlaufsstatistik gefordert"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Die PKS erscheint nur alle fünf Jahre.",
+                              "Die neuesten Zahlen sind geheim.",
+                              "Der Trichter wird nur einmal pro Jahrzehnt berechnet."
+                           ],
+                           "fragen": [
+                              "Warum stammen die Zahlen im Trichter der Strafverfolgung nicht aus dem neuesten Jahr?",
+                              "Welche Statistik bremst die Aktualität des Trichters?"
+                           ],
+                           "id": "krim-s3-B8b-w3-a1",
+                           "richtig": [
+                              "Die Strafverfolgungsstatistik erscheint viel später als die PKS."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Die Justizstatistiken werden kaum ausgewertet und führen eher ein Schattendasein."
+                              },
+                              {
+                                 "begruendung": "Nein, umgekehrt: Die Polizei hat Forschungsstellen und eigene Fachleute für die PKS.",
+                                 "richtig": false,
+                                 "text": "Die Polizei ist für die Auswertung ihrer Zahlen schlechter aufgestellt als die Justiz."
+                              },
+                              {
+                                 "begruendung": "Ja, anders als die Strafverfolgungsstatistik.",
+                                 "richtig": true,
+                                 "text": "Die PKS erscheint jedes Jahr pünktlich und zuverlässig."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-B8b-w3-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Ordne zu.",
+                           "id": "krim-s3-B8b-w3-a3",
+                           "paare": [
+                              {
+                                 "links": "PKS",
+                                 "rechts": "erscheint jedes Jahr pünktlich, gut ausgewertet"
+                              },
+                              {
+                                 "links": "Strafverfolgungsstatistik",
+                                 "rechts": "erscheint später, kaum ausgewertet"
+                              },
+                              {
+                                 "links": "Staatsanwaltschaftsstatistik",
+                                 "rechts": "wegen grober Sachgebiete wenig brauchbar"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        }
+                     ],
+                     "id": "krim-s3-B8b-w3",
+                     "merke": "Die **PKS** erscheint jedes Jahr **pünktlich und zuverlässig** (etwa im Frühjahr), die **Strafverfolgungsstatistik** dagegen deutlich **später** – darum nutzt der Trichter ältere Jahre. Die Justizstatistiken führen ein **Schattendasein** und werden **kaum ausgewertet**; die Polizei ist mit eigenen **Forschungsstellen** und Fachleuten für ihre Zahlen viel besser aufgestellt.",
+                     "quelleNr": 2,
+                     "titel": "Schattendasein der Justizstatistiken"
                   }
                ]
             },
@@ -3584,6 +3650,23 @@
                            "frage": "Richtig oder falsch?",
                            "id": "krim-s3-C1-w1-a5",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "erklaerung": "Weil der allergrößte Teil der Fälle über Anzeigen in die PKS kommt, verschieben vor allem die Anzeigequoten die Zahlen.",
+                           "falsch": [
+                              "vor allem die Streifentätigkeit der Schutzpolizei",
+                              "die Zahl der Gerichte",
+                              "das Wetter"
+                           ],
+                           "fragen": [
+                              "Was bringt die PKS-Zahlen am ehesten zum Schwanken?",
+                              "Was bestimmt die Schwankungen der PKS stärker: die Eigentätigkeit der Polizei oder die Anzeigen?"
+                           ],
+                           "id": "krim-s3-C1-w1-a6",
+                           "richtig": [
+                              "die Anzeigequoten, nicht die eigenen Ermittlungen der Polizei auf der Straße"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-C1-w1",
@@ -4361,6 +4444,28 @@
                            ],
                            "text": "Mediale {} setzt die Politik unter Druck, schnell Gesetze zu {}.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, auch hier zeigt die PKS zunächst nur, was ins Hellfeld gelangt ist.",
+                                 "richtig": true,
+                                 "text": "Auch bei Schlagzeilen über mehr Kriminalität im Kontext von Migration ist nicht sofort klar, ob es eine echte Zunahme ist."
+                              },
+                              {
+                                 "begruendung": "Ja, das einzuschätzen ist jedes Jahr Aufgabe der Kriminologie.",
+                                 "richtig": true,
+                                 "text": "Die Ursachen dafür, warum mehr ins Hellfeld gelangt ist, muss man hinterfragen."
+                              },
+                              {
+                                 "begruendung": "Nein, es kann auch Dunkelfeldaufhellung sein.",
+                                 "richtig": false,
+                                 "text": "Steigt die Gewalt in der PKS, ist eine echte Zunahme bewiesen."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-C4b-w2-a4",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-C4b-w2",
@@ -4731,6 +4836,25 @@
                            ],
                            "musterloesung": "Die Folgerung ist nicht haltbar. Drogendelikte sind Kontrolldelikte: Konsum wird fast nie angezeigt, registriert wird, was die Polizei bei Kontrollen findet. Mehr Fälle zeigen daher vor allem mehr Kontrolltätigkeit. Dazu kommen Handelsrouten, Drogentourismus und – vor der Cannabis-Legalisierung – die unterschiedliche Behandlung geringer Mengen.",
                            "typ": "fall"
+                        },
+                        {
+                           "frage": "Wie gelangen Drogendelikte ins Hellfeld? Ordne zu.",
+                           "id": "krim-s3-C5b-w2-a5",
+                           "paare": [
+                              {
+                                 "links": "Konsumdelikte",
+                                 "rechts": "fast nur über polizeiliche Kontrollen"
+                              },
+                              {
+                                 "links": "Drogenhandel",
+                                 "rechts": "sehr schwer zu ermitteln, vergleichsweise geringe Zahlen"
+                              },
+                              {
+                                 "links": "mehr Ermittlungsressourcen",
+                                 "rechts": "die registrierten Zahlen verändern sich"
+                              }
+                           ],
+                           "typ": "zuordnung"
                         }
                      ],
                      "id": "krim-s3-C5b-w2",
@@ -6454,6 +6578,22 @@
                            "id": "krim-s3-D5-w2-a4",
                            "musterloesung": "§ 238 StGB (seit 2007).",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "falsch": [
+                              "Polizeibeamt:innen im Einsatz",
+                              "Unternehmen vor Wirtschaftskriminalität",
+                              "Jugendliche vor dem Warnschussarrest"
+                           ],
+                           "fragen": [
+                              "Wen soll das Gewaltschutzgesetz vor allem besser schützen?",
+                              "Wozu hat das Gewaltschutzgesetz beigetragen?"
+                           ],
+                           "id": "krim-s3-D5-w2-a5",
+                           "richtig": [
+                              "Betroffene von Gewalt, gerade im Bereich der häuslichen Gewalt"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-D5-w2",
@@ -6506,6 +6646,28 @@
                            ],
                            "musterloesung": "Steigen die Zahlen im Hellfeld, wird das als erfolgreiche Strafverfolgung interpretiert. Das stärkt das Vertrauen der Bevölkerung, wodurch Sozialkontrolle und Anzeigebereitschaft steigen. So werden noch mehr Fälle registriert, und der Kreislauf beginnt von vorn – ohne dass die tatsächliche Kriminalität zunehmen muss.",
                            "typ": "offen"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, danach wachsen Vertrauen und Anzeigebereitschaft.",
+                                 "richtig": true,
+                                 "text": "Am Anfang des Kreislaufs kann eine Gesetzesverschärfung stehen, deren symbolische Wirkung sich erst entfalten muss."
+                              },
+                              {
+                                 "begruendung": "Nein, am Ende stehen mehr registrierte Fälle.",
+                                 "richtig": false,
+                                 "text": "Der Verstärkungskreislauf führt dazu, dass immer weniger Fälle registriert werden."
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Mehr Vertrauen in die Strafverfolgung erhöht die Anzeigebereitschaft."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "krim-s3-D5-w3-a4",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s3-D5-w3",
@@ -9786,6 +9948,22 @@
                            "frage": "Richtig oder falsch?",
                            "id": "krim-s3-F8-w1-a6",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "Weil alle Delikte dieselbe Anzeigequote haben.",
+                              "Weil das Dunkelfeld überall gleich groß ist.",
+                              "Weil die PKS das Dunkelfeld mitzählt."
+                           ],
+                           "fragen": [
+                              "Es gibt keine feste Relation zwischen Hell- und Dunkelfeld. Warum kann man trotzdem exemplarische Relationen angeben?",
+                              "Wie passt „keine feste Relation“ zu den exemplarischen Hellfeld-Dunkelfeld-Relationen?"
+                           ],
+                           "id": "krim-s3-F8-w1-a7",
+                           "richtig": [
+                              "Für einzelne Delikte sind die Relationen relativ stabil – nur nicht für alle Delikte gleich."
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s3-F8-w1",
