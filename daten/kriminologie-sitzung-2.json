@@ -91,10 +91,10 @@
                "Lombroso: Kriminalität angeboren und biologisch erkennbar, Täter ist determiniert und gefährlich",
                "Lombroso forderte Absonderung und lebenslanges Einsperren „geborener Verbrecher“",
                "rassistische Thesen waren Grundlage des Eugenik-Programms im NS; Delikte wurden „Erbstämmen“ zugeordnet",
-               "Kriminalität galt als „Erreger“; „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert (1943 etwa 70.000)",
+               "Kriminalität galt als „Erreger“; „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert",
                "Kontinuität nach 1945 (z. B. „Landfahrerstelle“)"
             ],
-            "musterloesung": "Lombroso verlagerte Kriminalität in den Körper: Verbrecher seien geboren, biologisch erkennbar und gefährlich; er forderte Absonderung und lebenslanges Einsperren. Dieses biologische, deterministische Denken bot die Grundlage für die nationalsozialistische Rassenhygiene: Rassistische Thesen trugen das Eugenik-Programm, Delikte wurden angeblichen „Erbstämmen“ zugeordnet, Kriminalität galt als „Erreger“. „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert, 1943 nach Himmler etwa 70.000 Menschen. Die Erfassung setzte sich nach 1945 fort, etwa von der „Zigeunerpolizei“ zur „Landfahrerstelle“.",
+            "musterloesung": "Lombroso verlagerte Kriminalität in den Körper: Verbrecher seien geboren, biologisch erkennbar und gefährlich; er forderte Absonderung und lebenslanges Einsperren. Dieses biologische, deterministische Denken bot die Grundlage für die nationalsozialistische Rassenhygiene: Rassistische Thesen trugen das Eugenik-Programm, Delikte wurden angeblichen „Erbstämmen“ zugeordnet, Kriminalität galt als „Erreger“. „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert, nach Himmlers Schätzung 1943 Zehntausende Menschen. Die Erfassung setzte sich nach 1945 fort, etwa von der „Zigeunerpolizei“ zur „Landfahrerstelle“.",
             "typ": "offen",
             "wissen": [
                "krim-s2-D11-w1",
@@ -425,11 +425,11 @@
                "L’uomo delinquente (1876): geborener Verbrecher",
                "Atavismus: Rückentwicklung auf primitive Stufe (Darwin)",
                "angebliche Merkmale, z. B. fliehende Stirn, Prognathie, Tätowierungen",
-               "Kritik: unbelegt, 30–40 % ohne Grundlage",
+               "Kritik: unbelegt, Anteil „geborener“ Verbrecher ohne Grundlage",
                "unsystematische Studien, ungeprüfte Daten, schlechte Kontrollgruppen",
                "Goring (1913): kein physischer Verbrechertyp"
             ],
-            "musterloesung": "Lombroso beschreibt in „L’uomo delinquente“ (1876) den „geborenen Verbrecher“: Kriminelle seien atavistische Rückentwicklungen auf eine primitive Stufe (beeinflusst von Darwin), angeblich erkennbar an Merkmalen wie fliehender Stirn, vorstehendem Kiefer oder Tätowierungen. Die Annahme ist unbelegt, die Behauptung von 30–40 % geborenen Verbrechern hatte keine Grundlage. Die Studien waren unsystematisch, die Daten ungeprüft, die Kontrollgruppen schlecht. Goring fand 1913 keinen physischen Verbrechertyp.",
+            "musterloesung": "Lombroso beschreibt in „L’uomo delinquente“ (1876) den „geborenen Verbrecher“: Kriminelle seien atavistische Rückentwicklungen auf eine primitive Stufe (beeinflusst von Darwin), angeblich erkennbar an Merkmalen wie fliehender Stirn, vorstehendem Kiefer oder Tätowierungen. Die Annahme ist unbelegt, die Behauptung, ein erheblicher Teil der Verbrecher sei geboren, hatte keine Grundlage. Die Studien waren unsystematisch, die Daten ungeprüft, die Kontrollgruppen schlecht. Goring fand 1913 keinen physischen Verbrechertyp.",
             "typ": "offen",
             "wissen": [
                "krim-s2-D4-w1",
@@ -476,15 +476,13 @@
                   "Eugenik"
                ],
                [
-                  "70.000",
-                  "70000",
-                  "70 000"
+                  "interniert"
                ],
                [
                   "Landfahrerstelle"
                ]
             ],
-            "text": "Rassistische Thesen bildeten die Grundlage des {}-Programms. 1943 waren etwa {} „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte interniert. Nach 1945 wurde aus der „Zigeunerpolizei“ die „{}“.",
+            "text": "Rassistische Thesen bildeten die Grundlage des {}-Programms. Zehntausende „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden {}. Nach 1945 wurde aus der „Zigeunerpolizei“ die „{}“.",
             "typ": "lueckentext",
             "wissen": [
                "krim-s2-D13-w1",
@@ -7180,7 +7178,7 @@
                               "geborene Verbrecher",
                               "geborener Täter"
                            ],
-                           "frage": "Lombroso meinte, 30–40 % aller Verbrecher seien aus biologischen Gründen zur Kriminalität vorherbestimmt. Wie nannte er diesen Tätertyp?",
+                           "frage": "Lombroso meinte, ein erheblicher Teil der Verbrecher sei aus biologischen Gründen zur Kriminalität vorherbestimmt. Wie nannte er diesen Tätertyp?",
                            "id": "krim-s2-D4-w1-a3",
                            "musterloesung": "Der „geborene Verbrecher“.",
                            "typ": "begriff"
@@ -7937,23 +7935,6 @@
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "5–10 %",
-                              "50–60 %",
-                              "70–80 %",
-                              "fast 100 %"
-                           ],
-                           "fragen": [
-                              "Wie viel Prozent der Verbrecher seien nach Lombrosos (unbelegter) Behauptung „geboren“?",
-                              "Welche Zahl nannte Lombroso ohne Grundlage für die „geborenen“ Verbrecher?"
-                           ],
-                           "id": "krim-s2-D9-w1-a1",
-                           "richtig": [
-                              "30–40 %"
-                           ],
-                           "typ": "single"
-                        },
-                        {
                            "aussagen": [
                               {
                                  "begruendung": "Genau das ist der Hauptkritikpunkt.",
@@ -7963,7 +7944,7 @@
                               {
                                  "begruendung": "Die Behauptung hatte keine Grundlage.",
                                  "richtig": false,
-                                 "text": "Lombroso konnte belegen, dass 30–40 % der Verbrecher „geboren“ sind."
+                                 "text": "Lombroso konnte belegen, dass ein erheblicher Teil der Verbrecher „geboren“ ist."
                               },
                               {
                                  "begruendung": "Die Annahme ist unbelegt; Goring fand keinen physischen Verbrechertyp.",
@@ -7983,12 +7964,12 @@
                                  "unbelegt"
                               ],
                               [
-                                 "30–40",
-                                 "30-40",
-                                 "30 bis 40"
+                                 "Grundlage",
+                                 "Basis",
+                                 "Belege"
                               ]
                            ],
-                           "text": "Die Annahme, biologische Merkmale führten zu Verbrechen, ist {}. Die Behauptung, {} % der Verbrecher seien geboren, hatte keine Grundlage.",
+                           "text": "Die Annahme, biologische Merkmale führten zu Verbrechen, ist {}. Die Behauptung, ein erheblicher Teil der Verbrecher sei geboren, hatte keine {}.",
                            "typ": "lueckentext"
                         },
                         {
@@ -8002,10 +7983,26 @@
                            "id": "krim-s2-D9-w1-a4",
                            "musterloesung": "Nein, sie ist unbelegt.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "falsch": [
+                              "auf große Zwillingsstudien",
+                              "auf Gorings Messungen von 1913",
+                              "auf repräsentative Kriminalstatistiken"
+                           ],
+                           "fragen": [
+                              "Worauf stützte sich Lombrosos Behauptung, ein erheblicher Teil der Verbrecher sei „geboren“?",
+                              "Wie belastbar war Lombrosos Aussage zum Anteil „geborener“ Verbrecher?"
+                           ],
+                           "id": "krim-s2-D9-w1-a5",
+                           "richtig": [
+                              "auf nichts Belastbares – sie hatte keine Grundlage"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s2-D9-w1",
-                     "merke": "**Kritik:** Die Annahme, biologische Merkmale führten zu Verbrechen, ist **unbelegt**. Lombrosos Behauptung, **30–40 %** der Verbrecher seien „geboren“, hatte **keine Grundlage**.",
+                     "merke": "**Kritik:** Die Annahme, biologische Merkmale führten zu Verbrechen, ist **unbelegt**. Lombrosos Behauptung, ein **erheblicher Teil** der Verbrecher sei „geboren“, hatte **keine Grundlage**.",
                      "seiten": [
                         31
                      ],
@@ -8062,11 +8059,11 @@
                            "id": "krim-s2-D9-w2-a4",
                            "kernpunkte": [
                               "Annahme biologischer Ursachen ist unbelegt",
-                              "30–40 % geborene Verbrecher ohne Grundlage",
+                              "Behauptung, ein erheblicher Teil der Verbrecher sei geboren, ohne Grundlage",
                               "unsystematische Studien, ungeprüfte Daten, schlechte Kontrollgruppen",
                               "Goring (1913): kein physischer Verbrechertyp"
                            ],
-                           "musterloesung": "Die Annahme, biologische Merkmale führten zu Verbrechen, ist unbelegt; für die Behauptung, 30–40 % der Verbrecher seien geboren, gab es keine Grundlage. Seine Studien waren unsystematisch, die Daten ungeprüft und die Kontrollgruppen schlecht. Charles Goring fand 1913 keinen physischen Verbrechertyp.",
+                           "musterloesung": "Die Annahme, biologische Merkmale führten zu Verbrechen, ist unbelegt; für die Behauptung, ein erheblicher Teil der Verbrecher sei geboren, gab es keine Grundlage. Seine Studien waren unsystematisch, die Daten ungeprüft und die Kontrollgruppen schlecht. Charles Goring fand 1913 keinen physischen Verbrechertyp.",
                            "typ": "offen"
                         }
                      ],
@@ -8189,7 +8186,7 @@
                         {
                            "falsch": [
                               "Jeder Verbrecher ist körperlich erkennbar.",
-                              "30–40 % der Verbrecher sind geboren.",
+                              "Ein erheblicher Teil der Verbrecher ist geboren.",
                               "Mesomorphe sind stärker delinquent.",
                               "Kriminalität ist normal."
                            ],
@@ -8755,9 +8752,9 @@
                               "rassistische Thesen als Grundlage des Eugenik-Programms",
                               "Delikte rassistisch „Erbstämmen“ zugeordnet",
                               "Kriminalität als „Erreger“ gesehen",
-                              "sog. „Euthanasie“ und Vernichtung; 1943 ca. 70.000 interniert"
+                              "sog. „Euthanasie“ und Vernichtung; Zehntausende „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte interniert"
                            ],
-                           "musterloesung": "Rassistische Thesen bildeten die Grundlage des Eugenik-Programms. Delikte wurden angeblichen „Erbstämmen“ zugeordnet, Kriminalität galt als „Erreger“. Es folgten die sogenannte „Euthanasie“ und Vernichtung; 1943 waren etwa 70.000 „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte interniert.",
+                           "musterloesung": "Rassistische Thesen bildeten die Grundlage des Eugenik-Programms. Delikte wurden angeblichen „Erbstämmen“ zugeordnet, Kriminalität galt als „Erreger“. Es folgten die sogenannte „Euthanasie“ und Vernichtung; Zehntausende „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert.",
                            "typ": "offen"
                         }
                      ],
@@ -8770,23 +8767,6 @@
                   },
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "etwa 7.000",
-                              "etwa 700",
-                              "etwa 700.000",
-                              "etwa 30.000"
-                           ],
-                           "fragen": [
-                              "Wie viele „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte waren 1943 etwa interniert?",
-                              "Welche Zahl nennt die Vorlesung für die 1943 Internierten?"
-                           ],
-                           "id": "krim-s2-D13-w2-a1",
-                           "richtig": [
-                              "etwa 70.000"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "falsch": [
                               "als Sünde",
@@ -8812,26 +8792,34 @@
                                  "Erreger"
                               ],
                               [
-                                 "70.000",
-                                 "70000",
-                                 "70 000"
+                                 "Vernichtung"
+                              ],
+                              [
+                                 "interniert"
                               ]
                            ],
-                           "text": "Kriminalität galt als „{}“. 1943 waren etwa {} „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte interniert.",
+                           "text": "Kriminalität galt als „{}“. Es folgten sog. „Euthanasie“ und {}. „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden zu Zehntausenden {}.",
                            "typ": "lueckentext"
                         },
                         {
-                           "akzeptiert": [
-                              "1943"
+                           "falsch": [
+                              "nur verurteilte Mörder",
+                              "ausschließlich politische Gegner aus dem Ausland",
+                              "nur jugendliche Straftäter"
                            ],
-                           "frage": "In welchem Jahr waren etwa 70.000 „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte interniert?",
-                           "id": "krim-s2-D13-w2-a4",
-                           "musterloesung": "1943.",
-                           "typ": "kurzfrage"
+                           "fragen": [
+                              "Wer wurde im Nationalsozialismus als Folge des Bildes von Kriminalität als „Erreger“ interniert?",
+                              "Welche Gruppen wurden im NS zu Zehntausenden interniert?"
+                           ],
+                           "id": "krim-s2-D13-w2-a5",
+                           "richtig": [
+                              "„Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s2-D13-w2",
-                     "merke": "Im Nationalsozialismus galt Kriminalität als **„Erreger“**. Es folgten sog. **„Euthanasie“ und Vernichtung**. **1943** waren etwa **70.000** „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte interniert.",
+                     "merke": "Im Nationalsozialismus galt Kriminalität als **„Erreger“**. Es folgten sog. **„Euthanasie“ und Vernichtung**. **Zehntausende** „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden **interniert**.",
                      "seiten": [
                         34
                      ],
@@ -8853,8 +8841,8 @@
                               "Garofalo"
                            ],
                            "fragen": [
-                              "Wer schätzte 1943 die Zahl der Internierten auf etwa 70.000?",
-                              "Von wem stammt die Schätzung von etwa 70.000 Internierten (1943)?"
+                              "Wer schätzte 1943 die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten?",
+                              "Von wem stammt die Schätzung der Internierten von 1943?"
                            ],
                            "id": "krim-s2-D13b-w1-a1",
                            "richtig": [
@@ -8867,15 +8855,14 @@
                            "id": "krim-s2-D13b-w1-a2",
                            "luecken": [
                               [
-                                 "1943"
+                                 "Himmler"
                               ],
                               [
-                                 "70.000",
-                                 "70000",
-                                 "70 000"
+                                 "Vernichtungslagern",
+                                 "Vernichtungslager"
                               ]
                            ],
-                           "text": "Himmler schätzte am 14. Oktober {} die Zahl der Internierten auf etwa {}.",
+                           "text": "{} schätzte 1943 die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten auf Zehntausende. Sie wurden in Konzentrations- und {} verfolgt und ermordet.",
                            "typ": "lueckentext"
                         },
                         {
@@ -8886,9 +8873,9 @@
                                  "text": "Die Internierten wurden in Konzentrations- und Vernichtungslagern verfolgt und ermordet."
                               },
                               {
-                                 "begruendung": "Sie stammt von Himmler (14. Oktober 1943).",
+                                 "begruendung": "Nein, sie stammt von Himmler (1943).",
                                  "richtig": false,
-                                 "text": "Die Schätzung von 70.000 Internierten stammt von Lombroso."
+                                 "text": "Die Schätzung der Internierten stammt von Lombroso."
                               },
                               {
                                  "begruendung": "Ja.",
@@ -8916,11 +8903,11 @@
                         }
                      ],
                      "id": "krim-s2-D13b-w1",
-                     "merke": "**Himmler** schätzte die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten **am 14. Oktober 1943** auf **etwa 70.000**. Es folgten **Verfolgung und Ermordung in Konzentrations- und Vernichtungslagern**.",
+                     "merke": "**Himmler** schätzte **1943** die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten auf **Zehntausende**. Es folgten **Verfolgung und Ermordung in Konzentrations- und Vernichtungslagern**.",
                      "seiten": [
                         34
                      ],
-                     "titel": "14. Oktober 1943"
+                     "titel": "Himmlers Schätzung"
                   }
                ]
             },

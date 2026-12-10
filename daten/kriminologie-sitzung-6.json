@@ -3451,10 +3451,9 @@
                         },
                         {
                            "falsch": [
-                              "411 acht- und neunjährige Jungen",
-                              "500 delinquente und 500 nicht-delinquente Jungen",
-                              "3.411 Siebtklässler",
-                              "1.500 Jungen aus Pittsburgh"
+                              "acht- und neunjährige Jungen aus einem Londoner Arbeiterviertel",
+                              "delinquente und nicht-delinquente Jungen als Vergleichsgruppen",
+                              "Duisburger Siebtklässler"
                            ],
                            "fragen": [
                               "Welche Stichprobe hatte die Dunedin-Studie?",
@@ -3462,23 +3461,22 @@
                            ],
                            "id": "krim-s6-C6-w2-a2",
                            "richtig": [
-                              "eine Geburtskohorte mit 1.037 Personen"
+                              "eine Geburtskohorte"
                            ],
                            "typ": "single"
                         },
                         {
                            "falsch": [
-                              "eine Geburtskohorte mit 1.037 Personen",
-                              "3.411 Siebtklässler",
-                              "500 delinquente und 500 nicht-delinquente Jungen",
-                              "707 Zwölfjährige"
+                              "eine Geburtskohorte in Neuseeland",
+                              "Duisburger Siebtklässler",
+                              "delinquente und nicht-delinquente Jungen als Vergleichsgruppen"
                            ],
                            "fragen": [
                               "Welche Stichprobe hatte die Cambridge Study in Delinquent Development?"
                            ],
                            "id": "krim-s6-C6-w2-a3",
                            "richtig": [
-                              "411 acht- und neunjährige Jungen aus einem Arbeiterviertel"
+                              "acht- und neunjährige Jungen aus einem Arbeiterviertel"
                            ],
                            "typ": "single"
                         },
@@ -3497,7 +3495,7 @@
                         }
                      ],
                      "id": "krim-s6-C6-w2",
-                     "merke": "**Cambridge Study in Delinquent Development** (West & Farrington): Start **1960er Jahre, London**, **411 acht- und neunjährige Jungen** aus einem Arbeiterviertel. **Dunedin Multidisciplinary Study**: Start **1972, Neuseeland**, **Geburtskohorte mit 1.037 Personen**; aus ihr stammt **Moffitts** Dual Taxonomy. Beide sind prospektive Mehrfaktoren- und Karrierestudien.",
+                     "merke": "**Cambridge Study in Delinquent Development** (West & Farrington): Start **1960er Jahre, London**, **acht- und neunjährige Jungen** aus einem Arbeiterviertel. **Dunedin Multidisciplinary Study**: Start **1972, Neuseeland**, eine **Geburtskohorte**; aus ihr stammt **Moffitts** Dual Taxonomy. Beide sind prospektive Mehrfaktoren- und Karrierestudien.",
                      "seiten": [
                         34
                      ],
@@ -4304,9 +4302,9 @@
                         {
                            "falsch": [
                               "1972 mit einer Geburtskohorte in Neuseeland",
-                              "in den 1940er Jahren mit 1.000 Jungen in Boston",
-                              "1960 mit 411 Jungen in London",
-                              "2024 mit 2.509 Jugendlichen bundesweit"
+                              "in den 1940er Jahren mit Jungen in Boston",
+                              "in den 1960er Jahren mit Jungen in London",
+                              "2024 mit Jugendlichen bundesweit"
                            ],
                            "fragen": [
                               "Wo und wann begann die CrimoC-Studie?",
@@ -4314,7 +4312,7 @@
                            ],
                            "id": "krim-s6-E1-w1-a1",
                            "richtig": [
-                              "2002 mit 3.411 Duisburger Siebtklässlern"
+                              "2002 mit Duisburger Siebtklässlern"
                            ],
                            "typ": "single"
                         },
@@ -4367,9 +4365,9 @@
                                  "text": "Sie nutzt nur Hellfelddaten der Polizei."
                               },
                               {
-                                 "begruendung": "Ja, 3.411 Personen.",
+                                 "begruendung": "Ja, Start 2002 in der 7. Klasse.",
                                  "richtig": true,
-                                 "text": "Die Ausgangsstichprobe umfasst 61 % aller Duisburger Siebtklässler 2002."
+                                 "text": "Die Ausgangsstichprobe besteht aus Duisburger Siebtklässlern."
                               }
                            ],
                            "frage": "Richtig oder falsch? Zur CrimoC-Studie:",
@@ -4378,7 +4376,7 @@
                         }
                      ],
                      "id": "krim-s6-E1-w1",
-                     "merke": "**Crime in the Modern City (CrimoC)**, Duisburger Verlaufsstudie (Boers et al. 2014): **Panel seit 2002** (13 Wellen bis 2019), **Start in der 7. Klasse** (Ø 13 Jahre), jährlich bis zum 20., dann zweijährlich bis zum 26. Lebensjahr. **Kombinierte Hell- und Dunkelfeldstudie:** Dunkelfeld = **selbstberichtete Delinquenz**, Hellfeld = Verfahrenseinstellungen und Verurteilungen (Erziehungs-/Bundeszentralregister). Stichprobe: **3.411 Duisburger Siebtklässler** (61 %).",
+                     "merke": "**Crime in the Modern City (CrimoC)**, Duisburger Verlaufsstudie (Boers et al. 2014): **Panel seit 2002**, **Start in der 7. Klasse**, jährlich bis zum 20., dann zweijährlich bis zum 26. Lebensjahr. **Kombinierte Hell- und Dunkelfeldstudie:** Dunkelfeld = **selbstberichtete Delinquenz**, Hellfeld = Verfahrenseinstellungen und Verurteilungen (Erziehungs-/Bundeszentralregister). Stichprobe: **Duisburger Siebtklässler**.",
                      "seiten": [
                         41
                      ],
