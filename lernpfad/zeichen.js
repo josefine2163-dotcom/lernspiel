@@ -11,7 +11,7 @@ const GRUPPEN = [
    ["∪", "vereinigt (Vereinigungsmenge)"], ["⊂", "Teilmenge"], ["∈", "Element von"], ["∉", "kein Element von"]],
   [["≤", "kleiner gleich"], ["≥", "größer gleich"], ["≠", "ungleich"], ["≈", "ungefähr"]],
   [["·", "mal"], ["−", "minus"], ["²", "hoch 2"], ["√", "Wurzel"], ["Σ", "Summe"], ["∞", "unendlich"]],
-  [["μ", "mü (Erwartungswert)"], ["σ", "sigma (Standardabweichung)"], ["σ²", "sigma Quadrat (Varianz)"]],
+  [["μ", "mü (Erwartungswert)"], ["σ", "sigma (Standardabweichung)"], ["σ²", "sigma Quadrat (Varianz)"], ["Φ", "Phi (Verteilungsfunktion N(0, 1))"], ["α", "alpha"]],
   [["₁", "tiefgestellt 1"], ["₂", "tiefgestellt 2"], ["ᵢ", "tiefgestellt i"], ["ₖ", "tiefgestellt k"], ["ₙ", "tiefgestellt n"]]
 ];
 

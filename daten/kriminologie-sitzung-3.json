@@ -562,7 +562,8 @@
    "quelle": [
       "Kriminologie/Vorlesungen Krimi 2627/3_KrimI_Hell- und Dunkelfeld_WS26_27.pdf",
       "Kriminologie/Lernapp/Lernapp_Sitzung_3_Skript-Ergaenzungen.md",
-      "Kriminologie/Lernapp/Skript_Sitzung_3_Hell-_und_Dunkelfeld.md"
+      "Kriminologie/Lernapp/Skript_Sitzung_3_Hell-_und_Dunkelfeld.md",
+      "Kriminologie/Lernzettel/Lernzettel_3_Hell-_und_Dunkelfeld_2.pdf"
    ],
    "sprache": "de",
    "titel": "Messung von Kriminalität: Hell- und Dunkelfeld",
@@ -956,7 +957,10 @@
                      ],
                      "id": "krim-s3-A2b-w1",
                      "merke": "An das **relative Dunkelfeld** kommt man über **Befragungen**: **Täterbefragungen** („Was hast du schon begangen?“) funktionieren vor allem bei **Jugendlichen** (z. B. in Schulen oder online), **Opferbefragungen** („Sind Sie schon Opfer geworden?“) eher bei **Erwachsenen**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
                      "titel": "Täter- und Opferbefragungen"
                   },
                   {
@@ -1014,7 +1018,10 @@
                      ],
                      "id": "krim-s3-A2b-w2",
                      "merke": "Was in der PKS steht, kann sich später als **keine Straftat** herausstellen: Der Tatverdacht erhärtet sich nicht, das Verfahren wird **eingestellt** oder es folgt ein **Freispruch**. Auch in Befragungen müssen die Befragten **selbst werten**, ob etwas eine Straftat war.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
                      "titel": "Unterhalb der Linie"
                   }
                ]
@@ -1176,7 +1183,10 @@
                      ],
                      "id": "krim-s3-A3-w2",
                      "merke": "Bei **Sexualdelikten** bleibt je nach Delikt der **allergrößte Teil** im Dunkelfeld. **Steigende Hellfeldzahlen** können dort deshalb einfach **Dunkelfeldaufhellung** bedeuten – nicht mehr Taten.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
                      "titel": "Dunkelfeldaufhellung bei Sexualdelikten"
                   }
                ]
@@ -2076,7 +2086,10 @@
                      ],
                      "id": "krim-s3-B4b-w1",
                      "merke": "Die PKS unterteilt Delikte in viele **Schlüssel**. Wer z. B. einen Betrug **und** eine Körperverletzung begeht, wird **in jeder Deliktskategorie gesondert** gezählt, in der **Gesamtzahl** der Tatverdächtigen aber nur **einmal** (echte Tatverdächtigenzählung).",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        4
+                     ],
                      "titel": "Zählung über Deliktskategorien"
                   },
                   {
@@ -2132,7 +2145,10 @@
                      ],
                      "id": "krim-s3-B4b-w2",
                      "merke": "Erfasst wird von **Polizeibeamt:innen in den Ländern** (unterschiedlich gut geschult); die Länder liefern die Zahlen an das **BKA**. Weil **Polizei Ländersache** ist, gibt es **keinen bundeseinheitlichen Standard**, und Verwaltungsrichtlinien können die Erfassung verändern.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        4
+                     ],
                      "titel": "Polizei ist Ländersache"
                   }
                ]
@@ -2525,7 +2541,10 @@
                      ],
                      "id": "krim-s3-B6b-w1",
                      "merke": "**Abgeurteilt** ist jede Person, deren Verfahren vor Gericht abgeschlossen wird – auch wer **freigesprochen** wird oder wessen Verfahren erst in der **Hauptverhandlung eingestellt** wird. **Verurteilt** ist nur, wer eine Strafe oder Maßnahme erhält.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        5
+                     ],
                      "titel": "Abgeurteilte und Verurteilte"
                   }
                ]
@@ -2723,7 +2742,10 @@
                      ],
                      "id": "krim-s3-B7b-w2",
                      "merke": "Die **Ausfilterung** im Trichter ist **gewollt**: Sie zeigt die **Selektivität der strafrechtlichen Sozialkontrolle**. Es ist **nicht** das Ziel, alle Tatverdächtigen zu verurteilen.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        5
+                     ],
                      "titel": "Ausfilterung ist gewollt"
                   }
                ]
@@ -3680,7 +3702,10 @@
                      ],
                      "id": "krim-s3-C3b-w1",
                      "merke": "Bei **häuslicher Gewalt** mit schweren Verletzungen erfasst die Kriminalpolizei im Zweifel eher **versuchten Totschlag**; Aktenanalysen zeigen, dass das später oft in **gefährliche Körperverletzung** umgewertet wird. Für die Strafverfolgung ist es sinnvoll, zunächst das **schwerere Delikt** anzunehmen – die **Gerichte stufen herab**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        7
+                     ],
                      "titel": "Beispiel häusliche Gewalt"
                   }
                ]
@@ -3867,7 +3892,10 @@
                      ],
                      "id": "krim-s3-C4b-w1",
                      "merke": "Aus **Zeitreihen** der PKS kann man trotzdem etwas ablesen, wenn sich **Gesetze und Ressourcen** wenig verändert haben. Die **Ursachen** von Schwankungen bildet die PKS aber **nie** ab.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Was Zeitreihen zeigen können"
                   },
                   {
@@ -3943,7 +3971,10 @@
                      ],
                      "id": "krim-s3-C4b-w2",
                      "merke": "Jedes Jahr gibt es Schlagzeilen wie „**Immer mehr Jugendliche sind gewalttätig**“. Mehr Gewaltdelikte in der PKS heißt aber zunächst nur: **mehr ist ins Hellfeld gelangt**. Solcher **Alarmismus** setzt die Politik unter Druck, schnell (und teils unbedacht) **Gesetze zu verschärfen**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Mediale Alarmmeldungen"
                   }
                ]
@@ -4242,7 +4273,10 @@
                      ],
                      "id": "krim-s3-C5b-w1",
                      "merke": "Retrospektive Dunkelfeldbefragungen zeigen: **Ältere** Befragte berichten deutlich **mehr** sexuelle Übergriffe in ihrer Kindheit als jüngere → in den **1950er/60er Jahren** gab es vermutlich **mehr** Sexualdelikte als heute. Damals war z. B. **Vergewaltigung in der Ehe** noch **nicht strafbar**, kriminologisch aber trotzdem ein Sexualdelikt.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Früher mehr Sexualdelikte"
                   },
                   {
@@ -4332,7 +4366,10 @@
                      ],
                      "id": "krim-s3-C5b-w2",
                      "merke": "Drogendelikte sind **reine Kontrolldelikte**: Konsum wird fast **nie angezeigt**, die Zahlen lassen sich über **Ermittlungsressourcen** steuern. Regionale Unterschiede entstehen zusätzlich durch **Handelsrouten**, **Drogentourismus** und (vor der Cannabis-Legalisierung) die sehr **unterschiedliche** gerichtliche Behandlung **geringer Mengen** in den Ländern.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Drogen als Kontrolldelikt"
                   }
                ]
@@ -4413,7 +4450,10 @@
                      ],
                      "id": "krim-s3-C5c-w1",
                      "merke": "Auch Tötungsdelikte haben ein **Dunkelfeld**: In Deutschland gibt es **wenige Obduktionen**, Fremdeinwirkung bleibt unentdeckt, etwa in der **Pflege** (bis hin zu Tötungsserien, die erst spät aufgedeckt werden). Aufgedeckte **Serien** landen **gesammelt in einem PKS-Jahr**; insgesamt hat Deutschland **sehr geringe** Mord- und Totschlagszahlen.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        6
+                     ],
                      "titel": "Dunkelfeld bei Tötungsdelikten"
                   }
                ]
@@ -4892,7 +4932,10 @@
                      ],
                      "id": "krim-s3-C7b-w1",
                      "merke": "**Kinder** werden in der PKS **ab 8 Jahren** gezählt. Ihre Zahlen sind **wenig verlässlich**, weil vieles gar nicht als Straftat wahrgenommen wird (Kinder sind **nicht strafmündig**). Das ist wichtig für die Debatte über eine **Senkung der Strafmündigkeit**: Auch bei 12- bis 14-Jährigen sind die PKS-Zahlen nicht wirklich verlässlich.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Wenig verlässliche Kinderzahlen"
                   }
                ]
@@ -5211,7 +5254,10 @@
                      ],
                      "id": "krim-s3-D1b-w2",
                      "merke": "Früher machten einfacher und schwerer Diebstahl zusammen **rund die Hälfte** aller Delikte aus; dieser Anteil **sinkt jedes Jahr**. Heute gibt es einen großen Anteil **Betrug**, viel davon aus der **Cyberkriminalität**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        8
+                     ],
                      "titel": "Vom Diebstahl zum Betrug"
                   }
                ]
@@ -5444,7 +5490,10 @@
                      ],
                      "id": "krim-s3-D2b-w1",
                      "merke": "Jugendliche begehen vor allem **Bagatelldelikte**, oft **auf der Straße und im öffentlichen Raum** → sie sind **leichter zu ermitteln** und gelangen schneller ins Hellfeld. Zu typischen **Erwachsenendelikten** (Betrug, Steuerhinterziehung) gibt es kaum gute Dunkelfeldstudien; mit besseren Daten wären die Altersunterschiede vermutlich **kleiner als gedacht**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        9
+                     ],
                      "titel": "Sichtbare Bagatellen"
                   }
                ]
@@ -5644,7 +5693,10 @@
                      ],
                      "id": "krim-s3-D3b-w1",
                      "merke": "Ein großer Teil der Zunahme seit 1963 ist **Erfassung**: Die **Dokumentation** musste sich erst einspielen, man hat mehr **aufgedeckt** und genauer hingeschaut, und die **Ressourcen** der Polizei haben sich verändert.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Zunahme durch Erfassung"
                   },
                   {
@@ -5701,7 +5753,10 @@
                      ],
                      "id": "krim-s3-D3b-w2",
                      "merke": "Für viele Delikte war die tatsächliche Kriminalität früher **nicht geringer**: Die **Gewalt** war in den **1950er bis 1980er Jahren** vermutlich sogar **deutlich höher** als heute. Gewalt hat **stark abgenommen**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Gewalt war früher höher"
                   }
                ]
@@ -5848,7 +5903,10 @@
                      ],
                      "id": "krim-s3-D4-w2",
                      "merke": "**Gewalt** (Gewaltschlüssel: u. a. Raub, Vergewaltigung, **ohne einfache Körperverletzung**) macht stets nur einen **kleinen Anteil** aller Delikte aus (wenige Prozent). Das passt überhaupt nicht zur großen **medialen Aufmerksamkeit**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        8
+                     ],
                      "titel": "Klein, aber laut"
                   }
                ]
@@ -6275,7 +6333,10 @@
                      ],
                      "id": "krim-s3-D6b-w1",
                      "merke": "**Jede Gesetzesverschärfung** (z. B. Stalking, Catcalling, Sexualstrafrecht, Vergewaltigung in der Ehe) führt **zunächst zu mehr Fällen im Hellfeld**. Gesetze, die für Gewalt **sensibilisieren**, senken Gewalt **langfristig** – darum braucht es **begleitende Dunkelfeldforschung**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Jede Gesetzesverschärfung …"
                   },
                   {
@@ -6337,7 +6398,10 @@
                      ],
                      "id": "krim-s3-D6b-w2",
                      "merke": "Viele **Gewaltpräventionsprojekte** wurden von **Dunkelfeldstudien** begleitet. Ergebnis: Im **selben Zeitraum**, in dem das Hellfeld stark **stieg**, **sank** das Dunkelfeld – es gibt also nicht nur Verschiebungen, sondern sogar **gegenläufige Trends** (Hellfeld ↑, Dunkelfeld ↓).",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        11
+                     ],
                      "titel": "Gegenläufige Trends"
                   }
                ]
@@ -6792,7 +6856,10 @@
                      ],
                      "id": "krim-s3-D8b-w1",
                      "merke": "Legt man durch die Entwicklung **seit 1982** eine Trendlinie, zeigt sich über alle Delikte ein **langsam abnehmender** Trend. Im **Osten** gab es in den **1990ern** sehr viel Kriminalität im Hellfeld (z. B. Kfz-Verschiebung, Einbruch, Eigentumsdelikte) – erklärbar u. a. **anomisch** (Umbruch nach der Wende).",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Langsamer Abwärtstrend und Osten"
                   }
                ]
@@ -7011,7 +7078,10 @@
                      ],
                      "id": "krim-s3-D9b-w1",
                      "merke": "Der **schwere Diebstahl bei Jugendlichen** ist massiv zurückgegangen – durch **Deliktsverschiebung**: Wegen viel **Kontrolltechnik** lohnt sich das Risiko nicht mehr, der Gewinn ist gering. Die Aktivitäten verlagern sich ins **Internet**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Deliktsverschiebung ins Internet"
                   },
                   {
@@ -7062,7 +7132,10 @@
                      ],
                      "id": "krim-s3-D9b-w2",
                      "merke": "Die Gewalt junger Tatverdächtiger nimmt **seit 2007** fast stetig **ab**; zuletzt gab es eine kleine „**Delle**“ nach oben (Zunahmen bei **12- bis 13-Jährigen** → Debatte über die **Strafmündigkeit**). Mit der PKS 2025 gehen die Zahlen bei Jugendlichen wieder **nach unten**; insgesamt nimmt Gewalt im Hell- **und** Dunkelfeld eher **ab**.",
-                     "quelleNr": 1,
+                     "quelleNr": 3,
+                     "seiten": [
+                        10
+                     ],
                      "titel": "Gewalt seit 2007"
                   }
                ]

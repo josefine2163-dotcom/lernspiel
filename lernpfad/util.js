@@ -42,7 +42,7 @@ export function mische(arr) {
 const ZEICHEN_WORT = {
   "Ω": "omega", "ω": "omega", "∅": "leeremenge", "∩": "schnitt", "∪": "vereinigung", "⊂": "teilmenge", "⊆": "teilmenge",
   "∈": "element", "∉": "keinelement", "≤": "kleinergleich", "≥": "groessergleich", "≠": "ungleich", "≈": "ungefaehr",
-  "μ": "mu", "µ": "mu", "σ": "sigma", "Σ": "summe", "√": "wurzel", "∞": "unendlich"
+  "μ": "mu", "µ": "mu", "σ": "sigma", "Φ": "phi", "φ": "phi", "α": "alpha", "Σ": "summe", "√": "wurzel", "∞": "unendlich"
 };
 const ZEICHEN_RE = new RegExp("[" + Object.keys(ZEICHEN_WORT).join("") + "]", "g");
 
