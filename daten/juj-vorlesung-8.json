@@ -2141,17 +2141,16 @@
                            "typ": "zuordnung"
                         },
                         {
-                           "erklaerung": "Die Folie nennt nur „in dubio pro reo bzw. § 1 III“; dass die Behandlung als Jugendlicher regelmäßig die günstigere ist, ist eine Ableitung.",
-                           "fall": "Ali begeht kurz vor seinem 18. Geburtstag einen Raub. Sein genaues Geburtsdatum lässt sich nicht klären; ein Gutachten ergibt, dass er zur Tatzeit 17 oder 18 gewesen sein kann.",
+                           "erklaerung": "Im Skript heißt es, im Zweifel gelte „das Jugendstrafrecht“. § 1 III JGG nennt aber nur die Verfahrensvorschriften; den Grundsatz für die Sanktionen hat der Lernzettel ergänzt.",
+                           "fall": "Ali begeht einen Raub. Sein genaues Geburtsdatum lässt sich nicht klären; ein Gutachten ergibt nur, dass er zur Tatzeit 17 oder 18 Jahre alt war.",
                            "frage": "Wie ist Ali zu behandeln?",
                            "id": "juj-s8-E2-w1-a3",
                            "kernpunkte": [
-                              "entscheidend ist das Alter zur Tatzeit (§ 1 II JGG)",
-                              "Klärung durch Sachverständigengutachten",
-                              "bleibt es unklar: in dubio pro reo",
-                              "also Behandlung als Jugendlicher (günstiger)"
+                              "Alter zur Tatzeit, § 1 II JGG",
+                              "§ 1 III JGG: Verfahrensvorschriften für Jugendliche",
+                              "Sanktionen: in dubio pro reo"
                            ],
-                           "musterloesung": "Maßgeblich ist das Alter zur Tatzeit (§ 1 II JGG). Kann es auch durch ein Sachverständigengutachten nicht geklärt werden, gilt in dubio pro reo: Ali ist so zu behandeln, wie es für ihn günstiger ist, also als Jugendlicher.",
+                           "musterloesung": "Maßgeblich ist das Alter zur Tatzeit (§ 1 II JGG). Das Gutachten kann nicht klären, ob Ali Jugendlicher oder Heranwachsender war. Nach § 1 III JGG gelten für ihn deshalb die Verfahrensvorschriften für Jugendliche. Für die Sanktionen gilt der allgemeine Grundsatz in dubio pro reo: Er wird so behandelt, wie es für ihn günstiger ist, in der Regel als Jugendlicher.",
                            "pruefen": true,
                            "typ": "fall"
                         },
