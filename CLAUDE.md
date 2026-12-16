@@ -81,7 +81,7 @@ Schema: Dokument `krim-s1` · Welt `krim-s1-A` · Level `krim-s1-A1` · Mischlev
 }
 ```
 
-`farbe` ist der Farbton der Welt (0–360). In Texten sind `**fett**` und `*kursiv*` erlaubt. Keine geraden Anführungszeichen im Text, sondern „deutsche“.
+`farbe` ist der Farbton der Welt (0–360). In Texten sind `**fett**` und `*kursiv*` erlaubt. **Zahlenreihen, die zusammengehören** (Werte mit Wahrscheinlichkeiten, F-Werte, Ereignisse mit zugeordneten Werten, mehrere Φ-Werte), immer als Tabelle schreiben, nie als „x = 2, 5, 10 mit P = 0,5; 0,3; 0,2“ (Wunsch der Nutzerin, 16.12.2026): Zeilen mit `\n` trennen, jede beginnt und endet mit einem senkrechten Strich, die erste ist der Kopf, z. B. `"X hat diese Verteilung:\n| x | P(X = x) |\n| 2 | 0,5 |\n| 5 | 0,3 |"` (`fmtHtml()` in `util.js`). Das geht in `kontext`, `fall`, `merke`, `musterloesung` und `erklaerung`; nicht in `frage` (dann die Tabelle in `kontext`, die Frage kurz). Keine geraden Anführungszeichen im Text, sondern „deutsche“.
 
 ### Felder jeder Aufgabe
 

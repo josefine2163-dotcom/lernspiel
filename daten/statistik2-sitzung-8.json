@@ -213,7 +213,7 @@
         {
          "id": "stat2-s8-A3-w1-a2",
          "typ": "kurzfrage",
-         "kontext": "Ausschnitt N(0,1)-Tabelle, Zeile 1,8: Spalte 0,03 → 0,9664; Spalte 0,04 → 0,9671; Spalte 0,05 → 0,9678.",
+         "kontext": "Ausschnitt aus der N(0,1)-Tabelle:\n| z | 0,03 | 0,04 | 0,05 |\n| **1,8** | 0,9664 | 0,9671 | 0,9678 |",
          "frage": "Bestimme z̃₀,₉₆₇₁.",
          "akzeptiert": [
           "1,84"
@@ -223,7 +223,7 @@
         {
          "id": "stat2-s8-A3-w1-a3",
          "typ": "kurzfrage",
-         "kontext": "Ausschnitt N(0,1)-Tabelle, Zeile 0,0: Spalte 0,02 → 0,5080; Spalte 0,03 → 0,5120.",
+         "kontext": "Ausschnitt aus der N(0,1)-Tabelle:\n| z | 0,02 | 0,03 |\n| **0,0** | 0,5080 | 0,5120 |",
          "frage": "Bestimme z̃₀,₅₁ (der Wert steht nicht genau in der Tabelle).",
          "akzeptiert": [
           "0,025"
@@ -233,7 +233,7 @@
         {
          "id": "stat2-s8-A3-w1-a4",
          "typ": "tabelle",
-         "kontext": "Werte aus der N(0,1)-Tabelle: Φ(0) = 0,5000; Φ(0,52) = 0,6985; Φ(0,67) = 0,7486; Φ(0,68) = 0,7517; Φ(1,96) = 0,9750; Φ(2,16) = 0,9846.",
+         "kontext": "Werte aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0 | 0,5000 |\n| 0,52 | 0,6985 |\n| 0,67 | 0,7486 |\n| 0,68 | 0,7517 |\n| 1,96 | 0,9750 |\n| 2,16 | 0,9846 |",
          "frage": "Bestimme die Perzentile.",
          "kopf": [
           "p",
@@ -329,7 +329,7 @@
         {
          "id": "stat2-s8-A4-w1-a2",
          "typ": "kurzfrage",
-         "kontext": "Ausschnitt N(0,1)-Tabelle, Zeile 1,1: Spalte 0,07 → 0,8790; Spalte 0,08 → 0,8810; Spalte 0,09 → 0,8830.",
+         "kontext": "Ausschnitt aus der N(0,1)-Tabelle:\n| z | 0,07 | 0,08 | 0,09 |\n| **1,1** | 0,8790 | 0,8810 | 0,8830 |",
          "frage": "Bestimme z̃₀,₁₁₉₀.",
          "akzeptiert": [
           "−1,18",
@@ -340,7 +340,7 @@
         {
          "id": "stat2-s8-A4-w1-a3",
          "typ": "kurzfrage",
-         "kontext": "Werte aus der N(0,1)-Tabelle: Φ(0,12) = 0,5478; Φ(2,16) = 0,9846.",
+         "kontext": "Werte aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,12 | 0,5478 |\n| 2,16 | 0,9846 |",
          "frage": "Bestimme z̃₀,₄₅₂₂.",
          "akzeptiert": [
           "−0,12",
@@ -696,7 +696,7 @@
         {
          "id": "stat2-s8-B3-w1-a2",
          "typ": "kurzfrage",
-         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Tabelle: Φ(0,3) = 0,6179; Φ(1,0) = 0,8413.",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Tabelle:\n| z | Φ(z) |\n| 0,3 | 0,6179 |\n| 1,0 | 0,8413 |",
          "frage": "Wie groß ist die Wahrscheinlichkeit, dass der Messwert mindestens 0,3 cm und maximal 1,0 cm beträgt?",
          "akzeptiert": [
           "0,2234",
@@ -707,7 +707,7 @@
         {
          "id": "stat2-s8-B3-w1-a3",
          "typ": "kurzfrage",
-         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Tabelle: Φ(0,51) = 0,6950; Φ(0,52) = 0,6985; Φ(0,53) = 0,7019.",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt; negativ = zu kurz, positiv = zu lang. Tabelle:\n| z | Φ(z) |\n| 0,51 | 0,6950 |\n| 0,52 | 0,6985 |\n| 0,53 | 0,7019 |",
          "frage": "Welchen Messwert überschreitet ein zufällig ausgewähltes Brett mit einer Wahrscheinlichkeit von 30,15 % mindestens?",
          "akzeptiert": [
           "0,52"
@@ -717,7 +717,7 @@
         {
          "id": "stat2-s8-B3-w1-a4",
          "typ": "kurzfrage",
-         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt. Tabelle: Φ(1,28) = 0,8997; Φ(1,29) = 0,9015.",
+         "kontext": "Die Abweichung der Länge eines Brettes vom Normwert (in cm) ist standardnormalverteilt. Tabelle:\n| z | Φ(z) |\n| 1,28 | 0,8997 |\n| 1,29 | 0,9015 |",
          "frage": "In welchem um den Erwartungswert symmetrischen Intervall liegt der Messwert mit 80 % Wahrscheinlichkeit? Gib die obere Grenze an.",
          "akzeptiert": [
           "1,28",
@@ -1222,7 +1222,7 @@
         {
          "id": "stat2-s8-D2-w1-a1",
          "typ": "kurzfrage",
-         "kontext": "IQ-Werte sind N(100, 225)-verteilt. Aus der N(0,1)-Tabelle: Φ(0,33) = 0,6293; Φ(0,67) = 0,7486.",
+         "kontext": "IQ-Werte sind N(100, 225)-verteilt. Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,33 | 0,6293 |\n| 0,67 | 0,7486 |",
          "frage": "Wie wahrscheinlich ist es, dass eine zufällig ausgewählte Person einen IQ von weniger als 95 hat?",
          "akzeptiert": [
           "0,3707"
@@ -1290,7 +1290,7 @@
         {
          "id": "stat2-s8-D3-w1-a1",
          "typ": "kurzfrage",
-         "kontext": "X ~ N(1000, 40 000). Aus der N(0,1)-Tabelle: Φ(1,4) = 0,9192; Φ(0,7) = 0,7580.",
+         "kontext": "X ~ N(1000, 40 000). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,7 | 0,7580 |\n| 1,4 | 0,9192 |",
          "frage": "Berechne P(X ≤ 1280).",
          "akzeptiert": [
           "0,9192"
@@ -1300,7 +1300,7 @@
         {
          "id": "stat2-s8-D3-w1-a2",
          "typ": "kurzfrage",
-         "kontext": "X ~ N(100, 2500). Aus der N(0,1)-Tabelle: Φ(2,45) = 0,9929; Φ(1,23) = 0,8907.",
+         "kontext": "X ~ N(100, 2500). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 1,23 | 0,8907 |\n| 2,45 | 0,9929 |",
          "frage": "Berechne P(X ≤ −22,5).",
          "akzeptiert": [
           "0,0071"
@@ -1310,7 +1310,7 @@
         {
          "id": "stat2-s8-D3-w1-a3",
          "typ": "kurzfrage",
-         "kontext": "X ~ N(50, 100). Aus der N(0,1)-Tabelle: Φ(2,68) = 0,9963; Φ(0,27) = 0,6064.",
+         "kontext": "X ~ N(50, 100). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,27 | 0,6064 |\n| 2,68 | 0,9963 |",
          "frage": "Berechne P(X ≥ 76,8).",
          "akzeptiert": [
           "0,0037"
@@ -1320,7 +1320,7 @@
         {
          "id": "stat2-s8-D3-w1-a4",
          "typ": "kurzfrage",
-         "kontext": "X ~ N(−10, 100). Aus der N(0,1)-Tabelle: Φ(3,19) = 0,9993; Φ(0,32) = 0,6255.",
+         "kontext": "X ~ N(−10, 100). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,32 | 0,6255 |\n| 3,19 | 0,9993 |",
          "frage": "Berechne P(X ≥ −41,9).",
          "akzeptiert": [
           "0,9993"
@@ -1330,7 +1330,7 @@
         {
          "id": "stat2-s8-D3-w1-a5",
          "typ": "kurzfrage",
-         "kontext": "X ~ N(10, 144). Aus der N(0,1)-Tabelle: Φ(1,41) = 0,9207; Φ(1,42) = 0,9222.",
+         "kontext": "X ~ N(10, 144). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 1,41 | 0,9207 |\n| 1,42 | 0,9222 |",
          "frage": "Berechne P(X ≥ 27). (z auf zwei Nachkommastellen runden)",
          "akzeptiert": [
           "0,0778"
@@ -1350,7 +1350,7 @@
         {
          "id": "stat2-s8-D3-w2-a1",
          "typ": "kurzfrage",
-         "kontext": "X ~ N(100, 225). Aus der N(0,1)-Tabelle: Φ(2) = 0,9772; Φ(3) = 0,9987.",
+         "kontext": "X ~ N(100, 225). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 2 | 0,9772 |\n| 3 | 0,9987 |",
          "frage": "Berechne P(70 ≤ X ≤ 145).",
          "akzeptiert": [
           "0,9759"
@@ -1360,7 +1360,7 @@
         {
          "id": "stat2-s8-D3-w2-a2",
          "typ": "kurzfrage",
-         "kontext": "X ~ N(100, 225). Aus der N(0,1)-Tabelle: Φ(2) = 0,9772; Φ(3) = 0,9987.",
+         "kontext": "X ~ N(100, 225). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 2 | 0,9772 |\n| 3 | 0,9987 |",
          "frage": "Berechne P(X ≤ 55 oder X ≥ 130).",
          "akzeptiert": [
           "0,0241"
@@ -1545,7 +1545,7 @@
    {
     "id": "stat2-s8-pk2",
     "typ": "kurzfrage",
-    "kontext": "Werte aus der N(0,1)-Tabelle: Φ(1,75) = 0,9599; Φ(1,76) = 0,9608.",
+    "kontext": "Werte aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 1,75 | 0,9599 |\n| 1,76 | 0,9608 |",
     "frage": "Bestimme z̃₀,₉₅₉₉.",
     "akzeptiert": [
      "1,75"
@@ -1558,7 +1558,7 @@
    {
     "id": "stat2-s8-pk3",
     "typ": "kurzfrage",
-    "kontext": "Werte aus der N(0,1)-Tabelle: Φ(1,75) = 0,9599; Φ(1,76) = 0,9608.",
+    "kontext": "Werte aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 1,75 | 0,9599 |\n| 1,76 | 0,9608 |",
     "frage": "Bestimme z̃₀,₀₄₀₁.",
     "akzeptiert": [
      "−1,75",
@@ -1695,7 +1695,7 @@
    {
     "id": "stat2-s8-pk10",
     "typ": "kurzfrage",
-    "kontext": "X ~ N(60, 25). Aus der N(0,1)-Tabelle: Φ(1,6) = 0,9452; Φ(0,32) = 0,6255.",
+    "kontext": "X ~ N(60, 25). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,32 | 0,6255 |\n| 1,6 | 0,9452 |",
     "frage": "Berechne P(X ≤ 52).",
     "akzeptiert": [
      "0,0548"
@@ -1709,7 +1709,7 @@
    {
     "id": "stat2-s8-pk11",
     "typ": "kurzfrage",
-    "kontext": "X ~ N(4, 9). Aus der N(0,1)-Tabelle: Φ(2) = 0,9772; Φ(0,67) = 0,7486.",
+    "kontext": "X ~ N(4, 9). Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,67 | 0,7486 |\n| 2 | 0,9772 |",
     "frage": "Berechne P(X ≤ 10).",
     "akzeptiert": [
      "0,9772"
@@ -1722,7 +1722,7 @@
    {
     "id": "stat2-s8-pk12",
     "typ": "kurzfrage",
-    "kontext": "IQ-Werte sind N(100, 225)-verteilt. Aus der N(0,1)-Tabelle: Φ(1) = 0,8413; Φ(2) = 0,9772.",
+    "kontext": "IQ-Werte sind N(100, 225)-verteilt. Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 1 | 0,8413 |\n| 2 | 0,9772 |",
     "frage": "Wie wahrscheinlich ist ein IQ von mindestens 130?",
     "akzeptiert": [
      "0,0228"
@@ -1751,7 +1751,7 @@
    {
     "id": "stat2-s8-pk14",
     "typ": "fall",
-    "fall": "Die Füllmenge von Saftflaschen (in ml) ist N(500, 100)-verteilt. Aus der N(0,1)-Tabelle: Φ(1,5) = 0,9332; Φ(1,96) = 0,975.",
+    "fall": "Die Füllmenge von Saftflaschen (in ml) ist N(500, 100)-verteilt. Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 1,5 | 0,9332 |\n| 1,96 | 0,975 |",
     "frage": "Wie wahrscheinlich ist eine Flasche mit höchstens 485 ml? Unterhalb welcher Füllmenge liegen 97,5 % aller Flaschen? Erkläre deinen Rechenweg.",
     "kernpunkte": [
      "σ = 10",

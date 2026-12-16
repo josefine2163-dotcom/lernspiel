@@ -1061,13 +1061,14 @@
         {
          "id": "stat2-s2-C2-w1-a5",
          "typ": "kurzfrage",
-         "frage": "Ω = {a, b}: R({ }) = 0, R({a}) = −0,2, R({b}) = 1,2, R({a, b}) = 1. Welches Axiom ist verletzt?",
+         "frage": "Welches Axiom ist verletzt?",
          "akzeptiert": [
           "Positivität",
           "Axiom 1",
           "erstes Axiom"
          ],
-         "musterloesung": "Die **Positivität**: R({a}) = −0,2 < 0."
+         "musterloesung": "Die **Positivität**: R({a}) = −0,2 < 0.",
+         "kontext": "Ω = {a, b}. Eine Vorschrift R ordnet diese Werte zu:\n| Ereignis A | R(A) |\n| { } | 0 |\n| {a} | −0,2 |\n| {b} | 1,2 |\n| {a, b} | 1 |"
         }
        ],
        "seiten": [
@@ -1497,24 +1498,25 @@
          ],
          "loesung": 0,
          "erklaerung": "0,3 + 0,3 = 0,6 ≠ 0,5.",
-         "kontext": "Ω = {a, b, c}. Eine Vorschrift P ordnet unter anderem zu: P({ }) = 0, P({a}) = 0,3, P({b}) = 0,3, P({a, b}) = 0,5 und P(Ω) = 1."
+         "kontext": "Ω = {a, b, c}. Eine Vorschrift P ordnet unter anderem diese Werte zu:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {a} | 0,3 |\n| {b} | 0,3 |\n| {a, b} | 0,5 |\n| Ω | 1 |"
         },
         {
          "id": "stat2-s2-C5b-w1-a2",
          "typ": "single",
-         "frage": "Ω = {a, b}: Q({ }) = 0, Q({a}) = 0,7, Q({b}) = 0,4, Q({a, b}) = 1. Ist Q ein Wahrscheinlichkeitsmaß?",
+         "frage": "Ist Q ein Wahrscheinlichkeitsmaß?",
          "optionen": [
           "Nein, die Additivität ist verletzt (0,7 + 0,4 = 1,1 ≠ 1).",
           "Nein, die Positivität ist verletzt.",
           "Nein, die Normiertheit ist verletzt.",
           "Ja, alle drei Axiome sind erfüllt."
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "Ω = {a, b}. Eine Vorschrift Q ordnet diese Werte zu:\n| Ereignis A | Q(A) |\n| { } | 0 |\n| {a} | 0,7 |\n| {b} | 0,4 |\n| {a, b} | 1 |"
         },
         {
          "id": "stat2-s2-C5b-w1-a3",
          "typ": "single",
-         "frage": "Ω = {a, b}: R({ }) = 0, R({a}) = −0,2, R({b}) = 1,2, R({a, b}) = 1. Ist R ein Wahrscheinlichkeitsmaß?",
+         "frage": "Ist R ein Wahrscheinlichkeitsmaß?",
          "optionen": [
           "Nein, die Positivität ist verletzt.",
           "Nein, die Additivität ist verletzt.",
@@ -1522,24 +1524,26 @@
           "Ja, alle drei Axiome sind erfüllt."
          ],
          "loesung": 0,
-         "erklaerung": "Normiertheit ✔ (R(Ω) = 1) und Additivität ✔ (−0,2 + 1,2 = 1), aber −0,2 < 0."
+         "erklaerung": "Normiertheit ✔ (R(Ω) = 1) und Additivität ✔ (−0,2 + 1,2 = 1), aber −0,2 < 0.",
+         "kontext": "Ω = {a, b}. Eine Vorschrift R ordnet diese Werte zu:\n| Ereignis A | R(A) |\n| { } | 0 |\n| {a} | −0,2 |\n| {b} | 1,2 |\n| {a, b} | 1 |"
         },
         {
          "id": "stat2-s2-C5b-w1-a4",
          "typ": "kurzfrage",
-         "frage": "P({a}) = 0,25, P({b}) = 0,35. a und b sind verschieden. Welchen Wert muss P({a, b}) haben, damit die Additivität gilt?",
+         "frage": "Welchen Wert muss P({a, b}) haben, damit die Additivität gilt?",
          "akzeptiert": [
           "0,6",
           "0.6",
           "0,60"
          ],
          "musterloesung": "{a} und {b} sind disjunkt → P({a, b}) = 0,25 + 0,35 = **0,6**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "a und b sind verschiedene Ergebnisse.\n| Ereignis A | P(A) |\n| {a} | 0,25 |\n| {b} | 0,35 |\n| {a, b} | ? |"
         },
         {
          "id": "stat2-s2-C5b-w1-a5",
          "typ": "fall",
-         "fall": "Ω = {x, y, z}. Eine Vorschrift ordnet zu: { } → 0, {x} → 0,2, {y} → 0,3, {z} → 0,5, {x, y} → 0,5, {x, z} → 0,7, {y, z} → 0,9, {x, y, z} → 1.",
+         "fall": "Ω = {x, y, z}. Eine Vorschrift P ordnet diese Werte zu:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {x} | 0,2 |\n| {y} | 0,3 |\n| {z} | 0,5 |\n| {x, y} | 0,5 |\n| {x, z} | 0,7 |\n| {y, z} | 0,9 |\n| {x, y, z} | 1 |",
          "frage": "Prüfe alle drei Axiome. Ist die Vorschrift ein Wahrscheinlichkeitsmaß?",
          "kernpunkte": [
           "Positivität erfüllt: alle Werte ≥ 0",
@@ -1570,7 +1574,7 @@
         {
          "id": "stat2-s2-C6-w1-a1",
          "typ": "tabelle",
-         "frage": "Marias Regel: { } → 0, {Rosinen} → 0,17, {Schoko} → 0,24, {Haselnuss} → 0,1, {Rosinen, Schoko} → 0,41, {Rosinen, Haselnuss} → 0,27, {Schoko, Haselnuss} → 0,7, Ω → 1. Prüfe die Additivität.",
+         "frage": "Prüfe die Additivität.",
          "kopf": [
           "Disjunkte Ereignisse",
           "Summe",
@@ -1621,12 +1625,13 @@
            }
           ]
          ],
-         "zeigen": 4
+         "zeigen": 4,
+         "kontext": "Maria ordnet den Ereignissen beim Ziehen eines Kekses (Schoko, Rosinen, Haselnuss) diese Werte zu:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {Rosinen} | 0,17 |\n| {Schoko} | 0,24 |\n| {Haselnuss} | 0,1 |\n| {Rosinen, Schoko} | 0,41 |\n| {Rosinen, Haselnuss} | 0,27 |\n| {Schoko, Haselnuss} | 0,7 |\n| {Rosinen, Schoko, Haselnuss} | 1 |"
         },
         {
          "id": "stat2-s2-C6-w1-a2",
          "typ": "single",
-         "kontext": "Maria ordnet den Ereignissen beim Ziehen eines Kekses (Schoko, Rosinen, Haselnuss) diese Werte zu:\n{ } → 0 · {Rosinen} → 0,17 · {Schoko} → 0,24 · {Haselnuss} → 0,1\n{Rosinen, Schoko} → 0,41 · {Rosinen, Haselnuss} → 0,27 · {Schoko, Haselnuss} → 0,7 · Ω → 1",
+         "kontext": "Maria ordnet den Ereignissen beim Ziehen eines Kekses (Schoko, Rosinen, Haselnuss) diese Werte zu:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {Rosinen} | 0,17 |\n| {Schoko} | 0,24 |\n| {Haselnuss} | 0,1 |\n| {Rosinen, Schoko} | 0,41 |\n| {Rosinen, Haselnuss} | 0,27 |\n| {Schoko, Haselnuss} | 0,7 |\n| {Rosinen, Schoko, Haselnuss} | 1 |",
          "frage": "Welches Axiom verletzt Marias Regel?",
          "optionen": [
           "Additivität",
@@ -1640,18 +1645,19 @@
         {
          "id": "stat2-s2-C6-w1-a3",
          "typ": "kurzfrage",
-         "frage": "Keks-Regel: P({Schoko}) = 0,24 und P({Haselnuss}) = 0,1. Was müsste P({Schoko, Haselnuss}) nach der Additivität sein?",
+         "frage": "Was müsste P({Schoko, Haselnuss}) nach der Additivität sein?",
          "akzeptiert": [
           "0,34",
           "0.34"
          ],
          "musterloesung": "0,24 + 0,1 = **0,34** – Maria hat aber 0,7 zugeordnet.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "Maria ordnet beim Ziehen eines Kekses zu:\n| Ereignis A | P(A) |\n| {Schoko} | 0,24 |\n| {Haselnuss} | 0,1 |"
         },
         {
          "id": "stat2-s2-C6-w1-a4",
          "typ": "fall",
-         "fall": "Bäckerei-Jubiläum: verpackte Kekse Schoko, Rosinen, Haselnuss. Maria ordnet zu: { } → 0; {Rosinen} → 0,17; {Schoko} → 0,24; {Haselnuss} → 0,1; {Rosinen, Schoko} → 0,41; {Rosinen, Haselnuss} → 0,27; {Schoko, Haselnuss} → 0,7; {Rosinen, Schoko, Haselnuss} → 1.",
+         "fall": "Bäckerei-Jubiläum: verpackte Kekse Schoko, Rosinen, Haselnuss. Maria ordnet den Ereignissen diese Werte zu:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {Rosinen} | 0,17 |\n| {Schoko} | 0,24 |\n| {Haselnuss} | 0,1 |\n| {Rosinen, Schoko} | 0,41 |\n| {Rosinen, Haselnuss} | 0,27 |\n| {Schoko, Haselnuss} | 0,7 |\n| {Rosinen, Schoko, Haselnuss} | 1 |",
          "frage": "Prüfe, ob Marias Zuordnungsregel ein Wahrscheinlichkeitsmaß ist.",
          "kernpunkte": [
           "Positivität eingehalten: alle Werte ≥ 0",
@@ -1969,7 +1975,7 @@
         {
          "id": "stat2-s2-C8-w2-a1",
          "typ": "richtigfalsch",
-         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\nIst F ein Wahrscheinlichkeitsmaß?",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\n| n(A) | F(A) |\n| 0 (A ist leer) | 0 |\n| ungerade | ½ |\n| gerade (und größer 0) | 1 |\nIst F ein Wahrscheinlichkeitsmaß?",
          "frage": "Prüfe die drei Axiome für F. Richtig oder falsch?",
          "aussagen": [
           {
@@ -1992,7 +1998,7 @@
         {
          "id": "stat2-s2-C8-w2-a2",
          "typ": "single",
-         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\n| n(A) | F(A) |\n| 0 (A ist leer) | 0 |\n| ungerade | ½ |\n| gerade (und größer 0) | 1 |",
          "frage": "Ω = {R, G, B} hat 3 Elemente. Welchen Wert hat F(Ω) – und ist die Normiertheit damit erfüllt?",
          "optionen": [
           "½ – Normiertheit verletzt",
@@ -2006,7 +2012,7 @@
         {
          "id": "stat2-s2-C8-w2-a3",
          "typ": "kurzfrage",
-         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist\nΩ = {R, G, B}; A₁ = {R, B} (2 Elemente) und A₂ = {G} (1 Element) sind disjunkt.",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\n| n(A) | F(A) |\n| 0 (A ist leer) | 0 |\n| ungerade | ½ |\n| gerade (und größer 0) | 1 |\nΩ = {R, G, B}; A₁ = {R, B} (2 Elemente) und A₂ = {G} (1 Element) sind disjunkt.",
          "frage": "Wie groß ist F(A₁) + F(A₂)?",
          "akzeptiert": [
           "1,5",
@@ -2019,7 +2025,7 @@
         {
          "id": "stat2-s2-C8-w2-a4",
          "typ": "offen",
-         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\nF(A) = 0, wenn A leer ist (n(A) = 0)\nF(A) = ½, wenn n(A) ungerade ist\nF(A) = 1, wenn n(A) gerade (und größer 0) ist",
+         "kontext": "Eine Regel F ordnet jedem Ereignis A einen Wert zu, je nachdem, wie viele Elemente n(A) es enthält:\n| n(A) | F(A) |\n| 0 (A ist leer) | 0 |\n| ungerade | ½ |\n| gerade (und größer 0) | 1 |",
          "frage": "Zeige mit einem Gegenbeispiel, dass F die Additivität verletzt.",
          "kernpunkte": [
           "A₁ mit gerader, A₂ mit ungerader Anzahl, disjunkt",
@@ -2579,7 +2585,7 @@
     "id": "stat2-s2-ab3",
     "typ": "offen",
     "ab": true,
-    "frage": "Bäckerei-Jubiläum (Kekse Schoko, Rosinen, Haselnuss): Maria ordnet zu { } → 0; {Rosinen} → 0,17; {Schoko} → 0,24; {Haselnuss} → 0,1; {Rosinen, Schoko} → 0,41; {Rosinen, Haselnuss} → 0,27; {Schoko, Haselnuss} → 0,7; {Rosinen, Schoko, Haselnuss} → 1. Überprüfe, ob Marias Zuordnungsregel die Axiome von Kolmogorov erfüllt.",
+    "frage": "Bäckerei-Jubiläum (Kekse Schoko, Rosinen, Haselnuss): Maria ordnet den Ereignissen die Werte in der Tabelle zu. Überprüfe, ob Marias Zuordnungsregel die Axiome von Kolmogorov erfüllt.",
     "wissen": [
      "stat2-s2-C6-w1",
      "stat2-s2-C5-w1"
@@ -2590,7 +2596,8 @@
      "Additivität verletzt: 0,24 + 0,1 = 0,34 ≠ 0,7",
      "kein Wahrscheinlichkeitsmaß"
     ],
-    "musterloesung": "1. Positivität ✔: alle zugeordneten Werte sind ≥ 0. 2. Normiertheit ✔: P(Ω) = P(A₇) = 1. 3. Additivität ✘: P(A₂) + P(A₃) = 0,24 + 0,1 = 0,34, aber P(A₂ ∪ A₃) = P(A₆) = 0,7 → 0,34 ≠ 0,7 (ein Gegenbeispiel reicht). Fazit: kein Wahrscheinlichkeitsmaß."
+    "musterloesung": "1. Positivität ✔: alle zugeordneten Werte sind ≥ 0. 2. Normiertheit ✔: P(Ω) = P(A₇) = 1. 3. Additivität ✘: P(A₂) + P(A₃) = 0,24 + 0,1 = 0,34, aber P(A₂ ∪ A₃) = P(A₆) = 0,7 → 0,34 ≠ 0,7 (ein Gegenbeispiel reicht). Fazit: kein Wahrscheinlichkeitsmaß.",
+    "kontext": "Marias Zuordnung:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {Rosinen} | 0,17 |\n| {Schoko} | 0,24 |\n| {Haselnuss} | 0,1 |\n| {Rosinen, Schoko} | 0,41 |\n| {Rosinen, Haselnuss} | 0,27 |\n| {Schoko, Haselnuss} | 0,7 |\n| {Rosinen, Schoko, Haselnuss} | 1 |"
    },
    {
     "id": "stat2-s2-ab4",
@@ -2672,7 +2679,7 @@
    {
     "id": "stat2-s2-pk2",
     "typ": "single",
-    "frage": "Ω = {a, b}: P({ }) = 0, P({a}) = 0,45, P({b}) = 0,45, P({a, b}) = 1. Welches Axiom ist verletzt?",
+    "frage": "Welches Axiom ist verletzt?",
     "optionen": [
      "Additivität",
      "Positivität",
@@ -2683,12 +2690,13 @@
     "erklaerung": "0,45 + 0,45 = 0,9 ≠ 1.",
     "wissen": [
      "stat2-s2-C5b-w1"
-    ]
+    ],
+    "kontext": "Ω = {a, b}. Eine Vorschrift P ordnet diese Werte zu:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {a} | 0,45 |\n| {b} | 0,45 |\n| {a, b} | 1 |"
    },
    {
     "id": "stat2-s2-pk3",
     "typ": "single",
-    "frage": "Ω = {a, b}: P({ }) = 0, P({a}) = 1,1, P({b}) = −0,1, P({a, b}) = 1. Welche Aussage stimmt?",
+    "frage": "Welche Aussage stimmt?",
     "optionen": [
      "Positivität verletzt, Normiertheit und Additivität erfüllt – kein Wahrscheinlichkeitsmaß.",
      "Alle Axiome erfüllt.",
@@ -2699,7 +2707,8 @@
     "wissen": [
      "stat2-s2-C5b-w1",
      "stat2-s2-C2-w1"
-    ]
+    ],
+    "kontext": "Ω = {a, b}. Eine Vorschrift P ordnet diese Werte zu:\n| Ereignis A | P(A) |\n| { } | 0 |\n| {a} | 1,1 |\n| {b} | −0,1 |\n| {a, b} | 1 |"
    },
    {
     "id": "stat2-s2-pk4",
@@ -2870,7 +2879,7 @@
    {
     "id": "stat2-s2-pk9",
     "typ": "kurzfrage",
-    "frage": "Ω = {a, b, c}. P({a}) = 0,2, P({b}) = 0,5. Welchen Wert muss P({c}) haben, damit P ein Wahrscheinlichkeitsmaß sein kann?",
+    "frage": "Welchen Wert muss P({c}) haben, damit P ein Wahrscheinlichkeitsmaß sein kann?",
     "akzeptiert": [
      "0,3",
      "0.3",
@@ -2881,7 +2890,8 @@
     "wissen": [
      "stat2-s2-C3-w1",
      "stat2-s2-C4-w1"
-    ]
+    ],
+    "kontext": "Ω = {a, b, c}.\n| Ereignis A | P(A) |\n| {a} | 0,2 |\n| {b} | 0,5 |\n| {c} | ? |"
    },
    {
     "id": "stat2-s2-pk10",

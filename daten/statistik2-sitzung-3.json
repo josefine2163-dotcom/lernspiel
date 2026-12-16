@@ -1054,7 +1054,7 @@
         {
          "id": "stat2-s3-B4-w1-a3",
          "typ": "fall",
-         "fall": "Glücksrad mit den Farben rot, grün, gelb, blau, weiß. Rot: 2 Bonbons abgeben, grün: 1 abgeben, gelb: nichts, blau: 1 erhalten, weiß: 2 erhalten. X = Anzahl gewonnener Bonbons.",
+         "fall": "Glücksrad mit fünf Farben. X = Anzahl gewonnener Bonbons.\n| Farbe | Bonbons |\n| rot | 2 abgeben |\n| grün | 1 abgeben |\n| gelb | nichts |\n| blau | 1 erhalten |\n| weiß | 2 erhalten |",
          "frage": "Gib Definitionsbereich, Wertebereich und Zuordnungsvorschrift an.",
          "kernpunkte": [
           "Ω = {rot, grün, gelb, blau, weiß}",
@@ -1322,12 +1322,13 @@
         {
          "id": "stat2-s3-C1-w2-a4",
          "typ": "kurzfrage",
-         "frage": "X hat die Realisationen 1, 2, 3 mit P(X = 1) = 0,2 und P(X = 2) = 0,5. P(X = 3) = ?",
+         "frage": "P(X = 3) = ?",
          "akzeptiert": [
           "0,3",
           "30 %"
          ],
-         "musterloesung": "Summe = 1 → 1 − 0,2 − 0,5 = **0,3**."
+         "musterloesung": "Summe = 1 → 1 − 0,2 − 0,5 = **0,3**.",
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 1 | 0,2 |\n| 2 | 0,5 |\n| 3 | ? |"
         }
        ],
        "seiten": [
@@ -1578,31 +1579,34 @@
         {
          "id": "stat2-s3-C3-w1-a1",
          "typ": "kurzfrage",
-         "frage": "F(x₂) = 0,45, F(x₃) = 0,8. P(X = x₃) = ?",
+         "frage": "P(X = x₃) = ?",
          "akzeptiert": [
           "0,35"
          ],
          "musterloesung": "0,8 − 0,45 = **0,35**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "Von der Verteilungsfunktion F sind diese Werte bekannt:\n| x | F(x) |\n| x₂ | 0,45 |\n| x₃ | 0,8 |"
         },
         {
          "id": "stat2-s3-C3-w1-a2",
          "typ": "kurzfrage",
-         "frage": "F(1) = 0,2, F(2) = 0,5, F(3) = 1. P(X = 2) = ?",
+         "frage": "P(X = 2) = ?",
          "akzeptiert": [
           "0,3"
          ],
          "musterloesung": "F(2) − F(1) = 0,5 − 0,2 = **0,3**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "Von der Verteilungsfunktion F sind diese Werte bekannt:\n| x | F(x) |\n| 1 | 0,2 |\n| 2 | 0,5 |\n| 3 | 1 |"
         },
         {
          "id": "stat2-s3-C3-w1-a3",
          "typ": "kurzfrage",
-         "frage": "F(1) = 0,2, F(2) = 0,5, F(3) = 1. P(X > 1) = ?",
+         "frage": "P(X > 1) = ?",
          "akzeptiert": [
           "0,8"
          ],
-         "musterloesung": "1 − F(1) = 1 − 0,2 = **0,8**."
+         "musterloesung": "1 − F(1) = 1 − 0,2 = **0,8**.",
+         "kontext": "Von der Verteilungsfunktion F sind diese Werte bekannt:\n| x | F(x) |\n| 1 | 0,2 |\n| 2 | 0,5 |\n| 3 | 1 |"
         },
         {
          "id": "stat2-s3-C3-w1-a4",
@@ -1630,14 +1634,15 @@
         {
          "id": "stat2-s3-C3-w1-a5",
          "typ": "single",
-         "frage": "F(x₂) = 0,45, F(x₃) = 0,8. P(X = x₃) = ?",
+         "frage": "P(X = x₃) = ?",
          "optionen": [
           "0,35",
           "0,8",
           "0,45",
           "1,25"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "Von der Verteilungsfunktion F sind diese Werte bekannt:\n| x | F(x) |\n| x₂ | 0,45 |\n| x₃ | 0,8 |"
         }
        ],
        "seiten": [
@@ -1649,7 +1654,7 @@
       {
        "id": "stat2-s3-C3-w2",
        "titel": "Tabellen vervollständigen",
-       "merke": "Fehlende Werte findet man mit F(xₖ) = F(xₖ₋₁) + P(X = xₖ) und P(X = xₖ) = F(xₖ) − F(xₖ₋₁). Beispiel: x = −7, 18, 20, 24, 100, 126 mit P = 0,2; 0,1; 0,3; 0,25; 0,05; 0,1 → F = 0,2; 0,3; 0,6; 0,85; 0,9; 1.",
+       "merke": "Fehlende Werte findet man mit F(xₖ) = F(xₖ₋₁) + P(X = xₖ) und P(X = xₖ) = F(xₖ) − F(xₖ₋₁). Beispiel:\n| x | P(X = x) | F(x) |\n| −7 | 0,2 | 0,2 |\n| 18 | 0,1 | 0,3 |\n| 20 | 0,3 | 0,6 |\n| 24 | 0,25 | 0,85 |\n| 100 | 0,05 | 0,9 |\n| 126 | 0,1 | 1 |",
        "aufgaben": [
         {
          "id": "stat2-s3-C3-w2-a1",
@@ -1836,24 +1841,26 @@
         {
          "id": "stat2-s3-C3-w2-a4",
          "typ": "kurzfrage",
-         "frage": "X: x = 0, 1, 2 mit P = 0,5; 0,3; 0,2. Wie groß ist F(1)?",
+         "frage": "Wie groß ist F(1)?",
          "akzeptiert": [
           "0,8"
          ],
          "musterloesung": "F(1) = 0,5 + 0,3 = **0,8**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 0 | 0,5 |\n| 1 | 0,3 |\n| 2 | 0,2 |"
         },
         {
          "id": "stat2-s3-C3-w2-a5",
          "typ": "single",
-         "frage": "X: x = 1, 2, 3 mit P = 0,2; 0,5; 0,3. Welche F-Werte stimmen?",
+         "frage": "Welche Werte haben F(1), F(2) und F(3) (in dieser Reihenfolge)?",
          "optionen": [
           "0,2; 0,7; 1",
           "0,2; 0,5; 0,3",
           "0,3; 0,8; 1",
           "1; 0,8; 0,3"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 1 | 0,2 |\n| 2 | 0,5 |\n| 3 | 0,3 |"
         }
        ],
        "seiten": [
@@ -2073,14 +2080,15 @@
         {
          "id": "stat2-s3-D2-w2-a3",
          "typ": "single",
-         "frage": "X = 1, 2, 3 für die Lieblingsfarben rot, grün, blau. E(X) = 2,1. Was folgt daraus?",
+         "frage": "Was folgt daraus?",
          "optionen": [
           "Nichts Inhaltliches: X ist nominal, E(X) ist nicht interpretierbar.",
           "Die mittlere Lieblingsfarbe ist grün.",
           "Die meisten mögen grün.",
           "Blau ist am wahrscheinlichsten."
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "X ordnet den Lieblingsfarben Zahlen zu:\n| Lieblingsfarbe | X |\n| rot | 1 |\n| grün | 2 |\n| blau | 3 |\nE(X) = 2,1."
         },
         {
          "id": "stat2-s3-D2-w2-a4",
@@ -2149,32 +2157,35 @@
         {
          "id": "stat2-s3-D3-w1-a3",
          "typ": "kurzfrage",
-         "frage": "X: x = 1, 2 mit P = 0,4 und 0,6. E(X) = ?",
+         "frage": "E(X) = ?",
          "akzeptiert": [
           "1,6"
          ],
          "musterloesung": "0,4·1 + 0,6·2 = 0,4 + 1,2 = **1,6**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 1 | 0,4 |\n| 2 | 0,6 |"
         },
         {
          "id": "stat2-s3-D3-w1-a4",
          "typ": "kurzfrage",
-         "frage": "X: x = 0, 1, 2 mit P = 0,5; 0,3; 0,2. E(X) = ?",
+         "frage": "E(X) = ?",
          "akzeptiert": [
           "0,7"
          ],
          "musterloesung": "0·0,5 + 1·0,3 + 2·0,2 = 0 + 0,3 + 0,4 = **0,7**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 0 | 0,5 |\n| 1 | 0,3 |\n| 2 | 0,2 |"
         },
         {
          "id": "stat2-s3-D3-w1-a5",
          "typ": "kurzfrage",
-         "frage": "X: x = 2, 5, 10 mit P = 0,5; 0,3; 0,2. E(X) = ?",
+         "frage": "E(X) = ?",
          "akzeptiert": [
           "4,5"
          ],
          "musterloesung": "2·0,5 + 5·0,3 + 10·0,2 = 1 + 1,5 + 2 = **4,5**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 2 | 0,5 |\n| 5 | 0,3 |\n| 10 | 0,2 |"
         },
         {
          "id": "stat2-s3-D3-w1-a6",
@@ -2246,14 +2257,15 @@
         {
          "id": "stat2-s3-D3-w1-a7",
          "typ": "single",
-         "frage": "X: x = 2, 4 mit P = 0,5 und 0,5. E(X) = ?",
+         "frage": "E(X) = ?",
          "optionen": [
           "3",
           "6",
           "2",
           "4"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 2 | 0,5 |\n| 4 | 0,5 |"
         }
        ],
        "seiten": [
@@ -2265,19 +2277,20 @@
       {
        "id": "stat2-s3-D3-w2",
        "titel": "Lohnt sich das Spiel?",
-       "merke": "Glücksrad mit Bonbons (−2, −1, 0, 1, 2 mit 0,31; 0,19; 0,1; 0,32; 0,08): **E(X) = −0,33** → auf lange Sicht verliert man **0,33 Bonbons pro Runde**; Mitmachen lohnt sich **nicht**.",
+       "merke": "Glücksrad mit Bonbons: **E(X) = −0,33** → auf lange Sicht verliert man **0,33 Bonbons pro Runde**; Mitmachen lohnt sich **nicht**.\n| x | P(X = x) |\n| −2 | 0,31 |\n| −1 | 0,19 |\n| 0 | 0,1 |\n| 1 | 0,32 |\n| 2 | 0,08 |",
        "aufgaben": [
         {
          "id": "stat2-s3-D3-w2-a1",
          "typ": "single",
-         "frage": "Glücksrad: X = −2, −1, 0, 1, 2 mit P = 0,31; 0,19; 0,1; 0,32; 0,08. E(X) = ?",
+         "frage": "E(X) = ?",
          "optionen": [
           "−0,33",
           "0,33",
           "0",
           "−0,62"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "Glücksrad, X = Anzahl gewonnener Bonbons:\n| x | P(X = x) |\n| −2 | 0,31 |\n| −1 | 0,19 |\n| 0 | 0,1 |\n| 1 | 0,32 |\n| 2 | 0,08 |"
         },
         {
          "id": "stat2-s3-D3-w2-a2",
@@ -2356,7 +2369,7 @@
         {
          "id": "stat2-s3-D3-w2-a4",
          "typ": "fall",
-         "fall": "Glücksrad mit Bonbons: rot (P = 0,31) 2 abgeben, grün (0,19) 1 abgeben, gelb (0,1) nichts, blau (0,32) 1 erhalten, weiß (0,08) 2 erhalten.",
+         "fall": "Glücksrad mit Bonbons:\n| Farbe | Wahrscheinlichkeit | Bonbons |\n| rot | 0,31 | 2 abgeben |\n| grün | 0,19 | 1 abgeben |\n| gelb | 0,1 | nichts |\n| blau | 0,32 | 1 erhalten |\n| weiß | 0,08 | 2 erhalten |",
          "frage": "Berechne den Erwartungswert und beurteile, ob sich das Mitspielen lohnt.",
          "kernpunkte": [
           "E(X) = 0,31·(−2) + 0,19·(−1) + 0,1·0 + 0,32·1 + 0,08·2",
@@ -2553,32 +2566,35 @@
         {
          "id": "stat2-s3-D5-w1-a2",
          "typ": "kurzfrage",
-         "frage": "X: x = 1, 2 mit P = 0,4 und 0,6; E(X) = 1,6. Var(X) = ?",
+         "frage": "Var(X) = ?",
          "akzeptiert": [
           "0,24"
          ],
          "musterloesung": "0,4·(1 − 1,6)² + 0,6·(2 − 1,6)² = 0,4·0,36 + 0,6·0,16 = 0,144 + 0,096 = **0,24**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 1 | 0,4 |\n| 2 | 0,6 |\nE(X) = 1,6."
         },
         {
          "id": "stat2-s3-D5-w1-a3",
          "typ": "kurzfrage",
-         "frage": "X: x = 0, 1, 2 mit P = 0,5; 0,3; 0,2; E(X) = 0,7. Var(X) = ?",
+         "frage": "Var(X) = ?",
          "akzeptiert": [
           "0,61"
          ],
          "musterloesung": "0,5·0,49 + 0,3·0,09 + 0,2·1,69 = 0,245 + 0,027 + 0,338 = **0,61**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 0 | 0,5 |\n| 1 | 0,3 |\n| 2 | 0,2 |\nE(X) = 0,7."
         },
         {
          "id": "stat2-s3-D5-w1-a4",
          "typ": "kurzfrage",
-         "frage": "X: x = 0, 10, 20 mit P = 0,2; 0,5; 0,3. Berechne zuerst E(X), dann Var(X). Wie groß ist Var(X)?",
+         "frage": "Berechne zuerst E(X), dann Var(X). Wie groß ist Var(X)?",
          "akzeptiert": [
           "49"
          ],
          "musterloesung": "E(X) = 0 + 5 + 6 = 11. Var(X) = 0,2·121 + 0,5·1 + 0,3·81 = 24,2 + 0,5 + 24,3 = **49**.",
-         "schwere": 2
+         "schwere": 2,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 0 | 0,2 |\n| 10 | 0,5 |\n| 20 | 0,3 |"
         },
         {
          "id": "stat2-s3-D5-w1-a5",
@@ -2597,7 +2613,7 @@
         {
          "id": "stat2-s3-D5-w1-a6",
          "typ": "tabelle",
-         "frage": "Berechne Var(X) für x = 2, 5, 10 mit P = 0,5; 0,3; 0,2 (μ = 4,5).",
+         "frage": "Berechne Var(X).",
          "kopf": [
           "xᵢ",
           "xᵢ − μ",
@@ -2671,19 +2687,21 @@
            }
           ]
          ],
-         "zeigen": 4
+         "zeigen": 4,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 2 | 0,5 |\n| 5 | 0,3 |\n| 10 | 0,2 |\nμ = 4,5."
         },
         {
          "id": "stat2-s3-D5-w1-a7",
          "typ": "single",
-         "frage": "X: x = 1, 2 mit P = 0,4 und 0,6; E(X) = 1,6. Var(X) = ?",
+         "frage": "Var(X) = ?",
          "optionen": [
           "0,24",
           "0,5",
           "1,6",
           "0,16"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 1 | 0,4 |\n| 2 | 0,6 |\nE(X) = 1,6."
         }
        ],
        "seiten": [
@@ -2920,7 +2938,7 @@
     "id": "stat2-s3-ab2",
     "typ": "offen",
     "ab": true,
-    "frage": "Vervollständige die Tabelle (x = 5, 4, 7, 2; P = 0,19, ?, 0,17, ?; F = ?, 0,6, ?, 1) und berechne E(X) und Var(X).",
+    "frage": "Vervollständige die Tabelle und berechne E(X) und Var(X).",
     "wissen": [
      "stat2-s3-C3-w2",
      "stat2-s3-D3-w1",
@@ -2932,7 +2950,8 @@
      "Var(X) ≈ 2,58"
     ],
     "musterloesung": "F(x₁) = 0,19; P(X = 4) = 0,6 − 0,19 = 0,41; F(x₃) = 0,6 + 0,17 = 0,77; P(X = 2) = 1 − 0,77 = 0,23. E(X) = 0,19·5 + 0,41·4 + 0,17·7 + 0,23·2 = 0,95 + 1,64 + 1,19 + 0,46 = 4,24. Var(X) = 0,19·(5 − 4,24)² + 0,41·(4 − 4,24)² + 0,17·(7 − 4,24)² + 0,23·(2 − 4,24)² ≈ 0,1097 + 0,0236 + 1,2950 + 1,1540 ≈ 2,58.",
-    "erklaerung": "Laut deinen Unterlagen steht in der Musterlösung im letzten Summanden versehentlich (2 − 4,1)²; richtig ist (2 − 4,24)². Das Endergebnis 2,58 stimmt."
+    "erklaerung": "Laut deinen Unterlagen steht in der Musterlösung im letzten Summanden versehentlich (2 − 4,1)²; richtig ist (2 − 4,24)². Das Endergebnis 2,58 stimmt.",
+    "kontext": "| x | P(X = x) | F(x) |\n| 5 | 0,19 | ? |\n| 4 | ? | 0,6 |\n| 7 | 0,17 | ? |\n| 2 | ? | 1 |"
    },
    {
     "id": "stat2-s3-ab3",
@@ -2958,7 +2977,7 @@
     "id": "stat2-s3-ab4",
     "typ": "offen",
     "ab": true,
-    "frage": "Glücksrad mit Bonbons: rot (0,31) 2 abgeben, grün (0,19) 1 abgeben, gelb (0,1) nichts, blau (0,32) 1 erhalten, weiß (0,08) 2 erhalten. a) Stelle die Tabelle mit xᵢ, P(X = xᵢ) und F(xᵢ) auf. b) Definiere die Zufallsvariable (Definitionsbereich, Wertebereich, Zuordnungsvorschrift). c) Berechne den Erwartungswert. Lohnt sich das Spiel?",
+    "frage": "Glücksrad mit Bonbons (siehe Tabelle). a) Stelle die Tabelle mit xᵢ, P(X = xᵢ) und F(xᵢ) auf. b) Definiere die Zufallsvariable (Definitionsbereich, Wertebereich, Zuordnungsvorschrift). c) Berechne den Erwartungswert. Lohnt sich das Spiel?",
     "wissen": [
      "stat2-s3-C3-w2",
      "stat2-s3-B4-w1",
@@ -2970,7 +2989,8 @@
      "c) E(X) = −0,33",
      "lohnt sich nicht"
     ],
-    "musterloesung": "a) x: −2, −1, 0, 1, 2; P: 0,31; 0,19; 0,1; 0,32; 0,08; F: 0,31; 0,5; 0,6; 0,92; 1. b) Eine Zufallsvariable ist eine Zuordnungsregel, die jedem Element von Ω nach einer eindeutig bestimmten Regel eine Zahl zuweist; hier wird jeder Farbe die Anzahl abgegebener bzw. erhaltener Bonbons zugeordnet. Ω = {rot, grün, gelb, blau, weiß}; X(Ω) = {−2, −1, 0, 1, 2}; X(ω) = −2 bei rot, −1 bei grün, 0 bei gelb, 1 bei blau, 2 bei weiß. c) E(X) = −0,62 − 0,19 + 0 + 0,32 + 0,16 = −0,33 → auf lange Sicht verliert man 0,33 Bonbons pro Runde; Mitmachen lohnt sich nicht."
+    "musterloesung": "a)\n| xᵢ | P(X = xᵢ) | F(xᵢ) |\n| −2 | 0,31 | 0,31 |\n| −1 | 0,19 | 0,5 |\n| 0 | 0,1 | 0,6 |\n| 1 | 0,32 | 0,92 |\n| 2 | 0,08 | 1 |\nb) Eine Zufallsvariable ist eine Zuordnungsregel, die jedem Element von Ω nach einer eindeutig bestimmten Regel eine Zahl zuweist; hier wird jeder Farbe die Anzahl abgegebener bzw. erhaltener Bonbons zugeordnet. Ω = {rot, grün, gelb, blau, weiß}; X(Ω) = {−2, −1, 0, 1, 2}; X(ω) = −2 bei rot, −1 bei grün, 0 bei gelb, 1 bei blau, 2 bei weiß. c) E(X) = −0,62 − 0,19 + 0 + 0,32 + 0,16 = −0,33 → auf lange Sicht verliert man 0,33 Bonbons pro Runde; Mitmachen lohnt sich nicht.",
+    "kontext": "| Farbe | Wahrscheinlichkeit | Bonbons |\n| rot | 0,31 | 2 abgeben |\n| grün | 0,19 | 1 abgeben |\n| gelb | 0,1 | nichts |\n| blau | 0,32 | 1 erhalten |\n| weiß | 0,08 | 2 erhalten |"
    }
   ]
  },
@@ -3131,7 +3151,7 @@
    {
     "id": "stat2-s3-pk7",
     "typ": "kurzfrage",
-    "frage": "X: x = 1, 3, 4, 8 mit P = 0,15; 0,25; 0,35; 0,25. E(X) = ?",
+    "frage": "E(X) = ?",
     "akzeptiert": [
      "4,3"
     ],
@@ -3139,12 +3159,13 @@
     "schwere": 2,
     "wissen": [
      "stat2-s3-D3-w1"
-    ]
+    ],
+    "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 1 | 0,15 |\n| 3 | 0,25 |\n| 4 | 0,35 |\n| 8 | 0,25 |"
    },
    {
     "id": "stat2-s3-pk8",
     "typ": "kurzfrage",
-    "frage": "X: x = 0, 10, 20 mit P = 0,2; 0,5; 0,3. E(X) = ?",
+    "frage": "E(X) = ?",
     "akzeptiert": [
      "11"
     ],
@@ -3152,12 +3173,13 @@
     "schwere": 2,
     "wissen": [
      "stat2-s3-D3-w1"
-    ]
+    ],
+    "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 0 | 0,2 |\n| 10 | 0,5 |\n| 20 | 0,3 |"
    },
    {
     "id": "stat2-s3-pk9",
     "typ": "kurzfrage",
-    "frage": "X: x = 0, 10, 20 mit P = 0,2; 0,5; 0,3; E(X) = 11. Var(X) = ?",
+    "frage": "Var(X) = ?",
     "akzeptiert": [
      "49"
     ],
@@ -3165,7 +3187,8 @@
     "schwere": 2,
     "wissen": [
      "stat2-s3-D5-w1"
-    ]
+    ],
+    "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 0 | 0,2 |\n| 10 | 0,5 |\n| 20 | 0,3 |\nE(X) = 11."
    },
    {
     "id": "stat2-s3-pk10",
@@ -3183,7 +3206,7 @@
    {
     "id": "stat2-s3-pk11",
     "typ": "single",
-    "frage": "F(x₃) = 0,55, F(x₄) = 0,9. P(X = x₄) = ?",
+    "frage": "P(X = x₄) = ?",
     "optionen": [
      "0,35",
      "0,9",
@@ -3193,7 +3216,8 @@
     "loesung": 0,
     "wissen": [
      "stat2-s3-C3-w1"
-    ]
+    ],
+    "kontext": "Von der Verteilungsfunktion F sind diese Werte bekannt:\n| x | F(x) |\n| x₃ | 0,55 |\n| x₄ | 0,9 |"
    },
    {
     "id": "stat2-s3-pk12",
@@ -3213,7 +3237,7 @@
    {
     "id": "stat2-s3-pk13",
     "typ": "fall",
-    "fall": "Ein Losstand: Mit P = 0,7 gewinnt man nichts (0 €), mit P = 0,25 gewinnt man 2 €, mit P = 0,05 gewinnt man 10 €. Ein Los kostet 1,50 €.",
+    "fall": "Ein Losstand verkauft Lose für 1,50 €. Die möglichen Gewinne:\n| Gewinn | Wahrscheinlichkeit |\n| 0 € | 0,7 |\n| 2 € | 0,25 |\n| 10 € | 0,05 |",
     "frage": "Berechne den erwarteten Gewinn pro Los (ohne Lospreis) und beurteile, ob sich der Kauf auf lange Sicht lohnt.",
     "kernpunkte": [
      "E(X) = 0,7·0 + 0,25·2 + 0,05·10",

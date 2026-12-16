@@ -25,7 +25,7 @@
       {
        "id": "stat2-s4-A1-w1",
        "titel": "Wiederholung: Kennwerte berechnen",
-       "merke": "Jede Zufallsvariable ist durch ihre **Wahrscheinlichkeitsverteilung** charakterisiert. Für **metrische** Zufallsvariablen: **E(X) = Σ pᵢ·xᵢ** (Lage) und **Var(X) = Σ pᵢ·(xᵢ − μ)²** (Streuung). Übungsbeispiel: x = 10, 15, …, 40 mit P = 0,02; 0,03; 0,1; 0,4; 0,25; 0,15; 0,05 → E(X) = 27,4; Var(X) = 36,74.",
+       "merke": "Jede Zufallsvariable ist durch ihre **Wahrscheinlichkeitsverteilung** charakterisiert. Für **metrische** Zufallsvariablen: **E(X) = Σ pᵢ·xᵢ** (Lage) und **Var(X) = Σ pᵢ·(xᵢ − μ)²** (Streuung). Übungsbeispiel mit E(X) = 27,4 und Var(X) = 36,74:\n| x | P(X = x) |\n| 10 | 0,02 |\n| 15 | 0,03 |\n| 20 | 0,1 |\n| 25 | 0,4 |\n| 30 | 0,25 |\n| 35 | 0,15 |\n| 40 | 0,05 |",
        "aufgaben": [
         {
          "id": "stat2-s4-A1-w1-a1",
@@ -36,7 +36,7 @@
          ],
          "musterloesung": "0,2 + 0,45 + 2 + 10 + 7,5 + 5,25 + 2 = **27,4**.",
          "schwere": 2,
-         "kontext": "X hat die Realisationen 10, 15, 20, 25, 30, 35, 40 mit den Wahrscheinlichkeiten 0,02; 0,03; 0,1; 0,4; 0,25; 0,15; 0,05."
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 10 | 0,02 |\n| 15 | 0,03 |\n| 20 | 0,1 |\n| 25 | 0,4 |\n| 30 | 0,25 |\n| 35 | 0,15 |\n| 40 | 0,05 |"
         },
         {
          "id": "stat2-s4-A1-w1-a2",
@@ -46,7 +46,7 @@
           "36,74"
          ],
          "musterloesung": "6,0552 + 4,6128 + 5,476 + 2,304 + 1,69 + 8,664 + 7,938 = **36,74**.",
-         "kontext": "X hat die Realisationen 10, 15, 20, 25, 30, 35, 40 mit den Wahrscheinlichkeiten 0,02; 0,03; 0,1; 0,4; 0,25; 0,15; 0,05. Der Erwartungswert ist μ = 27,4."
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 10 | 0,02 |\n| 15 | 0,03 |\n| 20 | 0,1 |\n| 25 | 0,4 |\n| 30 | 0,25 |\n| 35 | 0,15 |\n| 40 | 0,05 |\nDer Erwartungswert ist μ = 27,4."
         },
         {
          "id": "stat2-s4-A1-w1-a3",
@@ -478,14 +478,15 @@
         {
          "id": "stat2-s4-A4-w1-a1",
          "typ": "single",
-         "frage": "Chiara greift zufällig eine von 4 Tüten; X = 1, 2, 3, 4 für Brezeln, Laugenstangen, Croissants, Brötchen. Welche Verteilung?",
+         "frage": "Welche Verteilung hat X?",
          "optionen": [
           "X ~ U(4)",
           "X ~ Bin(1; 0,25)",
           "X ~ U(1/4)",
           "keine spezielle Verteilung"
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "Chiara greift zufällig eine von vier Tüten:\n| Tüte | X |\n| Brezeln | 1 |\n| Laugenstangen | 2 |\n| Croissants | 3 |\n| Brötchen | 4 |"
         },
         {
          "id": "stat2-s4-A4-w1-a2",
@@ -496,7 +497,7 @@
          ],
          "musterloesung": "(4 + 1)/2 = **2,5**.",
          "schwere": 2,
-         "kontext": "Chiara greift zufällig eine von vier Tüten: Brezeln (X = 1), Laugenstangen (X = 2), Croissants (X = 3), Brötchen (X = 4). X ~ U(4)."
+         "kontext": "Chiara greift zufällig eine von vier Tüten:\n| Tüte | X |\n| Brezeln | 1 |\n| Laugenstangen | 2 |\n| Croissants | 3 |\n| Brötchen | 4 |\nX ~ U(4)."
         },
         {
          "id": "stat2-s4-A4-w1-a3",
@@ -508,7 +509,7 @@
          ],
          "musterloesung": "(16 − 1)/12 = **1,25**.",
          "schwere": 2,
-         "kontext": "Chiara greift zufällig eine von vier Tüten: Brezeln (X = 1), Laugenstangen (X = 2), Croissants (X = 3), Brötchen (X = 4). X ~ U(4)."
+         "kontext": "Chiara greift zufällig eine von vier Tüten:\n| Tüte | X |\n| Brezeln | 1 |\n| Laugenstangen | 2 |\n| Croissants | 3 |\n| Brötchen | 4 |\nX ~ U(4)."
         },
         {
          "id": "stat2-s4-A4-w1-a4",
@@ -521,7 +522,7 @@
           "Nur der Erwartungswert."
          ],
          "loesung": 0,
-         "kontext": "Chiara greift zufällig eine von vier Tüten: Brezeln (X = 1), Laugenstangen (X = 2), Croissants (X = 3), Brötchen (X = 4). X ~ U(4)."
+         "kontext": "Chiara greift zufällig eine von vier Tüten:\n| Tüte | X |\n| Brezeln | 1 |\n| Laugenstangen | 2 |\n| Croissants | 3 |\n| Brötchen | 4 |\nX ~ U(4)."
         },
         {
          "id": "stat2-s4-A4-w1-a5",
@@ -1233,14 +1234,15 @@
         {
          "id": "stat2-s4-B4-w1-a4",
          "typ": "single",
-         "frage": "X hat die Realisationen 0 und 1 mit P = 0,5 und 0,5. Welche Aussage stimmt?",
+         "frage": "Welche Aussage stimmt?",
          "optionen": [
           "X ~ Bin(1; 0,5) und zugleich X ~ U(2).",
           "X ist nur bernoulliverteilt.",
           "X ist nur gleichverteilt.",
           "X ist weder noch."
          ],
-         "loesung": 0
+         "loesung": 0,
+         "kontext": "X hat diese Verteilung:\n| x | P(X = x) |\n| 0 | 0,5 |\n| 1 | 0,5 |"
         },
         {
          "id": "stat2-s4-B4-w1-a5",
@@ -1887,7 +1889,7 @@
       {
        "id": "stat2-s4-C4-w1",
        "titel": "Vier Transformationen im Vergleich",
-       "merke": "Übungszettel 4.4 (E(X) = 4,5; Var(X) = 7,34): X + 18 → E 22,5, Var 7,34; X − 7 → E −2,5, Var 7,34; X · 4 → E 18, Var 117,44; X / 3 → E 1,5, Var ≈ 0,816.",
+       "merke": "Übungszettel 4.4 (E(X) = 4,5; Var(X) = 7,34):\n| Transformation | E | Var |\n| X + 18 | 22,5 | 7,34 |\n| X − 7 | −2,5 | 7,34 |\n| X · 4 | 18 | 117,44 |\n| X / 3 | 1,5 | ≈ 0,816 |",
        "aufgaben": [
         {
          "id": "stat2-s4-C4-w1-a1",
@@ -2857,7 +2859,7 @@
       {
        "id": "stat2-s4-D5-w3",
        "titel": "z-Transformation beim Würfel",
-       "merke": "Würfel: E(X) = 3,5; Var(X) ≈ 2,917; σ ≈ **1,708**. z-Werte: 1 → −1,464; 2 → −0,878; 3 → −0,293; 4 → 0,293; 5 → 0,878; 6 → 1,464 (je P = 1/6). E(Z) = 0, Var(Z) = 1.",
+       "merke": "Würfel: E(X) = 3,5; Var(X) ≈ 2,917; σ ≈ **1,708**. E(Z) = 0, Var(Z) = 1.\n| x | z | P |\n| 1 | −1,464 | 1/6 |\n| 2 | −0,878 | 1/6 |\n| 3 | −0,293 | 1/6 |\n| 4 | 0,293 | 1/6 |\n| 5 | 0,878 | 1/6 |\n| 6 | 1,464 | 1/6 |",
        "aufgaben": [
         {
          "id": "stat2-s4-D5-w3-a1",
@@ -2993,7 +2995,7 @@
      "c) Z = 1,1·X",
      "d) E(Y) = 5, Var(Y) = 2,917; E(Z) = 3,85, Var(Z) ≈ 3,53; Z günstiger"
     ],
-    "musterloesung": "a) Y = X + 1,5. b) y = 2,5; 3,5; 4,5; 5,5; 6,5; 7,5 mit je P ≈ 0,167. c) Z = X + 0,1·X = 1,1·X. d) E(Y) = 5; Var(Y) = 2,917; E(Z) = 1,1·3,5 = 3,85; Var(Z) = 1,21·2,917 ≈ 3,530. Günstiger ist Z, weil der Erwartungswert (3,85 €) kleiner ist als bei Y (5 €)."
+    "musterloesung": "a) Y = X + 1,5. b)\n| y | P(Y = y) |\n| 2,5 | 0,167 |\n| 3,5 | 0,167 |\n| 4,5 | 0,167 |\n| 5,5 | 0,167 |\n| 6,5 | 0,167 |\n| 7,5 | 0,167 |\nc) Z = X + 0,1·X = 1,1·X. d) E(Y) = 5; Var(Y) = 2,917; E(Z) = 1,1·3,5 = 3,85; Var(Z) = 1,21·2,917 ≈ 3,530. Günstiger ist Z, weil der Erwartungswert (3,85 €) kleiner ist als bei Y (5 €)."
    },
    {
     "id": "stat2-s4-ab4",
@@ -3009,7 +3011,7 @@
      "Y₃: 18 / 117,44",
      "Y₄: 1,5 / 0,816"
     ],
-    "musterloesung": "Y₁: E = 22,5; Var = 7,34. Y₂: E = −2,5; Var = 7,34. Y₃: E = 18; Var = 7,34 · 16 = 117,44. Y₄: E = 1,5; Var = 7,34 / 9 ≈ 0,816."
+    "musterloesung": "| Transformation | E | Var |\n| Y₁ = X + 18 | 22,5 | 7,34 |\n| Y₂ = X − 7 | −2,5 | 7,34 |\n| Y₃ = X · 4 | 18 | 7,34 · 16 = 117,44 |\n| Y₄ = X / 3 | 1,5 | 7,34 / 9 ≈ 0,816 |"
    },
    {
     "id": "stat2-s4-ab5",
@@ -3045,7 +3047,7 @@
      "b) z = −1,464; −0,878; −0,293; 0,293; 0,878; 1,464 je 1/6",
      "c) E(Z) = 0; Var(Z) = 1"
     ],
-    "musterloesung": "a) E(X) = 3,5; Var(X) = 35/12 ≈ 2,917; SD(X) = √2,917 ≈ 1,708. b) z = (x − 3,5)/1,708: −1,464; −0,878; −0,293; 0,293; 0,878; 1,464, jeweils mit P = 1/6. c) E(Z) = (1/σ)·(E(X) − 3,5) = 0; Var(Z) = (1/σ)²·Var(X) = 2,917/2,917 = 1."
+    "musterloesung": "a) E(X) = 3,5; Var(X) = 35/12 ≈ 2,917; SD(X) = √2,917 ≈ 1,708. b) z = (x − 3,5)/1,708:\n| x | z | P |\n| 1 | −1,464 | 1/6 |\n| 2 | −0,878 | 1/6 |\n| 3 | −0,293 | 1/6 |\n| 4 | 0,293 | 1/6 |\n| 5 | 0,878 | 1/6 |\n| 6 | 1,464 | 1/6 |\nc) E(Z) = (1/σ)·(E(X) − 3,5) = 0; Var(Z) = (1/σ)²·Var(X) = 2,917/2,917 = 1."
    }
   ]
  },

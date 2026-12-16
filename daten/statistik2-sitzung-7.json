@@ -1028,7 +1028,7 @@
         {
          "id": "stat2-s7-C2-w1-a3",
          "typ": "kurzfrage",
-         "kontext": "Ausschnitt aus der N(0,1)-Tabelle (Zeile 0,8): 0,00 → 0,7881; 0,05 → 0,8023; 0,07 → 0,8078; 0,09 → 0,8133.",
+         "kontext": "Ausschnitt aus der N(0,1)-Tabelle:\n| z | 0,00 | 0,05 | 0,07 | 0,09 |\n| **0,8** | 0,7881 | 0,8023 | 0,8078 | 0,8133 |",
          "frage": "Lies Φ(0,87) ab.",
          "akzeptiert": [
           "0,8078"
@@ -1259,7 +1259,7 @@
         {
          "id": "stat2-s7-D3-w1-a1",
          "typ": "kurzfrage",
-         "kontext": "Aus der N(0,1)-Tabelle: Φ(0,63) = 0,7357; Φ(0,98) = 0,8365.",
+         "kontext": "Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,63 | 0,7357 |\n| 0,98 | 0,8365 |",
          "frage": "Berechne P(0,63 ≤ Z ≤ 0,98).",
          "akzeptiert": [
           "0,1008"
@@ -1279,7 +1279,7 @@
         {
          "id": "stat2-s7-D3-w1-a3",
          "typ": "kurzfrage",
-         "kontext": "Aus der N(0,1)-Tabelle: Φ(0,77) = 0,7794; Φ(3,01) = 0,9987.",
+         "kontext": "Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,77 | 0,7794 |\n| 3,01 | 0,9987 |",
          "frage": "Berechne P(−0,77 ≤ Z ≤ 3,01).",
          "akzeptiert": [
           "0,7781"
@@ -1289,7 +1289,7 @@
         {
          "id": "stat2-s7-D3-w1-a4",
          "typ": "kurzfrage",
-         "kontext": "Aus der N(0,1)-Tabelle: Φ(2,21) = 0,9864; Φ(0,55) = 0,7088.",
+         "kontext": "Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,55 | 0,7088 |\n| 2,21 | 0,9864 |",
          "frage": "Berechne P(Z ≤ −2,21 oder Z ≥ 0,55).",
          "akzeptiert": [
           "0,3048"
@@ -1333,7 +1333,7 @@
         {
          "id": "stat2-s7-D3-w2-a1",
          "typ": "tabelle",
-         "kontext": "Werte aus der N(0,1)-Tabelle: Φ(0,97) = 0,8340; Φ(1,27) = 0,8980; Φ(1,41) = 0,9207; Φ(3,31) = 0,9995.",
+         "kontext": "Werte aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,97 | 0,8340 |\n| 1,27 | 0,8980 |\n| 1,41 | 0,9207 |\n| 3,31 | 0,9995 |",
          "frage": "Bestimme die Wahrscheinlichkeiten.",
          "kopf": [
           "gesucht",
@@ -1678,7 +1678,7 @@
    {
     "id": "stat2-s7-pk10",
     "typ": "kurzfrage",
-    "kontext": "Aus der N(0,1)-Tabelle: Φ(0,5) = 0,6915; Φ(2) = 0,9772.",
+    "kontext": "Aus der N(0,1)-Tabelle:\n| z | Φ(z) |\n| 0,5 | 0,6915 |\n| 2 | 0,9772 |",
     "frage": "Berechne P(0,5 ≤ Z ≤ 2).",
     "akzeptiert": [
      "0,2857"

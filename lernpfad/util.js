@@ -20,9 +20,19 @@ export function h(tag, attrs = {}, ...kinder) {
 const ESC = { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" };
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ESC[c]);
 
-// Text aus den JSON-Dateien: **fett** und *kursiv* erlaubt, sonst reiner Text
+// Zeilen der Form „| x | P(X = x) |“ werden zur Tabelle (erste Zeile = Kopf), damit Werte und Wahrscheinlichkeiten nebeneinanderstehen
+const TABELLE_RE = /(?:^|\n)((?:\|[^\n]*\|(?:\n|$))+)/g;
+const tabelleHtml = block => {
+  const [kopf, ...zeilen] = block.trim().split("\n").map(z => z.trim().slice(1, -1).split("|").map(c => c.trim()));
+  const reihe = (zellen, tag) => "<tr>" + zellen.map(c => `<${tag}>${c}</${tag}>`).join("") + "</tr>";
+  return '<div class="tabelle-rahmen werte-rahmen"><table class="tabelle werte-tabelle"><thead>' + reihe(kopf, "th")
+    + "</thead><tbody>" + zeilen.map(z => reihe(z, "td")).join("") + "</tbody></table></div>";
+};
+
+// Text aus den JSON-Dateien: **fett**, *kursiv* und Wertetabellen erlaubt, sonst reiner Text
 export function fmtHtml(s) {
   return esc(s)
+    .replace(TABELLE_RE, (_, block) => tabelleHtml(block))
     .replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>")
     .replace(/\*(.+?)\*/g, "<em>$1</em>")
     .replace(/\n/g, "<br>");

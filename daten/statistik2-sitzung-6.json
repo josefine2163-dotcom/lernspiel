@@ -363,7 +363,7 @@
         {
          "id": "stat2-s6-A3-w1-a1",
          "typ": "kurzfrage",
-         "kontext": "Glücksrad mit fünf gleich großen Feldern A–E; Gewinn A = 1 €, B = 2 €, C = 3 €, D = 4 €, E = 5 €. X = Gewinn beim einmaligen Drehen.",
+         "kontext": "Glücksrad mit fünf gleich großen Feldern, X = Gewinn beim einmaligen Drehen:\n| Feld | Gewinn |\n| A | 1 € |\n| B | 2 € |\n| C | 3 € |\n| D | 4 € |\n| E | 5 € |",
          "frage": "Berechne Var(X).",
          "akzeptiert": [
           "2"
@@ -1298,7 +1298,7 @@
         {
          "id": "stat2-s6-C4-w1-a1",
          "typ": "kurzfrage",
-         "kontext": "Andrea fährt über 7 Straßen; auf jeder ist unabhängig mit 23 % Stau. Y = Anzahl der Straßen mit freier Fahrt, Y ~ Bin(7; 0,77). Es gilt P(Y = 5) = 0,301, P(Y = 6) = 0,336, P(Y = 7) = 0,160.",
+         "kontext": "Andrea fährt über 7 Straßen; auf jeder ist unabhängig mit 23 % Stau. Y = Anzahl der Straßen mit freier Fahrt, Y ~ Bin(7; 0,77).\n| y | P(Y = y) |\n| 5 | 0,301 |\n| 6 | 0,336 |\n| 7 | 0,160 |",
          "frage": "Wie hoch ist die Wahrscheinlichkeit, dass Andrea in höchstens 2 Straßen im Stau steht?",
          "akzeptiert": [
           "0,797",
@@ -1335,7 +1335,7 @@
         {
          "id": "stat2-s6-C4-w1-a4",
          "typ": "kurzfrage",
-         "kontext": "Eine Achterbahn hat sieben Züge; bei einem gehen die Lautsprecher nicht. Vor jeder Fahrt wird zufällig ein Zug ausgewählt. Romy fährt viermal; Y = Anzahl der Fahrten im Zug ohne Lautsprecher. P(Y = 0) ≈ 0,540, P(Y = 1) ≈ 0,360.",
+         "kontext": "Eine Achterbahn hat sieben Züge; bei einem gehen die Lautsprecher nicht. Vor jeder Fahrt wird zufällig ein Zug ausgewählt. Romy fährt viermal; Y = Anzahl der Fahrten im Zug ohne Lautsprecher.\n| y | P(Y = y) |\n| 0 | 0,540 |\n| 1 | 0,360 |",
          "frage": "Wie hoch ist die Wahrscheinlichkeit, dass Romy mindestens zweimal mit dem Zug ohne Lautsprecher fahren muss?",
          "akzeptiert": [
           "0,100",
@@ -1706,7 +1706,7 @@
      "c) E(Y) = 5,39 → im Mittel 5 bis 6 Straßen frei",
      "d) Var(Y) = 7 · 0,77 · 0,23 ≈ 1,240"
     ],
-    "musterloesung": "a) Jede Straße ist ein Bernoulli-Experiment (Ω = {Stau, freie Fahrt}), X = 1 bei freier Fahrt, 0 bei Stau. Die Anzahl der Straßen mit freier Fahrt ist die Summe von 7 solchen ZV: Y ~ Bin(7; 0,77). b) P(Y = y) = (7 über y) · 0,77^y · 0,23^(7 − y): y = 0: 0,0000340; 1: 0,000798; 2: 0,00801; 3: 0,045; 4: 0,150; 5: 0,301; 6: 0,336; 7: 0,160. c) E(Y) = 7 · 0,77 = 5,39: Auf lange Sicht im Mittel fünf bis sechs Straßen mit freier Fahrt (bzw. ein bis zwei mit Stau). d) Var(Y) = 7 · 0,77 · 0,23 ≈ 1,240."
+    "musterloesung": "a) Jede Straße ist ein Bernoulli-Experiment (Ω = {Stau, freie Fahrt}), X = 1 bei freier Fahrt, 0 bei Stau. Die Anzahl der Straßen mit freier Fahrt ist die Summe von 7 solchen ZV: Y ~ Bin(7; 0,77). b) P(Y = y) = (7 über y) · 0,77^y · 0,23^(7 − y):\n| y | P(Y = y) |\n| 0 | 0,0000340 |\n| 1 | 0,000798 |\n| 2 | 0,00801 |\n| 3 | 0,045 |\n| 4 | 0,150 |\n| 5 | 0,301 |\n| 6 | 0,336 |\n| 7 | 0,160 |\nc) E(Y) = 7 · 0,77 = 5,39: Auf lange Sicht im Mittel fünf bis sechs Straßen mit freier Fahrt (bzw. ein bis zwei mit Stau). d) Var(Y) = 7 · 0,77 · 0,23 ≈ 1,240."
    },
    {
     "id": "stat2-s6-ab3",
