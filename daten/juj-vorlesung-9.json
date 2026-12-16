@@ -245,11 +245,11 @@
          },
          {
             "elemente": [
-               "Nr. 3",
-               "Nr. 1",
-               "Nr. 2"
+               "Ort des Vollstreckungsleiters",
+               "Ort des Familiengerichts",
+               "freiwilliger Aufenthaltsort"
             ],
-            "frage": "Rangfolge der Gerichtsstände nach § 42 JGG.",
+            "frage": "Bringe die Gerichtsstände des § 42 I JGG in die Rangfolge, in der sie zu wählen sind.",
             "id": "juj-s9-pk13",
             "typ": "reihenfolge",
             "wissen": [
@@ -312,17 +312,127 @@
                "juj-s9-B1-w1",
                "juj-s9-B1-w2"
             ]
+         },
+         {
+            "fall": "Lotta (17) wohnt in Trier. In Koblenz hat sie mehrere Einbrüche begangen. Sie ist vorbestraft, die Staatsanwaltschaft rechnet mit 10 Monaten Jugendstrafe.",
+            "frage": "Wo und vor welchem Gericht wird angeklagt?",
+            "id": "juj-s9-pk17",
+            "kernpunkte": [
+               "örtlich § 42 I Nr. 1, II: Trier",
+               "kein Fall des § 41 I",
+               "Jugendstrafe zu erwarten, Jugendrichter nach § 39 I raus",
+               "§ 39 II betrifft nur das Urteil",
+               "Jugendschöffengericht, § 40 I"
+            ],
+            "musterloesung": "Lotta ist Jugendliche, zuständig ist ein Jugendgericht. Örtlich geht nach § 42 I Nr. 1, II JGG der Ort des Familiengerichts vor, hier Trier, auch wenn Koblenz Tatort ist. Sachlich liegt kein Fall des § 41 I JGG vor. Weil Jugendstrafe zu erwarten ist, scheidet der Jugendrichter nach § 39 I JGG aus, obwohl er im Urteil bis zu einem Jahr verhängen dürfte (§ 39 II JGG). Zuständig ist das Jugendschöffengericht am Amtsgericht Trier (§ 40 I JGG).",
+            "typ": "fall",
+            "wissen": [
+               "juj-s9-B3-w1",
+               "juj-s9-A2b-w1",
+               "juj-s9-B2-w3"
+            ]
+         },
+         {
+            "frage": "Finde den Fehler.",
+            "id": "juj-s9-pk18",
+            "segmente": [
+               {
+                  "text": "Der Jugendrichter ist zuständig, wenn nur Erziehungsmaßregeln oder Zuchtmittel zu erwarten sind."
+               },
+               {
+                  "fehler": true,
+                  "korrektur": "Ist Jugendstrafe zu erwarten, ist er nie zuständig (§ 39 I). Das eine Jahr gilt nur für das **Urteil** (§ 39 II).",
+                  "text": "Er ist auch zuständig, wenn höchstens ein Jahr Jugendstrafe zu erwarten ist."
+               },
+               {
+                  "text": "Im Urteil darf er Jugendstrafe bis zu einem Jahr verhängen."
+               }
+            ],
+            "typ": "fehler",
+            "wissen": [
+               "juj-s9-A2b-w1"
+            ]
+         },
+         {
+            "frage": "Begründe kurz (höchstens drei Sätze), warum es für die Revision keine Jugendgerichte gibt.",
+            "id": "juj-s9-pk19",
+            "kernpunkte": [
+               "nur Prüfung auf Rechtsfehler",
+               "keine neue Verhandlung über die Person",
+               "Jugendkenntnisse nicht nötig"
+            ],
+            "musterloesung": "In der Revision wird nur geprüft, ob das Urteil Rechtsfehler hat. Zeugen werden nicht neu gehört, und es geht nicht mehr um die Person des Jugendlichen. Besondere Kenntnisse über junge Menschen sind dafür nicht nötig.",
+            "typ": "offen",
+            "wissen": [
+               "juj-s9-A1c-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "das allgemeine Strafgericht",
+               "das Familiengericht",
+               "das Jugendamt"
+            ],
+            "frage": "Wer verurteilt einen 19-Jährigen, für den allgemeines Strafrecht gilt?",
+            "id": "juj-s9-pk20",
+            "richtig": [
+               "das Jugendgericht"
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s9-A1b-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "Nein, wegen des Erziehungsgedankens.",
+               "Nur mit Erlaubnis der Eltern.",
+               "Nur in der Berufung."
+            ],
+            "frage": "Darf ein Jugendlicher vor dem Jugendgericht schweigen?",
+            "id": "juj-s9-pk21",
+            "richtig": [
+               "Ja, er hat dieselben Rechte wie ein Erwachsener."
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s9-A1-w1"
+            ]
+         },
+         {
+            "frage": "Wer entscheidet über das Rechtsmittel? Ordne zu.",
+            "id": "juj-s9-pk22",
+            "paare": [
+               {
+                  "links": "Berufung gegen den Jugendrichter",
+                  "rechts": "kleine Jugendkammer"
+               },
+               {
+                  "links": "Berufung gegen das Jugendschöffengericht",
+                  "rechts": "große Jugendkammer"
+               },
+               {
+                  "links": "Revision",
+                  "rechts": "OLG oder BGH"
+               }
+            ],
+            "typ": "zuordnung",
+            "wissen": [
+               "juj-s9-B1-w2",
+               "juj-s9-A1c-w1"
+            ]
          }
       ],
       "bestehenProzent": 50,
       "titel": "Probeklausur JuJ, Vorlesung 9"
    },
    "quelle": [
-      "JuJ/9. Vorlesung JuJ.pdf"
+      "JuJ/9. Vorlesung JuJ.pdf",
+      "JuJ/Lernzettel/Lernzettel_9_Jugendgerichtsverfassung_und_Zustaendigkeit.pdf"
    ],
    "sprache": "de",
    "titel": "Jugendgerichtsverfassung und Zuständigkeit",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-16",
    "welten": [
       {
          "farbe": 190,
@@ -330,7 +440,7 @@
          "level": [
             {
                "id": "juj-s9-A1",
-               "titel": "Grundlagen der Jugendgerichtsverfassung",
+               "titel": "Was Jugendgerichte sind",
                "wissen": [
                   {
                      "aufgaben": [
@@ -387,14 +497,60 @@
                               "§ 47a JGG"
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "fall": "Die 15-jährige Yara will vor dem Jugendgericht nichts sagen. Der Richter meint: „Hier geht es um deine Erziehung, da musst du ehrlich antworten.“",
+                           "frage": "Muss Yara aussagen?",
+                           "id": "juj-s9-A1-w1-a4",
+                           "kernpunkte": [
+                              "Schweigerecht gilt",
+                              "Jugendgerichte sind Teil der Strafjustiz",
+                              "dieselben Rechte wie Erwachsene",
+                              "Erziehung rechtfertigt keine Ausnahme"
+                           ],
+                           "musterloesung": "Nein. Jugendgerichte sind Teil der Strafjustiz und kein rechtsfreier Raum. Jugendliche haben dieselben verfassungsmäßigen Rechte wie Erwachsene, also auch das Recht zu schweigen. Der Erziehungsgedanke ändert daran nichts.",
+                           "typ": "fall"
+                        },
+                        {
+                           "akzeptiert": [
+                              "besondere Kenntnisse",
+                              "besondere Kenntnisse der Richter",
+                              "Fachkenntnisse",
+                              "pädagogische Kenntnisse",
+                              "Kenntnisse in Pädagogik",
+                              "spezielle Kenntnisse",
+                              "Kenntnisse über junge Menschen"
+                           ],
+                           "frage": "Warum gibt es für junge Menschen besondere Jugendgerichte?",
+                           "id": "juj-s9-A1-w1-a5",
+                           "musterloesung": "Weil die Richter besondere Kenntnisse brauchen, z. B. in Pädagogik und Psychologie.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s9-A1-w1-a6",
+                           "segmente": [
+                              {
+                                 "text": "Jugendgerichte sind Abteilungen von Amts- und Landgericht."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Jugendgerichte sind **kein rechtsfreier Raum**: Alle Rechte Erwachsener gelten, auch das Schweigerecht.",
+                                 "text": "Wegen der Erziehung dürfen sie das Schweigerecht einschränken."
+                              },
+                              {
+                                 "text": "Sie haben Vorrang vor den allgemeinen Strafgerichten."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "juj-s9-A1-w1",
-                     "merke": "Für die Gerichtsverfassung ist das **JGG lex specialis gegenüber dem GVG**. **Spezielle Jugendgerichte** für alle Verfehlungen Jugendlicher und Heranwachsender (**§§ 33 ff.**, ggf. i. V. m. § 107): **Abteilungen der Strafgerichte**, gehören zur **ordentlichen Gerichtsbarkeit** (BGHSt 18, 79) und haben **Vorrang vor allgemeinen Strafgerichten (§ 47a)**. Verzicht auf Verfassungsgrundsätze wegen der Erziehungsausrichtung? **Nein** – Jugendgerichte sind **kein rechtsfreier Raum**; alle **verfassungsmäßigen Rechte Erwachsener** gelten (Art. 20 III, 101, 103, 104 GG; Art. 6 EMRK).",
+                     "merke": "**Jugendgerichte** sind **besondere Abteilungen** von Amts- und Landgericht, **keine eigenen Gerichte**. Sie haben **Vorrang** vor allgemeinen Strafgerichten (**§ 47a JGG**), weil die Richter **besondere Kenntnisse** brauchen, z. B. in Pädagogik. Sie sind **kein rechtsfreier Raum**: Alle Rechte Erwachsener gelten, auch das **Schweigerecht**.",
                      "seiten": [
                         3
                      ],
-                     "titel": "Jugendgerichte als Teil der Strafjustiz"
+                     "titel": "Teil der Strafjustiz"
                   },
                   {
                      "aufgaben": [
@@ -452,14 +608,232 @@
                               "Revisionen gehen an die allgemeinen Strafsenate von OLG/BGH"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "frage": "An welchem Gericht sitzt das jeweilige Jugendgericht?",
+                           "id": "juj-s9-A1-w2-a4",
+                           "kopf": [
+                              "Jugendgericht",
+                              "sitzt am"
+                           ],
+                           "typ": "tabelle",
+                           "zeigen": 3,
+                           "zeilen": [
+                              [
+                                 "Jugendrichter",
+                                 {
+                                    "akzeptiert": [
+                                       "Amtsgericht",
+                                       "AG"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "Jugendschöffengericht",
+                                 {
+                                    "akzeptiert": [
+                                       "Amtsgericht",
+                                       "AG"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "Jugendkammer",
+                                 {
+                                    "akzeptiert": [
+                                       "Landgericht",
+                                       "LG"
+                                    ]
+                                 }
+                              ]
+                           ]
                         }
                      ],
                      "id": "juj-s9-A1-w2",
-                     "merke": "Aufbau **wie §§ 22 ff. GVG**; spezielle Jugendgerichte **nur in der Tatsacheninstanz** (**AG und LG**), **nicht** für die Revision (OLG, BGH). **AG:** **Jugendrichter** (statt Strafrichter), **Jugendschöffengericht** (statt Schöffengericht). **LG:** **kleine Jugendkammer** (Berufung), **große Jugendkammer**. Zuständig für alle Verfahren gegen Jugendliche und Heranwachsende (§§ 33, 107), auch bei Anwendung allgemeinen Strafrechts auf Heranwachsende (§ 108 II) und bei Verbindung mit Verfahren gegen Erwachsene (§ 103). **Ausnahmen:** **OLG als Erstinstanz** (z. B. Terrorismus, § 102); Staatsschutz-/Wirtschaftsstrafkammer bei Verbindung (§ 103 II 2).",
+                     "merke": "Es gibt **drei Jugendgerichte**: am **Amtsgericht** den **Jugendrichter** und das **Jugendschöffengericht**, am **Landgericht** die **Jugendkammer** (klein oder groß). Für die **Revision** (OLG, BGH) gibt es **keine**. Ausnahme in erster Instanz: das **OLG**, z. B. bei Terrorismus (§ 102 JGG).",
                      "seiten": [
                         5
                      ],
-                     "titel": "Aufbau und Ausnahmen"
+                     "titel": "Drei Jugendgerichte"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s9-A1b",
+               "titel": "Auch für Ältere zuständig",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "das allgemeine Strafgericht",
+                              "das Familiengericht",
+                              "das Verwaltungsgericht"
+                           ],
+                           "frage": "Ein 20-Jähriger wird nach allgemeinem Strafrecht verurteilt. Welches Gericht entscheidet?",
+                           "id": "juj-s9-A1b-w1-a1",
+                           "richtig": [
+                              "das Jugendgericht"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "zeigt sich erst am Ende",
+                              "erst am Ende der Verhandlung",
+                              "weil es sich erst am Ende zeigt",
+                              "sonst müsste man neu verhandeln",
+                              "sonst müsste man neu beginnen",
+                              "steht erst am Ende fest"
+                           ],
+                           "frage": "Warum bleibt das Jugendgericht zuständig, auch wenn ein Heranwachsender nach allgemeinem Strafrecht verurteilt wird?",
+                           "id": "juj-s9-A1b-w1-a2",
+                           "musterloesung": "Weil sich erst am Ende der Verhandlung zeigt, welches Recht gilt.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Spricht das für oder gegen eine gemeinsame Verhandlung mit einem Erwachsenen?",
+                           "id": "juj-s9-A1b-w1-a3",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Sehr viele Zeugen müssten sonst zweimal aussagen."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Der erfahrene Erwachsene schiebt die Schuld auf den Jugendlichen."
+                              }
+                           ],
+                           "kategorien": [
+                              "dafür",
+                              "dagegen"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "fall": "Der 16-jährige Tarek und sein 35-jähriger Onkel haben gemeinsam in ein Lager eingebrochen. Es gibt nur eine Zeugin.",
+                           "frage": "Kann das Jugendgericht beide zusammen verurteilen, und ist das sinnvoll?",
+                           "id": "juj-s9-A1b-w1-a4",
+                           "kernpunkte": [
+                              "Verbindung nach § 103 JGG möglich",
+                              "Jugendgericht entscheidet über beide",
+                              "ungünstig für den Jugendlichen",
+                              "kein guter Grund, nur eine Zeugin"
+                           ],
+                           "musterloesung": "Ja, nach § 103 JGG können die Verfahren verbunden werden, und das Jugendgericht entscheidet dann über beide. Sinnvoll ist das hier eher nicht: Für Tarek ist es ungünstig, weil der erfahrene Onkel die Schuld leichter auf ihn schieben kann. Ein guter Grund wie sehr viele Zeugen fehlt.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s9-A1b-w1-a5",
+                           "luecken": [
+                              [
+                                 "allgemeines"
+                              ],
+                              [
+                                 "Jugendgericht"
+                              ]
+                           ],
+                           "text": "Auch wenn bei einem Heranwachsenden {} Strafrecht gilt, entscheidet das {}.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "juj-s9-A1b-w1",
+                     "merke": "Das **Jugendgericht** ist auch für **Heranwachsende** zuständig, selbst wenn **allgemeines Strafrecht** angewendet wird (**§ 108 II JGG**): Welches Recht gilt, zeigt sich erst am Ende der Verhandlung. Zusammen mit **Erwachsenen** wird nur verhandelt, wenn es sinnvoll ist (**§ 103 JGG**).",
+                     "quelleNr": 1,
+                     "seiten": [
+                        1
+                     ],
+                     "titel": "Heranwachsende und Erwachsene"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s9-A1c",
+               "titel": "Berufung und Revision",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Berufung oder Revision?",
+                           "id": "juj-s9-A1c-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Zeugen werden noch einmal gehört."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Die Jugendkammer entscheidet."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Es wird nur auf Rechtsfehler geprüft."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Ein allgemeiner Senat des OLG oder BGH entscheidet."
+                              }
+                           ],
+                           "kategorien": [
+                              "Berufung",
+                              "Revision"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "nur Rechtsfehler",
+                              "es werden nur Rechtsfehler geprüft",
+                              "nur Prüfung auf Rechtsfehler",
+                              "geht nur ums Recht",
+                              "nur Rechtsfragen",
+                              "keine Jugendkenntnisse nötig"
+                           ],
+                           "frage": "Warum gibt es für die Revision keine Jugendgerichte?",
+                           "id": "juj-s9-A1c-w1-a2",
+                           "musterloesung": "Weil dort nur Rechtsfehler geprüft werden; besondere Kenntnisse über junge Menschen sind nicht nötig.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s9-A1c-w1-a3",
+                           "segmente": [
+                              {
+                                 "text": "In der Berufung werden Zeugen neu gehört."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Wer Berufung eingelegt hat, kann grundsätzlich **keine Revision** mehr einlegen (§ 55 II JGG).",
+                                 "text": "Danach kann ein Jugendlicher wie ein Erwachsener noch Revision einlegen."
+                              },
+                              {
+                                 "text": "Die Revision prüft nur Rechtsfehler."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "fall": "Der 17-jährige Paul hat gegen sein Urteil Berufung eingelegt und verloren. Nun will er noch zum OLG gehen.",
+                           "frage": "Geht das?",
+                           "id": "juj-s9-A1c-w1-a4",
+                           "kernpunkte": [
+                              "§ 55 II JGG",
+                              "nur Berufung oder Revision",
+                              "keine Revision mehr",
+                              "Schlechterstellung gegenüber Erwachsenen"
+                           ],
+                           "musterloesung": "Grundsätzlich nein. Nach § 55 II JGG kann nach einer Berufung keine Revision mehr eingelegt werden, er hatte nur ein Rechtsmittel. Erwachsene haben beide, deshalb gilt das als Schlechterstellung.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s9-A1c-w1",
+                     "merke": "In der **Berufung** wird neu verhandelt, **Zeugen werden neu gehört**: Sie geht an die **Jugendkammer**. In der **Revision** prüfen **allgemeine Senate** (OLG, BGH) nur **Rechtsfehler**, dafür braucht man keine Jugendkenntnisse. Wer **Berufung** eingelegt hat, kann grundsätzlich **keine Revision** mehr einlegen (**§ 55 II JGG**).",
+                     "quelleNr": 1,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Neu verhandeln oder nur Fehler prüfen?"
                   }
                ]
             },
@@ -515,32 +889,148 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, derselbe Jugendrichter entscheidet über alle Zwangsmaßnahmen (§ 34 I), nicht der allgemeine Haftrichter.",
+                                 "begruendung": "Ja, nicht der allgemeine Haftrichter. Alles soll in einer Hand liegen.",
                                  "richtig": true,
                                  "text": "Über U-Haft gegen einen Jugendlichen entscheidet im Ermittlungsverfahren der Jugendrichter."
                               },
                               {
-                                 "begruendung": "Nein, § 39 II beschränkt die Strafgewalt, nicht die Anklagezuständigkeit.",
-                                 "richtig": false,
-                                 "text": "Die Grenze von 1 Jahr Jugendstrafe betrifft auch die Anklagezuständigkeit."
-                              },
-                              {
-                                 "begruendung": "Nein, selten (2013: 8,5 % der AG).",
+                                 "begruendung": "Nein, das soll so sein (§ 34 II), klappt aber selten.",
                                  "richtig": false,
                                  "text": "In der Praxis sind Jugendrichter meist zugleich Familienrichter."
+                              },
+                              {
+                                 "begruendung": "Ja, das ist die bewegliche Zuständigkeit.",
+                                 "richtig": true,
+                                 "text": "Die Staatsanwaltschaft steuert durch ihre Prognose, wo sie anklagt."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s9-A2-w1-a4",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "voreingenommen",
+                              "Voreingenommenheit",
+                              "Vorurteile",
+                              "Befangenheit",
+                              "befangen",
+                              "Vorwissen",
+                              "nicht mehr neutral",
+                              "Vorwissen macht voreingenommen"
+                           ],
+                           "frage": "Welche Kehrseite hat es, wenn ein Jugendrichter zugleich Familienrichter ist?",
+                           "id": "juj-s9-A2-w1-a5",
+                           "musterloesung": "Sein Vorwissen aus Familiensachen kann ihn voreingenommen machen.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s9-A2-w1",
-                     "merke": "Der **Jugendrichter** hat grds. alle Aufgaben des **Strafrichters** am AG als Einzelrichter. Er **soll auch Familienrichter** sein (§ 34 II, „**erzieherische Wirkungseinheit**“ – in der Praxis selten, 2013: 8,5 % der AG). Im **Ermittlungsverfahren** entscheidet **derselbe Jugendrichter über alle Zwangsmaßnahmen** (z. B. Durchsuchung, U-Haft; nicht der allgemeine Haftrichter). **Sachlich zuständig (§ 39):** wenn **nur Erziehungsmaßregeln oder Zuchtmittel** zu erwarten sind **und** die StA vor ihm anklagt – **bewegliche, durch die StA gesteuerte Zuständigkeit**. **Strafgewalt:** **Jugendstrafe nur bis 1 Jahr** (§ 39 II); keine Unterbringung im psych. Krankenhaus.",
+                     "merke": "Der **Jugendrichter** ist zuständig, wenn **nur Erziehungsmaßregeln oder Zuchtmittel** zu erwarten sind und die StA dort anklagt (**§ 39 I JGG**). Weil die StA das durch ihre **Prognose** steuert, heißt das **bewegliche Zuständigkeit**. Im Ermittlungsverfahren entscheidet er auch über **U-Haft und Durchsuchung**. Er soll möglichst auch **Familienrichter** sein (§ 34 II).",
                      "seiten": [
                         9
                      ],
-                     "titel": "Jugendrichter §§ 34, 39"
+                     "titel": "Wann der Jugendrichter zuständig ist"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s9-A2b",
+               "titel": "Anklage und Strafgewalt trennen",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Finde den Fehler, den man in der Klausur leicht macht.",
+                           "id": "juj-s9-A2b-w1-a1",
+                           "segmente": [
+                              {
+                                 "text": "Der Jugendrichter darf im Urteil Jugendstrafe bis zu einem Jahr verhängen."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Sobald **irgendeine** Jugendstrafe zu erwarten ist, ist der Jugendrichter nicht zuständig (§ 39 I). Die Grenze von 1 Jahr gilt nur für das **Urteil** (§ 39 II).",
+                                 "text": "Sind 10 Monate Jugendstrafe zu erwarten, klagt die StA also beim Jugendrichter an."
+                              },
+                              {
+                                 "text": "Bei der Anklage zählt die Prognose der Staatsanwaltschaft."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "frage": "Geht es um die Anklage (§ 39 I) oder um das Urteil (§ 39 II)?",
+                           "id": "juj-s9-A2b-w1-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Die StA schätzt ein, welche Sanktion zu erwarten ist."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Bei erwarteter Jugendstrafe ist der Jugendrichter nicht zuständig."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Jugendstrafe bis zu einem Jahr ist möglich."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Erst in der Verhandlung zeigt sich, dass Jugendstrafe nötig ist."
+                              }
+                           ],
+                           "kategorien": [
+                              "Anklage, § 39 I",
+                              "Urteil, § 39 II"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "Weil er bei Jugendstrafe immer zuständig ist.",
+                              "Weil die Eltern zustimmen.",
+                              "Weil das Jugendschöffengericht das nicht darf."
+                           ],
+                           "frage": "Warum darf der Jugendrichter im Urteil überhaupt Jugendstrafe bis zu einem Jahr verhängen?",
+                           "id": "juj-s9-A2b-w1-a3",
+                           "richtig": [
+                              "Weil man sonst bei neuen Erkenntnissen in der Verhandlung neu verhandeln müsste."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "fall": "Die Staatsanwaltschaft erwartet bei der 17-jährigen Svea nur Arbeitsstunden und klagt beim Jugendrichter an. In der Verhandlung kommt heraus, dass viel mehr dahintersteckt. Der Jugendrichter hält 9 Monate Jugendstrafe für nötig.",
+                           "frage": "Darf er sie verhängen?",
+                           "id": "juj-s9-A2b-w1-a4",
+                           "kernpunkte": [
+                              "Anklage richtig beim Jugendrichter, § 39 I",
+                              "Strafgewalt nach § 39 II bis 1 Jahr",
+                              "9 Monate zulässig"
+                           ],
+                           "musterloesung": "Ja. Bei der Anklage war keine Jugendstrafe zu erwarten, deshalb war der Jugendrichter nach § 39 I JGG zuständig. Im Urteil darf er nach § 39 II JGG Jugendstrafe bis zu einem Jahr verhängen. 9 Monate liegen darunter.",
+                           "typ": "fall"
+                        },
+                        {
+                           "fall": "Die Staatsanwaltschaft rechnet beim vorbestraften 17-jährigen Kian mit 8 Monaten Jugendstrafe. Ein Fall des § 41 I JGG liegt nicht vor.",
+                           "frage": "Wo muss sie anklagen?",
+                           "id": "juj-s9-A2b-w1-a5",
+                           "kernpunkte": [
+                              "Jugendstrafe zu erwarten",
+                              "Jugendrichter nach § 39 I nicht zuständig",
+                              "Grenze von 1 Jahr gilt nur im Urteil, § 39 II",
+                              "Jugendschöffengericht, § 40 I"
+                           ],
+                           "musterloesung": "Beim Jugendschöffengericht (§ 40 I JGG). Der Jugendrichter ist nach § 39 I JGG nur zuständig, wenn lediglich Erziehungsmaßregeln oder Zuchtmittel zu erwarten sind. Hier ist Jugendstrafe zu erwarten, egal wie kurz. Dass der Jugendrichter bis zu einem Jahr verhängen dürfte, betrifft nur das Urteil (§ 39 II JGG).",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s9-A2b-w1",
+                     "merke": "Laut Dozent „scharf trennen“: **Anklage (§ 39 I):** Ist **irgendeine Jugendstrafe** zu erwarten, ist der Jugendrichter **raus**, egal wie kurz sie wäre. **Urteil (§ 39 II):** Zeigt sich **erst in der Verhandlung**, dass Jugendstrafe nötig ist, darf er sie **bis 1 Jahr** verhängen.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "§ 39 I gegen § 39 II"
                   }
                ]
             },
@@ -548,7 +1038,10 @@
                "id": "juj-s9-A-mix1",
                "mix": [
                   "juj-s9-A1",
-                  "juj-s9-A2"
+                  "juj-s9-A1b",
+                  "juj-s9-A1c",
+                  "juj-s9-A2",
+                  "juj-s9-A2b"
                ],
                "titel": "🔀 Gemischt: Jugendgerichte"
             }
@@ -614,14 +1107,25 @@
                               "Wahl für 5 Jahre"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Jugendschöffengericht",
+                              "das Jugendschöffengericht",
+                              "Schöffengericht"
+                           ],
+                           "frage": "Welches Jugendgericht ist meist zuständig, wenn Jugendstrafe zu erwarten ist?",
+                           "id": "juj-s9-B1-w1-a4",
+                           "musterloesung": "Das Jugendschöffengericht (§ 40 I JGG).",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s9-B1-w1",
-                     "merke": "**Sachlich zuständig (§ 40 I)**, wenn **weder Jugendrichter noch Jugendkammer** zuständig sind (v. a. wenn **Jugendstrafe** zu erwarten ist) – **negative Abgrenzung → Allgemeinzuständigkeit**. **Strafgewalt: unbeschränkt** (Jugendstrafe bis 10/15 J., SV, psych. Krankenhaus; § 24 II GVG gilt nicht). **Besetzung (§ 33a I):** **1 Jugendrichter + 2 Jugendschöffen**. **Jugendschöffen** werden für **5 Jahre** gewählt (§ 35): gleich viele **Männer und Frauen**, **erzieherisch befähigt**, aus allen Bevölkerungsgruppen. Kein erweitertes Schöffengericht; Vorlage an die Jugendkammer möglich (§§ 40 II, 41 I Nr. 2).",
+                     "merke": "Das **Jugendschöffengericht** ist zuständig, wenn **weder Jugendkammer noch Jugendrichter** zuständig sind (**§ 40 I JGG**, Auffangzuständigkeit), vor allem wenn **Jugendstrafe** zu erwarten ist. Besetzung: **1 Jugendrichter + 2 Jugendschöffen** (Laien, erzieherisch befähigt, möglichst ein Mann und eine Frau). Strafgewalt: **unbeschränkt**.",
                      "seiten": [
                         11
                      ],
-                     "titel": "Jugendschöffengericht §§ 33a, 40"
+                     "titel": "Jugendschöffengericht"
                   },
                   {
                      "aufgaben": [
@@ -679,20 +1183,50 @@
                               "nur für Berufungen gegen Urteile des Jugendrichters"
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "frage": "Wer entscheidet über die Berufung?",
+                           "id": "juj-s9-B1-w2-a4",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "gegen ein Urteil des Jugendrichters"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "gegen ein Urteil des Jugendschöffengerichts"
+                              }
+                           ],
+                           "kategorien": [
+                              "kleine Jugendkammer",
+                              "große Jugendkammer"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "große Jugendkammer",
+                              "die große Jugendkammer",
+                              "grosse Jugendkammer"
+                           ],
+                           "frage": "Wer entscheidet über die Berufung gegen ein Urteil des Jugendschöffengerichts?",
+                           "id": "juj-s9-B1-w2-a5",
+                           "musterloesung": "Die große Jugendkammer.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s9-B1-w2",
-                     "merke": "**Zuständig (§ 41)** u. a. für **Schwurgerichtssachen** (vorsätzliche Tötungsdelikte, § 74 II GVG), **Vorlage durch das Jugendschöffengericht** (Nr. 2), bestimmte **schwerste Delikte**, bei denen **> 5 J. Jugendstrafe, SV oder psych. Krankenhaus** möglich ist (Nr. 5), sowie **Berufungen** gegen Urteile von Jugendrichter/Jugendschöffengericht (§ 41 II). **Strafgewalt: unbeschränkt.** **Besetzung (§ 33b):** **kleine Jugendkammer** = 1 Jugendrichter + 2 Schöffen, **nur für Berufungen gegen Urteile des Jugendrichters**; **große Jugendkammer** = grds. **3 Berufsrichter + 2 Schöffen** (oft reduziert auf 2 + 2, außer u. a. bei Schwurgerichtssachen, hoher Strafe, SV).",
+                     "merke": "Die **große Jugendkammer** ist zuständig in den Fällen des **§ 41 I JGG**: **vorsätzliche Tötung**, schwerste Taten mit **über 5 Jahren** Erwartung, besonders umfangreiche Sachen; dazu **Berufungen** gegen das Jugendschöffengericht. Die **kleine Jugendkammer** entscheidet **nur** über Berufungen gegen den **Jugendrichter**.",
                      "seiten": [
                         10
                      ],
-                     "titel": "Jugendkammer §§ 33b, 41"
+                     "titel": "Jugendkammer"
                   }
                ]
             },
             {
                "id": "juj-s9-B2",
-               "titel": "Örtliche und sachliche Zuständigkeit",
+               "titel": "Wo wird angeklagt?",
                "wissen": [
                   {
                      "aufgaben": [
@@ -756,10 +1290,22 @@
                               "Ergreifungsort"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Ort des Vollstreckungsleiters",
+                              "Vollstreckungsleiter",
+                              "am Ort des Vollstreckungsleiters",
+                              "beim Vollstreckungsleiter"
+                           ],
+                           "frage": "An welchem Ort wird ein Jugendlicher angeklagt, der noch eine Jugendstrafe verbüßt?",
+                           "id": "juj-s9-B2-w1-a5",
+                           "musterloesung": "Am Ort des Vollstreckungsleiters (§ 42 I Nr. 3 JGG).",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s9-B2-w1",
-                     "merke": "Vor Anklage klärt die StA: **Wo** (örtliche) und **welches Gericht** (sachliche Zuständigkeit). **Örtlich:** grds. **allgemeine Vorschriften** (§ 42 I 1. HS i. V. m. §§ 7 ff. StPO: **Tatort, Wohnsitz, Ergreifungsort**). Das JGG ergänzt für Jugendliche **3 zusätzliche Gerichtsstände** (§ 42 I 2. HS): **Nr. 1** Ort des für familienrechtliche Erziehungsaufgaben zuständigen **Familiengerichts**; **Nr. 2** (auch kurzzeitiger) **freiwilliger Aufenthaltsort** bei Anklage; **Nr. 3** Ort des **Vollstreckungsleiters** bei vollzogener Jugendstrafe. **Reihenfolge:** ggf. **Nr. 3, dann Nr. 1, dann Nr. 2**. **Sachlich:** richtet sich nach **Art und Schwere der zu erwartenden Sanktion**.",
+                     "merke": "Nach der StPO: **Tatort, Wohnsitz, Ergreifungsort**. § 42 I JGG fügt drei Orte hinzu. Reihenfolge: **Nr. 3** (Vollstreckungsleiter, solange Jugendstrafe noch nicht verbüßt ist), dann **Nr. 1** (**Familiengericht**, meist Wohnort), dann **Nr. 2** (freiwilliger Aufenthaltsort).",
                      "seiten": [
                         7
                      ],
@@ -768,35 +1314,18 @@
                   {
                      "aufgaben": [
                         {
-                           "erklaerung": "Die Prozentwerte stammen aus einem Balkendiagramm; die Zuordnung der Zahlen zu Jugend- und allgemeinem Strafrecht ist aus dem Folientext erschlossen.",
-                           "falsch": [
-                              "vor das Jugendschöffengericht (ca. 80 %)",
-                              "vor die Jugendkammer (ca. 50 %)",
-                              "vor das OLG",
-                              "vor den BGH"
-                           ],
-                           "fragen": [
-                              "Vor welches Gericht kommen die meisten Anklagen nach Jugendstrafrecht?"
-                           ],
-                           "id": "juj-s9-B2-w2-a1",
-                           "pruefen": true,
-                           "richtig": [
-                              "vor den Jugendrichter (ca. 80 %)"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "erklaerung": "Die Folie stellt nur die Frage; die Lösung ist selbst erarbeitet (Jugendrichter, ggf. Jugendschöffengericht bei Schwere der Schuld). Bitte mit der Besprechung in der Vorlesung abgleichen.",
-                           "fall": "Der fleißige, sozial gut integrierte 17-jährige Auszubildende A erfasst abends an einer unübersichtlichen Kreuzung beim Linksabbiegen aus Unachtsamkeit und Überforderung den Fußgänger F tödlich. A hatte keine Fahrerlaubnis und wollte seine Freundin beeindrucken.",
-                           "frage": "Vor welchem Gericht wird die StA Anklage erheben?",
+                           "erklaerung": "Die Folie stellt nur die Frage. Die Lösung ist ein Vorschlag aus dem Lernzettel und vom Dozenten noch nicht bestätigt; er wollte sie in der nächsten Sitzung besprechen.",
+                           "fall": "Der fleißige, sozial gut integrierte 17-jährige Auszubildende A erfasst abends beim Linksabbiegen aus Unachtsamkeit und Überforderung den Fußgänger F tödlich. A hatte keine Fahrerlaubnis und wollte seine Freundin beeindrucken.",
+                           "frage": "Vor welchem Gericht wird die Staatsanwaltschaft sachlich Anklage erheben?",
                            "id": "juj-s9-B2-w2-a2",
                            "kernpunkte": [
-                              "Jugendlicher (17) → Jugendgericht (§§ 1, 33 JGG)",
-                              "fahrlässige Tötung (§ 222 StGB) + Fahren ohne Fahrerlaubnis (§ 21 StVG): keine Schwurgerichtssache → nicht Jugendkammer",
-                              "sozial integriert, Unachtsamkeit → eher Erziehungsmaßregeln/Zuchtmittel als Jugendstrafe",
-                              "daher Jugendrichter (§ 39 JGG); bei erwarteter Jugendstrafe: Jugendschöffengericht (§ 40)"
+                              "kein Fall des § 41 I, nur fahrlässig",
+                              "Jugendstrafe zu erwarten? § 17 II",
+                              "keine schädlichen Neigungen",
+                              "Schwere der Schuld begründet bejaht oder verneint",
+                              "Jugendrichter § 39 I oder mit Begründung Jugendschöffengericht § 40 I"
                            ],
-                           "musterloesung": "A ist Jugendlicher, also ist ein Jugendgericht zuständig. Fahrlässige Tötung (§ 222 StGB) ist keine Schwurgerichtssache, die Jugendkammer scheidet daher aus. Maßgeblich ist die zu erwartende Sanktion: A ist sozial gut integriert und handelte aus Unachtsamkeit; schädliche Neigungen sind nicht erkennbar. Zu erwarten sind daher Erziehungsmaßregeln oder Zuchtmittel – die StA wird beim Jugendrichter anklagen (§ 39 JGG). Hielte sie wegen der Schwere der Schuld (Tod eines Menschen) eine Jugendstrafe für möglich, wäre das Jugendschöffengericht zuständig (§ 40).",
+                           "musterloesung": "A ist Jugendlicher, also ist ein Jugendgericht zuständig. Ein Fall des § 41 I JGG liegt nicht vor, denn die Tötung war fahrlässig und nicht vorsätzlich. Entscheidend ist, ob Jugendstrafe zu erwarten ist (§ 17 II JGG). Schädliche Neigungen sind bei dem gut integrierten A nicht erkennbar. Die Folge ist zwar sehr schwer, die persönliche Schuld bei Unachtsamkeit aber geringer. Zu erwarten sind daher eher Erziehungsmaßregeln oder Zuchtmittel: Jugendrichter (§ 39 I JGG). Wer wegen des bewussten Fahrens ohne Fahrerlaubnis und der Todesfolge die Schwere der Schuld bejaht, kommt mit guter Begründung zum Jugendschöffengericht (§ 40 I JGG).",
                            "pruefen": true,
                            "typ": "fall"
                         },
@@ -815,14 +1344,247 @@
                               "Weil Schwurgerichtssachen vorsätzliche Tötungsdelikte sind, nicht fahrlässige."
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "ob Jugendstrafe zu erwarten ist",
+                              "Jugendstrafe zu erwarten",
+                              "Jugendstrafe",
+                              "zu erwartende Sanktion",
+                              "zu erwartende Strafe",
+                              "Sanktionsprognose",
+                              "die zu erwartende Sanktion"
+                           ],
+                           "frage": "Worauf kommt es nach dem Ausschluss der Jugendkammer an, um zwischen Jugendrichter und Jugendschöffengericht zu entscheiden?",
+                           "id": "juj-s9-B2-w2-a4",
+                           "musterloesung": "Darauf, ob Jugendstrafe zu erwarten ist.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s9-B2-w2-a5",
+                           "luecken": [
+                              [
+                                 "vorsätzlicher",
+                                 "vorsätzliche"
+                              ],
+                              [
+                                 "fahrlässiger",
+                                 "fahrlässige"
+                              ]
+                           ],
+                           "text": "Die Jugendkammer ist als Schwurgericht nur bei {} Tötung zuständig, nicht bei {} Tötung.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s9-B2-w2",
-                     "merke": "**Praxis (2025):** Die meisten Anklagen nach Jugendstrafrecht gehen an den **Jugendrichter (ca. 80 %)**, rund 18 % ans Jugendschöffengericht, nur ca. 1,6 % an die Jugendkammer. **Fall (Folie):** Der gut integrierte 17-jährige Azubi A tötet ohne Fahrerlaubnis aus Unachtsamkeit beim Linksabbiegen einen Fußgänger. → **Fahrlässige Tötung** ist **keine Schwurgerichtssache**; bei einem sozial integrierten Ersttäter sind eher **Erziehungsmaßregeln/Zuchtmittel** zu erwarten → Anklage beim **Jugendrichter (§ 39)**.",
+                     "merke": "Ein gut integrierter 17-Jähriger ohne Fahrerlaubnis tötet aus Unachtsamkeit einen Fußgänger. **Keine Jugendkammer**: Die Tötung ist **fahrlässig**, nicht vorsätzlich. Dann zählt: **Ist Jugendstrafe zu erwarten?** Wer das verneint, kommt zum **Jugendrichter**, wer die Schwere der Schuld bejaht, zum **Jugendschöffengericht**. Wichtig ist die **Begründung**.",
+                     "quelleNr": 1,
                      "seiten": [
-                        13
+                        5
                      ],
-                     "titel": "Praxis und Fall"
+                     "titel": "Fall: Der tödliche Unfall"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "weil es für die Zeugen bequemer ist",
+                              "weil dort mildere Strafen gelten",
+                              "weil der Tatort nie ein Gerichtsstand ist"
+                           ],
+                           "frage": "Warum wird ein Jugendlicher meist an seinem Wohnort und nicht am Tatort angeklagt?",
+                           "id": "juj-s9-B2-w3-a1",
+                           "richtig": [
+                              "wegen der Nähe zu seinem persönlichen Umfeld"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Ordne dem Gerichtsstand seinen Grund zu.",
+                           "id": "juj-s9-B2-w3-a2",
+                           "paare": [
+                              {
+                                 "links": "Ort des Vollstreckungsleiters",
+                                 "rechts": "keine Gefangenentransporte quer durchs Land"
+                              },
+                              {
+                                 "links": "Ort des Familiengerichts",
+                                 "rechts": "Nähe zum persönlichen Umfeld"
+                              },
+                              {
+                                 "links": "freiwilliger Aufenthaltsort",
+                                 "rechts": "der Jugendliche lebt gerade woanders, z. B. in einer Pflegefamilie"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Nähe zum Umfeld",
+                              "Umfeld des Jugendlichen",
+                              "das Umfeld",
+                              "Nähe zum Umfeld des Jugendlichen",
+                              "die Nähe zum Umfeld",
+                              "Umfeld",
+                              "Erziehung"
+                           ],
+                           "frage": "Was geht bei der Wahl des Gerichtsorts vor: die Nähe zum Umfeld des Jugendlichen oder der kurze Weg der Zeugen?",
+                           "id": "juj-s9-B2-w3-a3",
+                           "musterloesung": "Die Nähe zum Umfeld des Jugendlichen.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "fall": "Elif (16) wohnt bei ihren Eltern in Bremen. Auf einer Klassenfahrt in München stiehlt sie in einem Kaufhaus. Alle Zeugen wohnen in München.",
+                           "frage": "An welchem Ort sollte angeklagt werden?",
+                           "id": "juj-s9-B2-w3-a4",
+                           "kernpunkte": [
+                              "Tatort München nach StPO möglich",
+                              "§ 42 I Nr. 1 JGG: Ort des Familiengerichts",
+                              "§ 42 II: Vorrang",
+                              "Bremen",
+                              "Nähe zum Umfeld wichtiger als Weg der Zeugen"
+                           ],
+                           "musterloesung": "Nach der StPO käme München als Tatort in Betracht. Nach § 42 I Nr. 1, II JGG geht aber der Ort des zuständigen Familiengerichts vor, hier Bremen. Grund ist die Nähe zum persönlichen Umfeld. Dass die Zeugen weit fahren müssen, ändert daran nichts.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s9-B2-w3-a5",
+                           "luecken": [
+                              [
+                                 "Familiengerichts",
+                                 "Familiengericht"
+                              ],
+                              [
+                                 "Umfeld",
+                                 "persönlichen Umfeld",
+                                 "sozialen Umfeld",
+                                 "Wohnort"
+                              ]
+                           ],
+                           "text": "Der Ort des {} geht meist dem Tatort vor, weil die Nähe zum {} des Jugendlichen zählt.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "juj-s9-B2-w3",
+                     "merke": "Das Gericht am Ort des **Familiengerichts** geht meist dem Tatort vor, weil die **Nähe zum persönlichen Umfeld** zählt; es kennt die Person vielleicht schon. **Opfer und Zeugen** müssen dafür notfalls **weit fahren**: Erziehung geht vor Bequemlichkeit.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        3
+                     ],
+                     "titel": "Erziehung vor Bequemlichkeit"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s9-B3",
+               "titel": "Welches Gericht? Prüfung in drei Schritten",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "elemente": [
+                              "Liegt ein Fall des § 41 I JGG vor?",
+                              "Ist Jugendstrafe zu erwarten?",
+                              "Sonst: Jugendrichter nach § 39 I JGG"
+                           ],
+                           "frage": "In welcher Reihenfolge prüfst du die sachliche Zuständigkeit?",
+                           "id": "juj-s9-B3-w1-a1",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "frage": "Vor welchem Gericht wird angeklagt?",
+                           "id": "juj-s9-B3-w1-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "erster Ladendiebstahl, Arbeitsstunden zu erwarten"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "ein Schlag ins Gesicht, Arrest zu erwarten"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "viele Einbrüche, 7 Monate Jugendstrafe zu erwarten"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "schwere Serientaten, 2 Jahre Jugendstrafe zu erwarten"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "versuchter Mord"
+                              }
+                           ],
+                           "kategorien": [
+                              "Jugendrichter",
+                              "Jugendschöffengericht",
+                              "große Jugendkammer"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Ergänze das zuständige Gericht.",
+                           "id": "juj-s9-B3-w1-a3",
+                           "kopf": [
+                              "Was ist zu erwarten?",
+                              "Gericht"
+                           ],
+                           "typ": "tabelle",
+                           "zeigen": 3,
+                           "zeilen": [
+                              [
+                                 "nur Erziehungsmaßregeln oder Zuchtmittel",
+                                 {
+                                    "akzeptiert": [
+                                       "Jugendrichter"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "Jugendstrafe, kein Fall des § 41 I",
+                                 {
+                                    "akzeptiert": [
+                                       "Jugendschöffengericht"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "vorsätzliche Tötung angeklagt",
+                                 {
+                                    "akzeptiert": [
+                                       "große Jugendkammer",
+                                       "Jugendkammer",
+                                       "grosse Jugendkammer"
+                                    ]
+                                 }
+                              ]
+                           ]
+                        },
+                        {
+                           "fall": "Hannes (15) wohnt bei seiner Mutter in Kiel. In Hamburg schlägt er im Streit einen anderen Jugendlichen einmal ins Gesicht. Er ist bisher nie aufgefallen.",
+                           "frage": "Wo und vor welchem Gericht wird angeklagt?",
+                           "id": "juj-s9-B3-w1-a4",
+                           "kernpunkte": [
+                              "Hannes ist Jugendlicher: Jugendgericht",
+                              "örtlich § 42 I Nr. 1, II: Kiel",
+                              "kein Fall des § 41 I",
+                              "keine Jugendstrafe zu erwarten",
+                              "Jugendrichter am Amtsgericht Kiel, § 39 I"
+                           ],
+                           "musterloesung": "Örtlich wäre nach der StPO Hamburg als Tatort möglich. Nach § 42 I Nr. 1, II JGG geht der Ort des Familiengerichts vor, hier Kiel. Sachlich liegt kein Fall des § 41 I JGG vor. Für einen einzelnen Schlag ist bei ihm keine Jugendstrafe zu erwarten, also ist der Jugendrichter zuständig (§ 39 I JGG). Ergebnis: Jugendrichter am Amtsgericht Kiel.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s9-B3-w1",
+                     "merke": "**1. Fall des § 41 I JGG?** Dann **große Jugendkammer**. **2.** Sonst: Ist **Jugendstrafe zu erwarten**? Dann **Jugendschöffengericht** (§ 40 I). **3.** Sind nur **Erziehungsmaßregeln oder Zuchtmittel** zu erwarten? Dann **Jugendrichter** (§ 39 I).",
+                     "quelleNr": 1,
+                     "seiten": [
+                        3
+                     ],
+                     "titel": "Das Prüfschema"
                   }
                ]
             },
@@ -830,12 +1592,13 @@
                "id": "juj-s9-B-mix1",
                "mix": [
                   "juj-s9-B1",
-                  "juj-s9-B2"
+                  "juj-s9-B2",
+                  "juj-s9-B3"
                ],
                "titel": "🔀 Gemischt: Gerichte und Zuständigkeit"
             }
          ],
-         "titel": "Schöffengericht, Jugendkammer, Zuständigkeit"
+         "titel": "Das richtige Gericht finden"
       }
    ]
 }

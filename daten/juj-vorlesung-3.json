@@ -124,65 +124,6 @@
             ]
          },
          {
-            "akzeptiert": [
-               "kleine Erwachsene"
-            ],
-            "frage": "Wie nennt die Vorlesung Kinder in der vorindustriellen Zeit?",
-            "id": "juj-s3-pk5",
-            "musterloesung": "„Kleine Erwachsene“.",
-            "typ": "begriff",
-            "wissen": [
-               "juj-s3-B1-w1"
-            ]
-         },
-         {
-            "falsch": [
-               "in der Schule",
-               "im Studium",
-               "in Lehrwerkstätten des Staates"
-            ],
-            "frage": "Wie lernten Kinder in der vorindustriellen Zeit ihre Tätigkeiten?",
-            "id": "juj-s3-pk6",
-            "richtig": [
-               "durch Nachahmen und Hineinwachsen in die Produktion"
-            ],
-            "typ": "single",
-            "wissen": [
-               "juj-s3-B1-w1"
-            ]
-         },
-         {
-            "frage": "Bürgerliche Jugend oder Arbeiterjugend?",
-            "id": "juj-s3-pk7",
-            "items": [
-               {
-                  "kategorie": "bürgerliche Jugend",
-                  "text": "Jugend etwa 14.–25. Lj."
-               },
-               {
-                  "kategorie": "bürgerliche Jugend",
-                  "text": "Studium"
-               },
-               {
-                  "kategorie": "Arbeiterjugend",
-                  "text": "Jugend etwa 12.–16. Lj."
-               },
-               {
-                  "kategorie": "Arbeiterjugend",
-                  "text": "Kinderarbeit"
-               }
-            ],
-            "kategorien": [
-               "bürgerliche Jugend",
-               "Arbeiterjugend"
-            ],
-            "typ": "beispiel",
-            "wissen": [
-               "juj-s3-B2-w1",
-               "juj-s3-B2-w2"
-            ]
-         },
-         {
             "falsch": [
                "im Proletariat",
                "im Mittelalter",
@@ -199,40 +140,6 @@
             ]
          },
          {
-            "frage": "Fülle die Lücken.",
-            "id": "juj-s3-pk9",
-            "luecken": [
-               [
-                  "Problemfall",
-                  "Problem"
-               ],
-               [
-                  "Straftäter",
-                  "Straftaeter"
-               ]
-            ],
-            "text": "Ende des 19. Jh. galt der Jugendliche zunächst als sozialer {} oder junger {}.",
-            "typ": "lueckentext",
-            "wissen": [
-               "juj-s3-B3-w1"
-            ]
-         },
-         {
-            "elemente": [
-               "kleine Erwachsene",
-               "Jugend als soziales Problem",
-               "neutrale Verwendung in der Jugendfürsorge",
-               "Homogenisierung durch Verschulung"
-            ],
-            "frage": "Bringe in die zeitliche Reihenfolge.",
-            "id": "juj-s3-pk10",
-            "typ": "reihenfolge",
-            "wissen": [
-               "juj-s3-B3-w1",
-               "juj-s3-B4-w1"
-            ]
-         },
-         {
             "akzeptiert": [
                "Post-Adoleszenz",
                "Postadoleszenz"
@@ -241,26 +148,6 @@
             "id": "juj-s3-pk11",
             "musterloesung": "Post-Adoleszenz.",
             "typ": "begriff",
-            "wissen": [
-               "juj-s3-B4-w1"
-            ]
-         },
-         {
-            "anzahlFalsch": 2,
-            "anzahlRichtig": 3,
-            "falsch": [
-               "Kinderarbeit ab 8 Jahren",
-               "feste ständische Einbindung"
-            ],
-            "frage": "Was kennzeichnet die Jugend in der modernen Wissensgesellschaft?",
-            "id": "juj-s3-pk12",
-            "richtig": [
-               "Bildungsexpansion auch für untere Schichten",
-               "Homogenisierung durch Verschulung",
-               "Jugend vom 14. bis 27. Lj.",
-               "Pluralisierung von Lebensstilen"
-            ],
-            "typ": "multi",
             "wissen": [
                "juj-s3-B4-w1"
             ]
@@ -282,22 +169,6 @@
                }
             ],
             "typ": "fehler",
-            "wissen": [
-               "juj-s3-B5-w1"
-            ]
-         },
-         {
-            "falsch": [
-               "nur die Rechtswissenschaft",
-               "nur die Medizin",
-               "keine"
-            ],
-            "frage": "Welche Wissenschaften entstanden laut Keyfacts mit der Kategorie Jugend?",
-            "id": "juj-s3-pk14",
-            "richtig": [
-               "u. a. Jugendpsychologie, Jugendsoziologie, Jugendkriminologie und Jugendkriminalrecht"
-            ],
-            "typ": "single",
             "wissen": [
                "juj-s3-B5-w1"
             ]
@@ -332,18 +203,282 @@
                "juj-s3-B2-w1",
                "juj-s3-B2-w2"
             ]
+         },
+         {
+            "frage": "Darf der Staat jugendliche Straftäter anders behandeln als erwachsene? Begründe mit dem Grundgesetz.",
+            "id": "juj-s3-pk17",
+            "kernpunkte": [
+               "Art. 3 I GG",
+               "nicht wesentlich gleich",
+               "Entwicklungs- und Sozialisationsprozess",
+               "Spontanbewährung"
+            ],
+            "musterloesung": "Ja. Art. 3 I GG verlangt nur, wesentlich Gleiches gleich zu behandeln. Junge und erwachsene Täter sind nicht wesentlich gleich: Junge Menschen sind noch in der Entwicklung und Sozialisation, und ihre Delinquenz endet meist von selbst. Diese sachlichen Gründe rechtfertigen ein eigenes Jugendstrafrecht.",
+            "typ": "offen",
+            "wissen": [
+               "juj-s3-C1-w1",
+               "juj-s3-C2-w1"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 2,
+            "falsch": [
+               "geringere Kosten",
+               "bessere Abschreckung anderer"
+            ],
+            "frage": "Welche Gründe tragen ein eigenes Strafrecht für junge Menschen?",
+            "id": "juj-s3-pk18",
+            "richtig": [
+               "Spontanbewährung",
+               "nicht abgeschlossene Entwicklung"
+            ],
+            "typ": "multi",
+            "wissen": [
+               "juj-s3-C2-w1"
+            ]
+         },
+         {
+            "frage": "Was ist „Jugend“ im Sinne der Vorlesung?",
+            "id": "juj-s3-pk19",
+            "kernpunkte": [
+               "Übergangsphase",
+               "zwischen Kindheit und Erwachsenenstatus",
+               "biologische, psychologische, soziale Entwicklung",
+               "strafrechtlich 14 bis 21"
+            ],
+            "musterloesung": "Jugend ist die eigenständige Übergangsphase zwischen dem Ende der Kindheit und dem vollen Erwachsenenstatus, mit biologischen, psychologischen und sozialen Entwicklungsprozessen. Im Strafrecht ist es die Zeit vom 14. bis zum 21. Geburtstag.",
+            "typ": "definition",
+            "wissen": [
+               "juj-s3-A1-w3"
+            ]
+         },
+         {
+            "falsch": [
+               "im BGB",
+               "im Jugendschutzgesetz",
+               "im Grundgesetz"
+            ],
+            "frage": "Wo gibt es die Altersgruppe der Heranwachsenden?",
+            "id": "juj-s3-pk20",
+            "richtig": [
+               "nur im Jugendstrafrecht"
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s3-A2-w2"
+            ]
+         },
+         {
+            "fall": "Ben (13), Cem (17) und Dana (20) brechen zusammen in einen Kiosk ein.",
+            "frage": "Welcher strafrechtlichen Altersgruppe gehören sie an, und was folgt daraus?",
+            "id": "juj-s3-pk21",
+            "kernpunkte": [
+               "Ben: Kind, § 19 StGB, schuldunfähig",
+               "Cem: Jugendlicher, JGG",
+               "Dana: Heranwachsende, § 105 JGG möglich"
+            ],
+            "musterloesung": "Ben ist Kind und schuldunfähig (§ 19 StGB), für ihn kommt nur die Jugendhilfe in Betracht. Cem ist Jugendlicher (14 bis 17), für ihn gilt das JGG (§ 1 II JGG). Dana ist Heranwachsende (18 bis 20), für sie kann Jugendstrafrecht gelten (§§ 1 II, 105 I JGG).",
+            "typ": "fall",
+            "wissen": [
+               "juj-s3-A2-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "Jugend ist rein biologisch festgelegt.",
+               "Jugend gibt es nur auf dem Papier.",
+               "Jugend wurde vom Gesetzgeber erfunden."
+            ],
+            "frage": "Was ist mit „Jugend ist eine soziale Konstruktion“ gemeint?",
+            "id": "juj-s3-pk22",
+            "richtig": [
+               "Die Gesellschaft hat sie als eigene Lebensphase hervorgebracht."
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s3-B5-w1"
+            ]
+         },
+         {
+            "frage": "Fülle die Lücken.",
+            "id": "juj-s3-pk23",
+            "luecken": [
+               [
+                  "19"
+               ],
+               [
+                  "schuldunfähig",
+                  "schuldunfaehig"
+               ]
+            ],
+            "text": "Kinder sind nach § {} StGB {}.",
+            "typ": "lueckentext",
+            "wissen": [
+               "juj-s3-A2-w1"
+            ]
          }
       ],
       "bestehenProzent": 50,
       "titel": "Probeklausur JuJ, Vorlesung 3"
    },
    "quelle": [
-      "JuJ/3. Vorlesung JuJ.pdf"
+      "JuJ/3. Vorlesung JuJ.pdf",
+      "JuJ/Lernzettel/Lernzettel_3_Entstehung_der_Kategorie_Jugend.pdf"
    ],
    "sprache": "de",
    "titel": "Die gesellschaftliche Entstehung der Kategorie „Jugend“",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-16",
    "welten": [
+      {
+         "farbe": 140,
+         "id": "juj-s3-C",
+         "level": [
+            {
+               "id": "juj-s3-C1",
+               "titel": "Dürfen junge Täter anders behandelt werden?",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Alle Menschen müssen immer dieselbe Strafe bekommen.",
+                              "Jugendliche dürfen nicht bestraft werden.",
+                              "Erwachsene müssen milder bestraft werden."
+                           ],
+                           "frage": "Was verlangt Art. 3 Abs. 1 GG?",
+                           "id": "juj-s3-C1-w1-a1",
+                           "richtig": [
+                              "Wesentlich Gleiches muss gleich behandelt werden."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s3-C1-w1-a2",
+                           "luecken": [
+                              [
+                                 "3"
+                              ],
+                              [
+                                 "gleich"
+                              ],
+                              [
+                                 "Grund"
+                              ]
+                           ],
+                           "text": "Nach Art. {} Abs. 1 GG ist wesentlich Gleiches {} zu behandeln. Eine Ungleichbehandlung braucht einen sachlichen {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "nicht wesentlich gleich",
+                              "nicht gleich",
+                              "weil sie nicht gleich sind",
+                              "sachlicher Grund",
+                              "es gibt einen sachlichen Grund",
+                              "sachliche Gründe",
+                              "weil beide Gruppen nicht gleich sind"
+                           ],
+                           "frage": "Warum verstößt das Jugendstrafrecht nicht gegen Art. 3 Abs. 1 GG?",
+                           "id": "juj-s3-C1-w1-a3",
+                           "musterloesung": "Weil junge und erwachsene Täter nicht wesentlich gleich sind; es gibt sachliche Gründe für die andere Behandlung.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s3-C1-w1",
+                     "merke": "**Art. 3 I GG** verlangt, **wesentlich Gleiches gleich** zu behandeln. Das Jugendstrafrecht behandelt junge Täter anders als Erwachsene. Das ist nur erlaubt, weil beide Gruppen **nicht wesentlich gleich** sind, es also einen **sachlichen Grund** gibt.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        1
+                     ],
+                     "titel": "Art. 3 Abs. 1 GG"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s3-C2",
+               "titel": "Zwei Gründe für ein eigenes Strafrecht",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "Sie begehen keine schweren Straftaten.",
+                              "Sie haben weniger Geld für Geldstrafen."
+                           ],
+                           "frage": "Welche Gründe rechtfertigen es, junge Täter anders zu behandeln als Erwachsene?",
+                           "id": "juj-s3-C2-w1-a1",
+                           "richtig": [
+                              "Ihre Delinquenz endet meist von selbst.",
+                              "Ihre Entwicklung ist noch nicht abgeschlossen."
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "falsch": [
+                              "Sie begehen keine Bagatelldelikte.",
+                              "Bei ihnen gilt Art. 3 GG nicht.",
+                              "Sie werden nie rückfällig."
+                           ],
+                           "frage": "Warum lässt sich das Argument der Spontanbewährung nicht auf Erwachsene übertragen?",
+                           "id": "juj-s3-C2-w1-a2",
+                           "richtig": [
+                              "Bei ihnen ist kein entwicklungstypischer Rückgang mehr zu erwarten."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Verstößt ein eigenes Strafrecht für junge Menschen gegen Art. 3 Abs. 1 GG?",
+                           "id": "juj-s3-C2-w1-a3",
+                           "kernpunkte": [
+                              "wesentlich Gleiches gleich behandeln",
+                              "Gruppen nicht wesentlich gleich",
+                              "Entwicklungsprozess läuft noch",
+                              "Spontanbewährung",
+                              "Ergebnis: vereinbar mit Art. 3 I GG"
+                           ],
+                           "musterloesung": "Nein. Art. 3 I GG verlangt, wesentlich Gleiches gleich zu behandeln. Junge und erwachsene Täter sind aber nicht wesentlich gleich: Junge Menschen sind noch im Entwicklungs- und Sozialisationsprozess, und ihre Delinquenz endet meist von selbst (Spontanbewährung), was bei Erwachsenen nicht mehr zu erwarten ist. Die andere Behandlung hat also sachliche Gründe.",
+                           "typ": "offen"
+                        },
+                        {
+                           "fall": "Der 45-jährige Herr K. wird wegen Ladendiebstahls zu einer Geldstrafe verurteilt. Die 15-jährige Nele bekommt für die gleiche Tat nur Arbeitsstunden. Herr K. findet das ungerecht und beruft sich auf das Grundgesetz.",
+                           "frage": "Hat er recht?",
+                           "id": "juj-s3-C2-w1-a4",
+                           "kernpunkte": [
+                              "Art. 3 I GG",
+                              "nur wesentlich Gleiches gleich",
+                              "Nele noch in Entwicklung",
+                              "Spontanbewährung",
+                              "kein Verstoß"
+                           ],
+                           "musterloesung": "Nein. Art. 3 I GG verlangt nur, wesentlich Gleiches gleich zu behandeln. Nele ist noch in der Entwicklung, und bei ihr ist zu erwarten, dass sie von selbst aufhört. Bei Herrn K. ist das nicht mehr der Fall. Beide sind nicht wesentlich gleich, deshalb darf auf dieselbe Tat verschieden reagiert werden.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s3-C2-w1",
+                     "merke": "Zwei Gründe rechtfertigen ein eigenes Jugendstrafrecht: **1. Spontanbewährung:** Bei Jugendlichen endet die Delinquenz meist von selbst, bei Erwachsenen ist das **nicht mehr zu erwarten**. **2. Entwicklungsprozess:** Junge Menschen sind **keine „kleinen Erwachsenen“**, ihre Sozialisation läuft noch.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        1
+                     ],
+                     "titel": "Spontanbewährung und Entwicklung"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s3-C-mix1",
+               "mix": [
+                  "juj-s3-C1",
+                  "juj-s3-C2"
+               ],
+               "titel": "🔀 Gemischt: Gleichbehandlung und Sonderrecht"
+            }
+         ],
+         "titel": "Gleichbehandlung und Sonderrecht"
+      },
       {
          "farbe": 30,
          "id": "juj-s3-A",
@@ -399,6 +534,16 @@
                            "id": "juj-s3-A1-w1-a3",
                            "musterloesung": "Adoleszenz.",
                            "typ": "begriff"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Pubertät",
+                              "Pubertaet"
+                           ],
+                           "frage": "Wie heißt die Jugendphase in der Biologie?",
+                           "id": "juj-s3-A1-w1-a4",
+                           "musterloesung": "Pubertät.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s3-A1-w1",
@@ -457,6 +602,24 @@
                            "id": "juj-s3-A1-w2-a3",
                            "musterloesung": "Die Rechtssicherheit.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s3-A1-w2-a4",
+                           "segmente": [
+                              {
+                                 "text": "Psychologie und Soziologie bestimmen Jugend ohne starre Altersgrenzen."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Das Recht braucht **feste Altersgrenzen**, damit **Rechtssicherheit** besteht.",
+                                 "text": "Auch das Recht kommt ohne feste Altersgrenzen aus."
+                              },
+                              {
+                                 "text": "Entwicklung endet nicht an einem bestimmten Geburtstag."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "juj-s3-A1-w2",
@@ -465,6 +628,60 @@
                         4
                      ],
                      "titel": "Das Recht braucht feste Grenzen"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s3-A1-w3-a1",
+                           "luecken": [
+                              [
+                                 "Übergangsphase",
+                                 "Phase",
+                                 "Uebergangsphase"
+                              ],
+                              [
+                                 "Erwachsenenstatus",
+                                 "Erwachsensein",
+                                 "Erwachsenenalter"
+                              ]
+                           ],
+                           "text": "Jugend ist die eigenständige {} zwischen dem Ende der Kindheit und dem vollen {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "falsch": [
+                              "vom 12. bis zum 18. Geburtstag",
+                              "vom 14. bis zum 18. Geburtstag",
+                              "vom 10. bis zum 25. Geburtstag"
+                           ],
+                           "frage": "Welcher Zeitraum zählt im Strafrecht insgesamt zur Jugend, einschließlich der Heranwachsenden?",
+                           "id": "juj-s3-A1-w3-a2",
+                           "richtig": [
+                              "vom 14. bis zum 21. Geburtstag"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Definiere den Begriff „Jugend“.",
+                           "id": "juj-s3-A1-w3-a3",
+                           "kernpunkte": [
+                              "eigenständige Übergangsphase",
+                              "zwischen Kindheit und Erwachsenenstatus",
+                              "biologische, psychologische und soziale Entwicklung",
+                              "im Strafrecht 14 bis 21"
+                           ],
+                           "musterloesung": "Jugend ist die eigenständige Übergangsphase zwischen dem Ende der Kindheit und dem vollen Erwachsenenstatus, in der biologische, psychologische und soziale Entwicklungsprozesse durchlaufen werden. Im Strafrecht ist das die Zeit zwischen dem 14. und dem 21. Geburtstag.",
+                           "typ": "definition"
+                        }
+                     ],
+                     "id": "juj-s3-A1-w3",
+                     "merke": "**Jugend** ist die **eigenständige Übergangsphase** zwischen dem **Ende der Kindheit** und dem **vollen Erwachsenenstatus**, in der **biologische, psychologische und soziale** Entwicklungsprozesse durchlaufen werden. Im Strafrecht ist das die Zeit vom **14. bis zum 21. Geburtstag**.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Definition Jugend"
                   }
                ]
             },
@@ -591,6 +808,26 @@
                            ],
                            "musterloesung": "Im Zivilrecht ist Lukas mit 19 volljährig (§ 2 BGB) und kann wirksam Verträge schließen. Im Strafrecht ist er dagegen Heranwachsender (18 bis unter 21, § 1 II JGG); auf ihn kann ggf. Jugendstrafrecht angewendet werden (§ 105 I JGG). Erwachsener im Strafrecht ist man erst ab 21.",
                            "typ": "fall"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s3-A2-w1-a5",
+                           "luecken": [
+                              [
+                                 "18",
+                                 "achtzehn"
+                              ],
+                              [
+                                 "21",
+                                 "einundzwanzig"
+                              ],
+                              [
+                                 "Heranwachsender",
+                                 "Heranwachsende"
+                              ]
+                           ],
+                           "text": "Jugendlicher ist, wer zur Tatzeit 14, aber noch nicht {} Jahre alt ist. Wer 18, aber noch nicht {} ist, heißt {}.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s3-A2-w1",
@@ -599,6 +836,58 @@
                         5
                      ],
                      "titel": "Kind, Jugendlicher, Heranwachsender, Erwachsener"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "nur im Zivilrecht",
+                              "in allen Rechtsgebieten",
+                              "nur im Arbeitsrecht"
+                           ],
+                           "frage": "In welchem Rechtsgebiet gibt es die Gruppe der Heranwachsenden?",
+                           "id": "juj-s3-A2-w2-a1",
+                           "richtig": [
+                              "nur im Jugendstrafrecht"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s3-A2-w2-a2",
+                           "luecken": [
+                              [
+                                 "18",
+                                 "achtzehn"
+                              ],
+                              [
+                                 "21",
+                                 "einundzwanzig"
+                              ]
+                           ],
+                           "text": "Volljährig ist man im Zivilrecht mit {} Jahren. Im Strafrecht ist man aber erst ab {} Jahren Erwachsener.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Die 19-jährige Amira unterschreibt einen viel zu teuren Handyvertrag und stiehlt am selben Tag eine Jacke.",
+                           "frage": "Hilft ihr in beiden Fällen, dass sie noch so jung ist?",
+                           "id": "juj-s3-A2-w2-a3",
+                           "kernpunkte": [
+                              "Zivilrecht: volljährig ab 18, voll verantwortlich",
+                              "Strafrecht: Heranwachsende",
+                              "Jugendstrafrecht möglich, § 105 JGG"
+                           ],
+                           "musterloesung": "Beim Vertrag nicht: Im Zivilrecht ist sie ab 18 volljährig und voll verantwortlich. Beim Diebstahl vielleicht: Im Strafrecht ist sie Heranwachsende (18 bis 20 Jahre), deshalb kann noch Jugendstrafrecht gelten (§ 105 JGG), z. B. wenn sie noch wie eine Jugendliche entwickelt ist.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s3-A2-w2",
+                     "merke": "Die Gruppe der **Heranwachsenden** gibt es **nur im Jugendstrafrecht**. Im **Zivilrecht** gilt: **bis 18 minderjährig**, danach voll erwachsen. Mit 19 ist man also für einen schlechten Vertrag voll verantwortlich, kann für eine Straftat aber noch nach **Jugendstrafrecht** behandelt werden.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Heranwachsende gibt es nur im Strafrecht"
                   }
                ]
             },
@@ -651,26 +940,37 @@
                            "typ": "single"
                         },
                         {
-                           "aussagen": [
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s3-B1-w1-a4",
+                           "segmente": [
                               {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "waren Kinder ab etwa 8–10 Jahren Arbeitskräfte."
+                                 "text": "Junge Menschen nahmen früh an allen Bereichen der Erwachsenenwelt teil."
                               },
                               {
-                                 "begruendung": "Nein, durch Nachahmen und Hineinwachsen in die Produktion.",
-                                 "richtig": false,
-                                 "text": "lernten Kinder ihre Tätigkeiten vor allem in der Schule."
+                                 "fehler": true,
+                                 "korrektur": "**Stand und Familie** gaben alles vor; Berufswahl und Identitätssuche gab es nicht.",
+                                 "text": "Ihre Jugend verbrachten sie mit Berufswahl und Identitätssuche."
                               },
                               {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "verließen viele früh das Elternhaus für eine Lehre in der Fremde."
+                                 "text": "Sie lernten durch Nachahmen."
                               }
                            ],
-                           "frage": "Richtig oder falsch? In der vorindustriellen Zeit …",
-                           "id": "juj-s3-B1-w1-a3",
-                           "typ": "richtigfalsch"
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Nachahmen",
+                              "Nachahmung",
+                              "durch Nachahmen",
+                              "Mitarbeiten",
+                              "Mithelfen",
+                              "Hineinwachsen",
+                              "Zuschauen"
+                           ],
+                           "frage": "Wie lernten junge Menschen in der vorindustriellen Zeit ihren Beruf?",
+                           "id": "juj-s3-B1-w1-a5",
+                           "musterloesung": "Durch Nachahmen und Mitarbeiten.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s3-B1-w1",
@@ -684,27 +984,10 @@
             },
             {
                "id": "juj-s3-B2",
-               "titel": "Industrialisierung",
+               "titel": "Industrialisierung: zwei Jugenden",
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "vom 14. bis 25. Lebensjahr",
-                              "vom 14. bis 27. Lebensjahr",
-                              "gar keine, sie galten als Erwachsene ab Geburt",
-                              "vom 18. bis 21. Lebensjahr"
-                           ],
-                           "fragen": [
-                              "Wie lang war die Jugendphase der Arbeiterkinder im 19. Jahrhundert?",
-                              "Welche Jugendphase hatten Proletarierkinder bis ins 20. Jahrhundert?"
-                           ],
-                           "id": "juj-s3-B2-w1-a1",
-                           "richtig": [
-                              "nur eingeschränkt, etwa vom 12. bis 16. Lebensjahr"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "falsch": [
                               "Studium",
@@ -736,10 +1019,52 @@
                            ],
                            "text": "Mit der Industrialisierung entstand durch funktionale Differenzierung und Arbeitsteilung ein Bedarf nach {}. Arbeiterkinder gingen aber spätestens mit 12/14 von der Schule in die {}.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Vorteil oder Nachteil der Arbeiterjugend?",
+                           "id": "juj-s3-B2-w1-a4",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "eigener Lohn"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "weniger Kontrolle durch die Eltern"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "keine weiterführende Bildung"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "kein sozialer Aufstieg"
+                              }
+                           ],
+                           "kategorien": [
+                              "Vorteil",
+                              "Nachteil"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Bildung",
+                              "weiterführende Bildung",
+                              "Schulbildung",
+                              "Studium",
+                              "Aufstieg",
+                              "Aufstiegschancen",
+                              "sozialer Aufstieg"
+                           ],
+                           "frage": "Was fehlte der Arbeiterjugend im Vergleich zur bürgerlichen Jugend vor allem?",
+                           "id": "juj-s3-B2-w1-a5",
+                           "musterloesung": "Weiterführende Bildung und damit die Chance auf Aufstieg.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s3-B2-w1",
-                     "merke": "**Industrialisierung (19. Jh.):** funktionale Differenzierung, Arbeitsteilung, „Explosion“ des Wissens → **Bedarf an Bildung**. Für die **Proletarier** gab es nur eine **eingeschränkte Jugendphase (ca. 12.–16. Lj.)**: Kinderarbeit, Unterlaufen der Schulpflicht, **von der Schule in die Fabrik**, früh unabhängig von elterlicher Kontrolle, frühe Heirat.",
+                     "merke": "Mit der **Industrialisierung** wuchs der Bedarf an **Bildung**. Arbeiterkinder hatten aber nur eine **kurze Jugend**: früh **von der Schule in die Fabrik**. Vorteil: **eigener Lohn** und frühe Selbstständigkeit. Nachteil: **keine Bildung, kein Aufstieg**.",
                      "seiten": [
                         8
                      ],
@@ -800,22 +1125,39 @@
                            "typ": "beispiel"
                         },
                         {
-                           "frage": "Fülle die Lücken.",
-                           "id": "juj-s3-B2-w2-a3",
-                           "luecken": [
-                              [
-                                 "14"
-                              ],
-                              [
-                                 "25"
-                              ]
+                           "akzeptiert": [
+                              "Abhängigkeit von den Eltern",
+                              "Abhängigkeit",
+                              "lange Abhängigkeit",
+                              "Abhängigkeit von Eltern",
+                              "Gehorsam",
+                              "Disziplin",
+                              "Askese"
                            ],
-                           "text": "Im Bildungsbürgertum dauerte die Jugend vom {}. bis zum Teil {}. Lebensjahr.",
-                           "typ": "lueckentext"
+                           "frage": "Nenne einen Nachteil der langen bürgerlichen Jugend.",
+                           "id": "juj-s3-B2-w2-a4",
+                           "musterloesung": "Die lange Abhängigkeit von den Eltern.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "früher eigener Lohn",
+                              "Arbeit in der Fabrik"
+                           ],
+                           "frage": "Was kennzeichnete die bürgerliche Jugend im 19. Jahrhundert?",
+                           "id": "juj-s3-B2-w2-a5",
+                           "richtig": [
+                              "weiterführende Bildung",
+                              "lange Abhängigkeit von den Eltern",
+                              "Chance auf sozialen Aufstieg"
+                           ],
+                           "typ": "multi"
                         }
                      ],
                      "id": "juj-s3-B2-w2",
-                     "merke": "Im **Unternehmertum und Bildungsbürgertum** erfolgte die **eigentliche „Geburt“ der Jugend**: **weiterführende Bildung (Studium)** zur Fortführung des sozialen und ökonomischen Status. Die Jugendphase dauerte **vom 14. bis z. T. 25. Lj.**, mit **langer Abhängigkeit von den Eltern**, **Askese** und **Sekundärtugenden**.",
+                     "merke": "Die eigentliche **„Geburt“ der Jugend** fand im **Unternehmer- und Bildungsbürgertum** statt, zunächst nur für **Jungen**: lange **Schulbildung, teils Studium**. Dafür waren sie **lange von den Eltern abhängig** und mussten fleißig und gehorsam sein.",
                      "seiten": [
                         9
                      ],
@@ -858,29 +1200,24 @@
                            "typ": "reihenfolge"
                         },
                         {
-                           "frage": "Fülle die Lücken.",
-                           "id": "juj-s3-B3-w1-a3",
-                           "luecken": [
-                              [
-                                 "19",
-                                 "neunzehnten"
-                              ],
-                              [
-                                 "20",
-                                 "zwanzigsten"
-                              ],
-                              [
-                                 "fürsorge",
-                                 "pflege",
-                                 "fuersorge"
-                              ]
+                           "akzeptiert": [
+                              "als Problem",
+                              "als Straftäter",
+                              "Jugendliche galten als Straftäter",
+                              "Problemfall",
+                              "negativ",
+                              "nur negativ",
+                              "als Verbrecher",
+                              "negatives Bild"
                            ],
-                           "text": "Jugend als eigene soziale Gruppe erscheint erstmals Ende des {}. Jahrhunderts; neutral verwendet wird der Begriff erst ab Anfang des {}. Jahrhunderts, vor allem in der Jugend{}.",
-                           "typ": "lueckentext"
+                           "frage": "In einem alten Bücherverzeichnis stand unter „Jugendliche“ nur „siehe Verbrecher“. Was zeigt das?",
+                           "id": "juj-s3-B3-w1-a4",
+                           "musterloesung": "Jugendliche wurden zunächst nur als Problem oder Straftäter wahrgenommen.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s3-B3-w1",
-                     "merke": "„**Jugend**“ als **eigene soziale Gruppe** erschien **erstmals Ende des 19. Jh.**, **zunächst nur als soziales Problem**: Der Jugendliche war ein **sozialer Problemfall oder junger Straftäter**. Eine **neutrale Verwendung** gab es erst **ab Anfang des 20. Jh.**, vor allem in der **Jugendfürsorge/-pflege**.",
+                     "merke": "Als eigene soziale Gruppe wird die Jugend **erst Ende des 19. Jahrhunderts** wahrgenommen, zuerst nur **negativ**: als **sozialer Problemfall oder junger Straftäter**. Neutral wird der Begriff erst danach, vor allem in **Jugendfürsorge und Jugendpflege**.",
                      "seiten": [
                         10
                      ],
@@ -894,23 +1231,6 @@
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "12. bis 16. Lebensjahr",
-                              "14. bis 18. Lebensjahr",
-                              "8. bis 14. Lebensjahr",
-                              "14. bis 21. Lebensjahr"
-                           ],
-                           "fragen": [
-                              "Welche Altersspanne nennt die Vorlesung für die Jugend in der modernen Wissensgesellschaft?",
-                              "Wie lange dauert die Jugendphase heute laut Vorlesung?"
-                           ],
-                           "id": "juj-s3-B4-w1-a1",
-                           "richtig": [
-                              "14. bis 27. Lebensjahr"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "akzeptiert": [
                               "Post-Adoleszenz",
@@ -943,10 +1263,38 @@
                            "frage": "Richtig oder falsch? In der modernen Wissensgesellschaft …",
                            "id": "juj-s3-B4-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "durch frühere Arbeit in der Fabrik",
+                              "durch das Jugendstrafrecht",
+                              "durch die Abschaffung der Schulpflicht"
+                           ],
+                           "frage": "Wodurch glichen sich bürgerliche und proletarische Jugend im 20. Jahrhundert an?",
+                           "id": "juj-s3-B4-w1-a4",
+                           "richtig": [
+                              "durch die längere gemeinsame Schulzeit"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "längere Bildung",
+                              "längere Schulzeit",
+                              "längere Ausbildung",
+                              "Studium",
+                              "Bildungsexpansion",
+                              "Ausbildung und Studium",
+                              "weil die Ausbildung länger dauert"
+                           ],
+                           "frage": "Warum dauert die Jugendphase heute länger als früher?",
+                           "id": "juj-s3-B4-w1-a5",
+                           "musterloesung": "Weil Schule, Ausbildung und Studium länger dauern.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s3-B4-w1",
-                     "merke": "**Seit Mitte des 20. Jh.:** **Bildungsexpansion** (längere Bildung auch für untere Schichten), **Angleichung** bürgerlicher und proletarischer Jugendphasen („**Homogenisierung von Jugend durch Verschulung**“), **Post-Adoleszenz** (Ausbildung/Studium bis Mitte/Ende 20). Jugend reicht nun vom **14. bis 27. Lj.**, mit **Pluralisierung von Lebensstilen** und zunehmender **Eigenverantwortung für die Berufskarriere**.",
+                     "merke": "Seit Mitte des 20. Jahrhunderts haben durch die **Bildungsexpansion** alle eine längere Schulzeit. Bürgerliche und Arbeiterjugend **gleichen sich an**. Ausbildung oder Studium reichen oft bis Mitte oder Ende 20 (**Post-Adoleszenz**). Es gibt **nicht mehr den einen richtigen Lebensweg**, dafür mehr **Eigenverantwortung**.",
                      "seiten": [
                         11
                      ],
@@ -955,18 +1303,8 @@
                ]
             },
             {
-               "id": "juj-s3-B-mix1",
-               "mix": [
-                  "juj-s3-B1",
-                  "juj-s3-B2",
-                  "juj-s3-B3",
-                  "juj-s3-B4"
-               ],
-               "titel": "🔀 Gemischt: Geschichte der Jugend"
-            },
-            {
                "id": "juj-s3-B5",
-               "titel": "Keyfacts",
+               "titel": "Das Wichtigste",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1024,9 +1362,20 @@
                      "titel": "Jugend als soziale Konstruktion"
                   }
                ]
+            },
+            {
+               "id": "juj-s3-B-mix1",
+               "mix": [
+                  "juj-s3-B1",
+                  "juj-s3-B2",
+                  "juj-s3-B3",
+                  "juj-s3-B4",
+                  "juj-s3-B5"
+               ],
+               "titel": "🔀 Gemischt: Geschichte der Jugend"
             }
          ],
-         "titel": "Wie „Jugend“ entstand"
+         "titel": "Wie aus Kindern eine eigene Gruppe wurde"
       }
    ]
 }

@@ -99,25 +99,6 @@
             ]
          },
          {
-            "anzahlFalsch": 2,
-            "anzahlRichtig": 3,
-            "falsch": [
-               "mehr repressive Eingriffe",
-               "Einführung des Jugendarrests"
-            ],
-            "frage": "Was änderte das SGB VIII 1991?",
-            "id": "juj-s7-pk6",
-            "richtig": [
-               "Aufhebung der Fürsorgeerziehung",
-               "Freiwilligkeit der Leistungen",
-               "Ausbau der Leistungen"
-            ],
-            "typ": "multi",
-            "wissen": [
-               "juj-s7-A2-w2"
-            ]
-         },
-         {
             "akzeptiert": [
                "Paradigmenwechsel"
             ],
@@ -238,21 +219,6 @@
             ]
          },
          {
-            "frage": "Fülle die Lücke.",
-            "id": "juj-s7-pk14",
-            "luecken": [
-               [
-                  "48",
-                  "achtundvierzig"
-               ]
-            ],
-            "text": "Das Jugendamt darf nach § 42 V SGB VIII Freiheit höchstens {} Stunden entziehen.",
-            "typ": "lueckentext",
-            "wissen": [
-               "juj-s7-B2-w2"
-            ]
-         },
-         {
             "aussagen": [
                {
                   "begruendung": "Nein, § 1666 III ist nicht abschließend; alle erforderlichen und geeigneten Maßnahmen sind zulässig.",
@@ -287,17 +253,102 @@
                "juj-s7-A1-w1",
                "juj-s7-A2-w2"
             ]
+         },
+         {
+            "fall": "Die 11-jährige Romy besprüht immer wieder Hauswände. Ihre Eltern kümmern sich sofort, reden mit ihr und lassen sie beim Reinigen helfen. Ein Nachbar verlangt trotzdem, dass der Staat „endlich durchgreift“.",
+            "frage": "Welche staatlichen Reaktionen kommen in Betracht?",
+            "id": "juj-s7-pk17",
+            "kernpunkte": [
+               "schuldunfähig, § 19 StGB",
+               "Jugendhilfe nur als freiwilliges Angebot",
+               "§ 1666 BGB nicht erfüllt, Eltern handeln selbst",
+               "Elternrecht Art. 6 II GG"
+            ],
+            "musterloesung": "Strafrechtlich keine, denn Romy ist unter 14 und schuldunfähig (§ 19 StGB). Das Jugendamt könnte freiwillige Hilfen zur Erziehung anbieten (§§ 27 ff. SGB VIII). Zwang über das Familiengericht (§ 1666 BGB) scheidet aus: Dafür müsste das Kindeswohl gefährdet sein, und die Eltern müssten die Gefahr nicht abwenden wollen oder können. Hier kümmern sie sich selbst, und Erziehung ist zuerst ihre Sache (Art. 6 II GG).",
+            "typ": "fall",
+            "wissen": [
+               "juj-s7-A1-w1",
+               "juj-s7-A2-w1",
+               "juj-s7-B1b-w1"
+            ]
+         },
+         {
+            "frage": "Fülle die Lücken.",
+            "id": "juj-s7-pk18",
+            "luecken": [
+               [
+                  "freiwillig"
+               ],
+               [
+                  "Familiengericht"
+               ]
+            ],
+            "text": "Leistungen der Jugendhilfe sind {}. Zwang gibt es grundsätzlich nur über das {} nach § 1666 BGB.",
+            "typ": "lueckentext",
+            "wissen": [
+               "juj-s7-A2-w2",
+               "juj-s7-B1b-w1"
+            ]
+         },
+         {
+            "frage": "Ordne zu.",
+            "id": "juj-s7-pk19",
+            "paare": [
+               {
+                  "links": "Erziehung statt Strafe",
+                  "rechts": "Jugendhilfe"
+               },
+               {
+                  "links": "Erziehung durch Strafe",
+                  "rechts": "Jugendstrafrecht"
+               }
+            ],
+            "typ": "zuordnung",
+            "wissen": [
+               "juj-s7-A1-w1"
+            ]
+         },
+         {
+            "elemente": [
+               "Eltern",
+               "Jugendamt mit Angeboten",
+               "Familiengericht mit Zwang"
+            ],
+            "frage": "Wer ist der Reihe nach gefragt, wenn ein Kind gefährdet ist?",
+            "id": "juj-s7-pk20",
+            "typ": "reihenfolge",
+            "wissen": [
+               "juj-s7-B1b-w1",
+               "juj-s7-A2-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "immer bei Schulschwänzen",
+               "wenn die Nachbarn es verlangen",
+               "unbegrenzt, wenn die Eltern zustimmen"
+            ],
+            "frage": "Wann darf das Jugendamt einem Kind ohne Gericht kurz die Freiheit entziehen?",
+            "id": "juj-s7-pk21",
+            "richtig": [
+               "nur bei Gefahr für Leib oder Leben, höchstens 48 Stunden"
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s7-B2-w2"
+            ]
          }
       ],
       "bestehenProzent": 50,
       "titel": "Probeklausur JuJ, Vorlesung 7"
    },
    "quelle": [
-      "JuJ/7. Vorlesung JuJ.pdf"
+      "JuJ/7. Vorlesung JuJ.pdf",
+      "JuJ/Lernzettel/Lernzettel_7_Jugendstrafrecht_und_Jugendhilfe.pdf"
    ],
    "sprache": "de",
    "titel": "Jugendstrafrecht und Jugendhilfe",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-16",
    "welten": [
       {
          "farbe": 160,
@@ -359,25 +410,55 @@
                            "typ": "richtigfalsch"
                         },
                         {
+                           "frage": "Ordne zu.",
+                           "id": "juj-s7-A1-w1-a4",
+                           "paare": [
+                              {
+                                 "links": "Jugendhilfe (SGB VIII)",
+                                 "rechts": "Erziehung statt Strafe"
+                              },
+                              {
+                                 "links": "Jugendstrafrecht (JGG)",
+                                 "rechts": "Erziehung durch Strafe"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "akzeptiert": [
+                              "SGB VIII",
+                              "SGB 8",
+                              "Jugendhilfe",
+                              "Jugendhilferecht",
+                              "nach dem SGB VIII",
+                              "Kinder- und Jugendhilfegesetz"
+                           ],
+                           "frage": "Ein 12-Jähriger stiehlt. Nach welchem Gesetz kann der Staat reagieren?",
+                           "id": "juj-s7-A1-w1-a5",
+                           "musterloesung": "Nach dem SGB VIII (Jugendhilfe), denn er ist schuldunfähig (§ 19 StGB).",
+                           "typ": "kurzfrage"
+                        },
+                        {
                            "frage": "Fülle die Lücken.",
-                           "id": "juj-s7-A1-w1-a3",
+                           "id": "juj-s7-A1-w1-a6",
                            "luecken": [
                               [
-                                 "14"
+                                 "14",
+                                 "vierzehn"
                               ],
                               [
-                                 "21"
+                                 "19"
                               ],
                               [
-                                 "24"
+                                 "Jugendhilfe"
                               ]
                            ],
-                           "text": "Jugendhilfe ist zuständig für straffällige Kinder bis zum {}. Geburtstag; Hilfen zur Erziehung gibt es bis zum {}. (max. {}.) Geburtstag.",
+                           "text": "Unter {} Jahren ist man nach § {} StGB schuldunfähig. Dann bleibt nur die {}.",
                            "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s7-A1-w1",
-                     "merke": "Das **1922/23 etablierte duale System** besteht bis heute; ein **einheitliches Jugendgesetzbuch** wurde **nie verwirklicht**. **Jugendstrafrecht:** für straffällige Jugendliche **ab dem 14. Geburtstag**. **Jugendhilfe:** für straffällige **Kinder bis 14** (subsidiär auch danach); **Hilfen zur Erziehung** von Geburt bis zum **21.** (max. **24.**) Geburtstag.",
+                     "merke": "Auf auffälliges Verhalten gibt es zwei Antworten: **Jugendhilfe** (SGB VIII, „**Erziehung statt Strafe**“) und **Jugendstrafrecht** (JGG, „**Erziehung durch Strafe**“). **Unter 14** gibt es **kein Strafrecht** (§ 19 StGB), dann bleibt nur die **Jugendhilfe**. **Ab 14** gilt das Jugendstrafrecht, Jugendhilfe ergänzt. Hilfen zur Erziehung gibt es bis 21, höchstens bis 24.",
                      "seiten": [
                         4
                      ],
@@ -419,20 +500,33 @@
                            "typ": "single"
                         },
                         {
-                           "ausreisser": [
-                              "Jugendamt",
-                              "Erziehungsbeistand",
-                              "Jugendsozialarbeit"
+                           "frage": "Was ist Jugendhilfe?",
+                           "id": "juj-s7-A1-w2-a4",
+                           "kernpunkte": [
+                              "behördliche Maßnahmen",
+                              "Förderung des Wohlergehens der Jugend",
+                              "Jugendpflege und Hilfen zur Erziehung",
+                              "Jugendamt"
                            ],
-                           "frage": "Was ist keine „andere Institution“, die Jugendhilfe nach § 10 SGB VIII vorgeht?",
-                           "gehoert": [
-                              "Schule",
-                              "Arbeitsschutz",
-                              "Gesundheitspflege",
-                              "Jugendgerichtsbarkeit"
+                           "musterloesung": "Jugendhilfe sind alle behördlichen Maßnahmen zur Förderung des Wohlergehens der Jugend, durch Jugendpflege (fördernd, für alle) und Hilfen zur Erziehung (helfend, bei Problemen). Zuständig ist das kommunale Jugendamt.",
+                           "typ": "definition"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s7-A1-w2-a5",
+                           "luecken": [
+                              [
+                                 "pflege",
+                                 "pflege und arbeit",
+                                 "arbeit"
+                              ],
+                              [
+                                 "Hilfen",
+                                 "Hilfe"
+                              ]
                            ],
-                           "id": "juj-s7-A1-w2-a3",
-                           "typ": "wasPasstNicht"
+                           "text": "Jugend{} ist fördernd und für alle da, {} zur Erziehung helfen bei Problemen.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s7-A1-w2",
@@ -446,7 +540,7 @@
             },
             {
                "id": "juj-s7-A2",
-               "titel": "SGB VIII: Grundlagen",
+               "titel": "Grundlagen im SGB VIII",
                "wissen": [
                   {
                      "aufgaben": [
@@ -506,14 +600,31 @@
                               "Sie unterstützt und ergänzt ggf. die elterliche Erziehung."
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Elternrecht",
+                              "Recht der Eltern",
+                              "Art. 6 GG",
+                              "Art. 6 II GG",
+                              "Erziehung ist Sache der Eltern",
+                              "Sache der Eltern",
+                              "Recht und Pflicht der Eltern",
+                              "Elternsache",
+                              "weil Erziehung Elternrecht ist"
+                           ],
+                           "frage": "Warum darf das Jugendamt ein Kind nicht einfach selbst erziehen?",
+                           "id": "juj-s7-A2-w1-a4",
+                           "musterloesung": "Weil Erziehung zuerst Recht und Pflicht der Eltern ist (Art. 6 II GG).",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s7-A2-w1",
-                     "merke": "**§ 1 I SGB VIII (Ziel):** eine **selbstbestimmte, eigenverantwortliche und gemeinschaftsfähige Persönlichkeit** (→ Individuation und Integration). **§ 1 II 1:** Erziehung ist **Elternrecht und -pflicht** (= **Art. 6 II 1 GG**); Jugendhilfe **unterstützt, ggf. ergänzt**; ggf. Eingriff nach **§ 1666 BGB** (Familiengericht). **§ 1 II 2:** **staatliches Wächteramt** (= **Art. 6 II 2 GG**) zur Verhinderung (weiterer) **Kindeswohlgefährdung**. **§ 1 III:** Aufgaben der Jugendhilfe.",
+                     "merke": "**Ziel** der Jugendhilfe (§ 1 I SGB VIII): eine **selbstbestimmte, eigenverantwortliche und gemeinschaftsfähige Persönlichkeit**. Erziehung ist zuerst **Recht und Pflicht der Eltern** (**Art. 6 II 1 GG**). Die Jugendhilfe **unterstützt und ergänzt** nur. Der Staat hat ein **Wächteramt** (**Art. 6 II 2 GG**) und schützt vor Kindeswohlgefährdung.",
                      "seiten": [
                         6
                      ],
-                     "titel": "§ 1 SGB VIII"
+                     "titel": "Eltern zuerst, Staat wacht"
                   },
                   {
                      "aufgaben": [
@@ -566,10 +677,23 @@
                               }
                            ],
                            "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "§ 1666 BGB",
+                              "§ 1666",
+                              "1666",
+                              "1666 BGB",
+                              "Paragraf 1666 BGB"
+                           ],
+                           "frage": "Worüber ist Zwang gegen die Eltern heute möglich, obwohl die Leistungen der Jugendhilfe freiwillig sind? Nenne den Paragrafen.",
+                           "id": "juj-s7-A2-w2-a4",
+                           "musterloesung": "Über § 1666 BGB (Familiengericht).",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s7-A2-w2",
-                     "merke": "Das **SGB VIII (1991)** markierte einen **Paradigmenwechsel**: **Aufhebung der Fürsorgeerziehung**, **keine repressiven Eingriffstatbestände** mehr; **Ausbau der Leistungen** (institutionelle Angebote wie Kindergarten, sozialer Trainingskurs; individuelle Hilfe zur Erziehung); **Freiwilligkeit** der Leistungsannahme; Unterscheidung **Jugendarbeit/Jugendsozialarbeit** (fördernd, regulär) und **Hilfen zur Erziehung** (helfend, bei Problemen).",
+                     "merke": "Das **SGB VIII** brachte einen **Paradigmenwechsel**: weg von **erzwingbaren Eingriffen** (Fürsorgeerziehung bei „Verwahrlosung“), hin zu **freiwilligen Leistungen und Angeboten**. Eltern können **Nein sagen**. **Zwang** gibt es nur noch über andere Gesetze, vor allem **§ 1666 BGB**.",
                      "seiten": [
                         7
                      ],
@@ -578,15 +702,99 @@
                ]
             },
             {
+               "id": "juj-s7-A2b",
+               "titel": "Wer wacht, wer greift ein?",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Auge oder Schwert des staatlichen Wächters?",
+                           "id": "juj-s7-A2b-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "eine Nachbarin, die das Jugendamt anruft"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "ein Kind, das selbst um Hilfe bittet"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "die Schule, die Probleme meldet"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "das Familiengericht"
+                              }
+                           ],
+                           "kategorien": [
+                              "Auge (meldet)",
+                              "Schwert (greift ein)"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "die Nachbarn",
+                              "die Schule",
+                              "der Erziehungsbeistand"
+                           ],
+                           "frage": "Wer darf gegen den Willen der Eltern in das Elternrecht eingreifen?",
+                           "id": "juj-s7-A2b-w1-a2",
+                           "richtig": [
+                              "das Familiengericht"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Wächteramt",
+                              "staatliches Wächteramt",
+                              "Waechteramt"
+                           ],
+                           "frage": "Wie heißt die Aufgabe des Staates, über die Erziehung durch die Eltern zu wachen?",
+                           "id": "juj-s7-A2b-w1-a3",
+                           "musterloesung": "Staatliches Wächteramt.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Art. 6",
+                              "Art. 6 II",
+                              "Artikel 6",
+                              "6",
+                              "Art. 6 Abs. 2",
+                              "Art. 6 II GG",
+                              "Art. 6 Abs. 2 GG"
+                           ],
+                           "frage": "In welchem Artikel des Grundgesetzes stehen Elternrecht und Wächteramt?",
+                           "id": "juj-s7-A2b-w1-a4",
+                           "musterloesung": "In Art. 6 Abs. 2 GG.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s7-A2b-w1",
+                     "merke": "Das **Wächteramt** hat „Augen“ und „Schwert“: **Augen** sind Nachbarn, Verwandte, Behörden oder die jungen Menschen selbst, die Probleme beim **Jugendamt melden**. **Schwert** ist das **Familiengericht**: Nur es kann **in das Elternrecht eingreifen**.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Augen und Schwert des Wächters"
+                  }
+               ]
+            },
+            {
                "id": "juj-s7-A-mix1",
                "mix": [
                   "juj-s7-A1",
-                  "juj-s7-A2"
+                  "juj-s7-A2",
+                  "juj-s7-A2b"
                ],
                "titel": "🔀 Gemischt: Jugendhilfe und SGB VIII"
             }
          ],
-         "titel": "Jugendhilfe und SGB VIII"
+         "titel": "Zwei Systeme und das Elternrecht"
       },
       {
          "farbe": 40,
@@ -594,7 +802,7 @@
          "level": [
             {
                "id": "juj-s7-B1",
-               "titel": "Leistungen nach Gefährdungsgrad",
+               "titel": "Stufen der Hilfe",
                "wissen": [
                   {
                      "aufgaben": [
@@ -648,10 +856,24 @@
                               "Inobhutnahme (§ 42 SGB VIII)"
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "je größer die Gefahr desto stärker der Eingriff",
+                              "Grad der Gefährdung",
+                              "Gefährdungsgrad",
+                              "je größer die Gefährdung",
+                              "je größer die Gefahr",
+                              "nach der Gefährdung"
+                           ],
+                           "frage": "Welcher Grundsatz bestimmt, wie stark der Staat eingreift?",
+                           "id": "juj-s7-B1-w1-a4",
+                           "musterloesung": "Je größer die Gefahr für das Kind, desto stärker der Eingriff.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s7-B1-w1",
-                     "merke": "Hilfe des Jugendamts **nach Gefährdungsgrad** (Kunkel): **ohne Gefährdung** → **Jugendarbeit** (§ 11); **abstrakte Gefährdung** → Familienbildung/-beratung (§ 16), **Jugendsozialarbeit** (§ 13); **konkrete einfache Gefährdung** + Erziehungsmangel → **Hilfen zur Erziehung** (§§ 27 ff.); **schwerwiegende Gefährdung** i. S. v. **§ 1666 BGB** → bei Weigerung **Anrufung des Familiengerichts**; **dringende Gefährdung** durch den Aufenthalt → **Inobhutnahme** (§ 42), ggf. mit Polizei. Beispiele für Hilfen zur Erziehung: Erziehungsberatung (§ 28), soziale Gruppenarbeit (§ 29), **Erziehungsbeistand** (§ 30), sozialpädagogische Familienhilfe (§ 31), Tagesgruppe (§ 32), **Heimerziehung** (§ 34).",
+                     "merke": "**Je größer die Gefahr, desto stärker der Eingriff:** ohne Gefährdung **Jugendarbeit** (§ 11), bei Problemen **Hilfen zur Erziehung** (§§ 27 ff.), z. B. **Erziehungsbeistand** (§ 30), **sozialpädagogische Familienhilfe** (§ 31) oder **Heimerziehung** (§ 34). Bei schwerer Gefährdung und Weigerung der Eltern: **Familiengericht** (§ 1666 BGB). Bei dringender Gefahr: **Inobhutnahme** (§ 42).",
                      "seiten": [
                         9
                      ],
@@ -709,10 +931,25 @@
                            "frage": "Richtig oder falsch? Erziehungsbeistandschaft …",
                            "id": "juj-s7-B1-w2-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s7-B1-w2-a4",
+                           "luecken": [
+                              [
+                                 "30"
+                              ],
+                              [
+                                 "12",
+                                 "12 Nr. 1"
+                              ]
+                           ],
+                           "text": "Die Erziehungsbeistandschaft steht in § {} SGB VIII. Das Jugendgericht kann sie nach § {} JGG anordnen.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s7-B1-w2",
-                     "merke": "**Voraussetzung:** **Gefährdung der Entwicklung** des Jugendlichen. **Ziel:** Unterstützung bei der Bewältigung der Entwicklungsprobleme **unter Einbeziehung des sozialen Umfelds**; Förderung der **Verselbständigung unter Erhalt des Lebensbezugs zur Familie** – die Hilfe wird **im gewohnten Umfeld** erbracht, die Familie wird eingebunden. **Mittel:** Betreuung durch einen **Erziehungsbeistand oder Betreuungshelfer** des Jugendamts (**Bezugsperson außerhalb der Familie**).",
+                     "merke": "**Erziehungsbeistandschaft (§ 30 SGB VIII):** Ist die **Entwicklung gefährdet**, hilft eine **feste Bezugsperson von außen** im **gewohnten Umfeld** und bindet die Familie ein. Ziel: Probleme bewältigen und **selbstständiger** werden. Auch das **Jugendgericht** kann sie anordnen (**§ 12 Nr. 1 JGG**).",
                      "seiten": [
                         10
                      ],
@@ -721,8 +958,160 @@
                ]
             },
             {
+               "id": "juj-s7-B1b",
+               "titel": "Wenn die Eltern ablehnen",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "elemente": [
+                              "Das Jugendamt erkennt eine Gefährdung des Kindeswohls.",
+                              "Es bietet den Eltern Hilfen zur Erziehung an.",
+                              "Die Eltern lehnen ab.",
+                              "Das Jugendamt ruft das Familiengericht an.",
+                              "Das Gericht ordnet Maßnahmen nach § 1666 BGB an."
+                           ],
+                           "frage": "Bringe die Schritte in die richtige Reihenfolge.",
+                           "id": "juj-s7-B1b-w1-a1",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "Verurteilung des Kindes",
+                              "Einwilligung des Kindes",
+                              "Straftat der Eltern"
+                           ],
+                           "frage": "Welche Voraussetzungen hat ein Eingriff nach § 1666 BGB?",
+                           "id": "juj-s7-B1b-w1-a2",
+                           "richtig": [
+                              "Gefährdung des Kindeswohls",
+                              "Eltern wollen oder können die Gefahr nicht abwenden"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "falsch": [
+                              "Sie ist der erste Schritt bei jedem Problem.",
+                              "Sie kann die Schule anordnen.",
+                              "Sie ist gesetzlich ausgeschlossen."
+                           ],
+                           "frage": "Was gilt für die Trennung eines Kindes von seiner Familie?",
+                           "id": "juj-s7-B1b-w1-a3",
+                           "richtig": [
+                              "Sie ist nur das letzte Mittel (§ 1666a BGB)."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "fall": "Der 9-jährige Emil kommt oft hungrig und ohne Jacke in die Schule und ist häufig tagelang allein zu Hause. Das Jugendamt bietet der Mutter eine sozialpädagogische Familienhilfe an. Sie lehnt ab: „Das geht niemanden etwas an.“",
+                           "frage": "Was kann der Staat tun?",
+                           "id": "juj-s7-B1b-w1-a4",
+                           "kernpunkte": [
+                              "Hilfen zur Erziehung sind freiwillig",
+                              "Wächteramt, Art. 6 II 2 GG",
+                              "Familiengericht anrufen",
+                              "§ 1666 BGB: Kindeswohlgefährdung, Mutter wendet Gefahr nicht ab",
+                              "Maßnahme, Trennung nur letztes Mittel"
+                           ],
+                           "musterloesung": "Erziehung ist zuerst Sache der Eltern (Art. 6 II 1 GG), und Hilfen zur Erziehung sind freiwillig. Der Staat hat aber ein Wächteramt (Art. 6 II 2 GG). Das Jugendamt ruft deshalb das Familiengericht an. Es prüft nach § 1666 BGB, ob Emils Wohl gefährdet ist und die Mutter die Gefahr nicht abwenden will oder kann. Beides ist hier gut vertretbar. Das Gericht kann z. B. anordnen, die Hilfe anzunehmen. Eine Trennung von der Mutter ist nur das letzte Mittel (§ 1666a BGB).",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s7-B1b-w1",
+                     "merke": "Prüfung: **1. Kindeswohl gefährdet** (körperlich, geistig, seelisch)? **2. Eltern nicht gewillt oder nicht in der Lage**, die Gefahr abzuwenden? **3.** Lehnen sie Hilfen ab: Jugendamt ruft das **Familiengericht** an. **4.** Es trifft die **erforderlichen Maßnahmen** (§ 1666 BGB), z. B. das Gebot, Hilfen anzunehmen. **Trennung** von der Familie nur als **letztes Mittel** (§ 1666a BGB).",
+                     "quelleNr": 1,
+                     "seiten": [
+                        3
+                     ],
+                     "titel": "Prüfung des § 1666 BGB"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Wer reagiert?",
+                           "id": "juj-s7-B1b-w2-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Ein 13-Jähriger bricht in einen Kiosk ein."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Ein 15-Jähriger bricht in einen Kiosk ein."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Eine 12-Jährige begeht mehrere Diebstähle."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Eine 17-Jährige verletzt eine Mitschülerin."
+                              }
+                           ],
+                           "kategorien": [
+                              "Jugendhilfe (Jugendamt)",
+                              "Jugendgericht"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "Es verurteilt den Jugendlichen selbst.",
+                              "Es stellt das Strafverfahren ein.",
+                              "Es hat dann keine Aufgabe mehr."
+                           ],
+                           "frage": "Was ist Aufgabe des Jugendamts, wenn ein 15-Jähriger eine Straftat begangen hat?",
+                           "id": "juj-s7-B1b-w2-a2",
+                           "richtig": [
+                              "Es wartet die Entscheidung des Jugendgerichts ab und führt angeordnete Maßnahmen durch."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s7-B1b-w2-a3",
+                           "luecken": [
+                              [
+                                 "Jugendgericht"
+                              ],
+                              [
+                                 "Jugendamt"
+                              ]
+                           ],
+                           "text": "Bei einem 15-jährigen Täter entscheidet das {}. Das {} führt danach z. B. einen sozialen Trainingskurs durch.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Schuldunfähigkeit",
+                              "schuldunfähig",
+                              "unter 14 schuldunfähig",
+                              "Strafmündigkeit",
+                              "strafmündig ab 14",
+                              "§ 19 StGB",
+                              "mit 13 schuldunfähig"
+                           ],
+                           "frage": "Warum macht es rechtlich einen Unterschied, ob ein Kiosk-Einbrecher 13 oder 15 Jahre alt ist?",
+                           "id": "juj-s7-B1b-w2-a4",
+                           "musterloesung": "Unter 14 ist er schuldunfähig (§ 19 StGB), deshalb kommt nur Jugendhilfe in Betracht; mit 15 gilt das Jugendstrafrecht.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s7-B1b-w2",
+                     "merke": "Bricht ein **13-Jähriger** in einen Kiosk ein, kommt nur die **Jugendhilfe** in Betracht. Ist er **15**, ist das **Jugendgericht** zuständig: Das Jugendamt **wartet dessen Entscheidung ab** und **führt** angeordnete Maßnahmen dann **durch**, z. B. einen sozialen Trainingskurs.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        3
+                     ],
+                     "titel": "Gleicher Fall, anderes Alter"
+                  }
+               ]
+            },
+            {
                "id": "juj-s7-B2",
-               "titel": "Heimerziehung und Freiheitsentzug",
+               "titel": "Heimerziehung, Inobhutnahme, Freiheitsentzug",
                "wissen": [
                   {
                      "aufgaben": [
@@ -794,10 +1183,42 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s7-B2-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Erziehungsbeistandschaft und Heimerziehung",
+                              "Heimerziehung und Erziehungsbeistandschaft",
+                              "Erziehungsbeistand und Heimerziehung",
+                              "Erziehungsbeistand und Heim",
+                              "Heimerziehung, Erziehungsbeistandschaft",
+                              "Erziehungsbeistandschaft, Heimerziehung"
+                           ],
+                           "frage": "Welche zwei Hilfen zur Erziehung kann auch das Jugendgericht nach § 12 JGG anordnen?",
+                           "id": "juj-s7-B2-w1-a4",
+                           "musterloesung": "Erziehungsbeistandschaft und Heimerziehung.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s7-B2-w1-a5",
+                           "luecken": [
+                              [
+                                 "Familienrichter",
+                                 "Familiengericht",
+                                 "Jugendrichter"
+                              ],
+                              [
+                                 "Jugendrichter",
+                                 "Jugendgericht",
+                                 "Familienrichter"
+                              ]
+                           ],
+                           "text": "Heimerziehung gegen den Willen der Eltern dürfen nur der {} oder der {} anordnen.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s7-B2-w1",
-                     "merke": "Unterbringung grundsätzlich **nur freiwillig** als **Heimerziehung** im Rahmen der Hilfe zur Erziehung (**§ 34 SGB VIII**, § 1631b BGB). **Gegen den Willen** der Sorgeberechtigten/Betroffenen **nur durch Familien- oder Jugendrichter**: in der **Jugendhilfe** bei Kindeswohlgefährdung (**§§ 1666, 1666a BGB**) oder bei **Inobhutnahme** (§ 42 I Nr. 1 auf Bitten des Kindes, Nr. 2 bei dringender Gefahr); im **Jugendstrafrecht** als **Erziehungsmaßregel (§ 12 Nr. 2 JGG)**, **vorläufige Erziehungsanordnung (§ 71 II JGG)** oder zur **U-Haft-Vermeidung (§ 72 IV JGG)**.",
+                     "merke": "**Heimerziehung (§ 34 SGB VIII)** ist grundsätzlich **freiwillig**. **Gegen den Willen** der Eltern oder des Betroffenen geht sie **nur durch den Familienrichter** (§§ 1666, 1666a BGB) oder den **Jugendrichter** (z. B. **§ 12 Nr. 2 JGG**; zur Vermeidung von U-Haft § 72 IV JGG).",
                      "seiten": [
                         11
                      ],
@@ -856,6 +1277,76 @@
                         12
                      ],
                      "titel": "Freiheitsentziehende Maßnahmen"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "Das Kind hat die Schule einmal geschwänzt.",
+                              "Die Nachbarn wünschen es.",
+                              "Die Eltern sind geschieden."
+                           ],
+                           "frage": "Wann darf das Jugendamt ein Kind in Obhut nehmen?",
+                           "id": "juj-s7-B2-w3-a1",
+                           "richtig": [
+                              "Das Kind bittet selbst darum.",
+                              "Es besteht eine dringende Gefahr für das Kindeswohl."
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s7-B2-w3-a2",
+                           "segmente": [
+                              {
+                                 "text": "Ein Kind kann selbst um Inobhutnahme bitten."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Die 48 Stunden gelten nur für die **Freiheitsentziehung** (§ 42 V SGB VIII), nicht für die Inobhutnahme selbst.",
+                                 "text": "Jede Inobhutnahme endet spätestens nach 48 Stunden."
+                              },
+                              {
+                                 "text": "Widersprechen die Eltern, muss das Jugendamt das Kind zurückgeben oder das Familiengericht einschalten."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "falsch": [
+                              "das Kind dauerhaft behalten",
+                              "Strafanzeige gegen die Eltern stellen",
+                              "das Kind in ein anderes Bundesland bringen"
+                           ],
+                           "frage": "Die Eltern widersprechen einer Inobhutnahme. Was muss das Jugendamt tun?",
+                           "id": "juj-s7-B2-w3-a3",
+                           "richtig": [
+                              "das Kind zurückgeben oder unverzüglich das Familiengericht einschalten"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Freiheitsentziehung",
+                              "Freiheitsentzug",
+                              "freiheitsentziehende Maßnahmen",
+                              "die Freiheitsentziehung"
+                           ],
+                           "frage": "Für welche Maßnahme des Jugendamts gilt die Grenze von 48 Stunden?",
+                           "id": "juj-s7-B2-w3-a4",
+                           "musterloesung": "Für die Freiheitsentziehung (§ 42 V SGB VIII), nicht für die Inobhutnahme selbst.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s7-B2-w3",
+                     "merke": "**Inobhutnahme (§ 42 I):** Das **Kind bittet selbst** darum (Nr. 1) oder es besteht eine **dringende Gefahr** für das Kindeswohl (Nr. 2). **Widersprechen die Eltern**, muss das Jugendamt das Kind zurückgeben oder **unverzüglich das Familiengericht** einschalten. Davon zu trennen ist die **Freiheitsentziehung**, nur für sie gilt die Grenze von 48 Stunden.",
+                     "quelleNr": 1,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "Inobhutnahme § 42 SGB VIII"
                   }
                ]
             },
@@ -863,6 +1354,7 @@
                "id": "juj-s7-B-mix1",
                "mix": [
                   "juj-s7-B1",
+                  "juj-s7-B1b",
                   "juj-s7-B2"
                ],
                "titel": "🔀 Gemischt: Hilfen und Eingriffe"

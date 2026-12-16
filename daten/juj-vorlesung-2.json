@@ -7,22 +7,6 @@
       "anzahl": 12,
       "aufgaben": [
          {
-            "falsch": [
-               "84 %",
-               "37 %",
-               "4,3 %"
-            ],
-            "frage": "Wie viele Mädchen berichteten in Duisburg zwischen 13. und 18. Lj. mindestens ein Delikt?",
-            "id": "juj-s2-pk1",
-            "richtig": [
-               "69 %"
-            ],
-            "typ": "single",
-            "wissen": [
-               "juj-s2-A1-w1"
-            ]
-         },
-         {
             "akzeptiert": [
                "Ubiquität",
                "Ubiquitaet"
@@ -33,31 +17,6 @@
             "typ": "begriff",
             "wissen": [
                "juj-s2-A1-w2"
-            ]
-         },
-         {
-            "aussagen": [
-               {
-                  "begruendung": "Ja.",
-                  "richtig": true,
-                  "text": "Jährlich werden im Hellfeld 4,3 % aller Jugendlichen registriert."
-               },
-               {
-                  "begruendung": "Nein, sie ist dem Grunde nach gleich.",
-                  "richtig": false,
-                  "text": "Die Deliktsstruktur unterscheidet sich zwischen Hell- und Dunkelfeld grundlegend."
-               },
-               {
-                  "begruendung": "Ja.",
-                  "richtig": true,
-                  "text": "Im Dunkelfeld ist die Verbreitung viel höher als im Hellfeld."
-               }
-            ],
-            "frage": "Richtig oder falsch?",
-            "id": "juj-s2-pk3",
-            "typ": "richtigfalsch",
-            "wissen": [
-               "juj-s2-A2-w1"
             ]
          },
          {
@@ -91,36 +50,6 @@
             "typ": "definition",
             "wissen": [
                "juj-s2-B1-w2"
-            ]
-         },
-         {
-            "elemente": [
-               "anfangs 1–2-mal auffällig",
-               "ca. 50 % begehen ein 3. Delikt",
-               "davon rund 50 % ein 4. Delikt",
-               "davon ca. 33 % ein 5. Delikt"
-            ],
-            "frage": "Bringe die Abbruchkaskade in die richtige Reihenfolge.",
-            "id": "juj-s2-pk6",
-            "typ": "reihenfolge",
-            "wissen": [
-               "juj-s2-B2-w1"
-            ]
-         },
-         {
-            "falsch": [
-               "etwa 10 %",
-               "etwa 30 %",
-               "fast 100 %"
-            ],
-            "frage": "Wie viele Jugendverfahren werden bundesweit nach §§ 45, 47 JGG eingestellt (Boers)?",
-            "id": "juj-s2-pk7",
-            "richtig": [
-               "knapp 70 %"
-            ],
-            "typ": "single",
-            "wissen": [
-               "juj-s2-B2-w2"
             ]
          },
          {
@@ -161,28 +90,6 @@
             ]
          },
          {
-            "frage": "Ordne zu.",
-            "id": "juj-s2-pk10",
-            "paare": [
-               {
-                  "links": "Intensivtäter",
-                  "rechts": "Teilmenge der Mehrfachtäter, begehen das Gros der Gewaltdelikte"
-               },
-               {
-                  "links": "Mehrfachtäter",
-                  "rechts": "wiederholte Delikte ohne das Gewaltkriterium"
-               },
-               {
-                  "links": "Klassifikation",
-                  "rechts": "nicht einheitlich möglich"
-               }
-            ],
-            "typ": "zuordnung",
-            "wissen": [
-               "juj-s2-C1-w2"
-            ]
-         },
-         {
             "anzahlFalsch": 2,
             "anzahlRichtig": 3,
             "falsch": [
@@ -193,27 +100,12 @@
             "id": "juj-s2-pk11",
             "richtig": [
                "Schwere Gewaltdelikte sind selten.",
-               "Selbst bei Intensivtätern sind über 70 % Eigentumsdelikte.",
-               "Ca. 2 % begehen 5 und mehr schwere Gewaltdelikte.",
-               "Auch Intensivtäter zeigen Spontanbewährung."
+               "Selbst bei Intensivtätern überwiegen Eigentumsdelikte.",
+               "Auch die meisten Intensivtäter hören wieder auf."
             ],
             "typ": "multi",
             "wissen": [
                "juj-s2-C2-w1"
-            ]
-         },
-         {
-            "akzeptiert": [
-               "Persistenz",
-               "Persistenz, weil Karriere stigmatisiert",
-               "Persistenz statt Karriere"
-            ],
-            "frage": "Welchen Begriff schlägt Boers statt „kriminelle Karriere“ vor, und warum?",
-            "id": "juj-s2-pk12",
-            "musterloesung": "Persistenz, weil „Karriere“ stigmatisierend und dramatisierend ist und eine geplante Laufbahn suggeriert.",
-            "typ": "kurzfrage",
-            "wissen": [
-               "juj-s2-C2-w2"
             ]
          },
          {
@@ -311,6 +203,94 @@
             "wissen": [
                "juj-s2-D1-w2"
             ]
+         },
+         {
+            "frage": "Erkläre kurz (höchstens drei Sätze), was mit Ubiquität der Jugenddelinquenz gemeint ist.",
+            "id": "juj-s2-pk17",
+            "kernpunkte": [
+               "allgegenwärtig, statistisch normal",
+               "gelegentlich, leichte und mittelschwere Delikte",
+               "alle Schichten"
+            ],
+            "musterloesung": "Ubiquität bedeutet, dass das gelegentliche Begehen leichter und mittelschwerer Delikte bei jungen Menschen allgegenwärtig ist. Es ist statistisch normal und kommt in allen gesellschaftlichen Schichten vor. Eine Bewertung oder Aussage über schwere Gewalt ist damit nicht verbunden.",
+            "typ": "offen",
+            "wissen": [
+               "juj-s2-A1-w2"
+            ]
+         },
+         {
+            "frage": "Finde den Fehler in dieser Klausurantwort.",
+            "id": "juj-s2-pk18",
+            "segmente": [
+               {
+                  "text": "Intensivtäter begehen mindestens fünf Delikte pro Jahr."
+               },
+               {
+                  "fehler": true,
+                  "korrektur": "Das gilt für die **Gruppe** der Intensivtäter zusammen, nicht für den Einzelnen.",
+                  "text": "Jeder Intensivtäter begeht über 75 % der Gewaltdelikte seiner Altersgruppe."
+               },
+               {
+                  "text": "Ihr Anteil an der Altersgruppe ist klein."
+               }
+            ],
+            "typ": "fehler",
+            "wissen": [
+               "juj-s2-C1-w1"
+            ]
+         },
+         {
+            "fall": "Emre (15) hat im letzten Jahr sechs Delikte begangen, davor nie. Seine Nachbarin fordert: „Einsperren, sonst hört das nie auf!“",
+            "frage": "Ist Emre Intensivtäter, und hat die Nachbarin recht?",
+            "id": "juj-s2-pk19",
+            "kernpunkte": [
+               "Intensivtäter: mindestens fünf Delikte pro Jahr",
+               "nicht persistent (etwa drei Jahre)",
+               "Spontanbewährung auch bei Intensivtätern",
+               "Haft kontraproduktiv"
+            ],
+            "musterloesung": "Mit mindestens fünf Delikten in einem Jahr ist Emre Intensivtäter, aber nicht persistent, weil er erst seit einem Jahr auffällt. Die Nachbarin hat nicht recht: Auch bei den meisten Intensivtätern setzt die Spontanbewährung ein. Haft wäre meist kontraproduktiv, weil sie ein negatives Lernumfeld ist und die Rückfallraten hoch sind.",
+            "typ": "fall",
+            "wissen": [
+               "juj-s2-C1-w1",
+               "juj-s2-C1-w3",
+               "juj-s2-C2-w3",
+               "juj-s2-D2-w2"
+            ]
+         },
+         {
+            "falsch": [
+               "die Anklage",
+               "der Jugendarrest",
+               "die Schlagzeile in der Zeitung"
+            ],
+            "frage": "Welche Reaktion wirkt laut Vorlesung bei Jugendlichen am stärksten?",
+            "id": "juj-s2-pk20",
+            "richtig": [
+               "die informelle Reaktion von Familie und Freunden"
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s2-B1b-w2"
+            ]
+         },
+         {
+            "frage": "Ordne zu.",
+            "id": "juj-s2-pk21",
+            "paare": [
+               {
+                  "links": "Prävalenz",
+                  "rechts": "Anteil der Personen mit mindestens einer Tat"
+               },
+               {
+                  "links": "Inzidenz",
+                  "rechts": "Zahl der Taten pro Täter"
+               }
+            ],
+            "typ": "zuordnung",
+            "wissen": [
+               "juj-s2-A1b-w1"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -321,11 +301,12 @@
       "JuJ/JStR Teil 2.pdf",
       "JuJ/2. Boers, Skript Trias der Delinquenz.pdf",
       "JuJ/JuJ 2 Mitschrift.odt",
-      "JuJ/2. Boers et al. - Delinquenzverläufe.pdf"
+      "JuJ/2. Boers et al. - Delinquenzverläufe.pdf",
+      "JuJ/Lernzettel/Lernzettel_2_Grundlegende_Erklaerungszusammenhaenge.pdf"
    ],
    "sprache": "de",
    "titel": "Grundlegende Erklärungszusammenhänge: die Trias",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-16",
    "welten": [
       {
          "farbe": 30,
@@ -337,66 +318,6 @@
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "69 %",
-                              "61 %",
-                              "37 %",
-                              "15 %"
-                           ],
-                           "fragen": [
-                              "Wie viele männliche Befragte in Duisburg berichteten zwischen 13. und 18. Lj. mindestens ein Delikt?",
-                              "Wie hoch war die Lebensprävalenz der Jungen in der Duisburger Studie?"
-                           ],
-                           "id": "juj-s2-A1-w1-a1",
-                           "richtig": [
-                              "84 %"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Ergänze die Lebensprävalenzraten (Duisburg, 13.–18. Lj.).",
-                           "id": "juj-s2-A1-w1-a2",
-                           "kopf": [
-                              "Delikte",
-                              "männlich",
-                              "weiblich"
-                           ],
-                           "typ": "tabelle",
-                           "zeigen": 2,
-                           "zeilen": [
-                              [
-                                 "alle Delikte",
-                                 {
-                                    "akzeptiert": [
-                                       "84 %",
-                                       "84"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
-                                       "69 %",
-                                       "69"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Gewalt",
-                                 {
-                                    "akzeptiert": [
-                                       "61 %",
-                                       "61"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
-                                       "37 %",
-                                       "37"
-                                    ]
-                                 }
-                              ]
-                           ]
-                        },
                         {
                            "aussagen": [
                               {
@@ -418,15 +339,58 @@
                            "frage": "Richtig oder falsch? Nach der Duisburger Studie …",
                            "id": "juj-s2-A1-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "etwa jeder zehnte Junge",
+                              "nur Jugendliche aus unteren Schichten",
+                              "fast nur Jungen, kaum Mädchen"
+                           ],
+                           "frage": "Wie viele junge Menschen begehen laut Befragung bis zum 18. Lebensjahr mindestens ein Delikt?",
+                           "id": "juj-s2-A1-w1-a4",
+                           "richtig": [
+                              "die große Mehrheit, Jungen wie Mädchen"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Jungen",
+                              "männliche Jugendliche",
+                              "die Jungen",
+                              "männliche"
+                           ],
+                           "frage": "Wer ist laut Befragung etwas stärker belastet, Jungen oder Mädchen?",
+                           "id": "juj-s2-A1-w1-a5",
+                           "musterloesung": "Jungen; Mädchen sind durchgehend etwas weniger belastet.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s2-A1-w1-a6",
+                           "luecken": [
+                              [
+                                 "Befragungen",
+                                 "Selbstberichten",
+                                 "Befragung",
+                                 "Angaben",
+                                 "Selbstangaben"
+                              ],
+                              [
+                                 "Dunkelfeld",
+                                 "relativen Dunkelfeld"
+                              ]
+                           ],
+                           "text": "Die Duisburger Zahlen beruhen auf {} der Jugendlichen, gehören also zum {}.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s2-A1-w1",
-                     "merke": "**Duisburger Täterbefragung (2002–2007):** Zwischen dem **13. und 18. Lebensjahr** gaben **84 % der Jungen und 69 % der Mädchen** an, mindestens ein Eigentums-, Sachbeschädigungs- oder Gewaltdelikt begangen zu haben; bei **Gewalt** (weite Definition) waren es **61 % bzw. 37 %**.",
-                     "quelleNr": 2,
+                     "merke": "In der **Duisburger Befragung** gab die **große Mehrheit** der Jungen und auch die Mehrheit der Mädchen an, zwischen dem 13. und 18. Lebensjahr **mindestens ein Delikt** begangen zu haben. Mädchen sind durchgehend **etwas weniger** belastet. Mit Schwarzfahren (nicht abgefragt) läge der Wert vermutlich fast bei allen.",
                      "seiten": [
-                        2
+                        4
                      ],
-                     "titel": "Lebensprävalenz in Duisburg"
+                     "titel": "Was Befragungen zeigen"
                   },
                   {
                      "aufgaben": [
@@ -478,14 +442,128 @@
                            ],
                            "text": "Das gelegentliche Begehen leichterer und mittelschwerer Delikte ist statistisch {}. Wegen hoher Täterprävalenz über alle {} hinweg ist Jugenddelinquenz {}.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s2-A1-w2-a4",
+                           "segmente": [
+                              {
+                                 "text": "Das gelegentliche Begehen leichter Delikte ist im Jugendalter statistisch normal."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "„Normal“ ist nur **statistisch** gemeint: Es kommt sehr häufig vor. Eine Bewertung ist das nicht.",
+                                 "text": "Das bedeutet, dass solche Taten in Ordnung sind."
+                              },
+                              {
+                                 "text": "Für schwere Gewalt gilt das nicht."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "frage": "Was bedeutet Ubiquität der Jugenddelinquenz?",
+                           "id": "juj-s2-A1-w2-a5",
+                           "kernpunkte": [
+                              "allgegenwärtig, weit verbreitet",
+                              "gelegentliches Begehen",
+                              "leichte und mittelschwere Delikte",
+                              "über alle Schichten hinweg"
+                           ],
+                           "musterloesung": "Ubiquität bedeutet, dass Jugenddelinquenz allgegenwärtig ist: Das gelegentliche Begehen leichter und mittelschwerer Delikte ist bei jungen Menschen statistisch normal und über alle gesellschaftlichen Schichten hinweg verbreitet.",
+                           "typ": "definition"
                         }
                      ],
                      "id": "juj-s2-A1-w2",
-                     "merke": "**1. Grundphänomen: Ubiquität.** Das **gelegentliche Begehen leichterer und mittelschwerer Delikte** ist bei jungen Menschen **statistisch „normal“**; das **Überschreiten von Grenzen** ist wohl typischer Bestandteil der jugendlichen Entwicklung. Wegen der hohen Täterprävalenz **über alle gesellschaftlichen Schichten hinweg** ist Jugenddelinquenz **weit verbreitet = ubiquitär**.",
+                     "merke": "**1. Grundphänomen: Ubiquität** (allgegenwärtig). Das **gelegentliche Begehen leichter und mittelschwerer Delikte** ist bei jungen Menschen **statistisch „normal“**, über **alle Schichten** hinweg. Grenzen zu überschreiten gehört zur Entwicklung. „Normal“ heißt **sehr häufig**, nicht „in Ordnung“, und gilt **nicht für schwere Gewalt**.",
                      "seiten": [
                         5
                      ],
                      "titel": "Statistisch normal"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s2-A1b",
+               "titel": "Prävalenz und Inzidenz",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Ordne zu.",
+                           "id": "juj-s2-A1b-w1-a1",
+                           "paare": [
+                              {
+                                 "links": "Jahresprävalenz",
+                                 "rechts": "Anteil der Personen mit mindestens einer Tat in den letzten 12 Monaten"
+                              },
+                              {
+                                 "links": "Lebensprävalenz",
+                                 "rechts": "Anteil der Personen mit mindestens einer Tat in einem ganzen Lebensabschnitt"
+                              },
+                              {
+                                 "links": "Inzidenz",
+                                 "rechts": "durchschnittliche Zahl der Taten pro Täter"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "frage": "Prävalenz oder Inzidenz?",
+                           "id": "juj-s2-A1b-w1-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "20 von 100 Schülern haben im letzten Jahr gestohlen."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Jeder Dritte hat schon einmal etwas beschädigt."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Täter haben im Schnitt vier Diebstähle begangen."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Pro Täter wurden zwei Sachbeschädigungen berichtet."
+                              }
+                           ],
+                           "kategorien": [
+                              "Prävalenz",
+                              "Inzidenz"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Prävalenz",
+                              "Täterprävalenz",
+                              "Praevalenz"
+                           ],
+                           "frage": "Wie heißt der Anteil der Personen einer Gruppe, die mindestens eine Tat begangen haben?",
+                           "id": "juj-s2-A1b-w1-a3",
+                           "musterloesung": "Täterprävalenz (Prävalenz).",
+                           "typ": "begriff"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Inzidenz",
+                              "die Inzidenz"
+                           ],
+                           "frage": "In einer Befragung sinkt der Anteil der Täter, die verbliebenen Täter begehen aber mehr Taten. Welche der beiden Größen steigt?",
+                           "id": "juj-s2-A1b-w1-a4",
+                           "musterloesung": "Die Inzidenz: Sie beschreibt die Zahl der Taten pro Täter. Die Prävalenz sinkt.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s2-A1b-w1",
+                     "merke": "**Täterprävalenz:** Anteil der **Personen**, die **mindestens eine Tat** begangen haben (Jahresprävalenz: letzte 12 Monate; Lebensprävalenz: ganzer Lebensabschnitt). **Inzidenz:** wie viele **Taten** ein Täter im Durchschnitt begeht.",
+                     "quelleNr": 5,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Wie viele Täter, wie viele Taten?"
                   }
                ]
             },
@@ -495,22 +573,6 @@
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "84 %",
-                              "43 %",
-                              "15,9 %",
-                              "0,4 %"
-                           ],
-                           "fragen": [
-                              "Wie viele Jugendliche werden laut Vorlesung jährlich im Hellfeld wegen eines Delikts registriert?"
-                           ],
-                           "id": "juj-s2-A2-w1-a1",
-                           "richtig": [
-                              "4,3 %"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "aussagen": [
                               {
@@ -534,23 +596,53 @@
                            "typ": "richtigfalsch"
                         },
                         {
-                           "frage": "Ordne zu.",
-                           "id": "juj-s2-A2-w1-a3",
-                           "paare": [
+                           "falsch": [
+                              "Im Hellfeld sind es mehr Jugendliche als im Dunkelfeld.",
+                              "Beide zeigen gleich viele Täter.",
+                              "Im Dunkelfeld gibt es fast nur schwere Gewalt."
+                           ],
+                           "frage": "Wie unterscheiden sich Hellfeld und Dunkelfeld bei Jugendlichen?",
+                           "id": "juj-s2-A2-w1-a4",
+                           "richtig": [
+                              "Im Hellfeld wird nur ein kleiner Teil registriert, im Dunkelfeld berichtet die große Mehrheit ein Delikt."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s2-A2-w1-a5",
+                           "segmente": [
                               {
-                                 "links": "Hellfeld",
-                                 "rechts": "jährlich 4,3 % der Jugendlichen registriert"
+                                 "text": "Im Dunkelfeld ist die Verbreitung viel höher als im Hellfeld."
                               },
                               {
-                                 "links": "Dunkelfeld",
-                                 "rechts": "84 % der Jungen, 69 % der Mädchen berichten ein Delikt"
+                                 "fehler": true,
+                                 "korrektur": "**Schwere Gewalt ist auch im Dunkelfeld selten**; die Struktur der Delikte ist ähnlich.",
+                                 "text": "Dort dominieren schwere Gewaltdelikte."
+                              },
+                              {
+                                 "text": "Im Hellfeld taucht nur ein kleiner Teil der Jugendlichen auf."
                               }
                            ],
-                           "typ": "zuordnung"
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "selten",
+                              "sie ist selten",
+                              "beide selten",
+                              "schwere Gewalt ist selten",
+                              "in beiden selten",
+                              "kommt selten vor"
+                           ],
+                           "frage": "Was haben Hell- und Dunkelfeld bei schwerer Jugendgewalt gemeinsam?",
+                           "id": "juj-s2-A2-w1-a6",
+                           "musterloesung": "Schwere Gewalt ist in beiden Feldern selten.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s2-A2-w1",
-                     "merke": "Im **Hellfeld** werden **jährlich nur 4,3 % aller Jugendlichen** wegen eines Delikts registriert (Jungen 6,1 %, Mädchen 2,4 %); im **Dunkelfeld** berichten **84 % / 69 %** mindestens ein Delikt. Die **Deliktsstruktur** ist in beiden Feldern dem Grunde nach **gleich**: Schwere Gewalt- und Diebstahlsdelikte sind auch im Dunkelfeld selten (Boers, Skript Trias).",
+                     "merke": "Im **Hellfeld** wird pro Jahr nur ein **sehr kleiner Teil** der Jugendlichen registriert, im **Dunkelfeld** berichtet die **große Mehrheit** von mindestens einem Delikt. Die **Art der Delikte** ist in beiden Feldern ähnlich: **Schwere Gewalt ist auch im Dunkelfeld selten**.",
                      "quelleNr": 2,
                      "seiten": [
                         2
@@ -563,6 +655,7 @@
                "id": "juj-s2-A-mix1",
                "mix": [
                   "juj-s2-A1",
+                  "juj-s2-A1b",
                   "juj-s2-A2"
                ],
                "titel": "🔀 Gemischt: Ubiquität"
@@ -576,7 +669,7 @@
          "level": [
             {
                "id": "juj-s2-B1",
-               "titel": "Die Glockenkurve",
+               "titel": "Verlauf über das Alter",
                "wissen": [
                   {
                      "aufgaben": [
@@ -612,22 +705,27 @@
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja, nach der Zusammenfassungsfolie erst im Heranwachsendenalter; nach dem Skript bei Mädchen 14.–16., bei Jungen 18.–20. Lj.",
+                                 "begruendung": "Ja, bei Jungen ist das Niveau höher.",
                                  "richtig": true,
-                                 "text": "Im Hellfeld liegt der Maximalwert später als im Dunkelfeld."
+                                 "text": "Jungen und Mädchen zeigen den gleichen Verlauf, nur das Niveau ist verschieden."
+                              },
+                              {
+                                 "begruendung": "Nein, sie geht ebenso stark wieder zurück.",
+                                 "richtig": false,
+                                 "text": "Nach dem Höhepunkt bleibt die Delinquenz auf hohem Niveau."
                               },
                               {
                                  "begruendung": "Ja.",
                                  "richtig": true,
-                                 "text": "Jungen und Mädchen zeigen einen grundsätzlich gleichen Verlauf."
+                                 "text": "Im Dunkelfeld geht die Delinquenz schneller zurück als im Hellfeld."
                               },
                               {
-                                 "begruendung": "Nein, es folgt ein ebenso starker Rückgang.",
-                                 "richtig": false,
-                                 "text": "Nach dem Höhepunkt bleibt die Delinquenz auf hohem Niveau."
+                                 "begruendung": "Ja, in den Jahren davor lag er höher.",
+                                 "richtig": true,
+                                 "text": "Im Hellfeld lag der Höhepunkt 2025 bei 14 bis 15 Jahren."
                               }
                            ],
-                           "erklaerung": "Die Folien widersprechen sich beim Hellfeld-Höhepunkt: eine Folie nennt das 14./15. Lj., die Zusammenfassung „erst im Heranwachsendenalter“; das Boers-Skript nennt Mädchen 14.–16., Jungen 18.–20. Lj.",
+                           "erklaerung": "Die Folien widersprechen sich: Die PKS-Folie 2025 zeigt den Höhepunkt mit 14/15 Jahren, die Zusammenfassung nennt bei männlichen Tatverdächtigen das Heranwachsendenalter (alter Stand).",
                            "frage": "Richtig oder falsch? Zum Altersverlauf:",
                            "id": "juj-s2-B1-w1-a3",
                            "pruefen": true,
@@ -650,10 +748,26 @@
                            ],
                            "text": "Im Dunkelfeld steigt die Delinquenz bis zum {}. Lebensjahr stark an; ab dem {}. Lebensjahr geht sie zurück.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "14",
+                              "15",
+                              "14/15",
+                              "14-15",
+                              "14–15",
+                              "14 bis 15",
+                              "mit 14 oder 15",
+                              "14 oder 15"
+                           ],
+                           "frage": "In welchem Alter liegt der Höhepunkt der Jugenddelinquenz derzeit etwa?",
+                           "id": "juj-s2-B1-w1-a5",
+                           "musterloesung": "Mit etwa 14 bis 15 Jahren.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s2-B1-w1",
-                     "merke": "**2. Grundphänomen: Spontanbewährung.** Der **Altersverlauf** der Delinquenz entspricht einer **Glockenkurve**: Auf einen **steilen Anstieg** folgt ein **ebenso starker Rückgang**. **Dunkelfeld:** steiler Anstieg bis zum **14. (15.) Lj.**, ab dem **16. Lj.** Rückgang. **Hellfeld:** Maximalwert **später**. Männlich und weiblich gleicher Verlauf.",
+                     "merke": "**2. Grundphänomen: Spontanbewährung.** Der Altersverlauf ist eine **Glockenkurve**: steiler Anstieg, Höhepunkt mit etwa **14/15 Jahren**, dann ebenso starker Rückgang, bei Jungen und Mädchen gleich. Im **Dunkelfeld** geht es **schneller** zurück als im Hellfeld. (Früher lag der Höhepunkt im Hellfeld später, bei 18 bis 20 Jahren.)",
                      "seiten": [
                         10
                      ],
@@ -712,14 +826,176 @@
                               }
                            ],
                            "typ": "fehler"
+                        },
+                        {
+                           "frage": "Erkläre den Begriff Spontanbewährung.",
+                           "id": "juj-s2-B1-w2-a4",
+                           "kernpunkte": [
+                              "entwicklungstypischer Rückgang",
+                              "aus sich selbst heraus",
+                              "ohne formelle Intervention durch Polizei und Justiz",
+                              "gelingende Normsozialisation"
+                           ],
+                           "musterloesung": "Spontanbewährung ist der entwicklungstypische Rückgang der Delinquenz im Jugendalter. Sie endet meist aus sich selbst heraus, ohne formelle Intervention durch Polizei oder Justiz, in der Regel als Ergebnis gelingender Normsozialisation durch Familie, Schule und Freunde.",
+                           "typ": "definition"
                         }
                      ],
                      "id": "juj-s2-B1-w2",
-                     "merke": "**Spontanbewährung** ist ein **entwicklungstypischer Rückgang**: Delinquentes Verhalten endet im Jugendalter vielfach **aus sich selbst heraus**, **ohne Intervention durch Polizei/Justiz**. „Spontan“ heißt nicht ohne jede, sondern **ohne formelle Kontrollintervention**: Sie ist i. d. R. Ergebnis **gelingender Normsozialisation** durch **Familie, Schule und Freunde**.",
+                     "merke": "**Spontanbewährung** ist der **entwicklungstypische Rückgang** der Delinquenz: Sie endet meist **aus sich selbst heraus**, **ohne formelle Intervention** durch Polizei oder Justiz. Grund ist **gelingende Normsozialisation** durch **Familie, Schule und Freunde**. „Spontan“ heißt also **nicht „ohne jede Reaktion“**.",
                      "seiten": [
                         10
                      ],
                      "titel": "Was „spontan“ bedeutet"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s2-B1b",
+               "titel": "Warum die Kurve steigt und fällt",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "berufliche Pflichten",
+                              "Gründung einer Familie",
+                              "Angst vor Strafe"
+                           ],
+                           "frage": "Was erklärt den steilen Anstieg der Delinquenz in der Pubertät?",
+                           "id": "juj-s2-B1b-w1-a1",
+                           "richtig": [
+                              "Grenzen austesten",
+                              "Nervenkitzel",
+                              "Gruppendynamik"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "frage": "Erklärt das den Anstieg oder den Rückgang der Kurve?",
+                           "id": "juj-s2-B1b-w1-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Mutprobe in der Gruppe"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Grenzen austesten"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Familie missbilligt die Tat."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Das Opfer tut dem Jugendlichen leid."
+                              }
+                           ],
+                           "kategorien": [
+                              "Anstieg",
+                              "Rückgang"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Gruppendynamik",
+                              "Gruppendruck",
+                              "Gruppenzwang",
+                              "Mutprobe"
+                           ],
+                           "frage": "Wie heißt es, wenn Jugendliche sich gegenseitig zu Taten anstacheln („Du traust dich ja eh nicht“)?",
+                           "id": "juj-s2-B1b-w1-a3",
+                           "musterloesung": "Gruppendynamik.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s2-B1b-w1",
+                     "merke": "Der steile Anstieg hängt mit der **Pubertät** zusammen: **Grenzen austesten**, **Nervenkitzel** und **Gruppendynamik** („Du traust dich ja eh nicht“).",
+                     "quelleNr": 5,
+                     "seiten": [
+                        5
+                     ],
+                     "titel": "Warum sie steigt"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "ein Gerichtsverfahren",
+                              "eine Jugendstrafe",
+                              "ein Eintrag im Erziehungsregister"
+                           ],
+                           "frage": "Welche Reaktion auf eine jugendtypische Tat wirkt laut Vorlesung am stärksten?",
+                           "id": "juj-s2-B1b-w2-a1",
+                           "richtig": [
+                              "die Missbilligung durch Familie und Freunde"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Formelle oder informelle Reaktion?",
+                           "id": "juj-s2-B1b-w2-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Anklage durch die Staatsanwaltschaft"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Vernehmung bei der Polizei"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Eltern schicken den Sohn zurück in den Laden."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Freundin ist enttäuscht."
+                              }
+                           ],
+                           "kategorien": [
+                              "formell",
+                              "informell"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "internalisieren",
+                              "Internalisierung",
+                              "verinnerlichen",
+                              "Verinnerlichung",
+                              "internalisiert"
+                           ],
+                           "frage": "Wie heißt es, wenn Jugendliche eine Norm ins eigene Rechtsbewusstsein übernehmen?",
+                           "id": "juj-s2-B1b-w2-a3",
+                           "musterloesung": "Sie internalisieren die Norm.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "fall": "Ein 13-Jähriger steckt im Supermarkt Kaugummi ein. Sein Vater merkt es, geht mit ihm zurück, und der Junge entschuldigt sich. Er stiehlt danach nie wieder.",
+                           "frage": "Erkläre den Fall mit der Spontanbewährung.",
+                           "id": "juj-s2-B1b-w2-a4",
+                           "kernpunkte": [
+                              "keine formelle Reaktion",
+                              "informelle Reaktion des Umfelds",
+                              "Norm wird verinnerlicht",
+                              "gelingende Normsozialisation"
+                           ],
+                           "musterloesung": "Der Junge hört auf, ohne dass Polizei oder Justiz eingreifen. Trotzdem gab es eine Reaktion, nämlich die informelle durch den Vater. Durch die Missbilligung im nahen Umfeld übernimmt er die Norm in sein eigenes Rechtsbewusstsein. Das ist gelingende Normsozialisation und damit typische Spontanbewährung.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s2-B1b-w2",
+                     "merke": "Entscheidend ist, wie das **nahe Umfeld** reagiert: **Missbilligen** Familie, Freunde und Schule die Tat, wird die Grenze ins eigene **Norm- und Rechtsbewusstsein** übernommen (**internalisiert**). Diese **informelle Reaktion** wirkt laut Dozent **viel stärker** als Polizei und Justiz.",
+                     "quelleNr": 5,
+                     "seiten": [
+                        5
+                     ],
+                     "titel": "Warum sie wieder fällt"
                   }
                ]
             },
@@ -729,33 +1005,6 @@
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "elemente": [
-                              "1–2-mal auffällig zu Beginn des Jugendalters",
-                              "ca. 50 % begehen ein 3. Delikt",
-                              "davon rund 50 % ein 4. Delikt",
-                              "davon ca. 33 % ein 5. Delikt"
-                           ],
-                           "frage": "Bringe die Abbruchkaskade in die richtige Reihenfolge.",
-                           "id": "juj-s2-B2-w1-a1",
-                           "typ": "reihenfolge"
-                        },
-                        {
-                           "falsch": [
-                              "fast alle",
-                              "ca. 90 %",
-                              "ca. 10 %",
-                              "ca. 33 %"
-                           ],
-                           "fragen": [
-                              "Wie viele der anfangs 1–2-mal Auffälligen begehen ein 3. Delikt?"
-                           ],
-                           "id": "juj-s2-B2-w1-a2",
-                           "richtig": [
-                              "ca. 50 %"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "akzeptiert": [
                               "episodenhaft",
@@ -767,14 +1016,43 @@
                            "id": "juj-s2-B2-w1-a3",
                            "musterloesung": "Sie ist episodenhaft (entwicklungstypisches Hinausreifen).",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "falsch": [
+                              "Sie begehen immer schwerere Taten.",
+                              "Sie bleiben bis ins hohe Alter kriminell.",
+                              "Sie hören nur nach einer Haftstrafe auf."
+                           ],
+                           "frage": "Was geschieht mit den meisten Jugendlichen, die ein- bis zweimal auffällig wurden?",
+                           "id": "juj-s2-B2-w1-a4",
+                           "richtig": [
+                              "Immer mehr von ihnen hören von selbst auf."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s2-B2-w1-a5",
+                           "luecken": [
+                              [
+                                 "episodenhaft",
+                                 "vorübergehend"
+                              ],
+                              [
+                                 "von selbst",
+                                 "selbst"
+                              ]
+                           ],
+                           "text": "Jugenddelinquenz ist {}: Sie ist nur eine vorübergehende Phase. „Das Meiste regelt sich {}.“",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s2-B2-w1",
-                     "merke": "Von den zu Beginn des Jugendalters **1–2-mal Auffälligen** begehen im Altersverlauf **nur ca. 50 % ein 3.**, davon **nur rund 50 % ein 4.** und davon **ca. 33 % ein 5. Delikt**. **Das Meiste regelt sich von selbst:** Delinquenz im Jugendalter ist **episodenhaft** – entwicklungstypisches Hinausreifen, Normfindung und Rechtsbewusstsein im Verlauf erfolgreicher Sozialisation.",
+                     "merke": "Von den anfangs ein- bis zweimal Auffälligen macht bei **jeder weiteren Tat nur ein kleinerer Teil** weiter. **„Das Meiste regelt sich von selbst“:** Delinquenz im Jugendalter ist **episodenhaft**, ein entwicklungstypisches **Hinausreifen**.",
                      "seiten": [
                         15
                      ],
-                     "titel": "Die Abbruchkaskade"
+                     "titel": "Von Tat zu Tat weniger"
                   },
                   {
                      "aufgaben": [
@@ -794,23 +1072,6 @@
                               "Diversion vermeidet, die Normsozialisation strafrechtlich zu konterkarieren."
                            ],
                            "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "juj-s2-B2-w2-a2",
-                           "luecken": [
-                              [
-                                 "70",
-                                 "siebzig"
-                              ],
-                              [
-                                 "45, 47",
-                                 "45 und 47",
-                                 "45,47"
-                              ]
-                           ],
-                           "text": "Bundesweit werden knapp {} % der Jugendverfahren nach §§ {} JGG eingestellt.",
-                           "typ": "lueckentext"
                         },
                         {
                            "aussagen": [
@@ -833,10 +1094,39 @@
                            "frage": "Richtig oder falsch? Nach Boers …",
                            "id": "juj-s2-B2-w2-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s2-B2-w2-a4",
+                           "luecken": [
+                              [
+                                 "Diversion"
+                              ],
+                              [
+                                 "47"
+                              ]
+                           ],
+                           "text": "Die Einstellung des Jugendverfahrens heißt {} und steht in §§ 45 und {} JGG.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "weil die meisten von selbst aufhören",
+                              "hören von selbst auf",
+                              "stört die Normsozialisation nicht",
+                              "Strafverfahren stört",
+                              "Strafverfahren würde stören",
+                              "mehr schaden als nützen",
+                              "Strafverfahren schadet"
+                           ],
+                           "frage": "Warum passt Diversion zur Spontanbewährung?",
+                           "id": "juj-s2-B2-w2-a5",
+                           "musterloesung": "Weil die meisten von selbst aufhören und ein Strafverfahren die normale Normsozialisation nur stören würde.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s2-B2-w2",
-                     "merke": "Es ist **nicht bekannt**, dass ein solcher Rückgang **mit spezifischen präventiven oder repressiven Maßnahmen** erreicht worden wäre. Die früh einsetzende Spontanbewährung unterstreicht die Notwendigkeit der **Diversion**: Bundesweit werden knapp **70 % der Jugendverfahren nach §§ 45, 47 JGG eingestellt**. Diversion **vermeidet, die normsozialisatorischen Prozesse strafrechtlich zu konterkarieren** (Boers, Skript Trias).",
+                     "merke": "Weil die meisten von selbst aufhören, ist **Diversion** sinnvoll: das **Verfahren einstellen** (**§§ 45, 47 JGG**), statt die normale Normsozialisation durch ein Strafverfahren zu **stören**. Die meisten Jugendverfahren enden so. Laut Dozent ist das eines der **wichtigsten Instrumente** des Jugendstrafrechts.",
                      "quelleNr": 2,
                      "seiten": [
                         3
@@ -894,6 +1184,20 @@
                            "id": "juj-s2-B2-w3-a3",
                            "musterloesung": "Ein geringeres Registrierungsrisiko.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s2-B2-w3-a4",
+                           "luecken": [
+                              [
+                                 "Dunkelfeld"
+                              ],
+                              [
+                                 "Hellfeld"
+                              ]
+                           ],
+                           "text": "Im {} sind die Unterschiede zwischen Jungen und Mädchen kleiner als im {}.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s2-B2-w3",
@@ -910,6 +1214,7 @@
                "id": "juj-s2-B-mix1",
                "mix": [
                   "juj-s2-B1",
+                  "juj-s2-B1b",
                   "juj-s2-B2"
                ],
                "titel": "🔀 Gemischt: Spontanbewährung"
@@ -982,10 +1287,64 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s2-C1-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Finde den Fehler, den der Dozent in Klausuren oft liest.",
+                           "id": "juj-s2-C1-w1-a4",
+                           "segmente": [
+                              {
+                                 "text": "Ein Intensivtäter begeht mindestens fünf Delikte pro Jahr."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Die 50 % gelten für die **ganze Gruppe** der Intensivtäter, nicht für den Einzelnen.",
+                                 "text": "Ein Intensivtäter begeht 50 % aller Delikte seiner Altersgruppe."
+                              },
+                              {
+                                 "text": "Eine einheitliche Definition gibt es nicht."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "frage": "Definiere den Begriff Intensivtäter.",
+                           "id": "juj-s2-C1-w1-a5",
+                           "kernpunkte": [
+                              "mindestens fünf Delikte pro Jahr",
+                              "kleine Gruppe",
+                              "zusammen über 50 % aller Delikte",
+                              "über 75 % der Gewaltdelikte der Altersgruppe",
+                              "keine einheitliche Definition"
+                           ],
+                           "musterloesung": "Intensivtäter ist nach der Vorlesung, wer mindestens fünf Delikte pro Jahr begeht. Die Gruppe der Intensivtäter ist klein, begeht aber zusammen mehr als die Hälfte aller Delikte und mehr als drei Viertel der Gewaltdelikte ihrer Altersgruppe. Eine einheitliche Definition gibt es nicht.",
+                           "typ": "definition"
+                        },
+                        {
+                           "frage": "Gilt das für den einzelnen Intensivtäter oder für die ganze Gruppe?",
+                           "id": "juj-s2-C1-w1-a6",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "mindestens fünf Delikte pro Jahr"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "mehr als 50 % aller Delikte der Altersgruppe"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "mehr als 75 % aller Gewaltdelikte der Altersgruppe"
+                              }
+                           ],
+                           "kategorien": [
+                              "einzelner Täter",
+                              "ganze Gruppe"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "juj-s2-C1-w1",
-                     "merke": "**Intensivtäter (Vorlesung):** **Täter**, der **≥ 5 Delikte pro Jahr** begeht; die **Gruppe** begeht **> 50 % aller Delikte** und **> 75 % aller Gewaltdelikte ihrer Altersgruppe**. Eine **einheitliche Definition gibt es nicht**.",
+                     "merke": "**Intensivtäter** ist, wer **mindestens 5 Delikte pro Jahr** begeht. Die **Gruppe** der Intensivtäter (etwa 5 bis 6 % der Altersgruppe) begeht **zusammen** mehr als **50 % aller Delikte** und mehr als **75 % aller Gewaltdelikte** ihrer Altersgruppe. Eine **einheitliche Definition gibt es nicht**. Häufiger Klausurfehler: die 50 % und 75 % dem einzelnen Täter zuzuschreiben.",
                      "seiten": [
                         11
                      ],
@@ -994,67 +1353,76 @@
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "Mehrfachtäter sind eine Teilmenge der Intensivtäter.",
-                              "Beide Begriffe bedeuten dasselbe.",
-                              "Sie schließen sich gegenseitig aus.",
-                              "Mehrfachtäter begehen mehr Gewaltdelikte."
-                           ],
-                           "fragen": [
-                              "Wie verhalten sich Intensivtäter und Mehrfachtäter zueinander?",
-                              "Was sind Intensivtäter nach Boers im Verhältnis zu Mehrfachtätern?"
-                           ],
-                           "id": "juj-s2-C1-w2-a1",
-                           "richtig": [
-                              "Intensivtäter sind eine Teilmenge der Mehrfachtäter."
-                           ],
-                           "typ": "single"
-                        },
-                        {
                            "frage": "Ordne zu.",
-                           "id": "juj-s2-C1-w2-a2",
+                           "id": "juj-s2-C1-w3-a1",
                            "paare": [
                               {
-                                 "links": "Mehrfachtäter",
-                                 "rechts": "wiederholte Delikte, ohne das Gros der Gewaltdelikte"
-                              },
-                              {
                                  "links": "Intensivtäter",
-                                 "rechts": "begehen im Zeitraum das Gros der Gewaltdelikte"
+                                 "rechts": "mindestens fünf Delikte in einem Jahr"
                               },
                               {
-                                 "links": "Klassifikation",
-                                 "rechts": "nicht einheitlich möglich"
+                                 "links": "persistenter Intensivtäter",
+                                 "rechts": "eine Vielzahl an Delikten über etwa drei Jahre"
                               }
                            ],
                            "typ": "zuordnung"
                         },
                         {
-                           "frage": "Finde den Fehler.",
-                           "id": "juj-s2-C1-w2-a3",
-                           "segmente": [
+                           "frage": "Intensivtäter oder persistenter Intensivtäter?",
+                           "id": "juj-s2-C1-w3-a2",
+                           "items": [
                               {
-                                 "text": "Nach Boers ist eine normative Definition des Intensivtäters möglich."
+                                 "kategorie": 0,
+                                 "text": "Jan beging mit 14 sechs Diebstähle, danach keine mehr."
                               },
                               {
-                                 "fehler": true,
-                                 "korrektur": "Eine einheitliche **Klassifikation** ist **nicht** möglich, weil sich je nach Daten, Delikt, Zeitraum und Gruppe andere Basishäufigkeiten ergeben.",
-                                 "text": "Ebenso ist eine einheitliche Klassifikation für alle Datenarten möglich."
+                                 "kategorie": 1,
+                                 "text": "Ole begeht seit drei Jahren jedes Jahr zehn Delikte."
                               },
                               {
-                                 "text": "Intensivtäter sind eine Teilmenge der Mehrfachtäter."
+                                 "kategorie": 0,
+                                 "text": "Mia beging mit 15 in einem Jahr sieben Delikte und hörte dann auf."
                               }
                            ],
-                           "typ": "fehler"
+                           "kategorien": [
+                              "Intensivtäter (nicht persistent)",
+                              "persistenter Intensivtäter"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "persistente Intensivtäter",
+                              "persistent",
+                              "persistenter Intensivtäter",
+                              "Persistenz"
+                           ],
+                           "frage": "Wie heißen Intensivtäter, die über mehrere Jahre hinweg viele Delikte begehen?",
+                           "id": "juj-s2-C1-w3-a3",
+                           "musterloesung": "Persistente Intensivtäter.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "akzeptiert": [
+                              "drei Jahre",
+                              "3 Jahre",
+                              "etwa drei Jahre",
+                              "drei",
+                              "3"
+                           ],
+                           "frage": "Über welchen Zeitraum muss jemand etwa viele Delikte begehen, um als persistenter Intensivtäter zu gelten?",
+                           "id": "juj-s2-C1-w3-a4",
+                           "musterloesung": "Über etwa drei Jahre.",
+                           "typ": "kurzfrage"
                         }
                      ],
-                     "id": "juj-s2-C1-w2",
-                     "merke": "Nach **Boers (Skript)**: **Intensivtäter** begehen in einem begrenzten Zeitraum **das Gros der Gewaltdelikte** (z. B. ≥ 50 % aller Delikte und ≥ 75 % der Gewaltdelikte). **Mehrfachtäter** begehen wiederholt (etwa 3+) Delikte, ohne dieses qualitative Gewaltkriterium. **Intensivtäter sind eine Teilmenge der Mehrfachtäter.** Eine **Definition** ist normativ möglich, eine **einheitliche Klassifikation** nicht (Hell-/Dunkelfeld, Delikt, Zeitraum, Gruppe).",
-                     "quelleNr": 2,
+                     "id": "juj-s2-C1-w3",
+                     "merke": "**Persistente Intensivtäter** begehen über **etwa drei Jahre hinweg** eine Vielzahl von Delikten. Diese Gruppe ist **noch viel kleiner** als die der Intensivtäter. Nicht verwechseln: **5 Delikte pro Jahr** = Intensivtäter, **rund 3 Jahre lang** = persistenter Intensivtäter.",
+                     "quelleNr": 5,
                      "seiten": [
-                        5
+                        6
                      ],
-                     "titel": "Mehrfach- und Intensivtäter"
+                     "titel": "Persistente Intensivtäter"
                   }
                ]
             },
@@ -1066,73 +1434,17 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "schwere Gewaltdelikte mit über 70 %",
-                              "Drogendelikte mit über 50 %",
+                              "schwere Gewaltdelikte",
+                              "Drogendelikte",
                               "Tötungsdelikte",
                               "Sexualdelikte"
                            ],
-                           "fragen": [
-                              "Welche Delikte überwiegen selbst bei Intensivtätern?",
-                              "Welchen Anteil haben Eigentumsdelikte bei Intensivtätern?"
-                           ],
+                           "frage": "Welche Delikte überwiegen selbst bei Intensivtätern?",
                            "id": "juj-s2-C2-w1-a1",
                            "richtig": [
-                              "Eigentumsdelikte mit über 70 %"
+                              "Eigentumsdelikte"
                            ],
                            "typ": "single"
-                        },
-                        {
-                           "frage": "Ergänze die Zahlen zur Intensität.",
-                           "id": "juj-s2-C2-w1-a2",
-                           "kopf": [
-                              "Befund",
-                              "Anteil"
-                           ],
-                           "typ": "tabelle",
-                           "zeigen": 2,
-                           "zeilen": [
-                              [
-                                 "Jugendliche mit Gewaltdelikt im Hellfeld",
-                                 {
-                                    "akzeptiert": [
-                                       "1,5 %",
-                                       "1,5",
-                                       "1.5"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Jugendliche mit ≥ 5 Gewaltdelikten",
-                                 {
-                                    "akzeptiert": [
-                                       "5-6 %",
-                                       "5–6 %",
-                                       "5-6",
-                                       "5 bis 6"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Jugendliche mit ≥ 5 schweren Gewaltdelikten",
-                                 {
-                                    "akzeptiert": [
-                                       "2 %",
-                                       "2"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Eigentumsdelikte bei Intensivtätern",
-                                 {
-                                    "akzeptiert": [
-                                       "über 70 %",
-                                       "> 70 %",
-                                       "70 %",
-                                       "70"
-                                    ]
-                                 }
-                              ]
-                           ]
                         },
                         {
                            "aussagen": [
@@ -1157,23 +1469,37 @@
                            "typ": "richtigfalsch"
                         },
                         {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
                            "falsch": [
-                              "Intensivtäter hören nie auf.",
-                              "Ca. 30 % aller Jugendlichen sind Intensivtäter."
+                              "Intensivtäter sind auf Gewalt spezialisiert.",
+                              "Die Hälfte aller Jugendlichen begeht schwere Gewalt."
                            ],
                            "frage": "Welche Aussagen zur Intensität treffen zu?",
-                           "id": "juj-s2-C2-w1-a4",
+                           "id": "juj-s2-C2-w1-a5",
                            "richtig": [
                               "Schwere Gewaltdelikte sind selten.",
-                              "Ca. 2 % begehen 5 und mehr schwere Gewaltdelikte.",
-                              "Im Dunkelfeld haben ca. 5–6 % ein Gewaltdelikt begangen.",
-                              "Der Altersverlauf ähnelt dem der allgemeinen Delinquenz."
+                              "Auch bei Intensivtätern überwiegen Eigentumsdelikte.",
+                              "Auch bei den meisten Intensivtätern setzt die Spontanbewährung ein.",
+                              "Eine kleine Gruppe begeht einen großen Teil der Taten."
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Eigentumsdelikte",
+                              "Diebstahl",
+                              "Diebstähle",
+                              "Eigentumskriminalität"
+                           ],
+                           "frage": "Welche Art von Delikten steht auch bei Intensivtätern im Vordergrund?",
+                           "id": "juj-s2-C2-w1-a6",
+                           "musterloesung": "Eigentumsdelikte.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s2-C2-w1",
-                     "merke": "**3. Grundphänomen: Intensität.** **Schwere Gewaltdelikte** werden **selten** begangen, meist sind es **Körperverletzungen**. Hellfeld: ca. **1,5 %** Jugendliche mit Gewaltdelikt; Dunkelfeld: ca. **5–6 %**. Ca. **5–6 %** begehen **≥ 5 Gewaltdelikte**, ca. **2 %** **≥ 5 schwere Gewaltdelikte**. **Selbst bei Intensivtätern > 70 % Eigentumsdelikte**. Auch hier: **Spontanbewährung**.",
+                     "merke": "**3. Grundphänomen: Intensität.** **Schwere Gewaltdelikte** sind **selten**; meist geht es um leichtere **Körperverletzungen**. Auch bei **Intensivtätern** überwiegen **Eigentumsdelikte** deutlich. Und auch bei ihnen setzt die **Spontanbewährung** ein.",
                      "seiten": [
                         13
                      ],
@@ -1183,60 +1509,84 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "Er ist zu neutral.",
-                              "Er stammt aus dem Strafgesetzbuch.",
-                              "Er gilt nur für Erwachsene.",
-                              "Er beschreibt nur Bagatelltäter."
+                              "Sie bleiben fast immer lebenslang kriminell.",
+                              "Sie hören nur nach einer Jugendstrafe auf.",
+                              "Über sie gibt es keine Daten."
                            ],
-                           "fragen": [
-                              "Warum hält Boers den Begriff „kriminelle Karriere“ für ungeeignet?",
-                              "Was spricht nach Boers gegen den Begriff „kriminelle Karriere“?"
-                           ],
-                           "id": "juj-s2-C2-w2-a1",
+                           "frage": "Was zeigen die Daten zu Jugendlichen, die früh und intensiv straffällig werden?",
+                           "id": "juj-s2-C2-w3-a1",
                            "richtig": [
-                              "Er ist stigmatisierend und suggeriert eine geplante Laufbahn."
+                              "Die allermeisten hören im Laufe der Jugend wieder auf."
                            ],
                            "typ": "single"
                         },
                         {
-                           "akzeptiert": [
-                              "Persistenz",
-                              "persistenter Delinquenzverlauf",
-                              "Persistence"
+                           "aussagen": [
+                              {
+                                 "begruendung": "Nein, auch bei den meisten Intensivtätern setzt die Spontanbewährung ein.",
+                                 "richtig": false,
+                                 "text": "„Einmal Intensivtäter, immer Intensivtäter.“"
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Die Spontanbewährung hängt kaum davon ab, wie viele Delikte jemand begangen hat."
+                              },
+                              {
+                                 "begruendung": "Ja, sie ist die Ausnahme.",
+                                 "richtig": true,
+                                 "text": "Eine kleine Gruppe persistenter Intensivtäter bleibt länger aktiv."
+                              }
                            ],
-                           "frage": "Welchen Begriff schlägt Boers statt „kriminelle Karriere“ vor?",
-                           "id": "juj-s2-C2-w2-a2",
-                           "musterloesung": "Persistenz.",
-                           "typ": "begriff"
+                           "frage": "Richtig oder falsch?",
+                           "id": "juj-s2-C2-w3-a2",
+                           "typ": "richtigfalsch"
                         },
                         {
-                           "frage": "Fülle die Lücke.",
-                           "id": "juj-s2-C2-w2-a3",
-                           "luecken": [
-                              [
-                                 "drei bis vier",
-                                 "3-4",
-                                 "3–4",
-                                 "3 bis 4"
-                              ]
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s2-C2-w3-a3",
+                           "segmente": [
+                              {
+                                 "text": "Der Höhepunkt liegt auch bei Intensivtätern bei etwa 14/15 Jahren."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Sie geht danach **stark zurück**, wie bei anderen Jugendlichen.",
+                                 "text": "Danach bleibt ihre Belastung bis ins Erwachsenenalter gleich hoch."
+                              },
+                              {
+                                 "text": "Nur eine kleine persistente Gruppe bleibt aktiv."
+                              }
                            ],
-                           "text": "Ein persistenter Verlauf sollte, um „dauerhaft“ zu heißen, wohl mindestens {} Jahre dauern.",
-                           "typ": "lueckentext"
+                           "typ": "fehler"
+                        },
+                        {
+                           "fall": "Ein Lehrer sagt über den 14-jährigen Deniz, der in einem Jahr acht Delikte begangen hat: „Der bleibt sein Leben lang kriminell.“",
+                           "frage": "Nimm dazu Stellung.",
+                           "id": "juj-s2-C2-w3-a4",
+                           "kernpunkte": [
+                              "Intensivtäter wegen mindestens fünf Delikten im Jahr",
+                              "auch bei Intensivtätern starker Rückgang nach 14/15",
+                              "Spontanbewährung unabhängig von der Menge der Taten",
+                              "nur kleine persistente Gruppe bleibt aktiv"
+                           ],
+                           "musterloesung": "Deniz ist mit acht Delikten in einem Jahr zwar Intensivtäter. Die Aussage stimmt trotzdem nicht: Auch bei den allermeisten Intensivtätern geht die Belastung nach dem 14./15. Lebensjahr stark zurück. Die Spontanbewährung setzt weitgehend unabhängig davon ein, wie viel jemand begangen hat. Nur eine sehr kleine Gruppe persistenter Täter bleibt über Jahre aktiv.",
+                           "typ": "fall"
                         }
                      ],
-                     "id": "juj-s2-C2-w2",
-                     "merke": "Boers schlägt vor, statt „**kriminelle Karriere**“ den Begriff **Persistenz** zu verwenden: „Karriere“ ist **stigmatisierend und dramatisierend** und suggeriert eine **geplante Laufbahn**. **Persistenz** liegt erst vor, wenn ein Mehrfach- oder Intensivtäter **über mehrere Zeiteinheiten ohne große Unterbrechung** aktiv ist – wohl **mindestens drei bis vier Jahre**.",
-                     "quelleNr": 2,
+                     "id": "juj-s2-C2-w3",
+                     "merke": "Früher nahm man an: Wer **früh und intensiv** anfängt, bleibt bis weit ins Erwachsenenalter kriminell. Die Daten **widerlegen** das: Auch bei den **allermeisten Intensivtätern** sinkt die Belastung nach dem 14./15. Lebensjahr stark. Die Spontanbewährung hängt im Wesentlichen **nicht davon ab, wie viel jemand begangen hat**. Ausnahme: die kleine Gruppe der **Persistenten**.",
+                     "quelleNr": 5,
                      "seiten": [
                         6
                      ],
-                     "titel": "Persistenz statt Karriere"
+                     "titel": "Einmal Intensivtäter, immer Intensivtäter?"
                   }
                ]
             },
             {
                "id": "juj-s2-C3",
-               "titel": "Die Trias im Überblick",
+               "titel": "Die drei Grundphänomene",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1318,17 +1668,35 @@
                            "frage": "Beschreibe die Trias der Jugenddelinquenz.",
                            "id": "juj-s2-C3-w1-a4",
                            "kernpunkte": [
-                              "Ubiquität: leichte/mittlere Delikte bei fast allen, alle Schichten (84 %/69 %)",
-                              "Spontanbewährung: Glockenkurve, Rückgang ohne formelle Intervention durch Normsozialisation",
-                              "Intensität: wenige Intensivtäter (≥ 5 Delikte/Jahr) begehen das Gros der (Gewalt-)Delikte",
-                              "auch Intensivtäter zeigen Spontanbewährung"
+                              "Ubiquität: weit verbreitet, alle Schichten",
+                              "Spontanbewährung: Ende ohne formelle Intervention",
+                              "Glockenkurve / gelingende Normsozialisation",
+                              "Intensität: kleine Gruppe begeht Großteil der Taten"
                            ],
-                           "musterloesung": "Die Trias beschreibt Verbreitung und Altersverlauf der Jugenddelinquenz. Ubiquität: Leichte und mittelschwere Delikte begehen fast alle jungen Menschen über alle Schichten hinweg (in Duisburg 84 % der Jungen, 69 % der Mädchen). Spontanbewährung: Der Altersverlauf ist eine Glockenkurve; die Delinquenz endet meist ohne formelle Intervention als Ergebnis gelingender Normsozialisation. Intensität: Eine kleine Gruppe von Intensivtätern (≥ 5 Delikte/Jahr) begeht über die Hälfte aller und drei Viertel der Gewaltdelikte; auch sie zeigt Spontanbewährung.",
+                           "musterloesung": "Ubiquität: Leichte und mittelschwere Delikte sind bei jungen Menschen über alle Schichten hinweg weit verbreitet und statistisch normal. Spontanbewährung: Der Altersverlauf ist eine Glockenkurve; die Delinquenz endet meist ohne formelle Intervention, als Ergebnis gelingender Normsozialisation. Intensität: Schwere Gewalt ist selten; eine kleine Gruppe von Intensivtätern begeht den Großteil der Taten, auch bei ihr setzt die Spontanbewährung ein.",
                            "typ": "offen"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s2-C3-w1-a5",
+                           "segmente": [
+                              {
+                                 "text": "Ubiquität: Leichte Delikte sind weit verbreitet."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Sie endet meist **ohne formelle Intervention**, durch gelingende Normsozialisation.",
+                                 "text": "Spontanbewährung: Die Delinquenz endet, weil Polizei und Justiz eingreifen."
+                              },
+                              {
+                                 "text": "Intensität: Wenige Täter begehen einen großen Teil der Taten."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "juj-s2-C3-w1",
-                     "merke": "Die **Trias** – **Ubiquität** (weite Verbreitung), **Spontanbewährung** (Abbruch ohne formelle Intervention) und **Intensität** (Konzentration auf wenige Intensivtäter) – bildet die **Grundphänomene zur Beschreibung der Verbreitung und des Altersverlaufs** der Jugenddelinquenz (Boers).",
+                     "merke": "Die **Trias** der Jugenddelinquenz: **Ubiquität** (weit verbreitet), **Spontanbewährung** (Abbruch ohne formelle Intervention), **Intensität** (wenige begehen viel). Laut Dozent ist das genau das, was man aus dieser Einheit **auf jeden Fall mitnehmen** soll.",
                      "seiten": [
                         14
                      ],
@@ -1354,7 +1722,7 @@
          "level": [
             {
                "id": "juj-s2-D1",
-               "titel": "Die Zahlen sprechen dagegen",
+               "titel": "Was die Zahlen sagen",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1377,18 +1745,14 @@
                         },
                         {
                            "falsch": [
-                              "seit 1980",
-                              "seit 2020",
-                              "seit 1950",
-                              "sie steigt seit 2008"
+                              "Sie stieg ununterbrochen an.",
+                              "Sie blieb genau gleich.",
+                              "Sie wurde nicht mehr erfasst."
                            ],
-                           "fragen": [
-                              "Seit wann geht die Jugendgewalt im Hellfeld zurück?",
-                              "Seit wann ist die Gewaltkriminalität Jugendlicher im Hellfeld rückläufig?"
-                           ],
+                           "frage": "Wie entwickelte sich die Jugendgewalt im Hellfeld ab 2008?",
                            "id": "juj-s2-D1-w1-a2",
                            "richtig": [
-                              "seit 2008"
+                              "Sie ging deutlich zurück."
                            ],
                            "typ": "single"
                         },
@@ -1413,6 +1777,18 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s2-D1-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "abwarten",
+                              "Entwicklung abwarten",
+                              "weitere Entwicklung abwarten",
+                              "beobachten"
+                           ],
+                           "frage": "Wie sollte man nach der Vorlesung mit dem aktuellen Anstieg umgehen?",
+                           "id": "juj-s2-D1-w1-a4",
+                           "musterloesung": "Die weitere Entwicklung abwarten; ein kurzer Anstieg begründet keine Verschärfung.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s2-D1-w1",
@@ -1475,6 +1851,18 @@
                            ],
                            "text": "Bei Jugendlichen ist der Anteil {} Delikte am höchsten. Die Delinquenz geht schon ab dem {}. Lebensjahr stark zurück.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Erwachsene",
+                              "Erwachsenen",
+                              "den Erwachsenen",
+                              "Erwachsenenkriminalität"
+                           ],
+                           "frage": "Zu welcher Altersgruppe gehört die schwere Kriminalität vor allem?",
+                           "id": "juj-s2-D1-w2-a4",
+                           "musterloesung": "Zu den Erwachsenen.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s2-D1-w2",
@@ -1488,7 +1876,7 @@
             },
             {
                "id": "juj-s2-D2",
-               "titel": "Strafe wirkt nicht wie gedacht",
+               "titel": "Wirkung von Strafe",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1568,6 +1956,184 @@
                         19
                      ],
                      "titel": "Verschärfungen wirkungslos"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "sie ist gesetzlich verboten",
+                              "sie dauert immer nur wenige Tage",
+                              "sie wirkt nur bei Mädchen"
+                           ],
+                           "frage": "Warum ist Haft für Jugendliche meist kontraproduktiv?",
+                           "id": "juj-s2-D2-w2-a1",
+                           "richtig": [
+                              "negatives Lernumfeld und hohe Rückfallraten"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "negatives Lernumfeld",
+                              "Lernumfeld",
+                              "schlechtes Lernumfeld"
+                           ],
+                           "frage": "Wie nennt die Vorlesung das Gefängnis mit Blick auf das, was Jugendliche dort von anderen Tätern übernehmen?",
+                           "id": "juj-s2-D2-w2-a2",
+                           "musterloesung": "Ein negatives Lernumfeld.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "frage": "Begründe kurz (höchstens drei Sätze), warum Haft Jugendliche eher schadet als nützt.",
+                           "id": "juj-s2-D2-w2-a3",
+                           "kernpunkte": [
+                              "negatives Lernumfeld",
+                              "hohe Rückfallraten",
+                              "stört die Spontanbewährung"
+                           ],
+                           "musterloesung": "In der Haft treffen Jugendliche auf erfahrenere Täter, sie ist also ein negatives Lernumfeld. Die Rückfallraten nach verbüßter Jugendstrafe sind hoch. Außerdem stört Haft die Entwicklung, in der die meisten von selbst aufhören würden.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "juj-s2-D2-w2",
+                     "merke": "**Inhaftierung** junger Menschen ist meist **kontraproduktiv**: Sie kommen in ein **negatives Lernumfeld**, in dem sie von erfahreneren Tätern lernen, und die **Rückfallraten** nach verbüßter Jugendstrafe sind **hoch**.",
+                     "quelleNr": 5,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "Haft schadet meist"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s2-D3",
+               "titel": "Streitfrage Strafmündigkeit",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Argument für oder gegen eine Strafmündigkeit ab 12?",
+                           "id": "juj-s2-D3-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Banden nutzen Kinder aus, weil ihnen nichts passiert."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Man bestraft das Instrument statt der Hintermänner."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die meisten Kinder hören von selbst wieder auf."
+                              }
+                           ],
+                           "kategorien": [
+                              "dafür",
+                              "dagegen"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "bei den Kindern selbst",
+                              "bei den Schulen",
+                              "bei den Opfern"
+                           ],
+                           "frage": "Wo sollte man nach dem Gegenargument ansetzen, wenn Banden Kinder für Straftaten nutzen?",
+                           "id": "juj-s2-D3-w1-a2",
+                           "richtig": [
+                              "bei den Hintermännern"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "14 und 12",
+                              "14, 12",
+                              "14 12",
+                              "14 auf 12",
+                              "von 14 auf 12"
+                           ],
+                           "frage": "Welche Altersgrenze der Strafmündigkeit gilt heute, und auf welche wollen manche sie senken? Nenne beide Zahlen.",
+                           "id": "juj-s2-D3-w1-a3",
+                           "musterloesung": "Heute 14 Jahre, gefordert werden 12 Jahre.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Kinder begehen nie Straftaten.",
+                              "Das Grundgesetz nennt 14 Jahre als feste Grenze."
+                           ],
+                           "frage": "Was spricht dagegen, die Strafmündigkeit auf 12 Jahre zu senken?",
+                           "id": "juj-s2-D3-w1-a4",
+                           "richtig": [
+                              "Man bestraft Kinder, die von anderen ausgenutzt werden.",
+                              "Die Hintermänner bleiben unberührt.",
+                              "Die meisten hören ohne Strafe auf."
+                           ],
+                           "typ": "multi"
+                        }
+                     ],
+                     "id": "juj-s2-D3-w1",
+                     "merke": "Für eine Strafmündigkeit **ab 12** wird angeführt, dass **Banden Kinder gezielt ausnutzen**, weil ihnen nichts passiert. Dagegen: Dann würde man das **„Instrument“ bestrafen** statt derjenigen, die die Kinder ausnutzen. Besser ist es, bei den **Hintermännern** anzusetzen.",
+                     "quelleNr": 5,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "Strafmündig ab 12?"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "elemente": [
+                              "Anlass einordnen: Medienbild und Daten trennen",
+                              "Trias anwenden",
+                              "Wirkung von Strafe prüfen",
+                              "Gegenargument nennen und bewerten",
+                              "Ergebnis formulieren"
+                           ],
+                           "frage": "Bringe den Aufbau einer Stellungnahme zur Verschärfung in eine sinnvolle Reihenfolge.",
+                           "id": "juj-s2-D3-w2-a1",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "falsch": [
+                              "dass Jugendliche keine Straftaten begehen",
+                              "dass es keine Daten gibt",
+                              "dass Haft immer abschreckt"
+                           ],
+                           "frage": "Welches Gegenargument sollte man in einer Stellungnahme gegen eine Verschärfung nennen und bewerten?",
+                           "id": "juj-s2-D3-w2-a2",
+                           "richtig": [
+                              "die kleine Gruppe persistenter Intensivtäter"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "„Nach dem Überfall brauchen wir endlich härtere Strafen für Jugendliche!“ Nimm Stellung.",
+                           "id": "juj-s2-D3-w2-a3",
+                           "kernpunkte": [
+                              "Einzelfall, Medienbild und Daten trennen",
+                              "Ubiquität und Spontanbewährung",
+                              "keine Abschreckung",
+                              "Haft kontraproduktiv",
+                              "Gegenargument persistente Täter",
+                              "Ergebnis: nicht begründet"
+                           ],
+                           "musterloesung": "Solche Forderungen folgen meist auf spektakuläre Einzelfälle; Medienbild und Datenlage sind zu trennen. Jugenddelinquenz ist weit verbreitet, aber episodenhaft, und schwere Gewalt ist selten. Härtere Strafen schrecken nicht ab, weil Jugendliche im Augenblick handeln, und Haft ist ein negatives Lernumfeld mit hohen Rückfallraten. Zwar gibt es eine kleine Gruppe persistenter Intensivtäter, das rechtfertigt aber keine Verschärfung für alle. Eine allgemeine Verschärfung ist nicht begründet.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "juj-s2-D3-w2",
+                     "merke": "Aufbau einer Stellungnahme zur Verschärfung: **1. Anlass** einordnen (Einzelfall, Medienbild gegen Daten), **2. Trias** anwenden, **3. Wirkung** prüfen (keine Abschreckung, Haft schadet), **4. Gegenargument** nennen und bewerten (kleine persistente Gruppe), **5. Ergebnis**: Eine allgemeine Verschärfung ist nicht begründet.",
+                     "quelleNr": 5,
+                     "seiten": [
+                        8
+                     ],
+                     "titel": "Stellungnahme aufbauen"
                   }
                ]
             },
@@ -1575,7 +2141,8 @@
                "id": "juj-s2-D-mix1",
                "mix": [
                   "juj-s2-D1",
-                  "juj-s2-D2"
+                  "juj-s2-D2",
+                  "juj-s2-D3"
                ],
                "titel": "🔀 Gemischt: Verschärfung?"
             }

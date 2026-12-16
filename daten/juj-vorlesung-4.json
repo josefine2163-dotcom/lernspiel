@@ -7,35 +7,17 @@
       "anzahl": 12,
       "aufgaben": [
          {
-            "frage": "Definiere Sozialisation nach Hurrelmann.",
+            "frage": "Definiere Sozialisation.",
             "id": "juj-s4-pk1",
             "kernpunkte": [
-               "Prozess der Entstehung und Entwicklung der Persönlichkeit",
-               "in wechselseitiger Abhängigkeit",
-               "von der gesellschaftlich vermittelten sozialen und materiellen Umwelt"
+               "Entstehung und Entwicklung der Persönlichkeit",
+               "wechselseitige Abhängigkeit",
+               "soziale und materielle Umwelt"
             ],
             "musterloesung": "Sozialisation ist der Prozess der Entstehung und Entwicklung der Persönlichkeit in wechselseitiger Abhängigkeit von der gesellschaftlich vermittelten sozialen und materiellen Umwelt.",
             "typ": "definition",
             "wissen": [
                "juj-s4-A1-w1"
-            ]
-         },
-         {
-            "frage": "Ordne zu.",
-            "id": "juj-s4-pk2",
-            "paare": [
-               {
-                  "links": "Durkheim",
-                  "rechts": "Sozialisation als Anpassung"
-               },
-               {
-                  "links": "Hurrelmann",
-                  "rechts": "produktive Realitätsverarbeitung"
-               }
-            ],
-            "typ": "zuordnung",
-            "wissen": [
-               "juj-s4-A1-w2"
             ]
          },
          {
@@ -248,14 +230,15 @@
             "akzeptiert": [
                "Maturation Gap",
                "Reifungslücke",
-               "maturity gap"
+               "maturation gap",
+               "Reifelücke"
             ],
             "frage": "Wie heißt die Lücke zwischen biologischer Reifung und sozialer Entwicklung?",
             "id": "juj-s4-pk11",
-            "musterloesung": "Maturation Gap.",
+            "musterloesung": "Maturation Gap (Reifungslücke).",
             "typ": "begriff",
             "wissen": [
-               "juj-s4-B3-w1"
+               "juj-s4-B3-w2"
             ]
          },
          {
@@ -304,6 +287,9 @@
             "id": "juj-s4-pk14",
             "luecken": [
                [
+                  "systematische",
+                  "planmäßige",
+                  "bewusste",
                   "methodische"
                ],
                [
@@ -311,26 +297,10 @@
                   "gemeinschaftsfaehige"
                ]
             ],
-            "text": "Erziehung ist nach Durkheim „{} Sozialisation“. Ihr Ziel ist eine eigenverantwortliche und {} Persönlichkeit.",
+            "text": "Erziehung ist der {} Teil der Sozialisation. Ihr Ziel ist eine eigenverantwortliche und {} Persönlichkeit.",
             "typ": "lueckentext",
             "wissen": [
                "juj-s4-C2-w1"
-            ]
-         },
-         {
-            "falsch": [
-               "Sozialisation ersetzen",
-               "Strafen vollstrecken",
-               "Rollen abschaffen"
-            ],
-            "frage": "Welche Funktion hat Erziehung nach Luhmann?",
-            "id": "juj-s4-pk15",
-            "richtig": [
-               "ergänzen oder korrigieren, was als Resultat von Sozialisation zu erwarten ist"
-            ],
-            "typ": "single",
-            "wissen": [
-               "juj-s4-C2-w2"
             ]
          },
          {
@@ -349,6 +319,78 @@
                "juj-s4-B2-w1",
                "juj-s4-B2-w2"
             ]
+         },
+         {
+            "frage": "Erläutere kurz (höchstens drei Sätze) den Maturation Gap und seinen Bezug zur Delinquenz.",
+            "id": "juj-s4-pk17",
+            "kernpunkte": [
+               "früh biologisch und kognitiv reif",
+               "sozial erst später",
+               "illegaler Weg mit Beispiel"
+            ],
+            "musterloesung": "Junge Menschen sind biologisch und kognitiv früh reif, sozial (Beruf, Geld, Selbstständigkeit) aber erst viel später. Diese Lücke heißt Maturation Gap. Manche schließen sie auf illegalem Weg, z. B. durch Fahren ohne Fahrerlaubnis oder Diebstahl.",
+            "typ": "offen",
+            "wissen": [
+               "juj-s4-B3-w2"
+            ]
+         },
+         {
+            "frage": "Warum ist der laufende Sozialisationsprozess ein Grund für ein eigenes Jugendstrafrecht?",
+            "id": "juj-s4-pk18",
+            "kernpunkte": [
+               "Entwicklung nicht abgeschlossen",
+               "nicht mit Erwachsenen gleichzustellen",
+               "Verhalten noch beeinflussbar, erziehbar"
+            ],
+            "musterloesung": "Die Persönlichkeit junger Menschen ist noch nicht fertig entwickelt. Sie sind Erwachsenen deshalb nicht gleichzustellen. Außerdem sind ihre Verhaltensbereitschaften noch veränderbar, sodass man auf Mängel gezielt erzieherisch einwirken kann.",
+            "typ": "offen",
+            "wissen": [
+               "juj-s4-C2-w1",
+               "juj-s4-A2-w2"
+            ]
+         },
+         {
+            "falsch": [
+               "Es gilt nicht für Jugendliche.",
+               "Es ist wichtiger als die Familie.",
+               "Es wirkt nur auf die Eltern."
+            ],
+            "frage": "Warum kann das Strafrecht die Entwicklung Jugendlicher nur begrenzt beeinflussen?",
+            "id": "juj-s4-pk19",
+            "richtig": [
+               "Es greift spät ein und steht ihnen fern."
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s4-C1-w2"
+            ]
+         },
+         {
+            "frage": "Welche Ebene der Einstellung?",
+            "id": "juj-s4-pk20",
+            "items": [
+               {
+                  "kategorie": 0,
+                  "text": "„Ich weiß, dass die Gewalt sinkt.“"
+               },
+               {
+                  "kategorie": 1,
+                  "text": "„Ich habe keine Angst.“"
+               },
+               {
+                  "kategorie": 2,
+                  "text": "„Ich fahre nachts mit dem Bus.“"
+               }
+            ],
+            "kategorien": [
+               "kognitiv",
+               "affektiv",
+               "konativ"
+            ],
+            "typ": "beispiel",
+            "wissen": [
+               "juj-s4-A3-w1"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -357,11 +399,12 @@
    "quelle": [
       "JuJ/4. Vorlesung JuJ.pdf",
       "JuJ/4. Boers et al., Skript Sozialisation.pdf",
-      "JuJ/JuJ 3 Mitschrift.odt"
+      "JuJ/JuJ 3 Mitschrift.odt",
+      "JuJ/Lernzettel/Lernzettel_4_Sozialisation_und_Erziehung.pdf"
    ],
    "sprache": "de",
    "titel": "Sozialisation und Erziehung",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-16",
    "welten": [
       {
          "farbe": 30,
@@ -418,6 +461,36 @@
                            "id": "juj-s4-A1-w1-a3",
                            "musterloesung": "Wie wird man ein Mitglied der Gesellschaft?",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Definiere Sozialisation.",
+                           "id": "juj-s4-A1-w1-a4",
+                           "kernpunkte": [
+                              "Prozess",
+                              "Entstehung und Entwicklung der Persönlichkeit",
+                              "wechselseitige Abhängigkeit",
+                              "soziale und materielle Umwelt"
+                           ],
+                           "musterloesung": "Sozialisation ist der Prozess der Entstehung und Entwicklung der Persönlichkeit in wechselseitiger Abhängigkeit von der gesellschaftlich vermittelten sozialen und materiellen Umwelt.",
+                           "typ": "definition"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s4-A1-w1-a5",
+                           "segmente": [
+                              {
+                                 "text": "In der Sozialisation entsteht und entwickelt sich die Persönlichkeit."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Mensch und Umwelt stehen in **wechselseitiger** Abhängigkeit.",
+                                 "text": "Dabei wirkt nur die Umwelt auf den Menschen ein, nicht umgekehrt."
+                              },
+                              {
+                                 "text": "Zur Umwelt gehören soziale und materielle Bedingungen."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "juj-s4-A1-w1",
@@ -426,75 +499,6 @@
                         4
                      ],
                      "titel": "Definition nach Hurrelmann"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne zu.",
-                           "id": "juj-s4-A1-w2-a1",
-                           "paare": [
-                              {
-                                 "links": "Durkheim (traditionell)",
-                                 "rechts": "Sozialisation als Anpassung an die Umwelt"
-                              },
-                              {
-                                 "links": "neuere Ansätze (Hurrelmann)",
-                                 "rechts": "produktive Verarbeitung innerer und äußerer Realität"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "frage": "Innere oder äußere Realität (Hurrelmann)?",
-                           "id": "juj-s4-A1-w2-a2",
-                           "items": [
-                              {
-                                 "kategorie": "innere Realität",
-                                 "text": "körperliche Dispositionen"
-                              },
-                              {
-                                 "kategorie": "innere Realität",
-                                 "text": "psychische Eigenschaften"
-                              },
-                              {
-                                 "kategorie": "äußere Realität",
-                                 "text": "soziale Umwelt"
-                              },
-                              {
-                                 "kategorie": "äußere Realität",
-                                 "text": "physische Umwelt"
-                              }
-                           ],
-                           "kategorien": [
-                              "innere Realität",
-                              "äußere Realität"
-                           ],
-                           "typ": "beispiel"
-                        },
-                        {
-                           "falsch": [
-                              "Weil sie wirtschaftlichen Nutzen bringt.",
-                              "Weil der Mensch passiv geprägt wird.",
-                              "Weil nur Erwachsene sozialisiert werden.",
-                              "Weil sie vom Staat gesteuert wird."
-                           ],
-                           "fragen": [
-                              "Warum ist die Realitätsverarbeitung nach Hurrelmann „produktiv“?"
-                           ],
-                           "id": "juj-s4-A1-w2-a3",
-                           "richtig": [
-                              "Weil sich der Mensch stets aktiv mit seinem Leben auseinandersetzt und Entwicklungsaufgaben zu bewältigen versucht."
-                           ],
-                           "typ": "single"
-                        }
-                     ],
-                     "id": "juj-s4-A1-w2",
-                     "merke": "**Durkheim** verstand Sozialisation als **Anpassung** des Menschen an seine Umwelt. Neuere Ansätze sehen sie als **interdependenten Vorgang** der **aktiven Auseinandersetzung**: Es geht um die **produktive Verarbeitung der inneren** (Körper, Psyche) **und äußeren Realität** (soziale und physische Umwelt) (Hurrelmann & Bauer; Boers et al., Skript Sozialisation).",
-                     "quelleNr": 1,
-                     "seiten": [
-                        3
-                     ],
-                     "titel": "Von Anpassung zu produktiver Verarbeitung"
                   }
                ]
             },
@@ -589,7 +593,7 @@
                         }
                      ],
                      "id": "juj-s4-A2-w1",
-                     "merke": "**Persönlichkeit** = die den einzelnen Menschen kennzeichnenden **Eigenschaften, Wertorientierungen, Einstellungen und Handlungskompetenzen**.",
+                     "merke": "Zur **Persönlichkeit** gehören vier Bestandteile: **Eigenschaften, Wertorientierungen, Einstellungen und Handlungskompetenzen**. Sie kennzeichnen den einzelnen Menschen.",
                      "seiten": [
                         4
                      ],
@@ -644,6 +648,19 @@
                            "musterloesung": "Weil das Jugendstrafrecht auf Erziehung setzt: Wären Eigenschaften unveränderbar, wäre Erziehung durch Jugendstrafe unlogisch.",
                            "pruefen": true,
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "fall": "Ein 16-Jähriger sagt: „Der hat mich blöd angeschaut, also schlage ich zu. So bin ich eben.“",
+                           "frage": "Warum setzt das Jugendstrafrecht trotzdem auf Einwirkung?",
+                           "id": "juj-s4-A2-w2-a4",
+                           "kernpunkte": [
+                              "Eigenschaften sind Verhaltensbereitschaften",
+                              "relativ stabil",
+                              "aber veränderbar",
+                              "sonst wäre Einwirkung sinnlos"
+                           ],
+                           "musterloesung": "Eigenschaften sind zwar über längere Zeit und verschiedene Situationen stabile, aber veränderbare Verhaltensbereitschaften. Der Jugendliche kann also lernen, anders zu reagieren. Wäre seine Verhaltensbereitschaft unveränderbar, hätte erzieherische Einwirkung keinen Sinn.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "juj-s4-A2-w2",
@@ -735,6 +752,19 @@
                               "Einstellung"
                            ],
                            "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Wertorientierung",
+                              "Wertorientierungen",
+                              "Wert",
+                              "eine Wertorientierung",
+                              "Werte"
+                           ],
+                           "frage": "„Ehrlichkeit ist mir in allen Lebensbereichen wichtig.“ Welcher Bestandteil der Persönlichkeit ist das?",
+                           "id": "juj-s4-A2-w3-a5",
+                           "musterloesung": "Eine Wertorientierung, weil die Überzeugung allgemein gilt.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s4-A2-w3",
@@ -743,6 +773,155 @@
                         5
                      ],
                      "titel": "Werte, Einstellungen, Handlungskompetenz"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "fall": "Timo findet Gewalt falsch. Als er auf einer Party beleidigt wird, schlägt er trotzdem zu und bereut es sofort.",
+                           "frage": "Welcher Bestandteil der Persönlichkeit fehlte ihm in dieser Situation?",
+                           "id": "juj-s4-A2-w4-a1",
+                           "kernpunkte": [
+                              "Werte vorhanden",
+                              "Handlungskompetenz (Agency) fehlt",
+                              "Werte nicht in Handeln umgesetzt"
+                           ],
+                           "musterloesung": "Seine Wertorientierung ist in Ordnung, denn er lehnt Gewalt ab. Es fehlte die Handlungskompetenz (Agency): Er konnte seine Werte in der Situation nicht in Handeln umsetzen.",
+                           "typ": "fall"
+                        },
+                        {
+                           "falsch": [
+                              "Man kennt die Big Five auswendig.",
+                              "Man hält körperliche Unversehrtheit für wichtig, schlägt aber zu.",
+                              "Man hat eine feste Meinung zu härteren Strafen."
+                           ],
+                           "frage": "Was zeigt Handlungskompetenz?",
+                           "id": "juj-s4-A2-w4-a2",
+                           "richtig": [
+                              "Man wird provoziert und schlägt trotzdem nicht zu."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s4-A2-w4-a3",
+                           "luecken": [
+                              [
+                                 "Werte",
+                                 "Wertorientierungen"
+                              ],
+                              [
+                                 "Handlungskompetenz",
+                                 "Agency",
+                                 "Handlungskompetenz (Agency)"
+                              ]
+                           ],
+                           "text": "Die Fähigkeit, {} und Einstellungen im Handeln umzusetzen, heißt {}.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "juj-s4-A2-w4",
+                     "merke": "**Handlungskompetenz (Agency)** ist entscheidend: Wer **gute Werte** hat, sie aber **in der Situation nicht umsetzen** kann, handelt trotzdem falsch. Beispiel: **provoziert werden und trotzdem nicht zuschlagen**.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Ohne Agency nützen gute Werte nichts"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s4-A3",
+               "titel": "Wie Einstellungen wirken",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Welche Ebene der Einstellung ist das?",
+                           "id": "juj-s4-A3-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "„Die Jugendkriminalität ist gesunken.“"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "„Ich fühle mich abends sicher.“"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "„Ich gehe auch im Dunkeln durch den Park.“"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "„Vor dieser Gruppe habe ich Angst.“"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Jemand wechselt die Straßenseite."
+                              }
+                           ],
+                           "kategorien": [
+                              "kognitiv",
+                              "affektiv",
+                              "konativ"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Ordne zu.",
+                           "id": "juj-s4-A3-w1-a2",
+                           "paare": [
+                              {
+                                 "links": "kognitiv",
+                                 "rechts": "Was weiß ich?"
+                              },
+                              {
+                                 "links": "affektiv",
+                                 "rechts": "Was fühle ich?"
+                              },
+                              {
+                                 "links": "konativ",
+                                 "rechts": "Was tue ich?"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "akzeptiert": [
+                              "konativ",
+                              "konative Ebene",
+                              "die konative Ebene",
+                              "konative"
+                           ],
+                           "frage": "Wie heißt die Ebene einer Einstellung, die das Verhalten betrifft?",
+                           "id": "juj-s4-A3-w1-a3",
+                           "musterloesung": "Konativ.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Werte sind allgemein",
+                              "Wertorientierungen sind allgemein",
+                              "allgemein",
+                              "Einstellungen sind konkret",
+                              "Einstellungen beziehen sich auf bestimmte Personen",
+                              "allgemein und konkret",
+                              "generell",
+                              "Werte sind genereller"
+                           ],
+                           "frage": "Was unterscheidet Wertorientierungen von Einstellungen?",
+                           "id": "juj-s4-A3-w1-a4",
+                           "musterloesung": "Wertorientierungen sind allgemein und gelten über viele Situationen; Einstellungen beziehen sich auf bestimmte Personen, Gruppen oder Situationen.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s4-A3-w1",
+                     "merke": "**Einstellungen** wirken auf drei Ebenen: **kognitiv** (Was **weiß** ich?), **affektiv** (Was **fühle** ich?), **konativ** (Was **tue** ich?). Beispiel: „Die Kriminalität ist gesunken“ → „Ich fühle mich sicher“ → „Ich gehe abends raus“. **Wertorientierungen** sind dagegen **allgemein** und gelten über viele Situationen.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Kognitiv, affektiv, konativ"
                   }
                ]
             },
@@ -750,7 +929,8 @@
                "id": "juj-s4-A-mix1",
                "mix": [
                   "juj-s4-A1",
-                  "juj-s4-A2"
+                  "juj-s4-A2",
+                  "juj-s4-A3"
                ],
                "titel": "🔀 Gemischt: Sozialisation und Persönlichkeit"
             }
@@ -763,7 +943,7 @@
          "level": [
             {
                "id": "juj-s4-B1",
-               "titel": "Zwei Seiten der Sozialisation",
+               "titel": "Individuation und Integration",
                "wissen": [
                   {
                      "aufgaben": [
@@ -816,6 +996,16 @@
                            ],
                            "text": "Personale Identität ist das Erleben {} lebensgeschichtlicher {}.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Individuation",
+                              "Individuationsprozess"
+                           ],
+                           "frage": "Wie nennt man die Entwicklung einer eigenen, unverwechselbaren Persönlichkeit?",
+                           "id": "juj-s4-B1-w1-a4",
+                           "musterloesung": "Individuation.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s4-B1-w1",
@@ -873,6 +1063,17 @@
                               "Übernahme von Rollen (Erwartungen) in Schule, Beruf, Familie, Konsum und Institutionen"
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Integration",
+                              "soziale Integration",
+                              "Integrationsprozess"
+                           ],
+                           "frage": "Wie nennt man den Prozess, in dem junge Menschen gesellschaftliche Rollen übernehmen?",
+                           "id": "juj-s4-B1-w2-a4",
+                           "musterloesung": "(Soziale) Integration.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s4-B1-w2",
@@ -964,7 +1165,7 @@
                               "Vererbung",
                               "Delinquenz"
                            ],
-                           "frage": "Was ist kein Bereich der Entwicklungsaufgaben nach Hurrelmann & Quenzel?",
+                           "frage": "Was ist kein Bereich der Entwicklungsaufgaben?",
                            "gehoert": [
                               "Qualifikation",
                               "Bindung",
@@ -973,10 +1174,27 @@
                            ],
                            "id": "juj-s4-B2-w1-a3",
                            "typ": "wasPasstNicht"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Vergeltung",
+                              "Abschreckung"
+                           ],
+                           "frage": "Was sind Bereiche der Entwicklungsaufgaben?",
+                           "id": "juj-s4-B2-w1-a4",
+                           "richtig": [
+                              "Qualifikation",
+                              "Bindung",
+                              "Konsum",
+                              "Partizipation"
+                           ],
+                           "typ": "multi"
                         }
                      ],
                      "id": "juj-s4-B2-w1",
-                     "merke": "Entwicklungsaufgaben lassen sich nach Hurrelmann & Quenzel in **vier Bereiche** teilen: **Qualifikation** (schulische/berufliche Leistung zur Existenzsicherung), **Bindung** (Geschlechtsidentität, Ablösung vom Elternhaus, Freunde, Partnerschaft), **Konsum** (Waren, Medien, Freizeit) und **Partizipation** (politische Bürgerrolle auf Basis eines Werte- und Normensystems). Im Erwachsenenalter werden daraus **Berufsrolle, Partner-/Familienrolle, Konsumentenrolle, politische Bürgerrolle**.",
+                     "merke": "Entwicklungsaufgaben gibt es in **vier Bereichen**: **Qualifikation** (Leistung in Schule und Beruf), **Bindung** (Ablösung vom Elternhaus, Freunde, Partnerschaft), **Konsum** (Geld, Medien, Freizeit) und **Partizipation** (eigene Werte, politische Bürgerrolle). Sind sie gelöst, gelingt der Übergang (**Statuspassage**) ins Erwachsenenalter.",
                      "quelleNr": 1,
                      "seiten": [
                         5
@@ -1033,6 +1251,17 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s4-B2-w2-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Statusinkonsistenz",
+                              "Status-Inkonsistenz",
+                              "Statusinkonsistent"
+                           ],
+                           "frage": "Eine 17-Jährige hat eine feste Beziehung und kauft selbstständig ein, hat aber noch keinen Beruf. Wie nennt man diese Ungleichzeitigkeit?",
+                           "id": "juj-s4-B2-w2-a4",
+                           "musterloesung": "Statusinkonsistenz.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s4-B2-w2",
@@ -1042,27 +1271,107 @@
                         7
                      ],
                      "titel": "Statusinkonsistenz"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Ordne dem Bereich die passende Frage zum Entwicklungsstand zu.",
+                           "id": "juj-s4-B2-w3-a1",
+                           "paare": [
+                              {
+                                 "links": "Leistung",
+                                 "rechts": "Geht die Person selbstständig zur Schule oder Arbeit?"
+                              },
+                              {
+                                 "links": "Sozialkontakte",
+                                 "rechts": "Hat sie sich vom Elternhaus gelöst?"
+                              },
+                              {
+                                 "links": "Konsum",
+                                 "rechts": "Kann sie Geld einteilen?"
+                              },
+                              {
+                                 "links": "Werte",
+                                 "rechts": "Hat sie ein eigenes Wert- und Normsystem?"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "frage": "Spricht das eher für einen reifen oder für einen unreifen Entwicklungsstand?",
+                           "id": "juj-s4-B2-w3-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Sie teilt ihr Geld bis zum Monatsende ein."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Er hat stabile eigene Freundschaften."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Mutter weckt ihn jeden Tag und fährt ihn zur Arbeit."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Sie kann ihren Medienkonsum nicht begrenzen."
+                              }
+                           ],
+                           "kategorien": [
+                              "eher reif",
+                              "eher unreif"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Wie hoch ist der Schaden der Tat?",
+                              "Wie groß ist er?"
+                           ],
+                           "frage": "Welche Fragen helfen, den Entwicklungsstand eines jungen Menschen zu beurteilen?",
+                           "id": "juj-s4-B2-w3-a3",
+                           "richtig": [
+                              "Geht er selbstständig zur Arbeit?",
+                              "Hat er sich vom Elternhaus gelöst?",
+                              "Kann er mit Geld umgehen?",
+                              "Hat er eigene Werte und handelt danach?"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "fall": "Leon (19) lebt bei den Eltern. Seine Mutter weckt ihn täglich, sonst verpasst er die Ausbildung. Sein Geld ist stets nach einer Woche weg.",
+                           "frage": "Wie lässt sich sein Entwicklungsstand einschätzen, und wofür ist das wichtig?",
+                           "id": "juj-s4-B2-w3-a4",
+                           "kernpunkte": [
+                              "Leistung: nicht selbstständig",
+                              "nicht vom Elternhaus gelöst",
+                              "kann Geld nicht einteilen",
+                              "eher noch jugendlich",
+                              "§ 105 JGG"
+                           ],
+                           "musterloesung": "Bei der Leistung fehlt ihm Selbstständigkeit, vom Elternhaus hat er sich noch nicht gelöst, und beim Konsum kann er Geld nicht einteilen. Das spricht dafür, dass er in seiner Entwicklung eher noch einem Jugendlichen entspricht. Wichtig ist das bei Heranwachsenden für § 105 JGG, also für die Frage, ob Jugendstrafrecht gilt.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s4-B2-w3",
+                     "merke": "Laut Dozent helfen die Entwicklungsaufgaben zu beurteilen, **wie reif** jemand ist (§§ 3, 105 JGG). Fragen: Geht die Person **selbstständig** zur Schule oder Arbeit? Hat sie sich vom **Elternhaus gelöst**? Kann sie **Geld einteilen**? Hat sie ein **eigenes Wertesystem** und handelt danach?",
+                     "quelleNr": 3,
+                     "seiten": [
+                        3
+                     ],
+                     "titel": "Entwicklungsstand beurteilen"
                   }
                ]
             },
             {
                "id": "juj-s4-B3",
-               "titel": "Grundproblematik der Sozialisation",
+               "titel": "Lücken und Spannungen",
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "akzeptiert": [
-                              "Maturation Gap",
-                              "maturity gap",
-                              "Reifungslücke",
-                              "Maturation-Gap"
-                           ],
-                           "frage": "Wie heißt die Lücke zwischen biologischer/kognitiver Reifung und sozialer Entwicklung?",
-                           "id": "juj-s4-B3-w1-a1",
-                           "musterloesung": "Maturation Gap (Reifungslücke).",
-                           "typ": "begriff"
-                        },
                         {
                            "falsch": [
                               "allein durch biologische Reifung",
@@ -1109,14 +1418,131 @@
                            ],
                            "musterloesung": "Individuation ist die (psychologische) Entwicklung einer unverwechselbaren Persönlichkeit; ihr Ergebnis ist die personale Identität. Integration ist die (soziologische) Übernahme sozialer Rollen in Schule, Beruf, Familie, Konsum und Institutionen; ihr Ergebnis ist die soziale Identität. Beide stehen in Spannung: Eigene Bedürfnisse und gesellschaftliche Erwartungen widerstreiten. Erst wenn beide austariert werden, entsteht eine stabile Ich-Identität; sonst drohen Krisen. Verschärft wird das durch den Maturation Gap zwischen biologischer und sozialer Reifung.",
                            "typ": "offen"
+                        },
+                        {
+                           "frage": "Personale oder soziale Identität?",
+                           "id": "juj-s4-B3-w1-a5",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Lena will nur noch Musik machen."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Eltern erwarten, dass sie erst die Schule abschließt."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Sie erlebt sich immer als dieselbe Person."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Sie übernimmt die Rolle der Auszubildenden."
+                              }
+                           ],
+                           "kategorien": [
+                              "personale Identität",
+                              "soziale Identität"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "juj-s4-B3-w1",
-                     "merke": "**Grundproblematik:** die **Lücke zwischen biologischer und kognitiver Reifung und sozialer Entwicklung** (**Maturation Gap**) sowie die **Spannung zwischen Individuation und sozialer Integration**. Erst durch das **Austarieren** von personaler und sozialer Identität entsteht eine stabile **Ich-Identität**; gelingt es nicht, drohen **Krisenerfahrungen**.",
+                     "merke": "Zwischen **Individuation** (ich will ich selbst sein) und **Integration** (die Gesellschaft erwartet etwas von mir) besteht eine **Spannung**. Wie jemand sie auflöst, prägt die **Ich-Identität**. Das ist oft mit **Krisen** verbunden.",
                      "seiten": [
                         10
                      ],
-                     "titel": "Maturation Gap und Spannung"
+                     "titel": "Spannung und Ich-Identität"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "akzeptiert": [
+                              "Maturation Gap",
+                              "Reifungslücke",
+                              "maturation gap",
+                              "Reifelücke",
+                              "Maturationgap"
+                           ],
+                           "frage": "Wie heißt die Lücke zwischen biologischer Reife und sozialer Entwicklung?",
+                           "id": "juj-s4-B3-w2-a1",
+                           "musterloesung": "Maturation Gap (Reifungslücke).",
+                           "typ": "begriff"
+                        },
+                        {
+                           "falsch": [
+                              "Biologisch unreife Jugendliche kennen die Gesetze nicht.",
+                              "Jugendliche verdienen zu viel Geld.",
+                              "Wer früh reif ist, wird immer straffällig."
+                           ],
+                           "frage": "Warum kann der Maturation Gap zu Straftaten führen?",
+                           "id": "juj-s4-B3-w2-a2",
+                           "richtig": [
+                              "Manche holen sich auf illegalem Weg, was ihnen sozial noch fehlt."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "fall": "Der 16-jährige Finn ist groß, kräftig und könnte ein Auto steuern, darf es aber nicht. Geld für ein Taxi hat er nicht. Er nimmt heimlich das Auto seiner Mutter und fährt zur Party.",
+                           "frage": "Erkläre die Tat mit dem Maturation Gap.",
+                           "id": "juj-s4-B3-w2-a3",
+                           "kernpunkte": [
+                              "biologisch und kognitiv reif",
+                              "soziale Möglichkeiten fehlen (Führerschein, Geld)",
+                              "Lücke wird illegal geschlossen"
+                           ],
+                           "musterloesung": "Finn ist biologisch und kognitiv weit entwickelt, sozial aber noch nicht: Er darf nicht fahren und hat kein eigenes Geld. Diese Reifungslücke schließt er auf illegalem Weg, indem er ohne Fahrerlaubnis fährt.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Biologisch/kognitiv früh erreicht oder sozial erst später?",
+                           "id": "juj-s4-B3-w2-a4",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "ausgewachsener Körper"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "volle Denkfähigkeit"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "eigenes Einkommen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "eigene Familie"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "fester Beruf"
+                              }
+                           ],
+                           "kategorien": [
+                              "früh: biologisch und kognitiv",
+                              "später: sozial"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Was ist der Maturation Gap, und was hat er mit Delinquenz zu tun?",
+                           "id": "juj-s4-B3-w2-a5",
+                           "kernpunkte": [
+                              "Lücke zwischen biologischer/kognitiver Reife und sozialer Entwicklung",
+                              "soziale Entwicklung später (Beruf, Geld)",
+                              "illegaler Weg, z. B. Fahren ohne Fahrerlaubnis oder Diebstahl"
+                           ],
+                           "musterloesung": "Der Maturation Gap ist die Lücke zwischen früher biologischer und kognitiver Reife und später sozialer Entwicklung, also Beruf, eigenem Geld und Selbstständigkeit. Manche junge Menschen schließen diese Lücke auf illegalem Weg, etwa durch Fahren ohne Fahrerlaubnis oder Diebstahl.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "juj-s4-B3-w2",
+                     "merke": "**Maturation Gap (Reifungslücke):** Junge Menschen sind **biologisch und kognitiv früh reif**, **sozial** (Beruf, eigenes Geld, eigene Familie) aber **erst viel später**. Manche schließen die Lücke auf **illegalem Weg**, z. B. Fahren ohne Fahrerlaubnis oder Diebstahl.",
+                     "seiten": [
+                        10
+                     ],
+                     "titel": "Maturation Gap"
                   }
                ]
             },
@@ -1199,6 +1625,25 @@
                            "frage": "Richtig oder falsch? Nach dem Skript Sozialisation …",
                            "id": "juj-s4-C1-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Schule",
+                              "Freunde",
+                              "Medien",
+                              "Betrieb",
+                              "Universität",
+                              "Kirche",
+                              "Kirchen",
+                              "Militär",
+                              "Freundeskreis",
+                              "Peergroup",
+                              "Peers"
+                           ],
+                           "frage": "Nenne eine Sozialisationsinstanz außerhalb der Familie.",
+                           "id": "juj-s4-C1-w1-a4",
+                           "musterloesung": "Zum Beispiel Schule, Freunde, Medien, Betrieb, Universität oder Kirche.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s4-C1-w1",
@@ -1207,12 +1652,76 @@
                         12
                      ],
                      "titel": "Wer sozialisiert?"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "elemente": [
+                              "Familie",
+                              "Schule",
+                              "Strafrecht"
+                           ],
+                           "frage": "Ordne nach dem Einfluss auf Jugendliche, vom größten zum kleinsten.",
+                           "id": "juj-s4-C1-w2-a1",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "falsch": [
+                              "Es gilt erst ab 21 Jahren.",
+                              "Es richtet sich nur an Eltern.",
+                              "Jugendliche werden nie verurteilt."
+                           ],
+                           "frage": "Warum hat das Strafrecht wenig Einfluss auf die Entwicklung Jugendlicher?",
+                           "id": "juj-s4-C1-w2-a2",
+                           "richtig": [
+                              "Es ist weit vom Jugendlichen entfernt und greift erst spät ein."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s4-C1-w2-a3",
+                           "segmente": [
+                              {
+                                 "text": "Familie und Freunde haben großen Einfluss auf Jugendliche."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Das Strafrecht liegt **ganz außen**: Sein Einfluss ist klein, und es kommt **spät**.",
+                                 "text": "Das Strafrecht steht ihnen besonders nahe und wirkt früh."
+                              },
+                              {
+                                 "text": "Bis das Strafrecht eingreift, ist meist schon viel schiefgelaufen."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Familie",
+                              "Eltern",
+                              "die Familie",
+                              "Elternhaus"
+                           ],
+                           "frage": "Welche Instanz prägt Kinder in der Regel zuerst und am stärksten?",
+                           "id": "juj-s4-C1-w2-a4",
+                           "musterloesung": "Die Familie.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s4-C1-w2",
+                     "merke": "Je **näher** eine Instanz am Jugendlichen ist, desto **größer** ihr Einfluss: innen **Familie und Freunde**, dann Schule, ganz **außen das Strafrecht**. Bis es eingreift, ist innen meist schon viel schiefgelaufen. Sein Einfluss ist **klein** und kommt **spät**.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "Das Strafrecht kommt spät"
                   }
                ]
             },
             {
                "id": "juj-s4-C2",
-               "titel": "Erziehung",
+               "titel": "Was Erziehung ausmacht",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1281,80 +1790,98 @@
                            "id": "juj-s4-C2-w1-a4",
                            "musterloesung": "Junge Straftäter sind noch erziehbar: Auf ihre Mängel kann noch gezielt eingewirkt werden.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Definiere Erziehung und grenze sie von der Sozialisation ab.",
+                           "id": "juj-s4-C2-w1-a5",
+                           "kernpunkte": [
+                              "bewusst ergriffene Maßnahmen",
+                              "Förderung und Entwicklung der Persönlichkeit",
+                              "planmäßiger Teil der Sozialisation",
+                              "Sozialisation läuft von selbst"
+                           ],
+                           "musterloesung": "Erziehung sind bewusst ergriffene Maßnahmen und Handlungen zur spezifischen Förderung und Entwicklung der Persönlichkeit. Sie ist der systematische, planmäßige Teil der Sozialisation, die sonst von selbst abläuft und alle Einflüsse der Umwelt umfasst.",
+                           "typ": "definition"
                         }
                      ],
                      "id": "juj-s4-C2-w1",
-                     "merke": "**Erziehung** ist der **systematische Teil des Sozialisationsprozesses** (Durkheim: „**methodische Sozialisation**“): **bewusst ergriffene Maßnahmen und Handlungen zur spezifischen Förderung und Entwicklung der Persönlichkeit**. **Erziehungsziel:** eine **eigenverantwortliche und gemeinschaftsfähige Persönlichkeit**. **Junge Straftäter sind noch erziehbar** – auf ihre Mängel kann noch gezielt eingewirkt werden.",
+                     "merke": "**Erziehung** sind **bewusst ergriffene Maßnahmen und Handlungen** zur **Förderung und Entwicklung der Persönlichkeit**. Sie ist der **systematische Teil der Sozialisation**. Ziel: eine **eigenverantwortliche und gemeinschaftsfähige Persönlichkeit**. Junge Straftäter gelten als **noch erziehbar**.",
                      "seiten": [
                         13
                      ],
-                     "titel": "Methodische Sozialisation"
+                     "titel": "Erziehung"
                   },
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "Émile Durkheim",
-                              "Klaus Hurrelmann",
-                              "William Shakespeare",
-                              "Franz von Liszt"
-                           ],
-                           "fragen": [
-                              "Von wem stammt diese Aussage?"
-                           ],
-                           "id": "juj-s4-C2-w2-a1",
-                           "richtig": [
-                              "Niklas Luhmann"
-                           ],
-                           "typ": "zitat",
-                           "zitat": "„Erziehung [wird] eingerichtet, um das zu ergänzen oder zu korrigieren, was als Resultat von Sozialisation zu erwarten ist.“"
-                        },
-                        {
-                           "falsch": [
-                              "die Sozialisation zu ersetzen",
-                              "Straftäter zu bestrafen",
-                              "Gene zu verändern",
-                              "die Gesellschaft abzuschaffen"
-                           ],
-                           "fragen": [
-                              "Welche Funktion hat Erziehung nach Luhmann?"
-                           ],
-                           "id": "juj-s4-C2-w2-a2",
-                           "richtig": [
-                              "das zu ergänzen oder zu korrigieren, was als Resultat der Sozialisation zu erwarten ist"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "aussagen": [
+                           "frage": "Sozialisation (von selbst) oder Erziehung (bewusst)?",
+                           "id": "juj-s4-C2-w3-a1",
+                           "items": [
                               {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Erziehung meint absichtsvolle Impulse, meist von Eltern oder Pädagogen."
+                                 "kategorie": 0,
+                                 "text": "Ein Kind übernimmt unbewusst den Dialekt der Nachbarn."
                               },
                               {
-                                 "begruendung": "Nein, Sozialisation ist der Gesamtprozess; Erziehung ist ihr gezielter Teil.",
-                                 "richtig": false,
-                                 "text": "Sozialisation umfasst nur die bewussten Erziehungsmaßnahmen."
+                                 "kategorie": 0,
+                                 "text": "Eine Jugendliche schaut sich Verhalten bei Freunden ab."
                               },
                               {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Beide Konzepte zielen auf eine Persönlichkeit als Voraussetzung gesellschaftlicher Teilhabe."
+                                 "kategorie": 1,
+                                 "text": "Die Eltern vereinbaren feste Regeln für den Handykonsum."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Eine Lehrerin übt mit der Klasse, Streit ohne Gewalt zu lösen."
                               }
                            ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "juj-s4-C2-w2-a3",
-                           "typ": "richtigfalsch"
+                           "kategorien": [
+                              "nur Sozialisation",
+                              "Erziehung"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s4-C2-w3-a2",
+                           "segmente": [
+                              {
+                                 "text": "Sozialisation läuft meist von selbst ab."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Umgekehrt: **Erziehung ist ein Teil der Sozialisation**.",
+                                 "text": "Sie ist ein kleiner Teil der Erziehung."
+                              },
+                              {
+                                 "text": "Erziehung geschieht bewusst und planmäßig."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "bewusst",
+                              "planmäßig",
+                              "bewusst und planmäßig",
+                              "systematisch",
+                              "absichtlich",
+                              "zielgerichtet",
+                              "gezielt",
+                              "methodisch"
+                           ],
+                           "frage": "Wodurch unterscheidet sich Erziehung von der übrigen Sozialisation?",
+                           "id": "juj-s4-C2-w3-a3",
+                           "musterloesung": "Erziehung geschieht bewusst und planmäßig.",
+                           "typ": "kurzfrage"
                         }
                      ],
-                     "id": "juj-s4-C2-w2",
-                     "merke": "Nach **Luhmann** wird „**Erziehung eingerichtet, um das zu ergänzen oder zu korrigieren, was als Resultat von Sozialisation zu erwarten ist**“. Erziehung meint die **absichtsvollen Impulse**, meist von Eltern oder Pädagogen (Hurrelmann & Bauer; Skript Sozialisation).",
-                     "quelleNr": 1,
+                     "id": "juj-s4-C2-w3",
+                     "merke": "**Sozialisation** läuft **von selbst** und umfasst **alle Einflüsse** der Umwelt. **Erziehung** ist nur ein **Teil** davon: **bewusst und planmäßig** von außen, mit einem **Ziel**.",
+                     "quelleNr": 3,
                      "seiten": [
-                        9
+                        5
                      ],
-                     "titel": "Erziehung ergänzt Sozialisation"
+                     "titel": "Sozialisation oder Erziehung?"
                   }
                ]
             },

@@ -128,6 +128,14 @@ Diese Logik steckt in `spiel.js` und muss zum Katalog passen:
 
 Für Rechenfächer (bisher nur „Statistik 2“, siehe `RECHEN_FAECHER`) gibt es den Button „Extra-Übungsaufgaben“: auf der Startseite unter Arcade und in der Seitenleiste jeder Vorlesung des Fachs (`#/rechnen/<Fach>`, `#/rechnen/<Fach>/<thema>`, `…/mix`). Jedes Thema hat ein `schema` (aus den Folien) und `neu()`, das eine Aufgabe mit **zufälligen Zahlen** erzeugt: Text, optional Tabelle, `schritte` (Zahl: `wert`, `stellen`, `toleranz`; Auswahl: `optionen`, `loesung`) und je Schritt eine `erklaerung` (Rechenweg). Es zählt nicht für XP oder „Kann ich“; die Bilanz pro Thema liegt in `localStorage` `ls-rechnen` (pro Gerät). Neue Themen nur mit Formeln aus den Folien; nach Änderungen in der Konsole `(await import("./rechnen.js")).testeRechnen(400)` laufen lassen.
 
+## Besonderheiten „Jugendkriminologie und Jugendkriminalrecht“ (JuJ)
+
+Quellen sind die Folien, die Skripte (Mitschriften der Vorlesung) und die Lernzettel in `dokumente/JuJ/`. Die Lernzettel enthalten die Skripte schon; steht etwas nicht auf den Folien, ist der Lernzettel die Quelle. Am 16.12.2026 an die Klausurhinweise des Dozenten angepasst, das gilt auch für neue Sitzungen:
+- **Keine Zahlen abfragen** (Prozentwerte, Fallzahlen, Jahreszahlen), nur grobe Trends und ihre Gründe. Ausnahme: Zahlen, die Teil einer Definition oder Norm sind (z. B. Intensivtäter ≥ 5 Delikte pro Jahr, Altersgrenzen, Strafrahmen).
+- **Geschichte ist nicht klausurrelevant:** Vorlesung 5 und 6 stehen gekürzt in `juj-vorlesung-5.json` (nur, was heute noch gilt). `juj-vorlesung-6.json` wurde absichtlich entfernt und gilt **nicht** als neues Dokument; der alte Stand liegt in Git. Die IDs `juj-s6-…` nicht neu vergeben.
+- **Argumentieren und Fälle lösen** statt Aufzählungen: „Begründen Sie kurz“ heißt höchstens drei Sätze; in Fällen nur jugendstrafrechtliche Fragen, kein Gutachten zum StGB. Immer zuerst ins JGG schauen.
+- **Probeklausuren der Nutzerin** (`dokumente/JuJ/Probeklausuren/`) nicht in die App übernehmen, auch nicht ihre Fälle, damit sie sie unvorbereitet schreiben kann.
+
 ## Technik (nicht ohne Grund ändern)
 
 Reines HTML/CSS/JS als ES-Module, kein Build, keine Abhängigkeiten, keine API. Gespeichert werden nur einzelne Antworten und Läufe (IndexedDB `lernspiel`) sowie gemeldete Fragen (Speicher `meldungen`, „Spielstand löschen“ lässt sie stehen); Stufen, XP und Serie werden beim Start daraus neu berechnet, darum zählt ein Import nichts doppelt. Service Worker lädt zuerst aus dem Netz. Neue App-Dateien in `APP_DATEIEN` in `sw.js` eintragen.

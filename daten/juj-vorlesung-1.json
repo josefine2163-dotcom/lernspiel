@@ -29,41 +29,6 @@
             ]
          },
          {
-            "frage": "Fülle die Lücken (PKS 2025, nur Deutsche).",
-            "id": "juj-s1-pk2",
-            "luecken": [
-               [
-                  "6,7",
-                  "6.7"
-               ],
-               [
-                  "15,9",
-                  "15.9"
-               ]
-            ],
-            "text": "Jugendliche und Heranwachsende: {} % der Bevölkerung, {} % der Tatverdächtigen.",
-            "typ": "lueckentext",
-            "wissen": [
-               "juj-s1-A3-w1"
-            ]
-         },
-         {
-            "falsch": [
-               "Heranwachsende (18–20)",
-               "Erwachsene (ab 21)",
-               "Kinder (8–13)"
-            ],
-            "frage": "Welche Altersgruppe hatte 2025 die höchste TVBZ?",
-            "id": "juj-s1-pk3",
-            "richtig": [
-               "Jugendliche (14–17)"
-            ],
-            "typ": "single",
-            "wissen": [
-               "juj-s1-A3-w2"
-            ]
-         },
-         {
             "akzeptiert": [
                "Tatverdächtigenbelastungszahl",
                "TVBZ",
@@ -75,28 +40,6 @@
             "typ": "begriff",
             "wissen": [
                "juj-s1-A3-w2"
-            ]
-         },
-         {
-            "anzahlFalsch": 2,
-            "anzahlRichtig": 3,
-            "erklaerung": "Die Kriminologie-Folie nennt für 2025 andere Anteile; die Gruppe über 10 % ist aber dieselbe.",
-            "falsch": [
-               "Raub",
-               "BtM-Delikte"
-            ],
-            "frage": "Welche Delikte machten 2025 laut JuJ-Folie mehr als 10 % der Delikte Jugendlicher aus?",
-            "id": "juj-s1-pk5",
-            "pruefen": true,
-            "richtig": [
-               "einfacher Diebstahl",
-               "einfache Körperverletzung",
-               "gefährliche Körperverletzung",
-               "Sachbeschädigung"
-            ],
-            "typ": "multi",
-            "wissen": [
-               "juj-s1-A3-w3"
             ]
          },
          {
@@ -281,28 +224,125 @@
             "musterloesung": "Die Überrepräsentation junger Menschen unter den Tatverdächtigen ist ein bekanntes Phänomen und betrifft überwiegend leichte Delikte. Die PKS bildet nur das Hellfeld ab; das Dunkelfeld zeigte bei Gewalt keine Zunahme. Ein Anstieg im Hellfeld beruht vor allem auf höherer Anzeigequote und geringerer Gewalttoleranz. Zudem ist die registrierte Jugendkriminalität seit Anfang der 2000er, die gefährliche Körperverletzung seit 2008 rückläufig.",
             "typ": "fall",
             "wissen": [
-               "juj-s1-A3-w1",
                "juj-s1-C3-w1"
             ]
          },
          {
-            "falsch": [
-               "Sokrates, Apologie",
-               "Durkheim, Regeln der soziologischen Methode",
-               "von Liszt, Marburger Programm"
+            "frage": "Erkläre den Begriff TVBZ und ihren Vorteil gegenüber absoluten Zahlen.",
+            "id": "juj-s1-pk17",
+            "kernpunkte": [
+               "Tatverdächtige pro 100.000 Einwohner",
+               "derselben Altersgruppe",
+               "Gruppengröße einbezogen",
+               "Vergleiche möglich"
             ],
-            "fragen": [
-               "Aus welchem Werk stammt dieses Zitat über die Jugend?"
-            ],
-            "id": "juj-s1-pk16",
-            "richtig": [
-               "Shakespeare, Das Wintermärchen"
-            ],
-            "typ": "zitat",
+            "musterloesung": "Die Tatverdächtigenbelastungszahl gibt die Zahl der Tatverdächtigen pro 100.000 Einwohner derselben Altersgruppe an. Weil sie die Gruppengröße einbezieht, kann man verschiedene Altersgruppen und verschiedene Jahre vergleichen. Absolute Zahlen ändern sich schon dann, wenn eine Altersgruppe größer oder kleiner wird.",
+            "typ": "offen",
             "wissen": [
-               "juj-s1-A1-w1"
+               "juj-s1-A3-w2"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "doppelte Zählung jeder Tat",
+               "geheime Befragungen"
             ],
-            "zitat": "„… denn dazwischen ist nichts, als den Dirnen Kinder schaffen, die Alten ärgern, stehlen, balgen.“"
+            "frage": "Warum überzeichnet die PKS den Anteil junger Menschen?",
+            "id": "juj-s1-pk18",
+            "richtig": [
+               "stärkere soziale Kontrolle",
+               "leichtere Überführbarkeit",
+               "höhere Geständnisbereitschaft"
+            ],
+            "typ": "multi",
+            "wissen": [
+               "juj-s1-A3b-w2"
+            ]
+         },
+         {
+            "fall": "Eine Politikerin sagt: „Die Jugend wird immer brutaler, das sehe ich jeden Abend im Fernsehen. Bis 2008 hat das auch die Polizeistatistik bewiesen.“",
+            "frage": "Nimm aus Sicht der Vorlesung Stellung.",
+            "id": "juj-s1-pk19",
+            "kernpunkte": [
+               "Medien zeigen Einzelfälle",
+               "PKS zeigt nur das Hellfeld",
+               "geringere Gewalttoleranz, mehr Anzeigen",
+               "Dunkelfeld gleich oder rückläufig",
+               "ab 2008 Rückgang auch im Hellfeld"
+            ],
+            "musterloesung": "Das Fernsehen zeigt ausgewählte, spektakuläre Einzelfälle und keine Entwicklung. Die Polizeistatistik bildet nur das Hellfeld ab und hängt vom Anzeigeverhalten ab. Bis 2008 stieg die Gewalt dort, weil die Gewalttoleranz sank und mehr angezeigt wurde. Im Dunkelfeld blieb sie gleich oder ging zurück. Ab 2008 sank sie auch im Hellfeld.",
+            "typ": "fall",
+            "wissen": [
+               "juj-s1-A1-w2",
+               "juj-s1-C3-w1",
+               "juj-s1-B4-w2"
+            ]
+         },
+         {
+            "falsch": [
+               "Corona betraf nur Erwachsene.",
+               "Während Corona stieg die Gewalt besonders stark.",
+               "Seitdem gelten schärfere Gesetze."
+            ],
+            "frage": "Was spricht dafür, dass Corona nicht die Ursache des neuen Anstiegs der Jugendgewalt ist?",
+            "id": "juj-s1-pk20",
+            "richtig": [
+               "Der Anstieg begann schon Jahre vor Corona."
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s1-B4-w3"
+            ]
+         },
+         {
+            "akzeptiert": [
+               "Gruppe",
+               "Gruppen",
+               "weil sie in Gruppen handeln",
+               "gemeinschaftliche Begehung",
+               "gemeinschaftlich",
+               "§ 224"
+            ],
+            "frage": "Warum liegt bei Jugendlichen so schnell eine gefährliche Körperverletzung vor?",
+            "id": "juj-s1-pk21",
+            "musterloesung": "Weil sie meist in Gruppen handeln; gemeinschaftliche Begehung genügt (§ 224 I Nr. 4 StGB).",
+            "typ": "kurzfrage",
+            "wissen": [
+               "juj-s1-B4-w1"
+            ]
+         },
+         {
+            "frage": "PKS oder Dunkelfeldbefragung?",
+            "id": "juj-s1-pk22",
+            "items": [
+               {
+                  "kategorie": 0,
+                  "text": "bundesweit und für alle Delikte"
+               },
+               {
+                  "kategorie": 0,
+                  "text": "abhängig von Anzeigen"
+               },
+               {
+                  "kategorie": 1,
+                  "text": "anonym"
+               },
+               {
+                  "kategorie": 1,
+                  "text": "nie flächendeckend"
+               }
+            ],
+            "kategorien": [
+               "PKS",
+               "Befragung"
+            ],
+            "typ": "beispiel",
+            "wissen": [
+               "juj-s1-A2b-w1",
+               "juj-s1-A2b-w2"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -312,11 +352,12 @@
       "JuJ/1. Vorlesung JuJ.pdf",
       "JuJ/1. JStR Teil 1.pdf",
       "JuJ/1. JStR Einführung.pdf",
-      "JuJ/Vorlesungsübersicht Jugendkrimiologie und Jugendkriminalrecht.pdf"
+      "JuJ/Vorlesungsübersicht Jugendkrimiologie und Jugendkriminalrecht.pdf",
+      "JuJ/Lernzettel/Lernzettel_1_Ausmass_und_Entwicklung_der_Jugendkriminalitaet.pdf"
    ],
    "sprache": "de",
    "titel": "Ausmaß und Entwicklung der Jugendkriminalität",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-16",
    "welten": [
       {
          "farbe": 30,
@@ -328,40 +369,6 @@
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "Sokrates",
-                              "Franz von Liszt",
-                              "Émile Durkheim",
-                              "Klaus Boers"
-                           ],
-                           "fragen": [
-                              "Von wem stammt dieses Zitat über die Jugend?"
-                           ],
-                           "id": "juj-s1-A1-w1-a1",
-                           "richtig": [
-                              "William Shakespeare"
-                           ],
-                           "typ": "zitat",
-                           "zitat": "„Ich wollte, es gäbe gar kein Alter zwischen 10 und 23, oder die jungen Leute verschliefen die ganze Zeit.“"
-                        },
-                        {
-                           "falsch": [
-                              "zwischen 14 und 18",
-                              "zwischen 12 und 21",
-                              "zwischen 16 und 25",
-                              "zwischen 8 und 14"
-                           ],
-                           "fragen": [
-                              "Welche Altersspanne wünschte sich Shakespeare im „Wintermärchen“ weg?",
-                              "Zwischen welchen Altern sollte es nach Shakespeares Wunsch „gar kein Alter“ geben?"
-                           ],
-                           "id": "juj-s1-A1-w1-a2",
-                           "richtig": [
-                              "zwischen 10 und 23"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "aussagen": [
                               {
@@ -383,14 +390,226 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s1-A1-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "Jugendkriminalität gibt es erst seit der Neuzeit.",
+                              "Früher waren Jugendliche nicht straffällig.",
+                              "Die Jugend wird tatsächlich immer gewalttätiger."
+                           ],
+                           "frage": "Was zeigen die alten Zitate über die Jugend, z. B. von Shakespeare?",
+                           "id": "juj-s1-A1-w1-a4",
+                           "richtig": [
+                              "Die Klage über die Jugend ist kein neues Phänomen."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s1-A1-w1-a5",
+                           "segmente": [
+                              {
+                                 "text": "Schon in der Antike wurde über die Jugend geklagt."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Geklagt wurde **schon immer**; die Klage ist **kein Beleg** für eine Verschlechterung.",
+                                 "text": "Die vielen Klagen beweisen, dass die Jugend immer schlimmer wird."
+                              },
+                              {
+                                 "text": "Shakespeare beschrieb bereits typische Jugenddelikte wie Stehlen und Balgen."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "schon immer",
+                              "gab es schon immer",
+                              "weil schon immer geklagt wurde",
+                              "wurde schon immer geklagt",
+                              "seit der Antike",
+                              "schon in der Antike",
+                              "alte Klage",
+                              "kein neues Phänomen",
+                              "nicht neu"
+                           ],
+                           "frage": "Warum beweist die häufige Klage über eine „immer schlimmere Jugend“ nichts?",
+                           "id": "juj-s1-A1-w1-a6",
+                           "musterloesung": "Weil über die Jugend schon immer geklagt wurde, schon in der Antike und bei Shakespeare.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-A1-w1",
-                     "merke": "Die Klage über eine „immer schlimmere“ Jugend ist alt: Schon **Shakespeare** (Das Wintermärchen, 1623 [1610]) wünschte, es gäbe **kein Alter zwischen 10 und 23**, weil die Jungen dann nur Dirnen Kinder schaffen, die Alten ärgern, stehlen und balgen. Medien (z. B. Spiegel-Titel 1973–2011) fragen bis heute, ob Jugendkriminalität „immer schlimmer, immer brutaler“ wird.",
+                     "merke": "Über „die Jugend“ wird **schon immer** geklagt, schon in der **Antike** und bei **Shakespeare** vor 400 Jahren. Er beschreibt bereits typische Jugenddelikte: ärgern, stehlen, balgen. Die Klage ist also **kein Beleg** dafür, dass es heute schlimmer ist als früher.",
                      "seiten": [
                         5
                      ],
                      "titel": "Die alte Klage über die Jugend"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Sie werten vor allem Dunkelfeldstudien aus.",
+                              "Sie berichten nur über Bagatelldelikte.",
+                              "Sie dürfen keine PKS-Zahlen veröffentlichen."
+                           ],
+                           "fragen": [
+                              "Warum zeichnen Medien ein verzerrtes Bild der Jugendkriminalität?",
+                              "Wodurch entsteht der Eindruck, Jugendliche würden immer brutaler?"
+                           ],
+                           "id": "juj-s1-A1-w2-a1",
+                           "richtig": [
+                              "Sie greifen spektakuläre Einzelfälle heraus und wiederholen sie."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Es führt zu genaueren Statistiken.",
+                              "Es senkt die Strafmündigkeit automatisch."
+                           ],
+                           "frage": "Welche Folgen hat das Medienbild laut Vorlesung?",
+                           "id": "juj-s1-A1-w2-a2",
+                           "richtig": [
+                              "Es prägt kriminalpolitische Einstellungen.",
+                              "Es kann Wahlentscheidungen beeinflussen.",
+                              "Es entsteht der Eindruck, man müsse besonders hart durchgreifen.",
+                              "Es entsteht der Eindruck, Gewalt gehe vor allem von jungen Menschen aus."
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s1-A1-w2-a3",
+                           "segmente": [
+                              {
+                                 "text": "Die meisten Menschen beziehen ihr Wissen über Jugendkriminalität aus den Medien."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Es beruht auf **spektakulären Einzelfällen** und ist **keine** Beschreibung der tatsächlichen Entwicklung.",
+                                 "text": "Das Medienbild beschreibt deshalb die tatsächliche Entwicklung gut."
+                              },
+                              {
+                                 "text": "Es kann Wahlentscheidungen beeinflussen."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "fall": "Nach einem brutalen Überfall durch zwei 15-Jährige senden alle Kanäle tagelang Sondersendungen. In einer Umfrage danach glauben fast alle, Jugendliche würden immer gewalttätiger.",
+                           "frage": "Warum ist dieses Ergebnis kein Beleg für steigende Jugendgewalt?",
+                           "id": "juj-s1-A1-w2-a4",
+                           "kernpunkte": [
+                              "Medien greifen spektakuläre Einzelfälle heraus",
+                              "die meisten beziehen ihr Wissen aus den Medien",
+                              "Medienbild und Datenlage trennen",
+                              "nötig sind Hellfeld- und Dunkelfelddaten"
+                           ],
+                           "musterloesung": "Die Umfrage misst das Medienbild, nicht die Kriminalität. Medien greifen spektakuläre Einzelfälle heraus und bereiten sie immer wieder auf, und die meisten Menschen beziehen ihr Wissen daraus. Ob die Gewalt steigt, zeigen nur Daten aus Hellfeld und Dunkelfeld.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s1-A1-w2",
+                     "merke": "Medien greifen **spektakuläre Einzelfälle** heraus und bereiten sie immer wieder auf, für **Quote und Auflage**. So entsteht das Bild **„immer mehr, immer brutaler, immer jünger“**. Weil die meisten ihr Wissen aus den Medien haben, prägt das **kriminalpolitische Einstellungen** und kann **Wahlen** beeinflussen. In der Klausur **Medienbild und Datenlage trennen**.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        3
+                     ],
+                     "titel": "Wie das Medienbild entsteht"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s1-A1b",
+               "titel": "Forderungen aus der Politik",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Lagebeschreibung, Bewertung oder Forderung?",
+                           "id": "juj-s1-A1b-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Die Sicherheitslage verschärft sich dramatisch."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Kriminelle Entwicklungen setzen immer früher ein."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Jungen Tätern steht ein zahnloses Recht gegenüber."
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Die Strafmündigkeit soll auf 12 Jahre sinken."
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Ab 18 soll immer Erwachsenenstrafrecht gelten."
+                              }
+                           ],
+                           "kategorien": [
+                              "Lagebeschreibung",
+                              "Bewertung des Rechts",
+                              "Forderung"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "Sie ist durch die PKS belegt.",
+                              "Sie gilt nur für Kinder unter 14.",
+                              "Sie wurde 2008 ins JGG aufgenommen."
+                           ],
+                           "frage": "Was sagt die Vorlesung zur These „Je früher man einsperrt, desto besser“?",
+                           "id": "juj-s1-A1b-w1-a2",
+                           "richtig": [
+                              "Man weiß, dass das nicht funktioniert."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-A1b-w1-a3",
+                           "luecken": [
+                              [
+                                 "14",
+                                 "vierzehn"
+                              ],
+                              [
+                                 "12",
+                                 "zwölf"
+                              ]
+                           ],
+                           "text": "Politische Programme fordern oft, die Strafmündigkeit von {} auf {} Jahre zu senken.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Ein Wahlprogramm behauptet, die Jugendkriminalität verschlechtere sich dramatisch und nur sofortige Haft helfe. Nimm Stellung.",
+                           "id": "juj-s1-A1b-w1-a4",
+                           "kernpunkte": [
+                              "Lagebeschreibung wird von den Daten nicht gestützt",
+                              "Delikte überwiegend leicht und gewaltlos",
+                              "Gewalt im Dunkelfeld rückläufig",
+                              "frühe Haft funktioniert nicht"
+                           ],
+                           "musterloesung": "Die Lagebeschreibung stützen die Daten nicht: Die Belastung junger Menschen ist seit Mitte der 2000er Jahre stark gesunken, die Delikte sind überwiegend leicht und gewaltlos, und im Dunkelfeld ging die Gewalt zurück. Auch die Forderung nach früher Haft überzeugt nicht: Man weiß, dass „je früher man einsperrt, desto besser“ nicht funktioniert.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "juj-s1-A1b-w1",
+                     "merke": "In politischen Texten zum Jugendstrafrecht stecken drei Arten von Aussagen: **Lage** („Sicherheitslage verschärft sich“, „immer früher“), **Bewertung des Rechts** („zahnloses Recht“) und **Forderungen** (schnell inhaftieren, **Strafmündigkeit auf 12** senken, ab 18 Erwachsenenstrafrecht). Die Daten stützen die Lagebeschreibung **nicht**; „je früher man einsperrt, desto besser“ **funktioniert nicht**.",
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Lage, Bewertung, Forderung"
                   }
                ]
             },
@@ -461,6 +680,17 @@
                               "Täterbefragungen (Jugendliche)"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "relatives Dunkelfeld",
+                              "relativen Dunkelfeld",
+                              "zum relativen Dunkelfeld"
+                           ],
+                           "frage": "Eine Schülerin gibt in einer Befragung zu, gestohlen zu haben. Die Polizei weiß davon nichts. Zu welchem Bereich gehört die Tat?",
+                           "id": "juj-s1-A2-w1-a5",
+                           "musterloesung": "Zum relativen Dunkelfeld: Sie wird durch eine Befragung bekannt, nicht durch eine Anzeige.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-A2-w1",
@@ -473,74 +703,195 @@
                ]
             },
             {
-               "id": "juj-s1-A3",
-               "titel": "Jugendliche in der PKS 2025",
+               "id": "juj-s1-A2b",
+               "titel": "Was die Quellen können",
                "wissen": [
                   {
                      "aufgaben": [
                         {
+                           "frage": "Stärke oder Schwäche der PKS?",
+                           "id": "juj-s1-A2b-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "erscheint jedes Jahr"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "erfasst alle Delikte"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "deckt ganz Deutschland ab"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "hängt vom Anzeigeverhalten ab"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "liefert keine Erklärungszusammenhänge"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "zeigt nur einen kleinen, selektiven Ausschnitt"
+                              }
+                           ],
+                           "kategorien": [
+                              "Stärke",
+                              "Schwäche"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
                            "falsch": [
-                              "6,7 %",
-                              "5,0 %",
-                              "79,1 %",
-                              "30,2 %"
+                              "Die PKS zeigt alle begangenen Straftaten.",
+                              "Die PKS ist ein Tagebuch einzelner Beamter.",
+                              "Die PKS enthält nur verurteilte Täter."
                            ],
-                           "fragen": [
-                              "Welchen Anteil an allen Tatverdächtigen stellten Jugendliche und Heranwachsende in der PKS 2025?",
-                              "Jugendliche und Heranwachsende sind 6,7 % der Bevölkerung. Wie hoch war ihr TV-Anteil 2025?"
-                           ],
-                           "id": "juj-s1-A3-w1-a1",
+                           "frage": "Was meint die Vorlesung mit dem „Logbuch der polizeilichen Registrierungsarbeit“?",
+                           "id": "juj-s1-A2b-w1-a2",
                            "richtig": [
-                              "15,9 %"
+                              "Die PKS zeigt nur, was der Polizei bekannt und von ihr registriert wird."
                            ],
                            "typ": "single"
                         },
                         {
-                           "frage": "Fülle die Lücken (PKS 2025, nur Deutsche).",
-                           "id": "juj-s1-A3-w1-a2",
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "erscheint nur alle zehn Jahre",
+                              "erfasst nur eine Stadt",
+                              "beruht auf anonymen Befragungen"
+                           ],
+                           "frage": "Welche Schwächen hat die PKS als Datenquelle?",
+                           "id": "juj-s1-A2b-w1-a3",
+                           "richtig": [
+                              "abhängig vom Anzeigeverhalten",
+                              "sehr selektiv",
+                              "keine Erklärungszusammenhänge"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "frage": "Was sind Stärken und Schwächen der PKS?",
+                           "id": "juj-s1-A2b-w1-a4",
+                           "kernpunkte": [
+                              "jährlich",
+                              "alle Delikte, ganz Deutschland",
+                              "abhängig vom Anzeigeverhalten, also selektiv",
+                              "keine Erklärungszusammenhänge"
+                           ],
+                           "musterloesung": "Stärken: Sie erscheint jährlich und erfasst alle Delikte in ganz Deutschland. Schwächen: Sie hängt vom Anzeigeverhalten ab und ist damit selektiv, und sie liefert keine Erklärungen. Sie ist nur ein „Logbuch der polizeilichen Registrierungsarbeit“.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "juj-s1-A2b-w1",
+                     "merke": "Die **PKS** erscheint **jedes Jahr**, erfasst **alle Delikte** und **ganz Deutschland**. Ihre Schwäche: Sie hängt vom **Anzeigeverhalten** ab und ist deshalb **selektiv**, außerdem **erklärt sie nichts**. Sie ist nur ein **„Logbuch der polizeilichen Registrierungsarbeit“**.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "Stärken und Schwächen der PKS"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Sie erfassen alle Delikte in ganz Deutschland.",
+                              "Sie ermitteln Tatverdächtige.",
+                              "Sie hängen vom Anzeigeverhalten ab."
+                           ],
+                           "frage": "Was ist ein Vorteil von Dunkelfeldbefragungen gegenüber der PKS?",
+                           "id": "juj-s1-A2b-w2-a1",
+                           "richtig": [
+                              "Sie kommen dem tatsächlichen Ausmaß näher."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Trifft das auf die PKS oder auf Dunkelfeldbefragungen zu?",
+                           "id": "juj-s1-A2b-w2-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "abhängig davon, ob Opfer Anzeige erstatten"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "erfasst alle Delikte bundesweit"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "anonym"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Gründe für das Verhalten erfragbar"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "nur eine Auswahl an bestimmten Orten"
+                              }
+                           ],
+                           "kategorien": [
+                              "PKS (Hellfeld)",
+                              "Befragung (Dunkelfeld)"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-A2b-w2-a3",
                            "luecken": [
                               [
-                                 "6,7",
-                                 "6.7"
+                                 "anonym"
                               ],
                               [
-                                 "15,9",
-                                 "15.9"
+                                 "Tatverdächtigen",
+                                 "Täter",
+                                 "Tatverdächtige"
+                              ],
+                              [
+                                 "flächendeckende",
+                                 "flaechendeckende"
                               ]
                            ],
-                           "text": "Jugendliche und Heranwachsende machen {} % der Bevölkerung aus, aber {} % aller Tatverdächtigen.",
+                           "text": "Befragungen sind {}, deshalb können keine {} ermittelt werden. Eine {} Erhebung für ganz Deutschland gibt es nicht.",
                            "typ": "lueckentext"
                         },
                         {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Jugendliche stellen 9,3 % der Tatverdächtigen bei 3,7 % Bevölkerungsanteil."
-                              },
-                              {
-                                 "begruendung": "Nein: 12,9 % der Bevölkerung, nur 5,0 % der TV.",
-                                 "richtig": false,
-                                 "text": "Kinder sind unter den Tatverdächtigen überrepräsentiert."
-                              },
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Heranwachsende stellen 6,6 % der Tatverdächtigen bei 3,0 % Bevölkerungsanteil."
-                              }
+                           "akzeptiert": [
+                              "beide haben Schwächen",
+                              "jede hat Schwächen",
+                              "jede Quelle ist verzerrt",
+                              "weil jede Quelle allein verzerrt ist",
+                              "ergänzen sich",
+                              "sie ergänzen sich",
+                              "allein verzerrt",
+                              "allein unvollständig",
+                              "unvollständig"
                            ],
-                           "frage": "Richtig oder falsch? (PKS 2025, nur Deutsche)",
-                           "id": "juj-s1-A3-w1-a3",
-                           "typ": "richtigfalsch"
+                           "frage": "Warum braucht ein zuverlässiges Lagebild beide Quellen, Hellfeld und Dunkelfeld?",
+                           "id": "juj-s1-A2b-w2-a4",
+                           "musterloesung": "Weil jede Quelle allein verzerrt: Die PKS hängt vom Anzeigeverhalten ab, Befragungen sind nie flächendeckend und erfassen nie alle Delikte.",
+                           "typ": "kurzfrage"
                         }
                      ],
-                     "id": "juj-s1-A3-w1",
-                     "merke": "**PKS 2025** (nur Deutsche): **Jugendliche (14–17) und Heranwachsende (18–20)** sind **6,7 % der Bevölkerung** (3,7 % + 3,0 %), stellen aber **15,9 % aller Tatverdächtigen** (9,3 % + 6,6 %). Kinder: 12,9 % der Bevölkerung, 5,0 % der TV; Erwachsene: 80,4 % bzw. 79,1 %.",
+                     "id": "juj-s1-A2b-w2",
+                     "merke": "**Dunkelfeldbefragungen** sind **anonym**, liegen **näher am tatsächlichen Ausmaß** und können nach **Erklärungen** fragen. Sie sind aber **nie flächendeckend** und erfassen **nie alle Delikte oder Menschen**. Ein zuverlässiges Lagebild braucht deshalb **beide Quellen**.",
+                     "quelleNr": 4,
                      "seiten": [
-                        10
+                        4
                      ],
-                     "titel": "Anteil an den Tatverdächtigen"
-                  },
+                     "titel": "Stärken und Schwächen von Befragungen"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s1-A3",
+               "titel": "Eine Kennzahl für Vergleiche",
+               "wissen": [
                   {
                      "aufgaben": [
                         {
@@ -561,65 +912,6 @@
                            "typ": "single"
                         },
                         {
-                           "elemente": [
-                              "Jugendliche (14–17)",
-                              "Heranwachsende (18–20)",
-                              "Erwachsene (ab 21)",
-                              "Kinder (8–13)"
-                           ],
-                           "frage": "Ordne die Altersgruppen nach ihrer TVBZ 2025, von der höchsten zur niedrigsten.",
-                           "id": "juj-s1-A3-w2-a2",
-                           "typ": "reihenfolge"
-                        },
-                        {
-                           "frage": "Ergänze die TVBZ 2025 (nur Deutsche).",
-                           "id": "juj-s1-A3-w2-a3",
-                           "kopf": [
-                              "Altersgruppe",
-                              "TVBZ"
-                           ],
-                           "typ": "tabelle",
-                           "zeigen": 2,
-                           "zeilen": [
-                              [
-                                 "Jugendliche (14–17)",
-                                 {
-                                    "akzeptiert": [
-                                       "4.299",
-                                       "4299"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Heranwachsende (18–20)",
-                                 {
-                                    "akzeptiert": [
-                                       "3.936",
-                                       "3936"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Erwachsene (ab 21)",
-                                 {
-                                    "akzeptiert": [
-                                       "1.649",
-                                       "1649"
-                                    ]
-                                 }
-                              ],
-                              [
-                                 "Kinder (8–13)",
-                                 {
-                                    "akzeptiert": [
-                                       "1.453",
-                                       "1453"
-                                    ]
-                                 }
-                              ]
-                           ]
-                        },
-                        {
                            "akzeptiert": [
                               "Tatverdächtigenbelastungszahl",
                               "Tatverdächtigen-Belastungszahl",
@@ -629,10 +921,57 @@
                            "id": "juj-s1-A3-w2-a4",
                            "musterloesung": "Tatverdächtigenbelastungszahl.",
                            "typ": "begriff"
+                        },
+                        {
+                           "fall": "In einer Stadt gab es vor zehn Jahren 200 tatverdächtige Jugendliche, heute sind es 260. In derselben Zeit hat sich die Zahl der Jugendlichen verdoppelt. Die Zeitung schreibt: „Jugend immer krimineller.“",
+                           "frage": "Was ist an der Schlagzeile falsch, und welche Kennzahl hilft?",
+                           "id": "juj-s1-A3-w2-a5",
+                           "kernpunkte": [
+                              "absolute Zahlen nicht vergleichbar",
+                              "Gruppengröße hat sich verändert",
+                              "TVBZ bezieht die Gruppengröße ein",
+                              "Belastung ist gesunken"
+                           ],
+                           "musterloesung": "Absolute Zahlen sagen hier nichts aus, weil sich die Größe der Gruppe verändert hat. Nötig ist die TVBZ, also die Tatverdächtigen pro 100.000 Einwohner derselben Altersgruppe. Weil es doppelt so viele Jugendliche gibt, aber nicht doppelt so viele Tatverdächtige, ist die Belastung sogar gesunken.",
+                           "typ": "fall"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Gruppengröße",
+                              "Größe der Gruppe",
+                              "weil sie die Gruppengröße berücksichtigt",
+                              "bezieht die Gruppengröße ein",
+                              "Größe der Altersgruppe",
+                              "vergleichbar",
+                              "Vergleichbarkeit"
+                           ],
+                           "frage": "Warum vergleicht man mit der TVBZ statt mit absoluten Zahlen?",
+                           "id": "juj-s1-A3-w2-a6",
+                           "musterloesung": "Weil sie die Größe der Altersgruppe einbezieht. So sind Vergleiche zwischen Gruppen und über die Zeit möglich.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-A3-w2-a7",
+                           "luecken": [
+                              [
+                                 "100.000",
+                                 "100000",
+                                 "hunderttausend"
+                              ],
+                              [
+                                 "derselben",
+                                 "der gleichen",
+                                 "dieser",
+                                 "gleichen"
+                              ]
+                           ],
+                           "text": "TVBZ = Tatverdächtige einer Altersgruppe pro {} Einwohner {} Altersgruppe.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s1-A3-w2",
-                     "merke": "Die **TVBZ** ist die Zahl der Tatverdächtigen einer Altersgruppe **pro 100.000 Einwohner derselben Altersgruppe**. PKS 2025 (Deutsche): gesamt 1.813; **Jugendliche 4.299** (höchster Wert), **Heranwachsende 3.936**, Erwachsene 1.649, Kinder (8–13) 1.453.",
+                     "merke": "Die **TVBZ** gibt an, wie viele Tatverdächtige es **pro 100.000 Einwohner derselben Altersgruppe** gibt. Weil sie die **Gruppengröße** einbezieht, kann man **Altersgruppen und Jahre vergleichen**. Absolute Zahlen taugen dafür nicht: In **geburtenstarken Jahrgängen** gibt es schon deshalb mehr Tatverdächtige.",
                      "seiten": [
                         11
                      ],
@@ -641,61 +980,355 @@
                   {
                      "aufgaben": [
                         {
-                           "erklaerung": "Die Kriminologie-Folie (Sitzung 6) nennt für 2025 andere Anteile (einfache KV 24,9 %, einfacher Diebstahl 23,4 %). Für JuJ gelten die Zahlen dieser Folie.",
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
                            "falsch": [
-                              "Raub",
-                              "BtM-Delikte",
-                              "Betrug",
-                              "schwerer Diebstahl"
+                              "Nichtdeutsche werden in der PKS nicht gezählt",
+                              "für Nichtdeutsche gilt das JGG nicht"
                            ],
-                           "fragen": [
-                              "Welches Delikt ist laut JuJ-Folie das häufigste Delikt Jugendlicher 2025?"
-                           ],
-                           "id": "juj-s1-A3-w3-a1",
-                           "pruefen": true,
+                           "frage": "Warum wird die TVBZ nur für deutsche Tatverdächtige berechnet?",
+                           "id": "juj-s1-A3-w4-a1",
                            "richtig": [
-                              "einfacher Diebstahl"
+                              "ausländerspezifische Delikte würden das Bild verzerren",
+                              "die Größe der nichtdeutschen Bevölkerung ist nicht vollständig erfasst"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, die Zahl bezieht sich auf 100.000 Einwohner dieser Gruppe.",
+                                 "richtig": true,
+                                 "text": "Für die TVBZ muss man die Größe der Bevölkerungsgruppe kennen."
+                              },
+                              {
+                                 "begruendung": "Doch, nur lässt sich für sie keine zuverlässige TVBZ berechnen.",
+                                 "richtig": false,
+                                 "text": "Nichtdeutsche Tatverdächtige tauchen in der PKS gar nicht auf."
+                              },
+                              {
+                                 "begruendung": "Ja, das ist einer der beiden Gründe.",
+                                 "richtig": true,
+                                 "text": "Ausländerspezifische Delikte würden den Vergleich verzerren."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "juj-s1-A3-w4-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Größe der Bevölkerungsgruppe",
+                              "Bevölkerungszahl",
+                              "Einwohnerzahl",
+                              "Gruppengröße",
+                              "Zahl der Nichtdeutschen",
+                              "Anzahl der Einwohner",
+                              "genaue Größe",
+                              "Größe der Gruppe"
+                           ],
+                           "frage": "Welche Angabe fehlt, um für Nichtdeutsche eine zuverlässige TVBZ zu berechnen?",
+                           "id": "juj-s1-A3-w4-a3",
+                           "musterloesung": "Die genaue Größe dieser Bevölkerungsgruppe.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-A3-w4",
+                     "merke": "Die Vorlesung nutzt die TVBZ **nur für deutsche Tatverdächtige**. Gründe: Bei Nichtdeutschen stehen oft **ausländerspezifische Delikte** im Vordergrund (Verzerrung), und die **Größe dieser Bevölkerungsgruppe** ist statistisch **nicht vollständig** erfasst.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        6
+                     ],
+                     "titel": "Warum nur deutsche Tatverdächtige?"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s1-A3b",
+               "titel": "Wie viel Aussagekraft hat der Anteil?",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Anteil an den Tatverdächtigen, verglichen mit dem Anteil an der Bevölkerung: Ordne zu.",
+                           "id": "juj-s1-A3b-w1-a1",
+                           "paare": [
+                              {
+                                 "links": "Kinder",
+                                 "rechts": "deutlich geringer"
+                              },
+                              {
+                                 "links": "Jugendliche und Heranwachsende",
+                                 "rechts": "mehr als doppelt so hoch"
+                              },
+                              {
+                                 "links": "Erwachsene",
+                                 "rechts": "fast genau gleich"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "falsch": [
+                              "Sie stellen die Mehrheit aller Tatverdächtigen.",
+                              "Sie werden doppelt gezählt.",
+                              "Jeder zweite Jugendliche ist tatverdächtig."
+                           ],
+                           "frage": "Was bedeutet es, dass Jugendliche unter den Tatverdächtigen „überrepräsentiert“ sind?",
+                           "id": "juj-s1-A3b-w1-a2",
+                           "richtig": [
+                              "Ihr Anteil an den Tatverdächtigen ist größer als ihr Anteil an der Bevölkerung."
                            ],
                            "typ": "single"
                         },
                         {
-                           "elemente": [
-                              "einfacher Diebstahl",
-                              "einfache Körperverletzung",
-                              "Beleidigung",
-                              "Raub"
+                           "akzeptiert": [
+                              "überrepräsentiert",
+                              "ueberrepraesentiert",
+                              "Überrepräsentation",
+                              "überrepräsentiert sein"
                            ],
-                           "erklaerung": "Die Kriminologie-Folie (Sitzung 6) nennt für 2025 andere Anteile.",
-                           "frage": "Ordne die Delikte Jugendlicher 2025 (JuJ-Folie) vom häufigsten zum seltensten.",
-                           "id": "juj-s1-A3-w3-a2",
-                           "pruefen": true,
-                           "typ": "reihenfolge"
+                           "frage": "Wie heißt es, wenn eine Gruppe unter den Tatverdächtigen stärker vertreten ist als in der Bevölkerung?",
+                           "id": "juj-s1-A3b-w1-a3",
+                           "musterloesung": "Sie ist überrepräsentiert.",
+                           "typ": "begriff"
                         },
                         {
-                           "ausreisser": [
-                              "Raub",
-                              "BtM-Delikte",
-                              "schwerer Diebstahl"
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s1-A3b-w1-a4",
+                           "segmente": [
+                              {
+                                 "text": "Jugendliche und Heranwachsende sind unter den Tatverdächtigen überrepräsentiert."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Die große **Mehrheit** der Tatverdächtigen sind **Erwachsene**; nur im Verhältnis zur Bevölkerung ist der Anteil junger Menschen höher.",
+                                 "text": "Deshalb stellen sie auch die Mehrheit aller Tatverdächtigen."
+                              },
+                              {
+                                 "text": "Kinder sind seltener vertreten, als es ihrem Bevölkerungsanteil entspricht."
+                              }
                            ],
-                           "erklaerung": "Nach der JuJ-Folie; die Kriminologie-Folie nennt etwas andere Anteile, die Gruppe über 10 % ist dort aber dieselbe.",
-                           "frage": "Was gehört nicht zu den typischen Delikten Jugendlicher mit über 10 % Anteil (2025)?",
-                           "gehoert": [
-                              "einfacher Diebstahl",
-                              "einfache Körperverletzung",
-                              "gefährliche Körperverletzung",
-                              "Sachbeschädigung"
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Erwachsene",
+                              "Erwachsenen",
+                              "bei Erwachsenen",
+                              "ab 21"
                            ],
-                           "id": "juj-s1-A3-w3-a3",
-                           "pruefen": true,
-                           "typ": "wasPasstNicht"
+                           "frage": "Bei welcher Altersgruppe entspricht der Anteil an den Tatverdächtigen fast genau dem Anteil an der Bevölkerung?",
+                           "id": "juj-s1-A3b-w1-a5",
+                           "musterloesung": "Bei den Erwachsenen.",
+                           "typ": "kurzfrage"
                         }
                      ],
-                     "id": "juj-s1-A3-w3",
-                     "merke": "**Typische Delikte Jugendlicher 2025** (PKS, deutsche TV) laut JuJ-Folie: **einfacher Diebstahl 25,9 %**, **einfache Körperverletzung 16,6 %**, gefährliche KV 12,7 %, Sachbeschädigung 12,2 %, Beleidigung 9,6 %, Betrug 8,7 %, schwerer Diebstahl 5,5 %, BtM 5,1 %, Raub 3,7 %.",
+                     "id": "juj-s1-A3b-w1",
+                     "merke": "**Jugendliche und Heranwachsende** sind unter den Tatverdächtigen **überrepräsentiert**: Ihr Anteil ist mehr als **doppelt so groß** wie ihr Anteil an der Bevölkerung. **Kinder** sind seltener vertreten, bei **Erwachsenen** passen beide Anteile fast genau. Genaue Prozentwerte fragt der Dozent nicht ab.",
+                     "seiten": [
+                        10
+                     ],
+                     "titel": "Jugendliche unter den Tatverdächtigen"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "sie planen ihre Taten sorgfältiger",
+                              "ihre Taten werden doppelt gezählt"
+                           ],
+                           "frage": "Warum sind Jugendliche in der PKS überbewertet?",
+                           "id": "juj-s1-A3b-w2-a1",
+                           "richtig": [
+                              "stärkere soziale Kontrolle, also mehr Anzeigen",
+                              "leichter zu überführen",
+                              "geständnisfreudiger",
+                              "weniger „ausgebufft“"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "falsch": [
+                              "Sie bekommen dafür eine Belohnung.",
+                              "Sie sind gesetzlich dazu verpflichtet.",
+                              "Sie haben kein Schweigerecht."
+                           ],
+                           "frage": "Warum gestehen junge Tatverdächtige laut Vorlesung häufiger?",
+                           "id": "juj-s1-A3b-w2-a2",
+                           "richtig": [
+                              "Sie wollen schnell aus der unangenehmen Situation heraus."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Junge Menschen sind unter den Tatverdächtigen überrepräsentiert. Warum muss man das relativieren?",
+                           "id": "juj-s1-A3b-w2-a3",
+                           "kernpunkte": [
+                              "stärkere soziale Kontrolle, mehr Anzeigen",
+                              "leichter zu überführen",
+                              "geständnisfreudiger",
+                              "Hellfeld zeigt nur einen Bruchteil"
+                           ],
+                           "musterloesung": "Nur ein Bruchteil der Taten gelangt ins Hellfeld. Junge Menschen unterliegen stärkerer sozialer Kontrolle und werden häufiger angezeigt, sind leichter zu überführen und geständnisfreudiger. Dazu kommt, dass Gruppentaten schnell als gefährliche Körperverletzung zählen. Die Statistik überzeichnet also ihren Anteil.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "juj-s1-A3b-w2",
+                     "merke": "Junge Menschen sind statistisch **überbewertet**: Sie unterliegen **stärkerer sozialer Kontrolle** und werden häufiger angezeigt, sind **weniger „ausgebufft“** und leichter zu überführen, und sie sind **geständnisfreudiger**. Amtliche Statistiken erlauben **keine zuverlässigen Schlüsse** auf den wirklichen Umfang.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        5
+                     ],
+                     "titel": "Warum die Zahlen überzeichnen"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s1-A4",
+               "titel": "Typische Delikte",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "ausreisser": [
+                              "Mord",
+                              "Steuerhinterziehung"
+                           ],
+                           "frage": "Was gehört nicht zu den typischen Delikten Jugendlicher?",
+                           "gehoert": [
+                              "Ladendiebstahl",
+                              "einfache Körperverletzung",
+                              "Sachbeschädigung"
+                           ],
+                           "id": "juj-s1-A4-w1-a1",
+                           "typ": "wasPasstNicht"
+                        },
+                        {
+                           "falsch": [
+                              "überwiegend schwere Gewalt",
+                              "fast nur Drogendelikte",
+                              "überwiegend Raub und Erpressung"
+                           ],
+                           "frage": "Wie lässt sich die Kriminalität Jugendlicher insgesamt beschreiben?",
+                           "id": "juj-s1-A4-w1-a2",
+                           "richtig": [
+                              "überwiegend leicht und gewaltlos"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s1-A4-w1-a3",
+                           "segmente": [
+                              {
+                                 "text": "Jugendliche begehen typischerweise Diebstähle, Körperverletzungen und Sachbeschädigungen."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Der größte Teil ist **leicht und gewaltlos**.",
+                                 "text": "Der größte Teil davon ist schwere Gewalt."
+                              },
+                              {
+                                 "text": "Beim einfachen Diebstahl geht es meist um Ladendiebstahl."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Ladendiebstahl",
+                              "Ladendiebstähle",
+                              "Diebstahl im Laden"
+                           ],
+                           "frage": "Welche Form des Diebstahls ist bei Jugendlichen am häufigsten?",
+                           "id": "juj-s1-A4-w1-a4",
+                           "musterloesung": "Der Ladendiebstahl.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-A4-w1",
+                     "merke": "**Typische Delikte Jugendlicher** sind **Diebstahl** (meist Ladendiebstahl), **Körperverletzung** und **Sachbeschädigung**. Der größte Teil ist **leicht und gewaltlos**. Raub und gefährliche Körperverletzung kommen vor, prägen das Bild aber nicht.",
                      "seiten": [
                         12
                      ],
-                     "titel": "Typische Delikte Jugendlicher 2025"
+                     "titel": "Leicht und meist gewaltlos"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Für welche Altersgruppe ist das typisch?",
+                           "id": "juj-s1-A4-w2-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Gegenüber Kindern kommt Betrug neu hinzu, häufig Schwarzfahren."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Warenbetrug über Online-Marktplätze kommt hinzu."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Einfacher Diebstahl und Sachbeschädigung gehen wieder zurück."
+                              }
+                           ],
+                           "kategorien": [
+                              "Jugendliche",
+                              "Heranwachsende"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "Anlagebetrug",
+                              "Versicherungsbetrug",
+                              "Sozialleistungsbetrug"
+                           ],
+                           "frage": "Was steckt bei Jugendlichen häufig hinter dem registrierten „Betrug“?",
+                           "id": "juj-s1-A4-w2-a2",
+                           "richtig": [
+                              "Schwarzfahren"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-A4-w2-a3",
+                           "luecken": [
+                              [
+                                 "Betrug"
+                              ],
+                              [
+                                 "Internet",
+                                 "Online-Handel",
+                                 "Netz"
+                              ]
+                           ],
+                           "text": "Bei Heranwachsenden nimmt der {} deutlich zu, vor allem Waren- und Warenkreditbetrug im {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Betrug",
+                              "Warenbetrug",
+                              "Warenkreditbetrug"
+                           ],
+                           "frage": "Welches Delikt nimmt beim Übergang vom Jugendlichen zum Heranwachsenden deutlich zu?",
+                           "id": "juj-s1-A4-w2-a4",
+                           "musterloesung": "Der Betrug, neben Schwarzfahren vor allem Warenbetrug im Internet.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-A4-w2",
+                     "merke": "Die Schwerpunkte bleiben über die Altersgruppen ähnlich. Bei **Jugendlichen** kommt **Betrug** hinzu, häufig **Schwarzfahren**. Bei **Heranwachsenden** gehen einfacher Diebstahl, Sachbeschädigung und gefährliche Körperverletzung zurück, der **Betrug** nimmt zu: neben Schwarzfahren nun **Warenbetrug im Internet**.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "Was sich mit dem Alter verschiebt"
                   }
                ]
             },
@@ -703,13 +1336,17 @@
                "id": "juj-s1-A-mix1",
                "mix": [
                   "juj-s1-A1",
+                  "juj-s1-A1b",
                   "juj-s1-A2",
-                  "juj-s1-A3"
+                  "juj-s1-A2b",
+                  "juj-s1-A3",
+                  "juj-s1-A3b",
+                  "juj-s1-A4"
                ],
                "titel": "🔀 Gemischt: Hell- und Dunkelfeld, PKS"
             }
          ],
-         "titel": "Hell- und Dunkelfeld, Zahlen 2025"
+         "titel": "Medienbild, Hellfeld und Dunkelfeld"
       },
       {
          "farbe": 0,
@@ -765,6 +1402,20 @@
                               }
                            ],
                            "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Umbruch in Ostdeutschland",
+                              "sozialer Umbruch",
+                              "Wende",
+                              "Wiedervereinigung",
+                              "sozialer Umbruch in Ostdeutschland",
+                              "Umbruch im Osten"
+                           ],
+                           "frage": "Welches Ereignis erklärt den Anstieg der registrierten Jugendkriminalität in den 1990ern?",
+                           "id": "juj-s1-B1-w1-a4",
+                           "musterloesung": "Der soziale Umbruch in Ostdeutschland nach der Wende.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-B1-w1",
@@ -773,6 +1424,116 @@
                         22
                      ],
                      "titel": "1980er bis heute"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Senkung der Strafmündigkeit",
+                              "Einführung der Jugendstrafe"
+                           ],
+                           "frage": "Warum muss man den Anstieg der 1990er Jahre nicht dramatisieren?",
+                           "id": "juj-s1-B1-w2-a1",
+                           "richtig": [
+                              "sozialer Umbruch in Ostdeutschland",
+                              "überwiegend Bagatellkriminalität",
+                              "höhere Aufklärungsquote"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "falsch": [
+                              "Sie sinkt, weil mehr Taten geklärt sind.",
+                              "Sie bleibt immer gleich.",
+                              "Sie lässt sich nicht mehr berechnen."
+                           ],
+                           "frage": "Die Aufklärungsquote steigt, die Zahl der Taten bleibt gleich. Was passiert mit der TVBZ?",
+                           "id": "juj-s1-B1-w2-a2",
+                           "richtig": [
+                              "Sie steigt, weil mehr Tatverdächtige gefunden werden."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "mehr Tatverdächtige",
+                              "weil mehr Tatverdächtige ermittelt werden",
+                              "mehr Täter ermittelt",
+                              "mehr Tatverdächtige gefunden",
+                              "zählt Tatverdächtige nicht Taten",
+                              "mehr Täter gefunden"
+                           ],
+                           "frage": "Warum steigt die TVBZ bei besserer Aufklärung, obwohl nicht mehr Taten begangen werden?",
+                           "id": "juj-s1-B1-w2-a3",
+                           "musterloesung": "Weil mehr Tatverdächtige ermittelt werden. Die TVBZ zählt Tatverdächtige, nicht Taten.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-B1-w2",
+                     "merke": "Der Anstieg der TVBZ in den **1990ern** hat Gründe: der **soziale Umbruch in Ostdeutschland** (Kontrollstrukturen fielen weg, Arbeitslosigkeit), überwiegend **Bagatellen** wie Ladendiebstahl und Schwarzfahren, und eine **höhere Aufklärungsquote**. Eine höhere TVBZ heißt **nicht unbedingt mehr Straftaten**, sondern oft mehr aufgedeckte Taten.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        8
+                     ],
+                     "titel": "Warum der Anstieg der 1990er kein Drama ist"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "elemente": [
+                              "starker Anstieg bis Ende der 1990er",
+                              "starker Rückgang seit den 2000ern",
+                              "erneuter Anstieg um 2022",
+                              "wieder Rückgang seit 2024"
+                           ],
+                           "frage": "Bringe die Entwicklung bei Jugendlichen in die richtige Reihenfolge.",
+                           "id": "juj-s1-B1-w3-a1",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, er zeigte sich nur bei Kindern und Jugendlichen.",
+                                 "richtig": true,
+                                 "text": "Heranwachsende machten den Anstieg um 2022 nicht mit."
+                              },
+                              {
+                                 "begruendung": "Nein, sie ist stark gesunken, mit einem Anstieg um 2022.",
+                                 "richtig": false,
+                                 "text": "Seit den 2000ern steigt die Belastung Jugendlicher ohne Unterbrechung."
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Bei Jugendlichen geht die Belastung seit 2024 wieder zurück."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch? Zur Entwicklung im Hellfeld:",
+                           "id": "juj-s1-B1-w3-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Kinder und Jugendliche",
+                              "Kindern und Jugendlichen",
+                              "Jugendliche und Kinder",
+                              "Kinder, Jugendliche"
+                           ],
+                           "frage": "In welchen beiden Altersgruppen gab es um 2022 einen Anstieg?",
+                           "id": "juj-s1-B1-w3-a3",
+                           "musterloesung": "Bei Kindern und Jugendlichen, nicht bei Heranwachsenden.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-B1-w3",
+                     "merke": "Die Belastung junger Menschen ist **seit Mitte der 2000er stark gesunken**. Bei **Kindern und Jugendlichen** gab es **um 2022 einen Anstieg**, bei Heranwachsenden nicht. Bei Jugendlichen geht es **seit 2024 wieder zurück**. Die weitere Entwicklung muss man **abwarten**.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        8
+                     ],
+                     "titel": "Aktueller Stand"
                   }
                ]
             },
@@ -803,17 +1564,14 @@
                         },
                         {
                            "falsch": [
-                              "seit Mitte der 1990er",
-                              "seit Anfang der 1980er",
-                              "seit 2020",
-                              "sie steigt bis heute"
+                              "seit den 1990ern durchgehend rückläufig",
+                              "immer gleich geblieben",
+                              "erst Rückgang, ab 2008 starker Anstieg"
                            ],
-                           "fragen": [
-                              "Seit wann geht die gefährliche Körperverletzung Jugendlicher im Hellfeld deutlich zurück?"
-                           ],
+                           "frage": "Wie entwickelte sich die gefährliche Körperverletzung Jugendlicher im Hellfeld seit den 1990er Jahren?",
                            "id": "juj-s1-B2-w1-a2",
                            "richtig": [
-                              "ab 2008"
+                              "erst starker Anstieg, ab 2008 deutlicher Rückgang"
                            ],
                            "typ": "single"
                         },
@@ -838,6 +1596,34 @@
                            "frage": "Richtig oder falsch? Im Hellfeld …",
                            "id": "juj-s1-B2-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-B2-w1-a4",
+                           "luecken": [
+                              [
+                                 "Körperverletzung",
+                                 "KV"
+                              ],
+                              [
+                                 "Eigentumsdelikte",
+                                 "Diebstähle",
+                                 "Eigentumskriminalität"
+                              ]
+                           ],
+                           "text": "Die gefährliche {} Jugendlicher stieg im Hellfeld bis 2008 stark an und ging dann zurück. Schwere {} sind schon seit Mitte der 1990er rückläufig.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "gefährliche Körperverletzung",
+                              "Körperverletzung",
+                              "gefährliche KV"
+                           ],
+                           "frage": "Welches Delikt junger Menschen ging im Hellfeld erst ab 2008 deutlich zurück?",
+                           "id": "juj-s1-B2-w1-a5",
+                           "musterloesung": "Die gefährliche Körperverletzung.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-B2-w1",
@@ -910,6 +1696,20 @@
                            ],
                            "text": "Mitte der 1990er stieg die Jugendkriminalität im Osten auf ein deutlich {} Niveau als im Westen. Bei gefährlicher Körperverletzung war der Anstieg {} als im Westen.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "sozialer Umbruch",
+                              "Umbruch",
+                              "Wende",
+                              "Wiedervereinigung",
+                              "wegen des sozialen Umbruchs",
+                              "Umbruch nach der Wende"
+                           ],
+                           "frage": "Warum lag die registrierte Jugendkriminalität Mitte der 1990er im Osten höher als im Westen?",
+                           "id": "juj-s1-B3-w1-a4",
+                           "musterloesung": "Wegen des sozialen Umbruchs nach der Wende.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-B3-w1",
@@ -922,11 +1722,208 @@
                ]
             },
             {
+               "id": "juj-s1-B4",
+               "titel": "Jugendgewalt: Warum „gefährlich“, warum Rückgang?",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Sie benutzen fast immer Waffen.",
+                              "Ihre Opfer werden immer schwer verletzt.",
+                              "Bei ihnen zählt jede Ohrfeige als gefährlich."
+                           ],
+                           "frage": "Warum sind junge Menschen bei gefährlicher Körperverletzung so stark belastet?",
+                           "id": "juj-s1-B4-w1-a1",
+                           "richtig": [
+                              "Sie handeln meist in Gruppen; gemeinschaftliche Begehung genügt."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "fall": "Drei 15-Jährige schubsen und schlagen zusammen einen Mitschüler. Er hat nur einen blauen Fleck. Die Polizei registriert „gefährliche Körperverletzung“.",
+                           "frage": "Warum, und was bedeutet das für die Statistik?",
+                           "id": "juj-s1-B4-w1-a2",
+                           "kernpunkte": [
+                              "mehrere Beteiligte, gemeinschaftlich",
+                              "§ 224 I Nr. 4 StGB",
+                              "Schwere der Verletzung egal",
+                              "Jugendliche handeln meist in Gruppen"
+                           ],
+                           "musterloesung": "Mehrere Beteiligte handeln gemeinschaftlich, das genügt für § 224 I Nr. 4 StGB, auch wenn kaum etwas passiert ist. Weil Jugendliche meist in Gruppen unterwegs sind, erscheinen sie in der Statistik der gefährlichen Körperverletzung besonders häufig. Das sagt wenig über die Schwere der Verletzungen.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-B4-w1-a3",
+                           "luecken": [
+                              [
+                                 "224"
+                              ],
+                              [
+                                 "gefährliche",
+                                 "gefaehrliche"
+                              ]
+                           ],
+                           "text": "Schlagen mehrere gemeinsam zu, liegt nach § {} I Nr. 4 StGB eine {} Körperverletzung vor.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "juj-s1-B4-w1",
+                     "merke": "Bei der **gefährlichen Körperverletzung** sind junge Menschen stark belastet, weil sie meist in **Gruppen** unterwegs sind. Schlagen mehrere gemeinsam zu, ist **§ 224 I Nr. 4 StGB** erfüllt, auch wenn eigentlich **wenig passiert** ist.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        9
+                     ],
+                     "titel": "Warum Jugendgewalt so schnell „gefährlich“ ist"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "härtere Jugendstrafen",
+                              "Senkung der Strafmündigkeit"
+                           ],
+                           "frage": "Was trug laut Vorlesung zum Rückgang der Jugendgewalt ab 2008 bei?",
+                           "id": "juj-s1-B4-w2-a1",
+                           "richtig": [
+                              "gewaltfreie Erziehung",
+                              "mehr Zeit zu Hause durch Internet und Smartphone",
+                              "Präventionsprogramme an Schulen",
+                              "Diversion",
+                              "weniger Alkoholkonsum"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "frage": "Ordne dem Faktor seine Wirkung zu.",
+                           "id": "juj-s1-B4-w2-a2",
+                           "paare": [
+                              {
+                                 "links": "gewaltfreie Erziehung",
+                                 "rechts": "Wer zu Hause keine Gewalt erlebt, übernimmt sie seltener."
+                              },
+                              {
+                                 "links": "Smartphone und Konsole",
+                                 "rechts": "weniger Zeit auf der Straße"
+                              },
+                              {
+                                 "links": "Streitschlichter an Schulen",
+                                 "rechts": "Konflikte werden ohne Polizei gelöst"
+                              },
+                              {
+                                 "links": "Diversion",
+                                 "rechts": "kriminelle Verläufe verfestigen sich weniger"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "ausreisser": [
+                              "schärfere Gesetze",
+                              "mehr Jugendarrest"
+                           ],
+                           "frage": "Was ist kein Grund für den Rückgang der Jugendgewalt ab 2008?",
+                           "gehoert": [
+                              "gewaltfreie Erziehung",
+                              "Präventionsprogramme",
+                              "weniger Alkohol",
+                              "Internet und Konsole"
+                           ],
+                           "id": "juj-s1-B4-w2-a3",
+                           "typ": "wasPasstNicht"
+                        },
+                        {
+                           "frage": "Nenne drei Gründe, warum die Jugendgewalt ab 2008 zurückging, und erkläre einen davon.",
+                           "id": "juj-s1-B4-w2-a4",
+                           "kernpunkte": [
+                              "gewaltfreie Erziehung",
+                              "Internet/Smartphone",
+                              "Präventionsprogramme",
+                              "Diversion oder weniger Alkohol",
+                              "ein Grund erklärt"
+                           ],
+                           "musterloesung": "Gründe sind die gewaltfreie Erziehung seit dem Gesetz von 2000, Internet, Konsole und Smartphone, Präventionsprogramme an Schulen, die Diversion und der geringere Alkoholkonsum. Beispiel: Wer zu Hause keine Gewalt mehr erlebt, übernimmt sie seltener in sein eigenes Handlungsmuster.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "juj-s1-B4-w2",
+                     "merke": "Gründe für den Rückgang **ab 2008**: **gewaltfreie Erziehung** (Gesetz 2000), **Internet, Konsole, Smartphone** (weniger Zeit auf der Straße), **Präventionsprogramme** an Schulen, **Diversion** statt Strafe und **weniger Alkohol**.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        11
+                     ],
+                     "titel": "Warum die Gewalt ab 2008 zurückging"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Während Corona gab es keine Statistik.",
+                              "Die Gewalt ging nach Corona sofort auf null zurück.",
+                              "Nur Erwachsene waren betroffen."
+                           ],
+                           "frage": "Was spricht gegen Corona als Ursache des erneuten Anstiegs der Jugendgewalt?",
+                           "id": "juj-s1-B4-w3-a1",
+                           "richtig": [
+                              "Der Anstieg begann schon um 2015, also vor Corona."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s1-B4-w3-a2",
+                           "segmente": [
+                              {
+                                 "text": "Seit etwa 2015 stieg die Jugendgewalt im Hellfeld wieder an."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Der Anstieg begann **vor** Corona; die Ursache ist **noch offen**.",
+                                 "text": "Als Ursache steht der Nachholeffekt nach Corona fest."
+                              },
+                              {
+                                 "text": "Während der Ausgangssperren gab es einen kurzen Einbruch."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "offen",
+                              "ungeklärt",
+                              "unbekannt",
+                              "unklar",
+                              "man weiß es nicht",
+                              "noch nicht geklärt",
+                              "nicht geklärt",
+                              "weiß man nicht"
+                           ],
+                           "frage": "Welche Ursache hat der erneute Anstieg der Jugendgewalt seit 2015 laut Vorlesung?",
+                           "id": "juj-s1-B4-w3-a3",
+                           "musterloesung": "Das ist noch nicht geklärt.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-B4-w3",
+                     "merke": "Seit etwa **2015** stieg die Gewalt Jugendlicher im Hellfeld wieder. Die **Corona-Erklärung** („Nachholeffekt“) überzeugt den Dozenten nicht: Der Anstieg begann **schon vor Corona**, und Corona brachte nur einen kurzen **Einbruch**. Die Ursache ist **noch offen**; seit 2024 gehen die Zahlen zurück.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        11
+                     ],
+                     "titel": "Anstieg seit 2015: Ursache offen"
+                  }
+               ]
+            },
+            {
                "id": "juj-s1-B-mix1",
                "mix": [
                   "juj-s1-B1",
                   "juj-s1-B2",
-                  "juj-s1-B3"
+                  "juj-s1-B3",
+                  "juj-s1-B4"
                ],
                "titel": "🔀 Gemischt: Hellfeld-Entwicklung"
             }
@@ -996,6 +1993,39 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s1-C1-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s1-C1-w1-a4",
+                           "segmente": [
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Es gab **lange keine** regelmäßigen und flächendeckenden Untersuchungen; erst zuletzt gibt es eine gewisse Verstetigung.",
+                                 "text": "Dunkelfeldbefragungen gibt es in Deutschland seit Jahrzehnten regelmäßig und flächendeckend."
+                              },
+                              {
+                                 "text": "Anfang der 1990er zeigte sich im Westen vor allem beim Diebstahl eine Zunahme."
+                              },
+                              {
+                                 "text": "Im Osten zeigte sich damals im Dunkelfeld keine Zunahme."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "regelmäßige Untersuchungen",
+                              "regelmäßige Befragungen",
+                              "regelmäßige und flächendeckende Untersuchungen",
+                              "flächendeckende Untersuchungen",
+                              "regelmäßige Trenduntersuchungen",
+                              "Trenduntersuchungen",
+                              "flächendeckende Befragungen"
+                           ],
+                           "frage": "Was fehlte bei Dunkelfelddaten lange, sodass Trends schwer zu erkennen waren?",
+                           "id": "juj-s1-C1-w1-a5",
+                           "musterloesung": "Regelmäßige und flächendeckende Untersuchungen.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-C1-w1",
@@ -1004,6 +2034,55 @@
                         29
                      ],
                      "titel": "Wenige Trenduntersuchungen"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "akzeptiert": [
+                              "Panelstudie",
+                              "Panel",
+                              "Panel-Studie",
+                              "Panelbefragung"
+                           ],
+                           "frage": "Wie heißt eine Studie, die dieselben Personen mehrmals befragt?",
+                           "id": "juj-s1-C1-w2-a1",
+                           "musterloesung": "Panelstudie.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "falsch": [
+                              "Man muss nur einmal befragen.",
+                              "Man erfasst die ganze Bevölkerung.",
+                              "Man erfährt die Namen der Täter."
+                           ],
+                           "frage": "Was ist der Vorteil einer Panelstudie?",
+                           "id": "juj-s1-C1-w2-a2",
+                           "richtig": [
+                              "Man kann die Entwicklung derselben Personen verfolgen."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Anonymität",
+                              "anonym",
+                              "wegen der Anonymität",
+                              "damit es anonym bleibt",
+                              "damit die Befragung anonym bleibt"
+                           ],
+                           "frage": "Warum bekamen die Befragten in Münster und Duisburg nur einen Zahlen- und Buchstabenschlüssel statt Namen?",
+                           "id": "juj-s1-C1-w2-a3",
+                           "musterloesung": "Damit die Befragung anonym bleibt.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-C1-w2",
+                     "merke": "In einer **Panelstudie** werden **dieselben Personen wiederholt** befragt, z. B. jedes Jahr. So sieht man, wie sich **einzelne Jugendliche entwickeln**. Beispiel: „Kriminalität in der modernen Stadt“ (Münster, Duisburg). Die Befragungen sind **anonym**.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        12
+                     ],
+                     "titel": "Panelstudie"
                   }
                ]
             },
@@ -1061,6 +2140,21 @@
                               "Niedersachsen 2007/08–2024: erheblicher Rückgang"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "zurück",
+                              "rückläufig",
+                              "Rückgang",
+                              "sie sank",
+                              "gesunken",
+                              "ging zurück",
+                              "nahm ab"
+                           ],
+                           "frage": "In welche Richtung entwickelte sich die Jugendgewalt im Dunkelfeld, während sie im Hellfeld bis 2008 stieg?",
+                           "id": "juj-s1-C2-w1-a4",
+                           "musterloesung": "Sie ging insgesamt zurück.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-C2-w1",
@@ -1069,6 +2163,60 @@
                         29
                      ],
                      "titel": "Gewalt im Dunkelfeld rückläufig"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "andere Delikte und höhere Belastung",
+                              "gleiche Deliktsverteilung und höhere Belastung",
+                              "keine Veränderung"
+                           ],
+                           "frage": "Was zeigt der Vergleich von Münster (Anfang der 2000er) und Niedersachsen 2024?",
+                           "id": "juj-s1-C2-w2-a1",
+                           "richtig": [
+                              "gleiche Deliktsverteilung, aber deutlich geringere Belastung"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-C2-w2-a2",
+                           "luecken": [
+                              [
+                                 "gleich",
+                                 "gleich geblieben",
+                                 "unverändert"
+                              ],
+                              [
+                                 "niedriger",
+                                 "geringer",
+                                 "gesunken"
+                              ]
+                           ],
+                           "text": "Im Vergleich zu Anfang der 2000er ist die Verteilung der Delikte im Wesentlichen {}, das Niveau aber deutlich {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Ein Mitstudent sagt: „Die Münster-Befragung ist über 20 Jahre alt, die kannst du vergessen.“",
+                           "frage": "Was antwortest du?",
+                           "id": "juj-s1-C2-w2-a3",
+                           "kernpunkte": [
+                              "Einwand teilweise berechtigt",
+                              "Vergleich mit Niedersachsen 2024",
+                              "gleiche Verteilung",
+                              "deutlich niedrigeres Niveau"
+                           ],
+                           "musterloesung": "Der Einwand ist berechtigt, denn seitdem hat sich gesellschaftlich viel verändert. Der Vergleich mit Niedersachsen 2024 zeigt aber: Die Deliktsverteilung ist im Wesentlichen gleich geblieben, nur das Niveau ist deutlich niedriger. Eins zu eins vergleichbar sind die Studien nicht, sie geben aber einen groben Anhaltspunkt.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s1-C2-w2",
+                     "merke": "Gegen die Münster-Daten spricht ihr **Alter** (Anfang der 2000er). Der Vergleich mit **Niedersachsen 2024** zeigt: Die **Verteilung der Delikte** ist im Wesentlichen **gleich** geblieben, das **Niveau** aber **deutlich niedriger**.",
+                     "seiten": [
+                        26
+                     ],
+                     "titel": "Ältere Daten im Vergleich"
                   }
                ]
             },
@@ -1143,14 +2291,103 @@
                            "id": "juj-s1-C3-w1-a4",
                            "musterloesung": "Höhere Anzeigequote und geringere Gewalttoleranz.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "elemente": [
+                              "Die Gewalttoleranz in der Gesellschaft sinkt.",
+                              "Opfer zeigen Taten häufiger an.",
+                              "Die Polizei registriert mehr Gewalttaten.",
+                              "Die PKS weist mehr Jugendgewalt aus."
+                           ],
+                           "frage": "Bringe die Erklärungskette in die richtige Reihenfolge.",
+                           "id": "juj-s1-C3-w1-a5",
+                           "typ": "reihenfolge"
                         }
                      ],
                      "id": "juj-s1-C3-w1",
-                     "merke": "Bei Gewaltdelikten stieg das **Hellfeld**, während das **Dunkelfeld allenfalls gleich blieb**. Der Widerspruch beruht vornehmlich auf **geringerer Gewalttoleranz** und einer **relevanten Zunahme der Anzeigequote**. KFN-Schülerbefragungen (Baier et al. 2009) zeigen zwischen 1998 und 2005–2008 in mehreren Städten **steigende Anzeigequoten bei KV** und **sinkende Gewaltakzeptanz**.",
+                     "merke": "Bis 2008 stieg die Jugendgewalt im **Hellfeld** stark, im **Dunkelfeld** blieb sie **allenfalls gleich** oder sank. Die Erklärungskette: **weniger Gewalttoleranz → mehr Anzeigen → mehr Gewalt im Hellfeld**. Es wurden **nicht mehr Taten begangen, sondern mehr bekannt**.",
                      "seiten": [
                         29
                      ],
                      "titel": "Warum das Hellfeld anstieg"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "vor allem gegen ältere Menschen",
+                              "vor allem gegen Polizeibeamte",
+                              "gegen alle Altersgruppen gleich"
+                           ],
+                           "frage": "Gegen wen richtete sich die Jugendgewalt, als sie im Hellfeld stieg?",
+                           "id": "juj-s1-C3-w2-a1",
+                           "richtig": [
+                              "vor allem gegen junge Menschen derselben Altersgruppen"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Ja, die Gewalt blieb innerhalb der jungen Altersgruppen.",
+                                 "richtig": true,
+                                 "text": "Täter- und Opferzahlen stiegen und fielen parallel in denselben Altersgruppen."
+                              },
+                              {
+                                 "begruendung": "Nein, betroffen waren die jungen Altersgruppen selbst.",
+                                 "richtig": false,
+                                 "text": "Die Bevölkerung insgesamt war deutlich stärker gefährdet."
+                              },
+                              {
+                                 "begruendung": "Ja.",
+                                 "richtig": true,
+                                 "text": "Ältere Menschen waren durch Jugendgewalt nicht stärker gefährdet als zuvor."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch?",
+                           "id": "juj-s1-C3-w2-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s1-C3-w2-a3",
+                           "segmente": [
+                              {
+                                 "text": "Die Opferbelastungszahlen stiegen parallel zu den Tatverdächtigenzahlen."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Betroffen waren **dieselben jungen Altersgruppen**, aus denen auch die Tatverdächtigen kamen.",
+                                 "text": "Betroffen waren vor allem Rentnerinnen und Rentner."
+                              },
+                              {
+                                 "text": "Die Bevölkerung insgesamt war nicht stärker gefährdet."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "dieselbe Altersgruppe",
+                              "aus derselben Altersgruppe",
+                              "junge Menschen",
+                              "Jugendliche",
+                              "Gleichaltrige",
+                              "Jugendliche und Heranwachsende",
+                              "der gleichen Altersgruppe"
+                           ],
+                           "frage": "Aus welcher Altersgruppe kamen die meisten Opfer der Jugendgewalt?",
+                           "id": "juj-s1-C3-w2-a4",
+                           "musterloesung": "Aus derselben jungen Altersgruppe wie die Täter.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-C3-w2",
+                     "merke": "Als die registrierte Gewalt stieg, stieg auch die **Opferbelastung**, aber nur **in denselben jungen Altersgruppen**. Die Gewalt spielte sich also **unter jungen Menschen** ab; **Ältere waren nicht stärker gefährdet**.",
+                     "seiten": [
+                        18
+                     ],
+                     "titel": "Wer war gefährdet?"
                   }
                ]
             },
@@ -1164,7 +2401,7 @@
                "titel": "🔀 Gemischt: Dunkelfeld"
             }
          ],
-         "titel": "Entwicklung im Dunkelfeld"
+         "titel": "Dunkelfeld und Vergleich mit dem Hellfeld"
       },
       {
          "farbe": 140,
@@ -1172,7 +2409,7 @@
          "level": [
             {
                "id": "juj-s1-D1",
-               "titel": "Wie verbreitet ist Alkohol?",
+               "titel": "Alkohol im Altersverlauf",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1194,52 +2431,65 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Fülle die Lücken.",
-                           "id": "juj-s1-D1-w1-a2",
-                           "luecken": [
-                              [
-                                 "21-50",
-                                 "21–50",
-                                 "21 bis 50"
-                              ],
-                              [
-                                 "4-24",
-                                 "4–24",
-                                 "4 bis 24"
-                              ]
-                           ],
-                           "text": "Alkoholkonsum mittlerer Intensität: {} %, hoher Intensität: {} % der Jugendlichen.",
-                           "typ": "lueckentext"
-                        },
-                        {
                            "aussagen": [
                               {
-                                 "begruendung": "Ja.",
+                                 "begruendung": "Ja, anders als die Delinquenz.",
                                  "richtig": true,
-                                 "text": "Prävalenz und Inzidenz des Alkoholkonsums Jugendlicher sind sehr hoch."
+                                 "text": "Der Alkoholkonsum nimmt bis zum Ende des Jugendalters zu."
                               },
                               {
-                                 "begruendung": "Nein, er nimmt bis zum Ende des Jugendalters stetig zu.",
+                                 "begruendung": "Nein, er ist stark gesunken.",
                                  "richtig": false,
-                                 "text": "Der Alkoholkonsum geht wie die Delinquenz ab dem 15. Lebensjahr zurück."
+                                 "text": "Der Alkoholkonsum Jugendlicher ist seit Anfang der 2000er stark gestiegen."
                               },
                               {
-                                 "begruendung": "Ja, 4–24 %.",
+                                 "begruendung": "Ja, einer von mehreren.",
                                  "richtig": true,
-                                 "text": "Bis zu 24 % trinken mit hoher Intensität."
+                                 "text": "Der geringere Alkoholkonsum ist ein Faktor für den Rückgang der Gewalt."
                               }
                            ],
                            "frage": "Richtig oder falsch?",
-                           "id": "juj-s1-D1-w1-a3",
+                           "id": "juj-s1-D1-w1-a4",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s1-D1-w1-a5",
+                           "luecken": [
+                              [
+                                 "zu"
+                              ],
+                              [
+                                 "zurückgeht",
+                                 "sinkt",
+                                 "abnimmt",
+                                 "zurueckgeht"
+                              ]
+                           ],
+                           "text": "Im Laufe der Jugend nimmt der Alkoholkonsum {}, während die Delinquenz ab etwa 15/16 Jahren {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "weniger Alkohol",
+                              "weniger Alkoholkonsum",
+                              "Rückgang des Alkoholkonsums",
+                              "gesunkener Alkoholkonsum",
+                              "Alkoholkonsum ist gesunken",
+                              "Konsum ist gesunken"
+                           ],
+                           "frage": "Welche Entwicklung beim Alkohol trug zum Rückgang der Jugendgewalt bei?",
+                           "id": "juj-s1-D1-w1-a6",
+                           "musterloesung": "Der Alkoholkonsum Jugendlicher ist seit Anfang der 2000er stark gesunken.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s1-D1-w1",
-                     "merke": "**Prävalenz und Inzidenz des Alkoholkonsums** Jugendlicher sind **sehr hoch**: **21–50 %** trinken mit **mittlerer**, **4–24 %** mit **hoher Intensität**. Anders als die Delinquenz **nimmt der Alkoholkonsum bis zum Ende des Jugendalters stetig zu**.",
+                     "merke": "Alkohol ist unter Jugendlichen **weit verbreitet**. Anders als die Delinquenz, die ab etwa 15/16 zurückgeht, **nimmt der Alkoholkonsum bis zum Ende des Jugendalters stetig zu**. Seit Anfang der 2000er ist der Konsum insgesamt aber **stark gesunken**, was zum Rückgang der Gewalt beitrug.",
                      "seiten": [
                         35
                      ],
-                     "titel": "Hohe Prävalenz"
+                     "titel": "Konsum steigt, Delinquenz sinkt"
                   }
                ]
             },
@@ -1303,6 +2553,58 @@
                         35
                      ],
                      "titel": "Korrelation wird schwächer"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Jeder, der trinkt, wird gewalttätig.",
+                              "Ohne Alkohol gäbe es keine Jugendgewalt.",
+                              "Gewalt führt immer zu Alkoholkonsum."
+                           ],
+                           "frage": "Was folgt aus der Korrelation von Alkohol und Gewalt?",
+                           "id": "juj-s1-D2-w2-a1",
+                           "richtig": [
+                              "Beides hängt zusammen, Alkohol verursacht Gewalt aber nicht allein."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "Intelligenz",
+                              "Schwarzfahren"
+                           ],
+                           "frage": "Welche zwei Einflussfaktoren spielen bei Gewalt junger Menschen laut Vorlesung eine wichtige Rolle?",
+                           "id": "juj-s1-D2-w2-a2",
+                           "richtig": [
+                              "Gruppendynamik",
+                              "Alkohol und Drogen"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Gruppendynamik",
+                              "Gruppe",
+                              "Gruppen",
+                              "die Gruppe",
+                              "Gruppendruck"
+                           ],
+                           "frage": "Welcher Faktor spielt bei Jugendgewalt neben Alkohol und Drogen eine wichtige Rolle?",
+                           "id": "juj-s1-D2-w2-a3",
+                           "musterloesung": "Die Gruppendynamik.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s1-D2-w2",
+                     "merke": "**Korrelation ist nicht Kausalität:** Alkohol und Gewalt hängen zusammen, aber Alkohol verursacht Gewalt **nicht allein**. Neben Alkohol und Drogen ist die **Gruppendynamik** der zweite wichtige Einflussfaktor bei Gewalt junger Menschen.",
+                     "quelleNr": 4,
+                     "seiten": [
+                        17
+                     ],
+                     "titel": "Zusammenhang ist keine Ursache"
                   }
                ]
             },

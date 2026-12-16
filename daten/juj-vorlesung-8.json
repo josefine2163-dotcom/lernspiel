@@ -168,40 +168,6 @@
             ]
          },
          {
-            "frage": "Ordne zu.",
-            "id": "juj-s8-pk9",
-            "paare": [
-               {
-                  "links": "1923",
-                  "rechts": "Erziehungsstrafe mit Zwangscharakter"
-               },
-               {
-                  "links": "1991",
-                  "rechts": "Förderung als freiwillige Leistung"
-               }
-            ],
-            "typ": "zuordnung",
-            "wissen": [
-               "juj-s8-C2-w2"
-            ]
-         },
-         {
-            "falsch": [
-               "65 % binnen 3 Jahren",
-               "30 % binnen 6 Jahren",
-               "95 % binnen 1 Jahr"
-            ],
-            "frage": "Welche Rückfallrate nach Jugendstrafe nennt die Vorlesung?",
-            "id": "juj-s8-pk10",
-            "richtig": [
-               "81 % binnen 6 Jahren"
-            ],
-            "typ": "single",
-            "wissen": [
-               "juj-s8-D1-w1"
-            ]
-         },
-         {
             "anzahlFalsch": 2,
             "anzahlRichtig": 3,
             "falsch": [
@@ -211,9 +177,10 @@
             "frage": "Wodurch werden Jugendliche gegenüber Erwachsenen schlechter gestellt?",
             "id": "juj-s8-pk11",
             "richtig": [
-               "eingriffsintensivere Sanktionen bei leichten Taten",
-               "Erziehungsregister bei Diversion",
-               "höhere U-Haft-Quote"
+               "härtere Reaktionen bei leichten Taten",
+               "Erziehungsregister bei Einstellungen",
+               "häufigere U-Haft",
+               "weniger Rechtsmittel"
             ],
             "typ": "multi",
             "wissen": [
@@ -305,22 +272,6 @@
             ]
          },
          {
-            "falsch": [
-               "volle Kompensation wie bei Erwachsenen",
-               "Einstellung des Verfahrens",
-               "Verdoppelung der Strafe"
-            ],
-            "frage": "Was gilt nach BGH NStZ 2003, 364 bei überlanger Verfahrensdauer und Jugendstrafe wegen schädlicher Neigungen?",
-            "id": "juj-s8-pk14",
-            "richtig": [
-               "keine Kompensation, die die erzieherisch erforderliche Dauer unterschreitet"
-            ],
-            "typ": "single",
-            "wissen": [
-               "juj-s8-E1-w3"
-            ]
-         },
-         {
             "aussagen": [
                {
                   "begruendung": "Nein, sie sind nicht mit Strafe bedroht.",
@@ -346,20 +297,126 @@
             ]
          },
          {
-            "frage": "Erläutere die Probleme der Erziehungsausrichtung des JGG und die Lösungsansätze.",
-            "id": "juj-s8-pk16",
+            "frage": "Erläutere Ziel und Mittel des Jugendstrafrechts nach § 2 I JGG und gehe darauf ein, warum Abschreckung anderer unzulässig ist.",
+            "id": "juj-s8-pk17",
             "kernpunkte": [
-               "Erziehung durch Strafe? JStR ist echtes Strafrecht; individualpräventives Dilemma; 81 % Rückfall nach Jugendstrafe",
-               "Schlechterstellung im Gewande der Erziehung (Sanktionen, Erziehungsregister, Rechtsmittel, U-Haft)",
-               "Lösungen: neo-konservativ, Abolitionismus, neo-liberal, konsensual",
-               "seit 2008 konsensual: Erziehung nur zur Legalbewährung (§ 2 I)"
+               "Ziel Legalbewährung, § 2 I 1",
+               "Mittel Erziehung, § 2 I 2",
+               "„eines Jugendlichen“: nur der konkrete Täter",
+               "negative Generalprävention unzulässig",
+               "andere Zwecke nur im Einzelfall"
             ],
-            "musterloesung": "Jugendstrafrecht ist echtes Strafrecht; Erziehung durch Strafe ist kaum möglich (individualpräventives Dilemma, niemand kann zu seinem Besten gezwungen werden; 81 % Rückfall nach Jugendstrafe binnen 6 Jahren). Zudem werden Jugendliche „im Gewande der Erziehung“ schlechter gestellt: eingriffsintensivere Sanktionen bei leichten Taten, Erziehungsregister bei Diversion, eingeschränkte Rechtsmittel, 2- bis 4-fach höhere U-Haft-Quote. Lösungsansätze: neo-konservativ (Erwachsenenstrafrecht mit Milderungen), Abolitionismus (nur Jugendhilfe), neo-liberal (ohne Erziehungsgedanken, tatproportionale Sanktionen) und konsensual (Erziehung nur als Mittel zur Legalbewährung). Letzteres wurde 2008 in § 2 I umgesetzt; die Schlechterstellung blieb jedoch weitgehend bestehen.",
+            "musterloesung": "Ziel ist nach § 2 I 1 JGG die Legalbewährung: Der konkrete junge Mensch soll keine erneuten Straftaten begehen (positive Individualprävention). Mittel ist nach § 2 I 2 JGG vorrangig die Erziehung. Abschreckung anderer ist unzulässig, weil das Gesetz auf die Straftaten „eines Jugendlichen“, also des konkreten Täters, abstellt. „Vor allem“ und „vorrangig“ lassen nur im Einzelfall andere Zwecke zu, z. B. Schuldausgleich bei Schwere der Schuld.",
             "typ": "offen",
             "wissen": [
-               "juj-s8-D1-w1",
-               "juj-s8-D1-w2",
-               "juj-s8-D2-w1"
+               "juj-s8-C1-w1",
+               "juj-s8-C1-w2"
+            ]
+         },
+         {
+            "fall": "Nach mehreren Schlägereien im Freibad verurteilt ein Jugendgericht den 17-jährigen Jonas. Im Urteil heißt es: „Das Gericht muss den jungen Leuten in der Stadt eine klare Grenze zeigen. Deshalb fällt der Arrest länger aus.“",
+            "frage": "Ist diese Begründung zulässig?",
+            "id": "juj-s8-pk18",
+            "kernpunkte": [
+               "negative Generalprävention",
+               "§ 2 I 1 JGG: „eines Jugendlichen“",
+               "Ausrichtung an Jonas",
+               "unzulässig"
+            ],
+            "musterloesung": "Nein. Das Gericht will andere junge Leute abschrecken, also negative Generalprävention. § 2 I 1 JGG stellt nur auf die erneuten Straftaten „eines Jugendlichen“ ab. Die Sanktion muss sich deshalb an Jonas und seinem Erziehungsbedarf ausrichten (Individualisierung). Dass sie auch andere beeindruckt, darf nur ein Reflex sein.",
+            "typ": "fall",
+            "wissen": [
+               "juj-s8-C1-w2",
+               "juj-s8-E1-w1"
+            ]
+         },
+         {
+            "frage": "Begründe kurz (höchstens drei Sätze), warum das Jugendstrafrecht trotz Erziehungsgedanken echtes Strafrecht ist.",
+            "id": "juj-s8-pk19",
+            "kernpunkte": [
+               "setzt Straftat voraus",
+               "Sanktion ist ein Übel",
+               "Zwang, z. B. Arrest droht"
+            ],
+            "musterloesung": "Es setzt eine Straftat voraus und reagiert mit Sanktionen, die ein Übel sind. Hinter ihnen steht Zwang: Wer Arbeitsstunden nicht leistet, dem droht Arrest. Deshalb gelten auch der Schuldgrundsatz und die Rechte des Beschuldigten.",
+            "typ": "offen",
+            "wissen": [
+               "juj-s8-D1-w1"
+            ]
+         },
+         {
+            "elemente": [
+               "Liegt eine mit Strafe bedrohte Tat vor (§ 1 I)?",
+               "Wie alt war der Täter zur Tatzeit (§ 1 II)?",
+               "Bei Heranwachsenden: Gilt Jugendstrafrecht nach § 105?"
+            ],
+            "frage": "Wie prüfst du den Anwendungsbereich des JGG?",
+            "id": "juj-s8-pk20",
+            "typ": "reihenfolge",
+            "wissen": [
+               "juj-s8-E2-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "Er wird wie ein 14-Jähriger behandelt.",
+               "Es gilt allgemeines Strafrecht.",
+               "Das Jugendamt verurteilt ihn."
+            ],
+            "frage": "Was gilt, wenn offen bleibt, ob der Täter 13 oder 14 war?",
+            "id": "juj-s8-pk21",
+            "richtig": [
+               "Er wird wie ein Kind behandelt, das Verfahren endet."
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s8-E3-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "die Jugendrichter",
+               "die Verteidigung",
+               "die Eltern"
+            ],
+            "frage": "Wer ist an die Richtlinien zum JGG gebunden?",
+            "id": "juj-s8-pk22",
+            "richtig": [
+               "die Jugendstaatsanwaltschaft"
+            ],
+            "typ": "single",
+            "wissen": [
+               "juj-s8-A3-w1"
+            ]
+         },
+         {
+            "frage": "Was gilt aus dem StGB auch für Jugendliche?",
+            "id": "juj-s8-pk23",
+            "items": [
+               {
+                  "kategorie": 0,
+                  "text": "Straftatbestände"
+               },
+               {
+                  "kategorie": 0,
+                  "text": "Notwehr"
+               },
+               {
+                  "kategorie": 1,
+                  "text": "Strafrahmen"
+               },
+               {
+                  "kategorie": 1,
+                  "text": "Geldstrafe"
+               }
+            ],
+            "kategorien": [
+               "gilt",
+               "gilt nicht"
+            ],
+            "typ": "beispiel",
+            "wissen": [
+               "juj-s8-A2-w1"
             ]
          }
       ],
@@ -369,11 +426,12 @@
    "quelle": [
       "JuJ/8.1 Vorlesung JuJ.pdf",
       "JuJ/8.2 Vorlesung JuJ.pdf",
-      "JuJ/8.3 Vorlesung JuJ.pdf"
+      "JuJ/8.3 Vorlesung JuJ.pdf",
+      "JuJ/Lernzettel/Lernzettel_8_JGG_Struktur_Ziel_Prinzipien_Anwendungsbereich.pdf"
    ],
    "sprache": "de",
    "titel": "Struktur, Anwendungsbereich und Ziel des JGG",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-16",
    "welten": [
       {
          "farbe": 210,
@@ -450,10 +508,38 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s8-A1-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "es regelt mehr als Strafen",
+                              "mehr als nur Strafen",
+                              "auch Gerichte und Verfahren",
+                              "regelt auch Gerichte",
+                              "regelt auch das Verfahren",
+                              "auch Verfahren und Vollstreckung",
+                              "nicht nur Strafen"
+                           ],
+                           "frage": "Warum heißt das Gesetz Jugendgerichtsgesetz und nicht Jugendstrafrecht?",
+                           "id": "juj-s8-A1-w1-a4",
+                           "musterloesung": "Weil es nicht nur Strafen regelt, sondern auch Gerichte, Verfahren und Vollstreckung.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "elemente": [
+                              "Anwendungsbereich",
+                              "Verantwortlichkeit",
+                              "Sanktionen",
+                              "Gerichte und Zuständigkeit",
+                              "Verfahren",
+                              "Vollstreckung"
+                           ],
+                           "frage": "Bringe die Regelungsbereiche in die Reihenfolge des JGG.",
+                           "id": "juj-s8-A1-w1-a5",
+                           "typ": "reihenfolge"
                         }
                      ],
                      "id": "juj-s8-A1-w1",
-                     "merke": "**JGG-Aufbau:** **1. Teil: Anwendungsbereich §§ 1–2**. **2. Teil: Jugendliche vor dem Jugendgericht** – **Verantwortlichkeit & allgemeine Regeln §§ 3–8**, **Sanktionen §§ 9–32**, **Gerichtsverfassung & Zuständigkeit §§ 33–42**, **Verfahren §§ 43–81**, **Vollstreckung & Vollzug §§ 82–93a**. **3. Teil:** Heranwachsende vor dem Jugendgericht. Dazu: **Richtlinien (RiJGG)**, **Jugendvollzugsgesetze der Länder** (Jugendstrafvollzug, Jugendarrestvollzug) und das **Erziehungsregister** (§§ 59 ff. BZRG, umfassender als das Bundeszentralregister).",
+                     "merke": "Das **JGG** regelt der Reihe nach: **Anwendungsbereich** (§§ 1–2), **Verantwortlichkeit** (§§ 3–8), **Sanktionen** (§§ 9–32), **Gerichte** (§§ 33–42), **Verfahren** (§§ 43–81), **Vollstreckung** (§§ 82 ff.), **Heranwachsende** (§§ 102 ff.). Es heißt Jugend**gerichts**gesetz, weil es viel mehr regelt als Strafen.",
                      "seiten": [
                         5
                      ],
@@ -522,16 +608,268 @@
                            ],
                            "id": "juj-s8-A1-w2-a3",
                            "typ": "wasPasstNicht"
+                        },
+                        {
+                           "elemente": [
+                              "prüfen, ob das JGG anwendbar ist",
+                              "im JGG nach einer Regel suchen",
+                              "nur wenn dort nichts steht: StGB, StPO oder GVG heranziehen"
+                           ],
+                           "frage": "In welcher Reihenfolge suchst du bei einem 16-jährigen Täter nach der passenden Vorschrift?",
+                           "id": "juj-s8-A1-w2-a4",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "fall": "Die 16-jährige Ida hat gestohlen. Ihr Freund schlägt im StGB nach und sagt: „Auf Diebstahl steht Freiheitsstrafe bis zu fünf Jahren oder Geldstrafe, also bekommst du eins von beidem.“",
+                           "frage": "Was ist daran falsch?",
+                           "id": "juj-s8-A1-w2-a5",
+                           "kernpunkte": [
+                              "JGG geht vor, § 2 II",
+                              "Tatbestand aus dem StGB",
+                              "Folgen aus § 5 JGG",
+                              "keine Geld- oder Freiheitsstrafe",
+                              "Strafrahmen des StGB gilt nicht"
+                           ],
+                           "musterloesung": "Das JGG geht als Sonderstrafrecht vor (§ 2 II JGG). Aus dem StGB kommt nur der Straftatbestand Diebstahl. Die Folgen regelt das JGG selbst: Erziehungsmaßregeln, Zuchtmittel oder Jugendstrafe (§ 5 JGG). Geldstrafe und Freiheitsstrafe gibt es dort nicht, und der Strafrahmen des StGB gilt nicht (§ 18 I 3 JGG).",
+                           "typ": "fall"
                         }
                      ],
                      "id": "juj-s8-A1-w2",
-                     "merke": "Das JGG ist **Sonderstrafrecht** für jugendliche und heranwachsende Täter und ein **einheitliches Gesetz** mit **materiellem und prozessualem Strafrecht sowie Gerichtsverfassungsrecht**. Es **geht StGB, StPO und GVG als spezielle Regelung vor (§ 2 II JGG)** – die allgemeinen Gesetze gelten **nur, soweit das JGG nichts regelt**. **Subsidiär** gilt das StGB z. B. für Vergehen/Verbrechen, Versuch, Täterschaft/Teilnahme, Rechtfertigungs-/Schuldgründe und den **Besonderen Teil** (Straftatbestände). **Maßregeln** nur modifiziert (§§ 7, 106): **kein Berufsverbot**, Sicherungsverwahrung nur **vorbehalten**.",
+                     "merke": "Das JGG ist **Sonderstrafrecht** für Jugendliche und Heranwachsende. Es geht **StGB, StPO und GVG vor (§ 2 II JGG)**. Deshalb gilt in jedem Fall: **zuerst ins JGG schauen**, und nur wenn dort nichts steht, in die allgemeinen Gesetze.",
                      "seiten": [
                         7
                      ],
-                     "titel": "Sonderstrafrecht als lex specialis"
+                     "titel": "Immer zuerst ins JGG"
                   }
                ]
+            },
+            {
+               "id": "juj-s8-A2",
+               "titel": "Was aus dem StGB gilt",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Gilt das aus dem StGB auch für Jugendliche?",
+                           "id": "juj-s8-A2-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "die Straftatbestände"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Notwehr"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Regeln über den Versuch"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "die Strafrahmen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "die Geldstrafe"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "die Sicherungsverwahrung"
+                              }
+                           ],
+                           "kategorien": [
+                              "gilt",
+                              "gilt nicht",
+                              "gilt verändert"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "im JGG",
+                              "im SGB VIII",
+                              "in den Richtlinien zum JGG"
+                           ],
+                           "frage": "Wo stehen die Straftatbestände, nach denen ein Jugendlicher bestraft wird?",
+                           "id": "juj-s8-A2-w1-a2",
+                           "richtig": [
+                              "im StGB, denn eigene für Jugendliche gibt es nicht"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s8-A2-w1-a3",
+                           "segmente": [
+                              {
+                                 "text": "Die Straftatbestände des StGB gelten auch für Jugendliche."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Die Strafrahmen des StGB gelten **nicht** (§ 18 I 3 JGG).",
+                                 "text": "Auch die Strafrahmen des StGB gelten für sie."
+                              },
+                              {
+                                 "text": "Geldstrafen gibt es im Jugendstrafrecht nicht."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Berufsverbot",
+                              "das Berufsverbot"
+                           ],
+                           "frage": "Welche Maßregel des StGB gibt es gegen Jugendliche gar nicht?",
+                           "id": "juj-s8-A2-w1-a4",
+                           "musterloesung": "Das Berufsverbot.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s8-A2-w1",
+                     "merke": "Aus dem **StGB gelten**: **Straftatbestände**, Versuch, Täterschaft und Teilnahme, Notwehr, Einteilung in Verbrechen und Vergehen (**§ 4 JGG**), Verjährung. **Nicht** gelten: **Strafrahmen, Geldstrafe, Freiheitsstrafe, Berufsverbot**. **Verändert** gelten die **Maßregeln (§ 7 JGG)**: Sicherungsverwahrung nur vorbehalten.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Gilt, gilt nicht, gilt verändert"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "fall": "Der 16-jährige Mert will einer Frau die Handtasche entreißen und schlägt zu, sie hält sie aber fest. Er läuft ohne Beute weg. Raub wird nach dem StGB mit mindestens einem Jahr Freiheitsstrafe bestraft.",
+                           "frage": "Ist der versuchte Raub strafbar, obwohl die Jugendstrafe schon bei sechs Monaten beginnt?",
+                           "id": "juj-s8-A2-w2-a1",
+                           "kernpunkte": [
+                              "§ 4 JGG verweist auf das StGB",
+                              "Mindeststrafe ein Jahr: Verbrechen",
+                              "Versuch eines Verbrechens strafbar",
+                              "Mindestjugendstrafe unerheblich"
+                           ],
+                           "musterloesung": "Ja. Der Versuch eines Verbrechens ist immer strafbar. Ob Raub ein Verbrechen ist, richtet sich nach § 4 JGG nach den allgemeinen Vorschriften, also nach dem StGB. Dort ist mindestens ein Jahr Freiheitsstrafe angedroht, also ist Raub ein Verbrechen. Die Mindestdauer der Jugendstrafe spielt dafür keine Rolle.",
+                           "typ": "fall"
+                        },
+                        {
+                           "falsch": [
+                              "nach der Mindestjugendstrafe von 6 Monaten",
+                              "nach dem Alter des Täters",
+                              "nach der Entscheidung des Jugendamts"
+                           ],
+                           "frage": "Wonach richtet sich bei Jugendlichen, ob eine Tat Verbrechen oder Vergehen ist?",
+                           "id": "juj-s8-A2-w2-a2",
+                           "richtig": [
+                              "nach den Strafandrohungen des StGB (§ 4 JGG)"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s8-A2-w2-a3",
+                           "luecken": [
+                              [
+                                 "4"
+                              ],
+                              [
+                                 "StGB",
+                                 "Strafgesetzbuch"
+                              ]
+                           ],
+                           "text": "Die Einteilung in Verbrechen und Vergehen richtet sich nach § {} JGG nach dem {}.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "juj-s8-A2-w2",
+                     "merke": "Der Versuch eines **Verbrechens** ist immer strafbar. Ob eine Tat ein Verbrechen ist, bestimmt sich auch bei Jugendlichen **nach dem StGB (§ 4 JGG)**: **Mindeststrafe ein Jahr**. Auf die Mindestjugendstrafe von **6 Monaten** kommt es nicht an, sonst wäre nichts ein Verbrechen.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Verbrechen oder Vergehen?"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s8-A3",
+               "titel": "Richtlinien und Register",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Ist diese Person an die Richtlinien zum JGG gebunden?",
+                           "id": "juj-s8-A3-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Jugendstaatsanwältin"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Jugendrichter"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Vorsitzende einer Jugendkammer"
+                              }
+                           ],
+                           "kategorien": [
+                              "gebunden",
+                              "nicht gebunden"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "richterliche Unabhängigkeit",
+                              "Unabhängigkeit",
+                              "sie sind unabhängig",
+                              "weil sie unabhängig sind",
+                              "unabhängig"
+                           ],
+                           "frage": "Warum sind Jugendrichter nicht an die Richtlinien zum JGG gebunden?",
+                           "id": "juj-s8-A3-w1-a2",
+                           "musterloesung": "Wegen der richterlichen Unabhängigkeit.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s8-A3-w1-a3",
+                           "luecken": [
+                              [
+                                 "Staatsanwälte",
+                                 "Staatsanwaltschaft",
+                                 "Jugendstaatsanwälte",
+                                 "Jugendstaatsanwaltschaft"
+                              ],
+                              [
+                                 "Richter",
+                                 "Jugendrichter",
+                                 "Gerichte",
+                                 "Jugendgerichte"
+                              ]
+                           ],
+                           "text": "Die Richtlinien zum JGG binden die {}, nicht aber die {}.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "juj-s8-A3-w1",
+                     "merke": "Die **Richtlinien (RiJGG)** sind Auslegungshilfen der Justizminister. **Jugendstaatsanwälte** sind daran **gebunden**, denn sie sind weisungsgebundene Beamte. **Jugendrichter** sind es **nicht**, denn sie sind unabhängig.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Wer ist an die Richtlinien gebunden?"
+                  }
+               ]
+            },
+            {
+               "id": "juj-s8-A-mix1",
+               "mix": [
+                  "juj-s8-A1",
+                  "juj-s8-A2",
+                  "juj-s8-A3"
+               ],
+               "titel": "🔀 Gemischt: Struktur des JGG"
             }
          ],
          "titel": "Struktur des JGG"
@@ -628,15 +966,69 @@
                                  "§§ 17 ff."
                               ]
                            ]
+                        },
+                        {
+                           "frage": "Ist das JGG Tat- oder Täterstrafrecht?",
+                           "id": "juj-s8-B1-w1-a4",
+                           "kernpunkte": [
+                              "beides, Tat-Täter-Strafrecht",
+                              "Tat ist Voraussetzung (Eingangstor)",
+                              "Folgen nach Persönlichkeit und Erziehungsbedarf",
+                              "Schwerpunkt beim Täter"
+                           ],
+                           "musterloesung": "Beides, deshalb spricht man von Tat-Täter-Strafrecht. Ohne nachgewiesene Straftat ist es nicht anwendbar, insoweit ist es Tatstrafrecht. Die Auswahl der Folgen richtet sich aber nach Persönlichkeit und Erziehungsbedarf des jungen Menschen. Der Schwerpunkt liegt beim Täter.",
+                           "typ": "offen"
+                        },
+                        {
+                           "falsch": [
+                              "Die Höhe der Strafe hängt nur vom Schaden ab.",
+                              "Das JGG gilt auch ohne Straftat.",
+                              "Jede Tat führt zu einer Jugendstrafe."
+                           ],
+                           "frage": "Was bedeutet es, dass die Tat im Jugendstrafrecht nur das Eingangstor ist?",
+                           "id": "juj-s8-B1-w1-a5",
+                           "richtig": [
+                              "Ohne Straftat gilt das JGG nicht, über die Folgen entscheidet aber vor allem die Person."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "fall": "Ein 15-Jähriger und eine 16-Jährige nehmen ein fremdes Auto für eine Spritztour, bauen einen Unfall und fahren weg.",
+                           "frage": "Warum passen Verkehrsunterricht und Wiedergutmachung hier besser zum JGG als eine feste Strafe nach Schuld?",
+                           "id": "juj-s8-B1-w1-a6",
+                           "kernpunkte": [
+                              "Tat nur Eingangstor",
+                              "Folgen nach Person und Erziehungsbedarf",
+                              "Maßnahme geht auf das Problem ein",
+                              "Ziel: keine neuen Taten"
+                           ],
+                           "musterloesung": "Im JGG ist die Tat nur das Eingangstor. Über die Folgen entscheiden Persönlichkeit und Erziehungsbedarf. Verkehrsunterricht und Wiedergutmachung gehen auf das eigentliche Problem ein und sollen neue Taten verhindern. Eine feste Strafe nach Schuld entspricht dem Tatstrafrecht des StGB.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s8-B1-w1-a7",
+                           "luecken": [
+                              [
+                                 "Tat",
+                                 "Straftat"
+                              ],
+                              [
+                                 "Täter",
+                                 "Erziehungsbedarf"
+                              ]
+                           ],
+                           "text": "Im JGG ist die {} das Eingangstor, Maßstab für die Folgen ist vor allem der {}.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s8-B1-w1",
-                     "merke": "**StGB = Tat-Strafrecht:** Strafe beruht auf der verschuldeten Tat und bemisst sich nach der **Schuld (§ 46 I StGB)**. **JGG = Tat-Täter-Strafrecht:** Rechtsfolgen beruhen auf schuldhaftem Fehlverhalten (Tat), bemessen sich aber nach **Täterpersönlichkeit und Erziehungsbedürfnissen (§ 2 I JGG)**. **Rechtsfolgen StGB:** Geldstrafe, Freiheitsstrafe, Maßregeln. **Rechtsfolgen JGG (§ 5):** **Erziehungsmaßregeln (§§ 9 ff.)**, **Zuchtmittel (§§ 13 ff.)**, **Jugendstrafe (§§ 17 ff.)** – **keine Geldstrafe**.",
+                     "merke": "Das JGG ist ein **Tat-Täter-Strafrecht**: Die **Tat** ist nur das **Eingangstor**, ohne nachgewiesene Straftat gilt es nicht. Über die **Folgen** entscheiden vor allem **Persönlichkeit und Erziehungsbedarf** (§ 2 I JGG). Im StGB ist dagegen die **Schuld** der Maßstab (§ 46 I StGB).",
                      "quelleNr": 1,
                      "seiten": [
                         5
                      ],
-                     "titel": "Unterschiede I"
+                     "titel": "Tat als Eingangstor, Täter als Maßstab"
                   },
                   {
                      "aufgaben": [
@@ -695,6 +1087,19 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s8-B1-w2-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "6 Monate",
+                              "sechs Monate",
+                              "6",
+                              "sechs",
+                              "ein halbes Jahr"
+                           ],
+                           "frage": "Wie lange dauert eine Jugendstrafe mindestens?",
+                           "id": "juj-s8-B1-w2-a4",
+                           "musterloesung": "Sechs Monate.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s8-B1-w2",
@@ -716,7 +1121,7 @@
          "level": [
             {
                "id": "juj-s8-C1",
-               "titel": "§ 2 I JGG",
+               "titel": "§ 2 I JGG: Ziel und Mittel",
                "wissen": [
                   {
                      "aufgaben": [
@@ -750,29 +1155,43 @@
                            "typ": "lueckentext"
                         },
                         {
-                           "falsch": [
-                              "seit 1923",
-                              "seit 1953",
-                              "seit 1990",
-                              "seit 2012"
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s8-C1-w1-a4",
+                           "segmente": [
+                              {
+                                 "text": "Das Ziel des Jugendstrafrechts steht in § 2 I JGG."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Erziehung ist nur das **Mittel**. Das Ziel ist die **Legalbewährung**.",
+                                 "text": "Das Ziel ist die Erziehung des Jugendlichen."
+                              },
+                              {
+                                 "text": "Das Jugendstrafrecht soll vor allem erneuten Straftaten entgegenwirken."
+                              }
                            ],
-                           "fragen": [
-                              "Seit wann gibt es eine ausdrückliche Zielbestimmung im JGG?"
+                           "typ": "fehler"
+                        },
+                        {
+                           "frage": "Was bedeutet Legalbewährung?",
+                           "id": "juj-s8-C1-w1-a5",
+                           "kernpunkte": [
+                              "keine erneuten Straftaten",
+                              "des konkreten jungen Menschen",
+                              "Ziel nach § 2 I 1 JGG",
+                              "positive Individualprävention"
                            ],
-                           "id": "juj-s8-C1-w1-a3",
-                           "richtig": [
-                              "seit dem 1.1.2008 (2. JGGÄndG)"
-                           ],
-                           "typ": "single"
+                           "musterloesung": "Legalbewährung bedeutet, dass der konkrete junge Mensch keine erneuten Straftaten begeht. Sie ist nach § 2 I 1 JGG das Ziel des Jugendstrafrechts und entspricht der positiven Individualprävention.",
+                           "typ": "definition"
                         }
                      ],
                      "id": "juj-s8-C1-w1",
-                     "merke": "**Bis Ende 2007** keine ausdrückliche Zielbestimmung, nur aus Einzelnormen abgeleitet; BGHSt 36, 37: „Im Vordergrund steht der **Erziehungsgedanke** als Basis aller Regelungen des Jugendstrafrechts.“ **Seit 1.1.2008, § 2 I 1 JGG:** „Die Anwendung des Jugendstrafrechts soll **vor allem erneuten Straftaten** eines Jugendlichen oder Heranwachsenden **entgegenwirken**.“ → Ziel: **Legalbewährung (positive Individualprävention)**. **§ 2 I 2:** Rechtsfolgen und – unter Beachtung des elterlichen Erziehungsrechts – auch das Verfahren sind **vorrangig am Erziehungsgedanken** auszurichten → **Erziehung = zentrales Mittel**.",
+                     "merke": "**§ 2 I 1 JGG:** Das Jugendstrafrecht soll **vor allem erneuten Straftaten** eines Jugendlichen oder Heranwachsenden **entgegenwirken**. Das **Ziel** ist also die **Legalbewährung** (positive Individualprävention). **§ 2 I 2 JGG:** Das **Mittel** dafür ist die **Erziehung**. Erziehung ist also **nicht** das Ziel.",
                      "quelleNr": 1,
                      "seiten": [
                         8
                      ],
-                     "titel": "Zielbestimmung seit 2008"
+                     "titel": "Ziel Legalbewährung, Mittel Erziehung"
                   },
                   {
                      "aufgaben": [
@@ -829,10 +1248,60 @@
                            "id": "juj-s8-C1-w2-a3",
                            "musterloesung": "„vorrangig“ (am Erziehungsgedanken auszurichten).",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Ordne dem Wort aus § 2 I JGG seine Bedeutung zu.",
+                           "id": "juj-s8-C1-w2-a4",
+                           "paare": [
+                              {
+                                 "links": "„eines Jugendlichen“",
+                                 "rechts": "nur der konkrete Täter zählt, keine Abschreckung anderer"
+                              },
+                              {
+                                 "links": "„vor allem“",
+                                 "rechts": "im Einzelfall sind auch andere Zwecke als Legalbewährung möglich"
+                              },
+                              {
+                                 "links": "„vorrangig am Erziehungsgedanken“",
+                                 "rechts": "Erziehung ist das wichtigste, aber nicht das einzige Mittel"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "fall": "In einer Stadt häufen sich Sprayereien an Schulen. Eine Jugendrichterin hält bei der 15-jährigen Jule 15 Arbeitsstunden für ausreichend, verhängt aber Jugendarrest, „damit die anderen endlich gewarnt sind“.",
+                           "frage": "Ist das zulässig?",
+                           "id": "juj-s8-C1-w2-a5",
+                           "kernpunkte": [
+                              "Abschreckung anderer = negative Generalprävention",
+                              "§ 2 I 1 JGG: „eines Jugendlichen“",
+                              "nur der konkrete Täter zählt",
+                              "Arrest unzulässig"
+                           ],
+                           "musterloesung": "Nein. Die Richterin will andere Jugendliche abschrecken, das ist negative Generalprävention. § 2 I 1 JGG stellt aber auf die erneuten Straftaten „eines Jugendlichen“ ab, also nur auf den konkreten Täter. Für Jule selbst hält sie Arbeitsstunden für ausreichend, deshalb darf sie nicht aus Abschreckung härter reagieren.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s8-C1-w2-a6",
+                           "luecken": [
+                              [
+                                 "Generalprävention",
+                                 "Generalpraevention"
+                              ],
+                              [
+                                 "unzulässig",
+                                 "verboten",
+                                 "unzulaessig",
+                                 "nicht zulässig"
+                              ]
+                           ],
+                           "text": "Die Abschreckung anderer heißt negative {} und ist im Jugendstrafrecht {}.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "juj-s8-C1-w2",
-                     "merke": "**Was?** **Positive Individualprävention als Hauptziel** – nur der **straffreie junge Mensch** ist Ziel; **negative Generalprävention ist unzulässig** („eines Jugendlichen“ = der konkrete Jugendliche); **positive Generalprävention** nur als **Reflex**. „**Vor allem**“ lässt in Einzelfällen andere Zwecke (Ahndung, Schuldausgleich) zu. **Wie?** **Orientierung am Erziehungsgedanken** (§ 2 I 2) – „**vorrangig**“ lässt z. B. **Schuldausgleich als Nebenziel** bei Jugendstrafe wegen **Schwere der Schuld** zu.",
+                     "merke": "„**Eines Jugendlichen**“ heißt: Es zählt nur der **konkrete Täter**. **Abschreckung anderer** (negative Generalprävention) ist **unzulässig**; gestärktes Normvertrauen ist nur ein **Reflex**. „**Vor allem**“ und „**vorrangig**“ lassen andere Zwecke im Einzelfall zu, z. B. **Schuldausgleich** bei Jugendstrafe wegen Schwere der Schuld (§ 17 II).",
                      "quelleNr": 1,
                      "seiten": [
                         12
@@ -843,7 +1312,7 @@
             },
             {
                "id": "juj-s8-C2",
-               "titel": "Der Erziehungsbegriff",
+               "titel": "Was Erziehung im JGG heißt",
                "wissen": [
                   {
                      "aufgaben": [
@@ -891,77 +1360,155 @@
                               "meist Spontanbewährung ohne formelle Intervention"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "frage": "Passt das zum Erziehungsverständnis des JGG?",
+                           "id": "juj-s8-C2-w1-a4",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "lernen, Konflikte ohne Gewalt zu lösen"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "an dem Defizit arbeiten, das zur Tat geführt hat"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "den Jugendlichen zu einem guten Menschen formen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "seine politische Einstellung ändern"
+                              }
+                           ],
+                           "kategorien": [
+                              "passt",
+                              "geht zu weit"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Was bedeutet „Erziehung“ im Sinne des JGG?",
+                           "id": "juj-s8-C2-w1-a5",
+                           "kernpunkte": [
+                              "keine Legaldefinition",
+                              "zielgerichteter Versuch, erneuten Straftaten entgegenzuwirken",
+                              "individualpräventiv",
+                              "keine umfassende Umerziehung"
+                           ],
+                           "musterloesung": "Eine Legaldefinition gibt es nicht. Gemeint ist der zielgerichtete Versuch, erneuten Straftaten des jungen Menschen entgegenzuwirken (individualpräventives Erziehungsverständnis). Eine umfassende Umerziehung zum „guten Menschen“ ist nicht gemeint und wäre unzulässig.",
+                           "typ": "definition"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s8-C2-w1-a6",
+                           "segmente": [
+                              {
+                                 "text": "Das JGG will den jungen Menschen von neuen Straftaten abhalten."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Das verstieße gegen das **allgemeine Persönlichkeitsrecht** (Art. 2 I, 1 I GG) und das **Elternrecht**.",
+                                 "text": "Dafür darf der Staat seine ganze Persönlichkeit umformen."
+                              },
+                              {
+                                 "text": "Warum er sich an Gesetze hält, ist dem Staat egal."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "juj-s8-C2-w1",
-                     "merke": "Das JGG hat **keine Legaldefinition** von Erziehung. Sozialwissenschaftlich: „**bewusst ergriffene Maßnahmen zur spezifischen Förderung der Persönlichkeit**“ (Durkheim: methodische Sozialisation). **Primär zuständig: die Eltern** (Art. 6 II 1 GG), der Staat nur als **Wächter** (Art. 6 II 2 GG). Das JGG verfolgt **keine umfassende (Um-)Erziehung** – das wäre wegen des **allgemeinen Persönlichkeitsrechts (Art. 2 I, 1 I GG) unzulässig**; Ziel ist nicht der „gute Mensch“, sondern nur **Legalbewährung**: **individualpräventives Erziehungsverständnis**. Grund auch: Jugendkriminalität ist **ubiquitär**, meist **episodenhaft** und endet oft durch **Spontanbewährung**.",
+                     "merke": "**Erziehung im JGG** ist nur der **zielgerichtete Versuch, erneuten Straftaten entgegenzuwirken**; eine Legaldefinition gibt es nicht. Wer umfassend zum „**guten Menschen**“ umerziehen will, verletzt das **allgemeine Persönlichkeitsrecht** (Art. 2 I, 1 I GG) und das **Elternrecht** (Art. 6 II GG).",
                      "quelleNr": 1,
                      "seiten": [
                         9
                      ],
-                     "titel": "Erziehung im JGG"
+                     "titel": "Nur straffrei, nicht „gut“"
                   },
                   {
                      "aufgaben": [
                         {
-                           "frage": "Ordne das Erziehungsverständnis der Zeit zu.",
-                           "id": "juj-s8-C2-w2-a1",
-                           "paare": [
+                           "frage": "Erziehung nach SGB VIII oder nach JGG?",
+                           "id": "juj-s8-C2-w3-a1",
+                           "items": [
                               {
-                                 "links": "1923",
-                                 "rechts": "Strafe als Erziehungsmittel, Zwangscharakter"
+                                 "kategorie": 0,
+                                 "text": "Die Familie darf das Angebot ablehnen."
                               },
                               {
-                                 "links": "1991 (SGB VIII)",
-                                 "rechts": "Recht auf Förderung, freiwillige Leistung"
+                                 "kategorie": 1,
+                                 "text": "Wer nicht mitmacht, dem droht Arrest."
                               },
                               {
-                                 "links": "JGG heute (§ 2 I)",
-                                 "rechts": "individualpräventiv: Legalbewährung"
+                                 "kategorie": 1,
+                                 "text": "Eine Straftat ist Voraussetzung."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Es geht um die Förderung der Entwicklung insgesamt."
                               }
                            ],
-                           "typ": "zuordnung"
+                           "kategorien": [
+                              "SGB VIII (Angebot)",
+                              "JGG (Zwang)"
+                           ],
+                           "typ": "beispiel"
                         },
                         {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "1923 wurden Straftaten Jugendlicher als Ausdruck von Erziehungsbedürfnissen gedeutet."
-                              },
-                              {
-                                 "begruendung": "Nein, grundsätzlich freiwillige Leistung.",
-                                 "richtig": false,
-                                 "text": "Nach dem SGB VIII ist staatliche Erziehung grundsätzlich Zwang."
-                              },
-                              {
-                                 "begruendung": "Nein, es gibt keine Legaldefinition.",
-                                 "richtig": false,
-                                 "text": "Das JGG enthält eine Legaldefinition von „Erziehung“."
-                              }
+                           "falsch": [
+                              "Es gilt nur für Erwachsene.",
+                              "Es verbietet jede Hilfe.",
+                              "Es beruht auf Abschreckung."
                            ],
-                           "frage": "Richtig oder falsch?",
-                           "id": "juj-s8-C2-w2-a2",
-                           "typ": "richtigfalsch"
+                           "frage": "Warum lässt sich das Erziehungsverständnis der Jugendhilfe nicht auf das JGG übertragen?",
+                           "id": "juj-s8-C2-w3-a2",
+                           "richtig": [
+                              "Es beruht auf Freiwilligkeit, dann könnte man jede Sanktion ablehnen."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s8-C2-w3-a3",
+                           "luecken": [
+                              [
+                                 "freiwillig"
+                              ],
+                              [
+                                 "Zwang",
+                                 "staatlicher Zwang"
+                              ]
+                           ],
+                           "text": "Leistungen der Jugendhilfe sind {}, hinter den Sanktionen des JGG steht dagegen {}.",
+                           "typ": "lueckentext"
                         },
                         {
                            "akzeptiert": [
-                              "Erziehungsstrafe",
-                              "Strafe als Erziehungsmittel"
+                              "ablehnen",
+                              "den Arrest ablehnen",
+                              "die Sanktion ablehnen",
+                              "Sanktionen ablehnen",
+                              "Arrest ablehnen",
+                              "einfach ablehnen",
+                              "die Strafe ablehnen",
+                              "nein sagen",
+                              "verweigern"
                            ],
-                           "frage": "Wie nennt man das Konzept von 1923, nach dem Strafe selbst erzieht?",
-                           "id": "juj-s8-C2-w2-a3",
-                           "musterloesung": "Erziehungsstrafe (Strafe als Erziehungsmittel).",
-                           "typ": "begriff"
+                           "frage": "Was könnte ein verurteilter Jugendlicher tun, wenn im JGG dasselbe freiwillige Erziehungsverständnis gälte wie in der Jugendhilfe?",
+                           "id": "juj-s8-C2-w3-a4",
+                           "musterloesung": "Er könnte eine Sanktion wie den Arrest einfach ablehnen.",
+                           "typ": "kurzfrage"
                         }
                      ],
-                     "id": "juj-s8-C2-w2",
-                     "merke": "**1923:** Konzept der **Strafe als Erziehungsmittel** (Erziehungsstrafe); Jugendstraftaten galten als Ausdruck von **Erziehungsbedürfnissen**; Erziehung hatte stets **Straf-/Zwangscharakter** (Jugendhilfe als Eingriffsverwaltung, JWG 1922). **1991 (SGB VIII):** neues Verständnis – **Förderung und Eigenverantwortlichkeit**; „Jeder junge Mensch hat ein **Recht auf Förderung** seiner Entwicklung …“ (§ 1 I SGB VIII); staatliche Erziehung als **grundsätzlich freiwillige Leistung**.",
-                     "quelleNr": 1,
+                     "id": "juj-s8-C2-w3",
+                     "merke": "In der **Jugendhilfe (SGB VIII)** ist Erziehung ein **freiwilliges Angebot**. Dieses Verständnis **passt nicht ins JGG**, denn sonst könnte man einen **Arrest einfach ablehnen**. Im JGG steht hinter der Erziehung immer **Zwang**.",
+                     "quelleNr": 3,
                      "seiten": [
-                        10
+                        4
                      ],
-                     "titel": "Wandel des Erziehungsbegriffs"
+                     "titel": "Anders als in der Jugendhilfe"
                   }
                ]
             },
@@ -982,27 +1529,10 @@
          "level": [
             {
                "id": "juj-s8-D1",
-               "titel": "Probleme der Erziehungsausrichtung",
+               "titel": "Kann Strafe erziehen?",
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "30 % binnen 3 Jahren",
-                              "50 % binnen 10 Jahren",
-                              "65 % binnen 1 Jahr",
-                              "10 % binnen 6 Jahren"
-                           ],
-                           "fragen": [
-                              "Wie hoch ist laut Vorlesung die Rückfallrate nach Jugendstrafe?",
-                              "Welche Rückfallrate nennt die Vorlesung für die Jugendstrafe?"
-                           ],
-                           "id": "juj-s8-D1-w1-a1",
-                           "richtig": [
-                              "81 % binnen 6 Jahren"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "akzeptiert": [
                               "individualpräventives Dilemma",
@@ -1031,15 +1561,40 @@
                               }
                            ],
                            "typ": "fehler"
+                        },
+                        {
+                           "falsch": [
+                              "Strafe ist zu teuer.",
+                              "Jugendliche dürfen nicht bestraft werden.",
+                              "Erziehung ist nur bei Erwachsenen möglich."
+                           ],
+                           "frage": "Worin besteht das Dilemma der „Erziehung durch Strafe“?",
+                           "id": "juj-s8-D1-w1-a4",
+                           "richtig": [
+                              "Erziehung braucht Einsicht, Strafe arbeitet mit Zwang."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Erkläre kurz (höchstens drei Sätze) das individualpräventive Dilemma des Jugendstrafrechts.",
+                           "id": "juj-s8-D1-w1-a5",
+                           "kernpunkte": [
+                              "Ziel durch Erziehung, aber Mittel Zwang",
+                              "niemand kann zu seinem Besten gezwungen werden",
+                              "Widerstand statt Einsicht",
+                              "hohe Rückfallraten"
+                           ],
+                           "musterloesung": "Das Jugendstrafrecht will den jungen Menschen durch Erziehung von neuen Straftaten abhalten, arbeitet aber mit Strafe und Zwang. Niemand kann zu seinem Besten gezwungen werden, denn Zwang erzeugt eher Widerstand als Einsicht. Die hohen Rückfallraten nach Jugendstrafe sprechen dafür, dass das selten gelingt.",
+                           "typ": "offen"
                         }
                      ],
                      "id": "juj-s8-D1-w1",
-                     "merke": "Jugendstrafrecht ist **echtes Strafrecht**: Seine Sanktionen sind **repressive Maßnahmen zur Normverdeutlichung**. **Individualpräventives Dilemma:** Verhaltensänderung durch Strafrecht (v. a. stationär) ist kaum möglich – **niemand kann zu „seinem Besten“ gezwungen werden**; z. B. **Rückfallrate nach Jugendstrafe: 81 % binnen 6 Jahren**. Erziehung zu einer eigenverantwortlichen, gemeinschaftsfähigen Persönlichkeit **durch Strafe ist illusorisch**. Auch mehrfache leichtere Taten zeigen oft **keine größeren Erziehungsdefizite** – ein Eingriff ist meist eher **schädlich**.",
+                     "merke": "Jugendstrafrecht ist **echtes Strafrecht**: Auch Arbeitsstunden sind ein **Übel mit Zwang**. **Individualpräventives Dilemma:** Erziehung braucht **Einsicht**, Zwang erzeugt eher **Widerstand**; **niemand kann zu seinem Besten gezwungen werden**. Dafür sprechen auch die **hohen Rückfallraten** nach Jugendstrafe.",
                      "quelleNr": 1,
                      "seiten": [
                         14
                      ],
-                     "titel": "Erziehung durch Strafe?"
+                     "titel": "Individualpräventives Dilemma"
                   },
                   {
                      "aufgaben": [
@@ -1048,15 +1603,15 @@
                            "anzahlRichtig": 3,
                            "falsch": [
                               "höhere Strafrahmen als im StGB",
-                              "Geldstrafen statt Erziehungsmaßregeln"
+                              "höhere Geldstrafen"
                            ],
                            "frage": "Worin zeigt sich die Schlechterstellung Jugendlicher gegenüber Erwachsenen?",
                            "id": "juj-s8-D1-w2-a1",
                            "richtig": [
-                              "eingriffsintensivere Sanktionen bei geringen bis mittleren Taten",
-                              "Eintrag ins Erziehungsregister bei Diversion",
+                              "härtere Reaktionen bei leichten bis mittleren Taten",
+                              "Eintrag ins Erziehungsregister bei Einstellung des Verfahrens",
                               "eingeschränkte Rechtsmittel",
-                              "2- bis 4-fach höhere U-Haft-Quote"
+                              "deutlich häufigere U-Haft"
                            ],
                            "typ": "multi"
                         },
@@ -1072,29 +1627,98 @@
                            "typ": "begriff"
                         },
                         {
-                           "frage": "Fülle die Lücken.",
-                           "id": "juj-s8-D1-w2-a3",
-                           "luecken": [
-                              [
-                                 "2",
-                                 "zwei"
-                              ],
-                              [
-                                 "4",
-                                 "vier"
-                              ]
+                           "frage": "Schlechterstellung oder Besserstellung gegenüber Erwachsenen?",
+                           "id": "juj-s8-D1-w2-a4",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Ein eingestelltes Verfahren wird im Register gespeichert."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Man kann nur Berufung oder Revision einlegen."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Lebenslange Strafen gibt es nicht."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "U-Haft wird häufiger angeordnet."
+                              }
                            ],
-                           "text": "Die U-Haft-Quote bei Jugendlichen ist {}- bis {}-fach höher als bei Erwachsenen.",
-                           "typ": "lueckentext"
+                           "kategorien": [
+                              "schlechter gestellt",
+                              "besser gestellt"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Nenne zwei Beispiele dafür, dass Jugendliche im „Gewand der Erziehung“ schlechter gestellt werden als Erwachsene.",
+                           "id": "juj-s8-D1-w2-a5",
+                           "kernpunkte": [
+                              "härtere Reaktion bei leichten Taten oder häufigere U-Haft",
+                              "Erziehungsregister oder weniger Rechtsmittel (§ 55 JGG)"
+                           ],
+                           "musterloesung": "Jugendliche bekommen bei leichten Taten oft härtere Reaktionen, z. B. Arrest statt einer kleinen Geldstrafe. Auch eingestellte Verfahren werden im Erziehungsregister gespeichert. Außerdem haben sie weniger Rechtsmittel (§ 55 JGG) und kommen häufiger in U-Haft. Zwei dieser Beispiele genügen.",
+                           "typ": "offen"
                         }
                      ],
                      "id": "juj-s8-D1-w2",
-                     "merke": "„Im **Gewande der Erziehung**“ werden Jugendliche oft **schlechter gestellt**: **eingriffsintensivere Sanktionen** bei geringen bis mittleren Taten; bei Diversion **Eintrag ins Erziehungsregister**; **eingeschränkte Rechtsmittel**; **2- bis 4-fach höhere U-Haft-Quote** (**apokryphe Haftgründe**). **Fazit:** Unter dem **Deckmantel der Erziehung** lässt es sich leichter, mit ruhigem Gewissen strafen.",
+                     "merke": "„Im **Gewand der Erziehung**“ werden Jugendliche oft **schlechter gestellt**: **härtere Reaktion** bei leichten Taten, Einstellungen landen im **Erziehungsregister**, **weniger Rechtsmittel** (§ 55 JGG) und **deutlich häufiger U-Haft**, teils aus **apokryphen** (vorgeschobenen) Haftgründen.",
                      "quelleNr": 1,
                      "seiten": [
                         15
                      ],
-                     "titel": "Schlechterstellung gegenüber Erwachsenen"
+                     "titel": "Schlechter gestellt als Erwachsene"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Ja, wenn der Erziehungsbedarf es verlangt.",
+                              "Ja, weil die Strafrahmen des StGB nicht gelten.",
+                              "Nur mit Zustimmung der Eltern."
+                           ],
+                           "frage": "Darf eine Jugendstrafe höher sein als die Höchststrafe, die Erwachsenen für die Tat droht?",
+                           "id": "juj-s8-D1-w3-a1",
+                           "richtig": [
+                              "Nein, das verbietet der Schuldgrundsatz."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Schuldgrundsatz",
+                              "Schuldprinzip",
+                              "der Schuldgrundsatz"
+                           ],
+                           "frage": "Welcher Grundsatz verbietet es, eine Jugendstrafe allein wegen des Erziehungsbedarfs über die Erwachsenenhöchststrafe hinaus zu verlängern?",
+                           "id": "juj-s8-D1-w3-a2",
+                           "musterloesung": "Schuldgrundsatz.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "fall": "Auf eine Tat stehen für Erwachsene höchstens 3 Jahre Freiheitsstrafe. Ein Jugendrichter meint, beim 17-jährigen Nico seien 4 Jahre Jugendstrafe nötig, um ihn zu erziehen.",
+                           "frage": "Wäre diese Strafe zulässig?",
+                           "id": "juj-s8-D1-w3-a3",
+                           "kernpunkte": [
+                              "§ 18 I 3 JGG: Strafrahmen gelten nicht",
+                              "Schuldgrundsatz gilt trotzdem",
+                              "nicht über der Erwachsenenhöchststrafe",
+                              "Schlechterstellung"
+                           ],
+                           "musterloesung": "Nein. Die Strafrahmen des StGB gelten im Jugendstrafrecht zwar nicht (§ 18 I 3 JGG). Der Schuldgrundsatz gilt aber auch für Jugendliche. Der Erziehungsbedarf darf deshalb keine Strafe rechtfertigen, die über der Höchststrafe für Erwachsene liegt. Nico stünde sonst schlechter als ein Erwachsener.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "juj-s8-D1-w3",
+                     "merke": "Die **Strafrahmen des StGB gelten nicht** (§ 18 I 3 JGG). Trotzdem darf eine Jugendstrafe die **Höchststrafe für Erwachsene nicht überschreiten**, denn der **Schuldgrundsatz** gilt auch für Jugendliche. Drohen Erwachsenen höchstens 3 Jahre, sind 4 Jahre Jugendstrafe **unzulässig**.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        5
+                     ],
+                     "titel": "Höher als für Erwachsene?"
                   }
                ]
             },
@@ -1145,31 +1769,31 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne Vertreter/Beispiele zu.",
-                           "id": "juj-s8-D2-w1-a3",
-                           "paare": [
-                              {
-                                 "links": "Kusch (2006)",
-                                 "rechts": "neo-konservativ"
-                              },
-                              {
-                                 "links": "Japan, Schottland",
-                                 "rechts": "Abolitionismus"
-                              },
-                              {
-                                 "links": "H.-J. Albrecht, P.-A. Albrecht",
-                                 "rechts": "neo-liberal"
-                              },
-                              {
-                                 "links": "DVJJ",
-                                 "rechts": "konsensual"
-                              }
+                           "akzeptiert": [
+                              "Schlechterstellung",
+                              "Beseitigung der Schlechterstellung",
+                              "die Schlechterstellung beseitigen",
+                              "Abbau der Schlechterstellung"
                            ],
-                           "typ": "zuordnung"
+                           "frage": "Welcher Teil der konsensualen Lösung wurde bisher nicht umgesetzt?",
+                           "id": "juj-s8-D2-w1-a4",
+                           "musterloesung": "Die Beseitigung der Schlechterstellung Jugendlicher.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Abolitionismus",
+                              "abolitionistisch",
+                              "Abolitionistischer Ansatz"
+                           ],
+                           "frage": "Wie heißt der Ansatz, der das JGG abschaffen und nur noch mit Jugendhilfe reagieren will?",
+                           "id": "juj-s8-D2-w1-a5",
+                           "musterloesung": "Abolitionismus.",
+                           "typ": "begriff"
                         }
                      ],
                      "id": "juj-s8-D2-w1",
-                     "merke": "**Neo-konservativ:** JGG abschaffen, **Erwachsenenstrafrecht mit Milderungen** (Kusch 2006, viele US-Staaten). **Abolitionismus:** JGG abschaffen, **nur Jugendhilfe** (heute Japan, Schottland). **Neo-liberal:** **Erziehungsgedanke streichen**, Jugendstrafrecht mit **geringeren, aber tatproportionalen** Sanktionen (H.-J. und P.-A. Albrecht). **Konsensual:** Erziehungsausrichtung **modifizieren → nur Legalbewährung** (so seit 2008 in § 2 I); Schlechterstellung durch JGG-Änderungen lösbar (DVJJ). Die Reform 2007 griff **nur** den Teil **Erziehung → Legalbewährung** auf.",
+                     "merke": "**Neo-konservativ:** Erwachsenenstrafrecht mit Milderungen. **Abolitionismus:** JGG abschaffen, **nur Jugendhilfe**. **Neo-liberal:** Erziehungsgedanken **streichen**, mildere tatproportionale Strafen. **Konsensual:** Erziehung nur zur **Legalbewährung** und Schlechterstellung beseitigen. Umgesetzt ist nur der **erste Teil** der konsensualen Lösung (§ 2 I JGG).",
                      "quelleNr": 1,
                      "seiten": [
                         16
@@ -1304,6 +1928,17 @@
                               "Bewährung vor unbedingter Jugendstrafe"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Subsidiarität",
+                              "Subsidiaritätsprinzip",
+                              "Subsidiaritaet"
+                           ],
+                           "frage": "Welches Prinzip verlangt, zuerst die mildere Reaktion zu wählen?",
+                           "id": "juj-s8-E1-w1-a4",
+                           "musterloesung": "Subsidiarität.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s8-E1-w1",
@@ -1333,22 +1968,6 @@
                            "typ": "single"
                         },
                         {
-                           "anzahlFalsch": 2,
-                           "anzahlRichtig": 3,
-                           "falsch": [
-                              "Generalprävention",
-                              "Schuldausgleich"
-                           ],
-                           "frage": "Womit wird das Prinzip der Nichtschlechterstellung begründet?",
-                           "id": "juj-s8-E1-w2-a2",
-                           "richtig": [
-                              "teilweise Art. 3 I GG",
-                              "geringere Verteidigungsmöglichkeiten Jugendlicher",
-                              "höhere Sanktionsempfindlichkeit"
-                           ],
-                           "typ": "multi"
-                        },
-                        {
                            "aussagen": [
                               {
                                  "begruendung": "Ja.",
@@ -1364,13 +1983,43 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s8-E1-w2-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "Abschreckung anderer",
+                              "Schuldausgleich",
+                              "geringere Kosten des Verfahrens"
+                           ],
+                           "frage": "Womit wird das Prinzip der Nichtschlechterstellung vor allem begründet?",
+                           "id": "juj-s8-E1-w2-a4",
+                           "richtig": [
+                              "geringere Verteidigungsmöglichkeiten Jugendlicher",
+                              "höhere Sanktionsempfindlichkeit Jugendlicher"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "nicht gleich",
+                              "sie sind nicht gleich",
+                              "nicht wesentlich gleich",
+                              "Jugendliche und Erwachsene sind nicht gleich",
+                              "weil sie ungleich sind",
+                              "nicht vergleichbar"
+                           ],
+                           "frage": "Warum passt Art. 3 I GG als Begründung der Nichtschlechterstellung nur begrenzt?",
+                           "id": "juj-s8-E1-w2-a5",
+                           "musterloesung": "Weil Jugendliche und Erwachsene gerade nicht wesentlich gleich sind.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "juj-s8-E1-w2",
-                     "merke": "**Grundsätzlich keine Schlechterstellung** Jugendlicher gegenüber Erwachsenen – z. T. aus **Art. 3 I GG**, vor allem wegen **geringerer Verteidigungsmöglichkeiten** und **höherer Sanktionsempfindlichkeit**. **Durchbrochen** vom Gesetzgeber durch **§ 55 JGG** (eingeschränkte Rechtsmittel) und das **Erziehungsregister**; in der Praxis v. a. bei **Sanktionierung und U-Haft missachtet**.",
-                     "quelleNr": 2,
+                     "merke": "Jugendliche sollen **nicht härter** behandelt werden als vergleichbare Erwachsene. Tragende Gründe: **geringere Verteidigungsmöglichkeiten** und **höhere Sanktionsempfindlichkeit**, **nicht in erster Linie Art. 3 I GG**, denn beide Gruppen sind gerade nicht gleich. Das Prinzip steht **nirgends im Gesetz** und wird durch **§ 55 JGG** und das Erziehungsregister durchbrochen.",
+                     "quelleNr": 3,
                      "seiten": [
-                        5
+                        6
                      ],
                      "titel": "Nichtschlechterstellung"
                   },
@@ -1378,18 +2027,14 @@
                      "aufgaben": [
                         {
                            "falsch": [
-                              "Immer Strafmilderung wie bei Erwachsenen.",
-                              "Das Verfahren ist dann einzustellen.",
-                              "Die Jugendstrafe ist zu verdoppeln.",
-                              "Die Frage stellt sich im JGG nicht."
+                              "Ja, genau wie bei Erwachsenen.",
+                              "Das Verfahren ist dann immer einzustellen.",
+                              "Die Jugendstrafe wird verlängert."
                            ],
-                           "fragen": [
-                              "Was entschied der BGH (NStZ 2003, 364) zur überlangen Verfahrensdauer bei Jugendstrafe wegen schädlicher Neigungen?",
-                              "Darf nach BGH NStZ 2003, 364 eine Jugendstrafe wegen schädlicher Neigungen wegen Verfahrensverzögerung gemildert werden?"
-                           ],
+                           "frage": "Wie entschied der 3. Strafsenat des BGH: Wird eine Jugendstrafe wegen schädlicher Neigungen gekürzt, wenn die Justiz das Verfahren verzögert hat?",
                            "id": "juj-s8-E1-w3-a1",
                            "richtig": [
-                              "Keine Kompensation, wenn dadurch die zur Erziehung erforderliche Dauer unterschritten würde."
+                              "Nein, die zur Erziehung nötige Dauer darf nicht unterschritten werden."
                            ],
                            "typ": "single"
                         },
@@ -1430,13 +2075,25 @@
                            "frage": "Richtig oder falsch?",
                            "id": "juj-s8-E1-w3-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "„Die Strafe soll der Tat auf dem Fuße folgen.“ Stimmt das für Jugendliche?",
+                           "id": "juj-s8-E1-w3-a4",
+                           "kernpunkte": [
+                              "Wirkung kaum belegt",
+                              "aus den Richtlinien gestrichen",
+                              "Spontanbewährung kann greifen",
+                              "langes Verfahren trotzdem belastend oder unfair"
+                           ],
+                           "musterloesung": "Die Studien bestätigen kaum, dass schnelle Strafen besser wirken; der Satz wurde deshalb aus den Richtlinien gestrichen. In einem längeren Verfahren kann schon die Spontanbewährung greifen. Trotzdem ist ein langes Verfahren belastend, und eine späte Sanktion wird als unfair erlebt.",
+                           "typ": "offen"
                         }
                      ],
                      "id": "juj-s8-E1-w3",
-                     "merke": "**Beschleunigungsprinzip:** soll **Klarheit** über Vorwurf und Sanktion schaffen und die **Belastung minimieren** (im Ansatz § 43 I 1, § 72 V JGG; **Art. 6 I 1 EMRK**). Schnelle Reaktion soll auch der Individualprävention dienen („**Strafe soll der Tat auf dem Fuße folgen**“) – **empirisch aber nicht belegt** (Bliesener & Thomas 2012). **Problem:** Strafminderung wegen **überlanger Verfahrensdauer** auch bei Jugendstrafe wegen schädlicher Neigungen? **BGH NStZ 2003, 364 (3. Senat): nein** – der Ausgleich darf die zur Erziehung erforderliche Dauer nicht unterschreiten. **Kritik:** Schlechterstellung gegenüber Erwachsenen, als unfair empfunden, Milderung auch sonst zulässig (z. B. § 21 StGB); **zweifelnd** 1. und 4. Strafsenat.",
-                     "quelleNr": 2,
+                     "merke": "Das Verfahren soll **schnell Klarheit** schaffen und die **Belastung gering halten** (Art. 6 I EMRK). Dass eine schnelle Strafe **besser wirkt**, ist **kaum belegt**; der Satz „Die Strafe soll der Tat auf dem Fuße folgen“ wurde **2024 aus den Richtlinien gestrichen**. In längeren Verfahren kann schon die **Spontanbewährung** greifen.",
+                     "quelleNr": 3,
                      "seiten": [
-                        5
+                        6
                      ],
                      "titel": "Beschleunigung"
                   }
@@ -1444,7 +2101,7 @@
             },
             {
                "id": "juj-s8-E2",
-               "titel": "Anwendungsbereich § 1 JGG",
+               "titel": "Für wen gilt das JGG?",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1497,10 +2154,52 @@
                            "musterloesung": "Maßgeblich ist das Alter zur Tatzeit (§ 1 II JGG). Kann es auch durch ein Sachverständigengutachten nicht geklärt werden, gilt in dubio pro reo: Ali ist so zu behandeln, wie es für ihn günstiger ist, also als Jugendlicher.",
                            "pruefen": true,
                            "typ": "fall"
+                        },
+                        {
+                           "fall": "Rosa stiehlt mit 20 ein Fahrrad. Als sie verurteilt wird, ist sie 21.",
+                           "frage": "Ist das JGG noch anwendbar?",
+                           "id": "juj-s8-E2-w1-a4",
+                           "kernpunkte": [
+                              "Alter zur Tatzeit, § 1 II JGG",
+                              "mit 20 Heranwachsende",
+                              "JGG anwendbar",
+                              "Folgen nach § 105 JGG"
+                           ],
+                           "musterloesung": "Ja. Nach § 1 II JGG kommt es auf das Alter zur Zeit der Tat an. Mit 20 war Rosa Heranwachsende. Ob bei den Folgen Jugendstrafrecht gilt, richtet sich nach § 105 JGG.",
+                           "typ": "fall"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Jugendgericht",
+                              "das Jugendgericht",
+                              "ein Jugendgericht"
+                           ],
+                           "frage": "Eine Tat, die jemand mit 15 begangen hat, wird erst aufgeklärt, als er 60 ist. Welches Gericht ist zuständig?",
+                           "id": "juj-s8-E2-w1-a5",
+                           "musterloesung": "Das Jugendgericht, denn es zählt das Alter zur Tatzeit.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s8-E2-w1-a6",
+                           "segmente": [
+                              {
+                                 "text": "Das JGG setzt eine mit Strafe bedrohte Tat voraus."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Entscheidend ist das Alter zur **Tatzeit** (§ 1 II JGG).",
+                                 "text": "Entscheidend ist das Alter beim Urteil."
+                              },
+                              {
+                                 "text": "Heranwachsende sind 18 bis 20 Jahre alt."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "juj-s8-E2-w1",
-                     "merke": "**Sachlich (§ 1 I):** Begehung einer **Jugendverfehlung** = eine nach allgemeinen Vorschriften **mit Strafe bedrohte** (rechtswidrige) Tat. **Ordnungswidrigkeiten** sind **nicht** erfasst (nur Bußgeld). **Persönlich (§ 1 I, II):** **Jugendliche** (14 bis unter 18) und **Heranwachsende** (18 bis unter 21) – bei Heranwachsenden gilt das Verfahren teils nach JGG, die Sanktionen ggf. (§§ 105, 107–110). **Entscheidend: Alter zur Tatzeit (§ 1 II).** Bei Unklarheit: Sachverständigengutachten, sonst **in dubio pro reo** bzw. § 1 III.",
+                     "merke": "**Sachlich (§ 1 I JGG):** eine **mit Strafe bedrohte** rechtswidrige Tat, also **keine Ordnungswidrigkeit**. **Persönlich (§ 1 II JGG):** **Jugendliche** (14 bis 17) und **Heranwachsende** (18 bis 20). Entscheidend ist immer das **Alter zur Tatzeit**, nicht das beim Urteil.",
                      "quelleNr": 2,
                      "seiten": [
                         8
@@ -1510,10 +2209,97 @@
                ]
             },
             {
+               "id": "juj-s8-E3",
+               "titel": "Wenn das Alter unklar bleibt",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Man nimmt 14 Jahre an.",
+                              "Das Gericht entscheidet per Los.",
+                              "Es gilt Erwachsenenstrafrecht."
+                           ],
+                           "frage": "Es lässt sich nicht klären, ob ein Täter bei der Tat 13 oder 14 Jahre alt war. Was gilt?",
+                           "id": "juj-s8-E3-w1-a1",
+                           "richtig": [
+                              "Man geht zu seinen Gunsten vom Kind aus, das Verfahren endet."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "juj-s8-E3-w1-a2",
+                           "luecken": [
+                              [
+                                 "3",
+                                 "III"
+                              ],
+                              [
+                                 "Verfahrens",
+                                 "verfahrens"
+                              ]
+                           ],
+                           "text": "Bleibt offen, ob jemand 17 oder 18 war, gelten nach § 1 Abs. {} JGG die {}vorschriften für Jugendliche.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "elemente": [
+                              "Sachverständigengutachten einholen",
+                              "prüfen, ob Zweifel bleiben",
+                              "bei Zweifeln die für den Täter günstigere Regel anwenden"
+                           ],
+                           "frage": "Wie gehst du vor, wenn das Alter eines Täters unklar ist?",
+                           "id": "juj-s8-E3-w1-a3",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "juj-s8-E3-w1-a4",
+                           "segmente": [
+                              {
+                                 "text": "Bei unklarem Alter holt man zuerst ein Gutachten ein."
+                              },
+                              {
+                                 "text": "Bleibt 13 oder 14 offen, geht man vom Kind aus."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "§ 1 III JGG nennt nur die **Verfahrensvorschriften**. Für die Sanktionen hilft der Grundsatz in dubio pro reo.",
+                                 "text": "Bleibt 17 oder 18 offen, sagt § 1 III JGG, dass in jeder Hinsicht Jugendstrafrecht gilt."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "akzeptiert": [
+                              "in dubio pro reo",
+                              "im Zweifel für den Angeklagten",
+                              "Zweifelssatz",
+                              "Zweifelsgrundsatz"
+                           ],
+                           "frage": "Bleibt offen, ob ein Täter 13 oder 14 war, geht man vom Kind aus. Welcher Grundsatz steckt dahinter?",
+                           "id": "juj-s8-E3-w1-a5",
+                           "musterloesung": "In dubio pro reo (im Zweifel für den Angeklagten).",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "juj-s8-E3-w1",
+                     "merke": "Zuerst ein **Gutachten**. Bleibt **13 oder 14** offen: **in dubio pro reo**, man geht vom **Kind** aus, das Verfahren endet. Bleibt **17 oder 18** offen: Nach **§ 1 III JGG** gelten die **Verfahrensvorschriften** für Jugendliche; für die **Sanktionen** hilft in dubio pro reo.",
+                     "quelleNr": 3,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "13 oder 14, 17 oder 18?"
+                  }
+               ]
+            },
+            {
                "id": "juj-s8-E-mix1",
                "mix": [
                   "juj-s8-E1",
-                  "juj-s8-E2"
+                  "juj-s8-E2",
+                  "juj-s8-E3"
                ],
                "titel": "🔀 Gemischt: Prinzipien und Anwendungsbereich"
             }
