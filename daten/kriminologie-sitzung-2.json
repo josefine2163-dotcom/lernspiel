@@ -17,7 +17,8 @@
                "krim-s2-A1-w1",
                "krim-s2-A1-w2",
                "krim-s2-A2-w1",
-               "krim-s2-A2-w2"
+               "krim-s2-A2-w2",
+               "krim-s2-A1-w4"
             ]
          },
          {
@@ -80,7 +81,8 @@
                "krim-s2-F2-w1",
                "krim-s2-F3-w1",
                "krim-s2-F4-w1",
-               "krim-s2-F6-w1"
+               "krim-s2-F6-w1",
+               "krim-s2-F6-w2"
             ]
          },
          {
@@ -94,15 +96,15 @@
                "Kriminalität galt als „Erreger“; „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert",
                "Kontinuität nach 1945 (z. B. „Landfahrerstelle“)"
             ],
-            "musterloesung": "Lombroso verlagerte Kriminalität in den Körper: Verbrecher seien geboren, biologisch erkennbar und gefährlich; er forderte Absonderung und lebenslanges Einsperren. Dieses biologische, deterministische Denken bot die Grundlage für die nationalsozialistische Rassenhygiene: Rassistische Thesen trugen das Eugenik-Programm, Delikte wurden angeblichen „Erbstämmen“ zugeordnet, Kriminalität galt als „Erreger“. „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert, nach Himmlers Schätzung 1943 Zehntausende Menschen. Die Erfassung setzte sich nach 1945 fort, etwa von der „Zigeunerpolizei“ zur „Landfahrerstelle“.",
+            "musterloesung": "Lombroso verlagerte Kriminalität in den Körper: Verbrecher seien geboren, biologisch erkennbar und gefährlich; er forderte Absonderung und lebenslanges Einsperren. Dieses biologische, deterministische Denken bot die Grundlage für die nationalsozialistische Rassenhygiene: Rassistische Thesen trugen das Eugenik-Programm, Delikte wurden angeblichen „Erbstämmen“ zugeordnet, Kriminalität galt als „Erreger“. „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden interniert und in Lagern ermordet. Lombrosos Idee der Absonderung und Unschädlichmachung wurde damit radikalisiert. Die Erfassung setzte sich nach 1945 fort, etwa von der „Zigeunerpolizei“ zur „Landfahrerstelle“.",
             "typ": "offen",
             "wissen": [
                "krim-s2-D11-w1",
                "krim-s2-D12-w1",
                "krim-s2-D13-w1",
                "krim-s2-D13-w2",
-               "krim-s2-D13b-w1",
-               "krim-s2-D14-w1"
+               "krim-s2-D14-w1",
+               "krim-s2-D13-w3"
             ]
          },
          {
@@ -147,26 +149,22 @@
          },
          {
             "ab": true,
-            "erklaerung": "Die Folien nennen heutige Einflüsse der Positivistischen Schule nicht ausdrücklich. Die Musterlösung leitet sie aus den Merkmalen der Schulen ab; prüfe sie mit der Vorlesung.",
             "frage": "Wo sehen Sie heute Einflüsse der Klassischen und der Positivistischen Schule im Strafrecht bzw. in der Kriminologie?",
             "id": "krim-s2-ab8",
             "kernpunkte": [
-               "Klassisch: Gesetzlichkeitsprinzip „nullum crimen, nulla poena sine lege“ (Feuerbach)",
-               "Klassisch: Verhältnismäßigkeit und Abschreckung (Generalprävention)",
-               "Klassisch: Benthams Denken lebt in der Rational-Choice-Theorie weiter",
-               "Positivistisch: Blick auf den Täter, seine Gefährlichkeit und Behandlung",
-               "Positivistisch: empirische Ursachenforschung; biologische Ansätze wie Sheldons Somatotypen"
+               "Klassisch: Gesetzlichkeitsprinzip „keine Strafe ohne Gesetz“",
+               "Klassisch: Schuldprinzip, Verhältnismäßigkeit, Unschuldsvermutung",
+               "Klassisch: Abschreckung (Generalprävention), Rational-Choice-Theorie",
+               "Positivistisch: Maßregeln nach Gefährlichkeit, z. B. Sicherungsverwahrung",
+               "Positivistisch: Erziehungsgedanke im Jugendstrafrecht, Behandlung, Prognosen",
+               "Positivistisch: biosoziale Kriminologie"
             ],
-            "musterloesung": "Die Klassische Schule wirkt heute im Gesetzlichkeitsprinzip („keine Strafe ohne Gesetz“, Feuerbach), im Gedanken der verhältnismäßigen Strafe und der Abschreckung (Generalprävention) und in der Rational-Choice-Theorie, in der Benthams Kosten-Nutzen-Denken weiterlebt. Die Positivistische Schule wirkt im Blick auf den Täter, seine Gefährlichkeit und seine Behandlung sowie in der empirischen Ursachenforschung; biologische Erklärungen kehrten etwa mit Sheldons Somatotypen wieder.",
-            "pruefen": true,
+            "musterloesung": "Klassische Schule: das Gesetzlichkeitsprinzip („keine Strafe ohne Gesetz“, Art. 103 II GG, § 1 StGB), Schuldprinzip und Verhältnismäßigkeit bei der Strafzumessung, die Unschuldsvermutung, die Abschaffung der Todesstrafe, die Abschreckung (Generalprävention) und die Rational-Choice-Theorie. Positivistische Schule: Maßregeln der Besserung und Sicherung nach Gefährlichkeit (z. B. Sicherungsverwahrung, Unterbringung), die Täterorientierung im Jugendstrafrecht (Erziehungsgedanke), Prognosen über das Rückfallrisiko, Behandlung im Vollzug und die biosoziale Kriminologie (Neurobiologie, Genetik).",
             "typ": "offen",
             "wissen": [
-               "krim-s2-C6-w1",
-               "krim-s2-C6-w2",
-               "krim-s2-C10-w1",
-               "krim-s2-D11-w2",
-               "krim-s2-D15-w1",
-               "krim-s2-F9-w2"
+               "krim-s2-F7b-w1",
+               "krim-s2-F7c-w1",
+               "krim-s2-F7d-w1"
             ]
          }
       ],
@@ -665,25 +663,6 @@
             ]
          },
          {
-            "elemente": [
-               "Corpus Iuris Civilis (528–534)",
-               "Landfrieden (1235)",
-               "Constitutio Criminalis Carolina (1532)",
-               "Hobbes, Leviathan (1651)",
-               "Bayerisches StGB (1813)"
-            ],
-            "frage": "Bringe in die zeitliche Reihenfolge.",
-            "id": "krim-s2-pk20",
-            "typ": "reihenfolge",
-            "wissen": [
-               "krim-s2-A6-w1",
-               "krim-s2-A9-w1",
-               "krim-s2-B1-w1",
-               "krim-s2-B6-w1",
-               "krim-s2-C7-w1"
-            ]
-         },
-         {
             "falsch": [
                "theologische Faktoren",
                "utilitaristische Faktoren"
@@ -779,6 +758,115 @@
                "krim-s2-A5-w1",
                "krim-s2-B9-w1"
             ]
+         },
+         {
+            "falsch": [
+               "Sie geht vom freien Willen aus.",
+               "Sie will durch Strafdrohung abschrecken.",
+               "Sie fordert verhältnismäßige Strafen."
+            ],
+            "frage": "Welche Aussage zur Klassischen Schule ist NICHT korrekt?",
+            "id": "krim-s2-pk26",
+            "richtig": [
+               "Sie richtet die Strafe nach der Gefährlichkeit des Täters."
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s2-C11-w1",
+               "krim-s2-C11-w2",
+               "krim-s2-F6-w1"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "Sie hält Kriminalität für angeboren.",
+               "Ihr wichtigster Vertreter ist Beccaria."
+            ],
+            "frage": "Welche Aussagen zur Französischen Schule sind korrekt?",
+            "id": "krim-s2-pk27",
+            "richtig": [
+               "Sie nutzt Statistik und Empirie.",
+               "Sie erklärt Kriminalität mit sozialen Bedingungen.",
+               "Sie setzt auf Prävention durch gesellschaftliche Veränderungen."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s2-E1-w1",
+               "krim-s2-F3-w1",
+               "krim-s2-F4-w1",
+               "krim-s2-F5-w1"
+            ]
+         },
+         {
+            "fall": "Ein 17-Jähriger schlägt auf dem Schulhof einen Mitschüler. Die Schulleitung sagt: „Er wusste, welche Strafe droht.“ Ein Arzt sagt: „Das liegt an seinen Genen.“ Eine Sozialarbeiterin sagt: „In seiner Familie und Clique lernt er nichts anderes.“",
+            "frage": "Ordne jede Aussage einer der drei Schulen zu und begründe kurz.",
+            "id": "krim-s2-pk28",
+            "kernpunkte": [
+               "Schulleitung: klassisch, rationaler freier Wille, Strafdrohung",
+               "Arzt: positivistisch, biologischer Determinismus",
+               "Sozialarbeiterin: französisch, Milieu und Nachahmung"
+            ],
+            "musterloesung": "Schulleitung: Klassische Schule. Der Täter entscheidet frei und rational und kennt die Strafdrohung. Arzt: Positivistische Schule. Die Ursache liegt biologisch im Täter (Determinismus). Sozialarbeiterin: Französische Schule. Die Ursache liegt im sozialen Milieu, kriminelles Verhalten wird durch Nachahmung gelernt (Tarde, Lacassagne).",
+            "typ": "fall",
+            "wissen": [
+               "krim-s2-F6b-w1",
+               "krim-s2-F2-w1",
+               "krim-s2-E4-w1"
+            ]
+         },
+         {
+            "frage": "Wo siehst du heute noch Einflüsse der Klassischen und der Positivistischen Schule? Nenne je zwei Beispiele.",
+            "id": "krim-s2-pk29",
+            "kernpunkte": [
+               "zwei klassische Einflüsse (z. B. Gesetzlichkeit, Verhältnismäßigkeit, Unschuldsvermutung, Abschreckung, Rational Choice)",
+               "zwei positivistische Einflüsse (z. B. Sicherungsverwahrung, Prognosen, Behandlung, Erziehungsgedanke)"
+            ],
+            "musterloesung": "Klassische Schule: zum Beispiel das Gesetzlichkeitsprinzip („keine Strafe ohne Gesetz“), Verhältnismäßigkeit, Unschuldsvermutung, Abschreckung oder die Rational-Choice-Theorie. Positivistische Schule: zum Beispiel Sicherungsverwahrung nach Gefährlichkeit, Rückfallprognosen, Behandlung im Vollzug, der Erziehungsgedanke im Jugendstrafrecht oder die biosoziale Kriminologie.",
+            "typ": "offen",
+            "wissen": [
+               "krim-s2-F7b-w1",
+               "krim-s2-F7c-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "Verbrechen kommt für ihn in jeder Gesellschaft vor.",
+               "Die Reaktion auf Verbrechen stärkt für ihn gemeinsame Normen.",
+               "Anomie ist für ihn ein Zustand der Regellosigkeit."
+            ],
+            "frage": "Welche Aussage über Durkheim ist NICHT korrekt?",
+            "id": "krim-s2-pk30",
+            "richtig": [
+               "Verbrechen ist für ihn ein Zeichen einer kranken Gesellschaft."
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s2-E7-w1",
+               "krim-s2-E8-w1",
+               "krim-s2-E9-w1"
+            ]
+         },
+         {
+            "fall": "Eine Studie findet heraus, dass in Gefängnissen viele Menschen mit breiten Schultern sitzen. Eine Zeitung titelt: „Forscher beweisen: Der Körper macht den Verbrecher.“",
+            "frage": "Nimm Stellung. Nutze die Kritik an Lombroso und Sheldon.",
+            "id": "krim-s2-pk31",
+            "kernpunkte": [
+               "Zusammenhang ist keine Ursache",
+               "fehlende Kontrollgruppe",
+               "soziale Faktoren missachtet",
+               "Goring: kein physischer Verbrechertyp",
+               "biologischer Determinismus, Ausgrenzung"
+            ],
+            "musterloesung": "Die Schlagzeile ist falsch. Ein Zusammenhang beweist keine Ursache (Kausalitätsproblem). Es fehlt eine Kontrollgruppe von Menschen außerhalb des Gefängnisses. Soziale und psychologische Faktoren werden nicht beachtet. Goring fand schon früh keinen körperlichen Verbrechertyp. Solches Denken ist biologischer Determinismus und diente im Nationalsozialismus der Ausgrenzung.",
+            "typ": "fall",
+            "wissen": [
+               "krim-s2-D9-w2",
+               "krim-s2-D15-w2",
+               "krim-s2-D10-w1",
+               "krim-s2-D13-w3"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -786,11 +874,12 @@
    },
    "quelle": [
       "Kriminologie/Vorlesungen Krimi 2627/2_Geschichte Kriminologie.pdf",
-      "Kriminologie/Arbeitsblatt 2.pdf"
+      "Kriminologie/Arbeitsblatt 2.pdf",
+      "Kriminologie/Lernzettel/Lernzettel_2_Kriminologie_im_Wandel_der_Zeit.pdf"
    ],
    "sprache": "de",
    "titel": "Kriminologie im Wandel der Zeit",
-   "verarbeitet": "2026-11-16",
+   "verarbeitet": "2026-12-17",
    "welten": [
       {
          "farbe": 28,
@@ -944,66 +1033,70 @@
                   {
                      "aufgaben": [
                         {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
                            "falsch": [
-                              "Lombroso",
-                              "Beccaria",
-                              "Sheldon"
+                              "staatliche Macht immer begrenzen",
+                              "Aussagen frei von Interessen treffen"
                            ],
-                           "frage": "Auf wen verweist die Vorlesung für die These „Kriminologie ist auch Herrschaftstechnik“?",
-                           "id": "krim-s2-A1-w3-a1",
+                           "frage": "Wozu kann kriminologisches Wissen als Herrschaftstechnik genutzt werden?",
+                           "id": "krim-s2-A1-w4-a1",
                            "richtig": [
-                              "Foucault",
-                              "Fleck",
-                              "Garland"
+                              "Menschen klassifizieren",
+                              "Menschen kontrollieren",
+                              "Menschen ausgrenzen"
                            ],
                            "typ": "multi"
                         },
                         {
-                           "ausreisser": [
-                              "Lombroso",
-                              "Sheldon",
-                              "Quetelet",
-                              "Ferri"
+                           "falsch": [
+                              "Goring fand keinen körperlichen Verbrechertyp.",
+                              "Quetelet berechnete den Durchschnittsmenschen.",
+                              "Beccaria forderte öffentliche Verhandlungen."
                            ],
-                           "frage": "Wer gehört **nicht** zu den Autoren hinter der These „Kriminologie ist auch Herrschaftstechnik“?",
-                           "gehoert": [
-                              "Foucault",
-                              "Fleck",
-                              "Garland"
+                           "frage": "Welches Beispiel zeigt am besten, dass Kriminologie auch eine Herrschaftstechnik sein kann?",
+                           "id": "krim-s2-A1-w4-a2",
+                           "richtig": [
+                              "Lombrosos Tätertypologien wurden zur Begründung der NS-Rassenhygiene genutzt."
                            ],
-                           "id": "krim-s2-A1-w3-a2",
-                           "typ": "wasPasstNicht"
+                           "typ": "single"
                         },
                         {
-                           "frage": "Fülle die Lücke.",
-                           "id": "krim-s2-A1-w3-a3",
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s2-A1-w4-a3",
                            "luecken": [
                               [
-                                 "Foucault"
+                                 "gefährlich"
+                              ],
+                              [
+                                 "Macht",
+                                 "Herrschaft"
                               ]
                            ],
-                           "text": "Kriminologie ist auch Herrschaftstechnik (vgl. {}, Fleck, Garland).",
+                           "text": "Wer festlegt, was kriminell und wer {} ist, übt {} aus.",
                            "typ": "lueckentext"
                         },
                         {
-                           "akzeptiert": [
-                              "Foucault",
-                              "Michel Foucault",
-                              "Fleck",
-                              "Garland"
+                           "fall": "Eine Regierung lässt Fachleute einen Katalog „gefährlicher Persönlichkeiten“ erstellen. Wer darin vorkommt, wird überwacht und darf nicht mehr in bestimmte Stadtteile ziehen.",
+                           "frage": "Erkläre an diesem Fall, warum Kriminologie auch als Herrschaftstechnik gilt.",
+                           "id": "krim-s2-A1-w4-a4",
+                           "kernpunkte": [
+                              "Festlegen, wer gefährlich ist, ist Macht",
+                              "Wissen ist nicht neutral",
+                              "Menschen werden klassifiziert, kontrolliert, ausgegrenzt",
+                              "wirkmächtig, auch wenn nicht richtig"
                            ],
-                           "frage": "Nenne einen Autor, auf den sich die These „Kriminologie ist auch Herrschaftstechnik“ stützt.",
-                           "id": "krim-s2-A1-w3-a4",
-                           "musterloesung": "Foucault, Fleck, Garland.",
-                           "typ": "kurzfrage"
+                           "musterloesung": "Die Fachleute legen fest, wer als gefährlich gilt. Dieses Wissen ist nicht neutral, sondern mit Machtverhältnissen und Interessen verknüpft. Die Regierung nutzt es, um Menschen zu klassifizieren, zu kontrollieren und auszugrenzen. Auch wenn der Katalog falsch ist, hat er reale Folgen: Er ist wirkmächtig.",
+                           "typ": "fall"
                         }
                      ],
-                     "id": "krim-s2-A1-w3",
-                     "merke": "Für die These, Kriminologie sei auch **Herrschaftstechnik**, verweist die Vorlesung auf **Foucault, Fleck und Garland**.",
+                     "id": "krim-s2-A1-w4",
+                     "merke": "Kriminologisches Wissen dient nicht nur der Erkenntnis. Es kann auch genutzt werden, um Menschen zu **klassifizieren**, zu **kontrollieren** und **auszugrenzen**. **Wer bestimmt, was kriminell und wer gefährlich ist, übt Macht aus.** Darum heißt Kriminologie auch **Herrschaftstechnik**. Beispiel: Lombrosos Tätertypologien dienten später zur Begründung der NS-Rassenhygiene.",
+                     "quelleNr": 2,
                      "seiten": [
-                        4
+                        1
                      ],
-                     "titel": "Foucault, Fleck, Garland"
+                     "titel": "Was man mit dem Wissen machen kann"
                   }
                ]
             },
@@ -1418,7 +1511,7 @@
             },
             {
                "id": "krim-s2-A5b",
-               "titel": "Senecas Satz und die Zeitleiste der Antike",
+               "titel": "Senecas Satz",
                "wissen": [
                   {
                      "aufgaben": [
@@ -1488,81 +1581,6 @@
                         6
                      ],
                      "titel": "Der kluge Mensch straft"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne die ungefähren Daten zu.",
-                           "id": "krim-s2-A5b-w2-a1",
-                           "paare": [
-                              {
-                                 "links": "Platon",
-                                 "rechts": "ca. 375 v. Chr."
-                              },
-                              {
-                                 "links": "Aristoteles",
-                                 "rechts": "ca. 350 v. Chr."
-                              },
-                              {
-                                 "links": "Seneca",
-                                 "rechts": "ca. 41 n. Chr."
-                              },
-                              {
-                                 "links": "Corpus Iuris Civilis",
-                                 "rechts": "528–534 n. Chr."
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "elemente": [
-                              "Platon",
-                              "Aristoteles",
-                              "Seneca",
-                              "Corpus Iuris Civilis (Justinian)"
-                           ],
-                           "frage": "Bringe in die zeitliche Reihenfolge.",
-                           "id": "krim-s2-A5b-w2-a2",
-                           "typ": "reihenfolge"
-                        },
-                        {
-                           "falsch": [
-                              "ca. 375 v. Chr.",
-                              "ca. 350 v. Chr.",
-                              "528–534 n. Chr.",
-                              "1235"
-                           ],
-                           "fragen": [
-                              "Wann etwa lehrte Seneca die Zweckstrafe?",
-                              "Aus welcher Zeit stammt Senecas Zweckstrafe?"
-                           ],
-                           "id": "krim-s2-A5b-w2-a3",
-                           "richtig": [
-                              "ca. 41 n. Chr."
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s2-A5b-w2-a4",
-                           "luecken": [
-                              [
-                                 "375"
-                              ],
-                              [
-                                 "350"
-                              ]
-                           ],
-                           "text": "Platon ca. {} v. Chr., Aristoteles ca. {} v. Chr.",
-                           "typ": "lueckentext"
-                        }
-                     ],
-                     "id": "krim-s2-A5b-w2",
-                     "merke": "**Platon** ca. 375 v. Chr., **Aristoteles** ca. 350 v. Chr., **Seneca** ca. 41 n. Chr., **Corpus Iuris Civilis** (Justinian) 528–534 n. Chr.",
-                     "seiten": [
-                        6
-                     ],
-                     "titel": "Zeitleiste der Antike"
                   }
                ]
             },
@@ -1600,29 +1618,6 @@
                               "Corpus Iuris Civilis"
                            ],
                            "typ": "single"
-                        },
-                        {
-                           "frage": "Ordne richtig zu.",
-                           "id": "krim-s2-A6-w1-a2",
-                           "paare": [
-                              {
-                                 "links": "Corpus Iuris Civilis",
-                                 "rechts": "Justinian"
-                              },
-                              {
-                                 "links": "Zeitraum des Corpus Iuris Civilis",
-                                 "rechts": "528–534"
-                              },
-                              {
-                                 "links": "Bedeutung",
-                                 "rechts": "erste systematische Rechtskodifizierung des Abendlandes"
-                              },
-                              {
-                                 "links": "Constitutio Criminalis Carolina",
-                                 "rechts": "1532"
-                              }
-                           ],
-                           "typ": "zuordnung"
                         },
                         {
                            "frage": "Fülle die Lücken.",
@@ -1916,29 +1911,6 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Ordne richtig zu.",
-                           "id": "krim-s2-A9-w1-a2",
-                           "paare": [
-                              {
-                                 "links": "1235 und 1495",
-                                 "rechts": "Landfrieden"
-                              },
-                              {
-                                 "links": "1532",
-                                 "rechts": "Constitutio Criminalis Carolina"
-                              },
-                              {
-                                 "links": "528–534",
-                                 "rechts": "Corpus Iuris Civilis"
-                              },
-                              {
-                                 "links": "ab dem 13. Jahrhundert",
-                                 "rechts": "Inquisitionsprozess"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
                            "frage": "Fülle die Lücken.",
                            "id": "krim-s2-A9-w1-a3",
                            "luecken": [
@@ -2075,43 +2047,26 @@
             },
             {
                "id": "krim-s2-A10b",
-               "titel": "Hexenhammer und frühe Strafprozessordnungen",
+               "titel": "Der Hexenhammer",
                "wissen": [
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "1235",
-                              "1495",
-                              "1532",
-                              "1507"
-                           ],
-                           "fragen": [
-                              "Wann erschien der Hexenhammer?",
-                              "Aus welchem Jahr stammt der Malleus Maleficarum?"
-                           ],
-                           "id": "krim-s2-A10b-w1-a1",
-                           "richtig": [
-                              "1486"
-                           ],
-                           "typ": "single"
-                        },
-                        {
                            "aussagen": [
                               {
-                                 "begruendung": "Nein, die Inquisition lehnte ihn ab; er wurde nicht offiziell anerkannt.",
+                                 "begruendung": "Er wurde **nicht** offiziell anerkannt.",
                                  "richtig": false,
-                                 "text": "Der Hexenhammer wurde von der Inquisition offiziell anerkannt."
+                                 "text": "Die Inquisition erkannte den Hexenhammer offiziell an."
                               },
                               {
-                                 "begruendung": "Ja.",
+                                 "begruendung": "So heißt der Hexenhammer auf Latein.",
                                  "richtig": true,
                                  "text": "Der lateinische Titel lautet Malleus Maleficarum."
                               },
                               {
-                                 "begruendung": "Ja.",
+                                 "begruendung": "Er wurde nicht offiziell anerkannt.",
                                  "richtig": true,
-                                 "text": "Der Hexenhammer erschien 1486."
+                                 "text": "Die Inquisition lehnte den Hexenhammer ab."
                               }
                            ],
                            "frage": "Stimmt das über den Hexenhammer?",
@@ -2126,10 +2081,10 @@
                                  "Maleficarum"
                               ],
                               [
-                                 "1486"
+                                 "Inquisition"
                               ]
                            ],
-                           "text": "Der Hexenhammer (Malleus {}) von {} wurde nicht offiziell anerkannt.",
+                           "text": "Der Hexenhammer (Malleus {}) wurde von der {} nicht offiziell anerkannt.",
                            "typ": "lueckentext"
                         },
                         {
@@ -2149,82 +2104,6 @@
                         7
                      ],
                      "titel": "Der Hexenhammer (1486)"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne die Jahreszahlen zu.",
-                           "id": "krim-s2-A10b-w2-a1",
-                           "paare": [
-                              {
-                                 "links": "CCB",
-                                 "rechts": "1507"
-                              },
-                              {
-                                 "links": "CCC",
-                                 "rechts": "1532"
-                              },
-                              {
-                                 "links": "Hexenhammer",
-                                 "rechts": "1486"
-                              },
-                              {
-                                 "links": "Landfrieden",
-                                 "rechts": "1235 und 1495"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "falsch": [
-                              "Benthams Utilitarismus",
-                              "die Aufklärung",
-                              "das Bayerische StGB",
-                              "Rousseaus Gesellschaftsvertrag"
-                           ],
-                           "fragen": [
-                              "Unter welchem Einfluss entstanden die Strafprozessordnungen CCB und CCC?",
-                              "Welches Recht beeinflusste die CCB (1507) und die CCC (1532)?"
-                           ],
-                           "id": "krim-s2-A10b-w2-a2",
-                           "richtig": [
-                              "das kanonische Recht"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s2-A10b-w2-a3",
-                           "luecken": [
-                              [
-                                 "kanonischen"
-                              ],
-                              [
-                                 "1507"
-                              ]
-                           ],
-                           "text": "Unter Einfluss des {} Rechts entstanden die CCB ({}) und die CCC (1532).",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "elemente": [
-                              "erster Landfrieden",
-                              "Hexenhammer",
-                              "zweiter Landfrieden",
-                              "CCB",
-                              "CCC"
-                           ],
-                           "frage": "Bringe in die zeitliche Reihenfolge.",
-                           "id": "krim-s2-A10b-w2-a4",
-                           "typ": "reihenfolge"
-                        }
-                     ],
-                     "id": "krim-s2-A10b-w2",
-                     "merke": "Unter dem **Einfluss des kanonischen Rechts** entstanden wichtige Strafprozessordnungen: die **CCB (1507)** und die **CCC (1532)**.",
-                     "seiten": [
-                        7
-                     ],
-                     "titel": "CCB 1507 und CCC 1532"
                   }
                ]
             },
@@ -2399,23 +2278,6 @@
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "1235",
-                              "1495",
-                              "1651",
-                              "1813"
-                           ],
-                           "fragen": [
-                              "Aus welchem Jahr stammt die Constitutio Criminalis Carolina?",
-                              "Wann wurde die CCC erlassen?"
-                           ],
-                           "id": "krim-s2-B1-w1-a1",
-                           "richtig": [
-                              "1532"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "falsch": [
                               "Geldstrafen",
@@ -3148,29 +3010,6 @@
                               "Hobbes"
                            ],
                            "typ": "single"
-                        },
-                        {
-                           "frage": "Ordne richtig zu.",
-                           "id": "krim-s2-B6-w1-a2",
-                           "paare": [
-                              {
-                                 "links": "Hobbes",
-                                 "rechts": "Leviathan, 1651"
-                              },
-                              {
-                                 "links": "Locke",
-                                 "rechts": "1689"
-                              },
-                              {
-                                 "links": "Rousseau",
-                                 "rechts": "1762"
-                              },
-                              {
-                                 "links": "Beccaria",
-                                 "rechts": "Dei delitti e delle pene, 1764"
-                              }
-                           ],
-                           "typ": "zuordnung"
                         },
                         {
                            "frage": "Fülle die Lücken.",
@@ -4268,7 +4107,7 @@
             },
             {
                "id": "krim-s2-B12b",
-               "titel": "Hegel im Original und Lebensdaten",
+               "titel": "Hegel im Original",
                "wissen": [
                   {
                      "aufgaben": [
@@ -4337,87 +4176,6 @@
                         13
                      ],
                      "titel": "Als Vernünftiges geehrt"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne die Lebensdaten zu.",
-                           "id": "krim-s2-B12b-w2-a1",
-                           "paare": [
-                              {
-                                 "links": "Kant",
-                                 "rechts": "1724–1804"
-                              },
-                              {
-                                 "links": "Hegel",
-                                 "rechts": "1770–1831"
-                              },
-                              {
-                                 "links": "Beccaria",
-                                 "rechts": "1738–1794"
-                              },
-                              {
-                                 "links": "Feuerbach",
-                                 "rechts": "1775–1833"
-                              },
-                              {
-                                 "links": "Bentham",
-                                 "rechts": "1748–1832"
-                              }
-                           ],
-                           "typ": "zuordnung",
-                           "zeigen": 4
-                        },
-                        {
-                           "falsch": [
-                              "1770–1831",
-                              "1738–1794",
-                              "1748–1832",
-                              "1775–1833"
-                           ],
-                           "fragen": [
-                              "Wann lebte Kant?",
-                              "Welche Lebensdaten hat Immanuel Kant?"
-                           ],
-                           "id": "krim-s2-B12b-w2-a2",
-                           "richtig": [
-                              "1724–1804"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s2-B12b-w2-a3",
-                           "luecken": [
-                              [
-                                 "1724"
-                              ],
-                              [
-                                 "1831"
-                              ]
-                           ],
-                           "text": "Kant ({}–1804) und Hegel (1770–{})",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "elemente": [
-                              "Kant",
-                              "Beccaria",
-                              "Bentham",
-                              "Hegel",
-                              "Feuerbach"
-                           ],
-                           "frage": "Ordne nach dem Geburtsjahr.",
-                           "id": "krim-s2-B12b-w2-a4",
-                           "typ": "reihenfolge"
-                        }
-                     ],
-                     "id": "krim-s2-B12b-w2",
-                     "merke": "**Kant** lebte von **1724 bis 1804**, **Hegel** von **1770 bis 1831**.",
-                     "seiten": [
-                        13
-                     ],
-                     "titel": "Lebensdaten Kant und Hegel"
                   }
                ]
             },
@@ -4577,12 +4335,9 @@
                               ],
                               [
                                  "pene"
-                              ],
-                              [
-                                 "1764"
                               ]
                            ],
-                           "text": "Beccarias Hauptwerk heißt „Dei {} e delle {}“ und erschien {}.",
+                           "text": "Beccarias Hauptwerk heißt „Dei {} e delle {}“.",
                            "typ": "lueckentext"
                         },
                         {
@@ -5431,23 +5186,25 @@
                            "id": "krim-s2-C7-w1-a3",
                            "luecken": [
                               [
-                                 "1813"
+                                 "Bayerische"
                               ],
                               [
-                                 "Strafgesetzbuch",
-                                 "StGB"
+                                 "Feuerbach",
+                                 "Paul Johann Anselm von Feuerbach"
                               ]
                            ],
-                           "text": "Das Bayerische StGB von {} ist das erste moderne deutsche {}.",
+                           "text": "Das {} StGB gilt als erstes modernes deutsches Strafgesetzbuch. Sein Verfasser ist {}.",
                            "typ": "lueckentext"
                         },
                         {
                            "akzeptiert": [
-                              "1813"
+                              "Feuerbach",
+                              "Paul Johann Anselm von Feuerbach",
+                              "von Feuerbach"
                            ],
-                           "frage": "In welchem Jahr trat das Bayerische StGB in Kraft?",
-                           "id": "krim-s2-C7-w1-a4",
-                           "musterloesung": "1813.",
+                           "frage": "Wer verfasste das Bayerische Strafgesetzbuch?",
+                           "id": "krim-s2-C7-w1-a5",
+                           "musterloesung": "Paul Johann Anselm von Feuerbach.",
                            "typ": "kurzfrage"
                         }
                      ],
@@ -5818,13 +5575,17 @@
                            "typ": "begriff"
                         },
                         {
-                           "akzeptiert": [
-                              "1975"
+                           "fall": "Ein Kaufhaus hängt gut sichtbar Kameras auf. Ob gerade jemand auf die Bildschirme schaut, weiß keiner der Kunden. Die Diebstähle gehen zurück.",
+                           "frage": "Erkläre die Wirkung mit dem Panopticon.",
+                           "id": "krim-s2-C9-w2-a5",
+                           "kernpunkte": [
+                              "man weiß nie, ob man beobachtet wird",
+                              "Selbstdisziplinierung",
+                              "viel Kontrolle bei geringen Kosten",
+                              "Foucault: Disziplinargesellschaft"
                            ],
-                           "frage": "In welchem Jahr beschreibt Foucault das Panopticon als Paradigma der Disziplinargesellschaft?",
-                           "id": "krim-s2-C9-w2-a4",
-                           "musterloesung": "1975.",
-                           "typ": "kurzfrage"
+                           "musterloesung": "Im Panopticon sieht ein zentraler Wachturm alle Insassen, aber sie wissen nie, ob sie gerade beobachtet werden. Hier ist es genauso: Die Kunden müssen immer mit Beobachtung rechnen und kontrollieren sich deshalb selbst. So entsteht viel Kontrolle bei geringen Kosten. Foucault sieht darin das Muster der modernen Disziplinargesellschaft.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s2-C9-w2",
@@ -5842,23 +5603,6 @@
                "wissen": [
                   {
                      "aufgaben": [
-                        {
-                           "falsch": [
-                              "1764",
-                              "1813",
-                              "1975",
-                              "1876"
-                           ],
-                           "fragen": [
-                              "Wann veröffentlichte Bentham das Panopticon?",
-                              "Aus welchem Jahr stammt „Panopticon, or the Inspection-House“?"
-                           ],
-                           "id": "krim-s2-C9b-w1-a1",
-                           "richtig": [
-                              "1791"
-                           ],
-                           "typ": "single"
-                        },
                         {
                            "falsch": [
                               "Vergeltung",
@@ -5898,6 +5642,33 @@
                            "id": "krim-s2-C9b-w1-a4",
                            "musterloesung": "„or the Inspection-House“.",
                            "typ": "begriff"
+                        },
+                        {
+                           "falsch": [
+                              "Die Insassen werden rund um die Uhr gefoltert.",
+                              "Jeder Insasse hat einen eigenen Wächter.",
+                              "Es erkennt geborene Verbrecher am Körper."
+                           ],
+                           "frage": "Warum ist das Panopticon für Bentham besonders effizient?",
+                           "id": "krim-s2-C9b-w1-a5",
+                           "richtig": [
+                              "Wenig Personal reicht, um alle zu kontrollieren."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Überwachungsdruck",
+                              "Überwachung",
+                              "ständige Überwachung",
+                              "Beobachtung",
+                              "permanente Sichtbarkeit",
+                              "Sichtbarkeit"
+                           ],
+                           "frage": "Wodurch soll das Panopticon das Verhalten der Insassen steuern?",
+                           "id": "krim-s2-C9b-w1-a6",
+                           "musterloesung": "Durch Überwachungsdruck: Sie müssen immer damit rechnen, beobachtet zu werden.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s2-C9b-w1",
@@ -6482,6 +6253,42 @@
                            ],
                            "musterloesung": "Beccaria fordert unter anderem Verhältnismäßigkeit und die Abschaffung der Folter. Feuerbach entwickelt die Theorie des psychologischen Zwangs (nullum crimen, nulla poena sine lege). Bentham steht für Utilitarismus, Strafeffizienz und das Panopticon.",
                            "typ": "offen"
+                        },
+                        {
+                           "frage": "Zu wem passt die Aussage?",
+                           "id": "krim-s2-C13-w1-a5",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "„Für einen kleinen Diebstahl darf es keine Todesstrafe geben.“"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "„Niemand darf gefoltert werden, damit er gesteht.“"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "„Jeder muss vorher im Gesetz nachlesen können, welche Strafe droht.“"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "„Die Drohung mit der Strafe hält den Trieb zur Tat zurück.“"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "„Die Strafe soll den Gewinn aus der Tat gerade so weit übersteigen, dass sie sich nicht lohnt.“"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "„Ein Gesetz ist gut, wenn es den meisten Menschen das größte Glück bringt.“"
+                              }
+                           ],
+                           "kategorien": [
+                              "Beccaria",
+                              "Feuerbach",
+                              "Bentham"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "krim-s2-C13-w1",
@@ -6957,7 +6764,7 @@
                         }
                      ],
                      "id": "krim-s2-D3-w1",
-                     "merke": "Die **italienische Schule** der Positivisten: **Lombroso, Ferri, Garofalo**.",
+                     "merke": "Die **italienische Schule** der Positivisten: **Lombroso, Ferri, Garofalo**. Sie heißt auch **biologisch-anthropologische Schule**. Gemeinsam ist ihnen die Vorstellung vom biologisch bestimmten, „geborenen“ Verbrecher.",
                      "seiten": [
                         25
                      ],
@@ -6967,78 +6774,8 @@
             },
             {
                "id": "krim-s2-D3b",
-               "titel": "Die biologisch-anthropologische Schule",
+               "titel": "Ferris Faktoren",
                "wissen": [
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s2-D3b-w1-a1",
-                           "luecken": [
-                              [
-                                 "biologisch"
-                              ],
-                              [
-                                 "determinierten"
-                              ]
-                           ],
-                           "text": "Die italienische {}-anthropologische Schule vertritt einen biologisch {}, „geborenen“ Verbrecher.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "frage": "Ordne die Lebensdaten zu.",
-                           "id": "krim-s2-D3b-w1-a2",
-                           "paare": [
-                              {
-                                 "links": "Lombroso",
-                                 "rechts": "1835–1909"
-                              },
-                              {
-                                 "links": "Ferri",
-                                 "rechts": "1856–1929"
-                              },
-                              {
-                                 "links": "Garofalo",
-                                 "rechts": "1851–1934"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "falsch": [
-                              "Französische Schule",
-                              "Klassische Schule",
-                              "Kriminalsoziologie",
-                              "britischer Utilitarismus"
-                           ],
-                           "fragen": [
-                              "Wie heißt die Schule von Lombroso, Ferri und Garofalo genauer?",
-                              "Unter welchem Namen fasst man Lombroso, Ferri und Garofalo zusammen?"
-                           ],
-                           "id": "krim-s2-D3b-w1-a3",
-                           "richtig": [
-                              "italienische biologisch-anthropologische Schule"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "elemente": [
-                              "Lombroso",
-                              "Garofalo",
-                              "Ferri"
-                           ],
-                           "frage": "Ordne nach dem Geburtsjahr.",
-                           "id": "krim-s2-D3b-w1-a4",
-                           "typ": "reihenfolge"
-                        }
-                     ],
-                     "id": "krim-s2-D3b-w1",
-                     "merke": "Die **italienische biologisch-anthropologische Schule**: **Lombroso** (1835–1909), **Ferri** (1856–1929), **Garofalo** (1851–1934). Gemeinsam ist ihnen der **biologisch determinierte, „geborene“ Verbrecher**.",
-                     "seiten": [
-                        25
-                     ],
-                     "titel": "Name und Lebensdaten"
-                  },
                   {
                      "aufgaben": [
                         {
@@ -7077,13 +6814,13 @@
                            "id": "krim-s2-D3b-w2-a3",
                            "luecken": [
                               [
-                                 "1881"
+                                 "physischen"
                               ],
                               [
-                                 "physischen"
+                                 "sozialen"
                               ]
                            ],
-                           "text": "Ferri unterschied {} zwischen anthropologischen, {} und sozialen Faktoren der Kriminalität.",
+                           "text": "Ferri unterschied zwischen anthropologischen, {} und {} Faktoren der Kriminalität.",
                            "typ": "lueckentext"
                         },
                         {
@@ -7162,13 +6899,10 @@
                                  "delinquente"
                               ],
                               [
-                                 "1876"
-                              ],
-                              [
                                  "Verbrechers"
                               ]
                            ],
-                           "text": "Lombroso schrieb „L’uomo {}“ ({}) und prägte die Idee des „geborenen {}“.",
+                           "text": "Lombroso schrieb „L’uomo {}“ und prägte die Idee des „geborenen {}“.",
                            "typ": "lueckentext"
                         },
                         {
@@ -8065,6 +7799,19 @@
                            ],
                            "musterloesung": "Die Annahme, biologische Merkmale führten zu Verbrechen, ist unbelegt; für die Behauptung, ein erheblicher Teil der Verbrecher sei geboren, gab es keine Grundlage. Seine Studien waren unsystematisch, die Daten ungeprüft und die Kontrollgruppen schlecht. Charles Goring fand 1913 keinen physischen Verbrechertyp.",
                            "typ": "offen"
+                        },
+                        {
+                           "fall": "Ein Arzt untersucht nur Häftlinge und findet bei vielen Tätowierungen und abstehende Ohren. Er schließt: „Daran erkennt man Verbrecher.“",
+                           "frage": "Welche Fehler macht der Arzt? Beziehe dich auf die Kritik an Lombroso.",
+                           "id": "krim-s2-D9-w2-a5",
+                           "kernpunkte": [
+                              "keine ausreichende Kontrollgruppe",
+                              "unsystematisch",
+                              "Zusammenhang ist keine Ursache",
+                              "Annahme unbelegt"
+                           ],
+                           "musterloesung": "Er hat keine brauchbare Kontrollgruppe. Er weiß nicht, wie häufig diese Merkmale bei Menschen außerhalb des Gefängnisses sind. Seine Beobachtung ist unsystematisch. Auch ein Zusammenhang würde nicht beweisen, dass die Merkmale Verbrechen verursachen. Die Annahme „biologische Merkmale führen zu Verbrechen“ ist unbelegt.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s2-D9-w2",
@@ -8174,13 +7921,13 @@
                            "id": "krim-s2-D9b-w2-a2",
                            "luecken": [
                               [
-                                 "criminal"
+                                 "physical"
                               ],
                               [
-                                 "1913"
+                                 "type"
                               ]
                            ],
-                           "text": "„… there is no such thing as a physical {} type.“ (Goring, {})",
+                           "text": "„… there is no such thing as a {} criminal {}.“",
                            "typ": "lueckentext"
                         },
                         {
@@ -8269,10 +8016,11 @@
                                  "Goring"
                               ],
                               [
-                                 "1913"
+                                 "physischen",
+                                 "körperlichen"
                               ]
                            ],
-                           "text": "Charles {} fand {} keinen physischen Verbrechertyp.",
+                           "text": "Charles {} fand keinen {} Verbrechertyp.",
                            "typ": "lueckentext"
                         },
                         {
@@ -8816,98 +8564,115 @@
                               "„Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte"
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Konzentrationslager",
+                              "Vernichtungslager",
+                              "Konzentrations- und Vernichtungslager",
+                              "KZ",
+                              "in Lager",
+                              "Lager"
+                           ],
+                           "frage": "Wohin kamen Menschen, die im Nationalsozialismus als „Asoziale“ oder „Berufsverbrecher“ verfolgt wurden?",
+                           "id": "krim-s2-D13-w2-a6",
+                           "musterloesung": "In Konzentrations- und Vernichtungslager.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s2-D13-w2",
-                     "merke": "Im Nationalsozialismus galt Kriminalität als **„Erreger“**. Es folgten sog. **„Euthanasie“ und Vernichtung**. **Zehntausende** „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden **interniert**.",
+                     "merke": "Im Nationalsozialismus galt Kriminalität als **„Erreger“**, den man ausrotten müsse. Es folgten sog. **„Euthanasie“ und Vernichtung**. „Asoziale“, „Berufsverbrecher“ und Sicherungsverwahrte wurden zu Zehntausenden **interniert**, verfolgt und in **Konzentrations- und Vernichtungslagern ermordet**.",
                      "seiten": [
                         34
                      ],
                      "titel": "Kriminalität als „Erreger“"
-                  }
-               ]
-            },
-            {
-               "id": "krim-s2-D13b",
-               "titel": "Himmlers Schätzung und die Lager",
-               "wissen": [
+                  },
                   {
                      "aufgaben": [
                         {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
                            "falsch": [
-                              "Lombroso",
-                              "Sheldon",
-                              "Goring",
-                              "Garofalo"
+                              "Kriminalität entsteht durch das soziale Milieu.",
+                              "Der Mensch entscheidet frei und rational."
                            ],
-                           "fragen": [
-                              "Wer schätzte 1943 die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten?",
-                              "Von wem stammt die Schätzung der Internierten von 1943?"
-                           ],
-                           "id": "krim-s2-D13b-w1-a1",
+                           "frage": "Welche Gedanken verbinden Lombrosos Lehre mit der NS-Rassenhygiene?",
+                           "id": "krim-s2-D13-w3-a1",
                            "richtig": [
-                              "Himmler"
+                              "Kriminalität gilt als angeboren.",
+                              "Verbrecher seien am Körper erkennbar.",
+                              "Die Gefährlichkeit des Menschen zählt, nicht seine Schuld."
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "frage": "Welche Folge zog der Nationalsozialismus aus welchem Gedanken?",
+                           "id": "krim-s2-D13-w3-a2",
+                           "paare": [
+                              {
+                                 "links": "Verbrecher seien bestimmten Gruppen zuzuordnen",
+                                 "rechts": "Zuordnung von Delikten zu „Erbstämmen“"
+                              },
+                              {
+                                 "links": "Kriminalität sei erblich",
+                                 "rechts": "Eugenik-Programm"
+                              },
+                              {
+                                 "links": "Verbrecher seien unschädlich zu machen",
+                                 "rechts": "Internierung und Vernichtung"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s2-D13-w3-a3",
+                           "luecken": [
+                              [
+                                 "Determinismus"
+                              ],
+                              [
+                                 "angeboren",
+                                 "vererbbar",
+                                 "erblich"
+                              ]
+                           ],
+                           "text": "Lombroso und die NS-Rassenhygiene verbindet der biologische {}: Kriminalität gilt als {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "falsch": [
+                              "Er lehnte sie als unwissenschaftlich ab.",
+                              "Er ersetzte sie durch Prävention im Milieu.",
+                              "Er beschränkte sie auf verhältnismäßige Strafen."
+                           ],
+                           "frage": "Wie ging der Nationalsozialismus mit Lombrosos Idee der Absonderung und Unschädlichmachung um?",
+                           "id": "krim-s2-D13-w3-a4",
+                           "richtig": [
+                              "Er radikalisierte sie bis zur Vernichtung."
                            ],
                            "typ": "single"
                         },
                         {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s2-D13b-w1-a2",
-                           "luecken": [
-                              [
-                                 "Himmler"
-                              ],
-                              [
-                                 "Vernichtungslagern",
-                                 "Vernichtungslager"
-                              ]
+                           "frage": "Welche Bezüge bestehen zwischen Lombrosos Positivistischer Schule und der NS-Rassenhygiene?",
+                           "id": "krim-s2-D13-w3-a5",
+                           "kernpunkte": [
+                              "biologischer Determinismus: Kriminalität angeboren",
+                              "am Körper erkennbar, Gruppen zugeordnet („Erbstämme“)",
+                              "Kriminalität als „Erreger“",
+                              "Absonderung und Unschädlichmachung radikalisiert bis zur Vernichtung"
                            ],
-                           "text": "{} schätzte 1943 die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten auf Zehntausende. Sie wurden in Konzentrations- und {} verfolgt und ermordet.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "aussagen": [
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Die Internierten wurden in Konzentrations- und Vernichtungslagern verfolgt und ermordet."
-                              },
-                              {
-                                 "begruendung": "Nein, sie stammt von Himmler (1943).",
-                                 "richtig": false,
-                                 "text": "Die Schätzung der Internierten stammt von Lombroso."
-                              },
-                              {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Kriminalität galt im Nationalsozialismus als „Erreger“."
-                              }
-                           ],
-                           "frage": "Stimmt das?",
-                           "id": "krim-s2-D13b-w1-a3",
-                           "typ": "richtigfalsch"
-                        },
-                        {
-                           "akzeptiert": [
-                              "in Konzentrationslagern",
-                              "Konzentrationslager",
-                              "KZ",
-                              "Vernichtungslager",
-                              "in Vernichtungslagern",
-                              "in Konzentrations- und Vernichtungslagern"
-                           ],
-                           "frage": "Wo wurden die als „Asoziale“ und Berufsverbrecher Verfolgten ermordet?",
-                           "id": "krim-s2-D13b-w1-a4",
-                           "musterloesung": "In Konzentrations- und Vernichtungslagern.",
-                           "typ": "kurzfrage"
+                           "musterloesung": "Gemeinsam ist der biologische Determinismus: Kriminalität gilt als angeboren, am Körper erkennbar und bestimmten Gruppen zuzuordnen. Im Nationalsozialismus wurden Delikte rassistisch angeblichen „Erbstämmen“ zugeordnet, und Kriminalität galt als „Erreger“. Lombrosos Idee der Absonderung und Unschädlichmachung wurde bis zu Internierung und Vernichtung radikalisiert.",
+                           "typ": "offen"
                         }
                      ],
-                     "id": "krim-s2-D13b-w1",
-                     "merke": "**Himmler** schätzte **1943** die Zahl der internierten „Asozialen“, Berufsverbrecher und Sicherungsverwahrten auf **Zehntausende**. Es folgten **Verfolgung und Ermordung in Konzentrations- und Vernichtungslagern**.",
+                     "id": "krim-s2-D13-w3",
+                     "merke": "Lombroso und die NS-Rassenhygiene verbindet der **biologische Determinismus**: Kriminalität gilt als **angeboren**, am **Körper erkennbar** und bestimmten **Gruppen** zuzuordnen. Lombrosos Idee der **Absonderung und Unschädlichmachung** wurde im Nationalsozialismus **radikalisiert**: Sterilisation, Internierung, Vernichtung.",
+                     "quelleNr": 2,
                      "seiten": [
-                        34
+                        7
                      ],
-                     "titel": "Himmlers Schätzung"
+                     "titel": "Von Lombroso zur Rassenhygiene"
                   }
                ]
             },
@@ -9028,10 +8793,6 @@
                               {
                                  "links": "endomorph",
                                  "rechts": "rund"
-                              },
-                              {
-                                 "links": "Sheldon",
-                                 "rechts": "1949"
                               }
                            ],
                            "typ": "zuordnung"
@@ -9149,6 +8910,18 @@
                            "id": "krim-s2-D15-w2-a5",
                            "musterloesung": "Soziale und psychologische Faktoren.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "fall": "Ein Forscher untersucht Jugendliche in einem Heim. Viele sind muskulös, viele haben schon gestohlen. Er schließt: „Muskeln machen kriminell.“ Dass die Jugendlichen arm sind und früh körperlich arbeiten mussten, erwähnt er nicht.",
+                           "frage": "Welche Kritik an Sheldon passt auch hier?",
+                           "id": "krim-s2-D15-w2-a6",
+                           "kernpunkte": [
+                              "Kausalitätsproblem: Zusammenhang ist keine Ursache",
+                              "soziale Faktoren missachtet (Armut, Arbeit)",
+                              "methodische Schwäche: kein Vergleich"
+                           ],
+                           "musterloesung": "Das ist ein Kausalitätsproblem: Dass zwei Dinge zusammen auftreten, heißt nicht, dass das eine das andere verursacht. Hinter beidem kann etwas Drittes stehen, hier Armut und frühe körperliche Arbeit. Der Forscher missachtet soziale Faktoren. Außerdem fehlt ein Vergleich mit Jugendlichen außerhalb des Heims.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s2-D15-w2",
@@ -9188,13 +8961,16 @@
                            "id": "krim-s2-D15b-w1-a2",
                            "luecken": [
                               [
-                                 "1949"
+                                 "Körpertypen",
+                                 "Körpertyp",
+                                 "Körperbau",
+                                 "Somatotypen"
                               ],
                               [
                                  "Jugendlichen"
                               ]
                            ],
-                           "text": "Sheldon et al. ({}) untersuchten den Zusammenhang von Körpertypen und Delinquenz bei {}.",
+                           "text": "Sheldon untersuchte den Zusammenhang von {} und Delinquenz bei {}.",
                            "typ": "lueckentext"
                         },
                         {
@@ -9352,7 +9128,6 @@
                   "krim-s2-D11",
                   "krim-s2-D12",
                   "krim-s2-D13",
-                  "krim-s2-D13b",
                   "krim-s2-D14",
                   "krim-s2-D15",
                   "krim-s2-D15b"
@@ -9614,38 +9389,19 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s2-E2-w2-a2",
-                           "luecken": [
-                              [
-                                 "20"
-                              ],
-                              [
-                                 "25"
-                              ]
-                           ],
-                           "text": "Kriminalität erreicht ihren Höhepunkt zwischen {} und {} Jahren.",
-                           "typ": "lueckentext"
-                        },
-                        {
                            "aussagen": [
                               {
-                                 "begruendung": "Genau das stellte Quetelet fest.",
+                                 "begruendung": "Höhepunkt zwischen **20 und 25 Jahren**.",
                                  "richtig": true,
-                                 "text": "Kriminalität erreicht ihren Höhepunkt zwischen 20 und 25 Jahren."
+                                 "text": "Kriminalität ist bei jungen Erwachsenen am höchsten."
                               },
                               {
-                                 "begruendung": "Weil die Raten konstant sind, ist sie gerade keine individuelle Entscheidung.",
+                                 "begruendung": "Die **Raten sind konstant**, also keine individuelle Entscheidung.",
                                  "richtig": false,
-                                 "text": "Quetelet hielt Kriminalität für eine individuelle Entscheidung."
+                                 "text": "Quetelet hielt Kriminalität für eine rein individuelle Entscheidung."
                               },
                               {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Quetelet lebte von 1796 bis 1874."
-                              },
-                              {
-                                 "begruendung": "Das ist Gabriel Tarde.",
+                                 "begruendung": "Das ist **Tarde**.",
                                  "richtig": false,
                                  "text": "Quetelet ist der Begründer der Gesetze der Nachahmung."
                               }
@@ -9665,6 +9421,21 @@
                            ],
                            "musterloesung": "Adolphe Quetelet (1796–1874) prägte den „homme moyen“, den Durchschnittsmenschen. Er stellte fest, dass Kriminalitätsraten konstant sind, Kriminalität also keine individuelle Entscheidung ist. Ihren Höhepunkt erreicht sie zwischen 20 und 25 Jahren.",
                            "typ": "offen"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "Verbrecher sind am Schädel erkennbar.",
+                              "Kriminalität wird durch Nachahmung gelernt."
+                           ],
+                           "frage": "Was stellte Quetelet fest?",
+                           "id": "krim-s2-E2-w2-a5",
+                           "richtig": [
+                              "Kriminalitätsraten bleiben in einer Gesellschaft konstant.",
+                              "Der Höhepunkt der Kriminalität liegt im jungen Erwachsenenalter."
+                           ],
+                           "typ": "multi"
                         }
                      ],
                      "id": "krim-s2-E2-w2",
@@ -9813,6 +9584,17 @@
                            "id": "krim-s2-E4-w1-a4",
                            "musterloesung": "Gesetze der Nachahmung.",
                            "typ": "begriff"
+                        },
+                        {
+                           "fall": "Milan (14) kommt in eine neue Clique. Dort ist es normal, Fahrräder zu knacken. Die Älteren zeigen ihm, wie es geht, und bald macht er mit.",
+                           "frage": "Wie würde Tarde Milans Verhalten erklären, wie Lombroso?",
+                           "id": "krim-s2-E4-w1-a5",
+                           "kernpunkte": [
+                              "Tarde: Nachahmung, gelernt",
+                              "Lombroso: geborener Verbrecher, biologisch bestimmt"
+                           ],
+                           "musterloesung": "Tarde: Milan ahmt die Älteren nach. Kriminelles Verhalten wird gelernt (Gesetze der Nachahmung). Lombroso: Milan wäre ein „geborener Verbrecher“, biologisch zur Kriminalität bestimmt. Dafür gibt es keinen Beleg.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s2-E4-w1",
@@ -10045,7 +9827,7 @@
             },
             {
                "id": "krim-s2-E5b",
-               "titel": "Berufe und Verflechtungen",
+               "titel": "Lacassagne und Lombroso verflochten",
                "wissen": [
                   {
                      "aufgaben": [
@@ -10071,31 +9853,32 @@
                            "id": "krim-s2-E5b-w1-a2",
                            "luecken": [
                               [
-                                 "1886"
+                                 "Lacassagne",
+                                 "Alexandre Lacassagne"
                               ],
                               [
                                  "Mitarbeiter"
                               ]
                            ],
-                           "text": "Lacassagne gründete {} die Archives de l’Anthropologie Criminelle; Lombroso war dort {}.",
+                           "text": "{} gründete die Archives de l’Anthropologie Criminelle; sein Konkurrent Lombroso war dort {}.",
                            "typ": "lueckentext"
                         },
                         {
                            "aussagen": [
                               {
-                                 "begruendung": "Sie waren wissenschaftliche Konkurrenten, aber institutionell verflochten: Lombroso arbeitete an Lacassagnes Archives mit.",
+                                 "begruendung": "Sie waren **Konkurrenten**, aber **institutionell verflochten**.",
                                  "richtig": false,
                                  "text": "Lacassagne und Lombroso hatten nichts miteinander zu tun."
                               },
                               {
-                                 "begruendung": "Ja.",
+                                 "begruendung": "Obwohl sie von seinem Konkurrenten **Lacassagne** stammen.",
                                  "richtig": true,
                                  "text": "Lombroso war Mitarbeiter der Archives de l’Anthropologie Criminelle."
                               },
                               {
-                                 "begruendung": "Ja.",
-                                 "richtig": true,
-                                 "text": "Die Archives wurden 1886 gegründet."
+                                 "begruendung": "Lacassagne betonte das **soziale Milieu**, Lombroso die **Biologie**.",
+                                 "richtig": false,
+                                 "text": "Lacassagne und Lombroso erklärten Verbrechen auf dieselbe Weise."
                               }
                            ],
                            "frage": "Stimmt das?",
@@ -10122,81 +9905,6 @@
                         38
                      ],
                      "titel": "Archives de l’Anthropologie Criminelle"
-                  },
-                  {
-                     "aufgaben": [
-                        {
-                           "frage": "Ordne die Berufe zu.",
-                           "id": "krim-s2-E5b-w2-a1",
-                           "paare": [
-                              {
-                                 "links": "Quetelet",
-                                 "rechts": "Mathematiker, Sozialstatistiker"
-                              },
-                              {
-                                 "links": "Comte",
-                                 "rechts": "Mitbegründer der Soziologie"
-                              },
-                              {
-                                 "links": "Tarde",
-                                 "rechts": "Soziologe, Kriminologe"
-                              },
-                              {
-                                 "links": "Lacassagne",
-                                 "rechts": "Professor für Gerichtsmedizin"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
-                           "falsch": [
-                              "Adolphe Quetelet",
-                              "Gabriel Tarde",
-                              "Auguste Comte",
-                              "Émile Durkheim"
-                           ],
-                           "fragen": [
-                              "Welcher Vertreter der Französischen Schule war Professor für Gerichtsmedizin?",
-                              "Wer lehrte als Professor Gerichtsmedizin?"
-                           ],
-                           "id": "krim-s2-E5b-w2-a2",
-                           "richtig": [
-                              "Alexandre Lacassagne"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Fülle die Lücken.",
-                           "id": "krim-s2-E5b-w2-a3",
-                           "luecken": [
-                              [
-                                 "Mathematiker"
-                              ],
-                              [
-                                 "Gerichtsmedizin"
-                              ]
-                           ],
-                           "text": "Quetelet war {} und Sozialstatistiker; Lacassagne war Professor für {}.",
-                           "typ": "lueckentext"
-                        },
-                        {
-                           "akzeptiert": [
-                              "Mathematiker",
-                              "Sozialstatistiker",
-                              "Statistiker"
-                           ],
-                           "frage": "Welchen Beruf hatte Quetelet?",
-                           "id": "krim-s2-E5b-w2-a4",
-                           "musterloesung": "Mathematiker und Sozialstatistiker.",
-                           "typ": "kurzfrage"
-                        }
-                     ],
-                     "id": "krim-s2-E5b-w2",
-                     "merke": "**Quetelet:** Mathematiker und Sozialstatistiker. **Comte:** Mitbegründer der Soziologie. **Tarde:** Soziologe und Kriminologe. **Lacassagne:** Professor für Gerichtsmedizin.",
-                     "seiten": [
-                        37
-                     ],
-                     "titel": "Berufe der Vertreter"
                   }
                ]
             },
@@ -10311,37 +10019,15 @@
                            "id": "krim-s2-E6-w2-a2",
                            "luecken": [
                               [
-                                 "Statistik"
+                                 "Statistik",
+                                 "statistische Methoden"
                               ],
                               [
-                                 "1897"
+                                 "Selbstmord"
                               ]
                            ],
-                           "text": "Durkheim wendete {} auf soziale Phänomene an: „Der Selbstmord“ ({}).",
+                           "text": "Durkheim wendete {} auf soziale Phänomene an. Seine bekannte Studie heißt „Der {}“.",
                            "typ": "lueckentext"
-                        },
-                        {
-                           "frage": "Ordne Werk und Jahr zu.",
-                           "id": "krim-s2-E6-w2-a3",
-                           "paare": [
-                              {
-                                 "links": "Durkheim: „Der Selbstmord“",
-                                 "rechts": "1897"
-                              },
-                              {
-                                 "links": "Lombroso: „L’uomo delinquente“",
-                                 "rechts": "1876"
-                              },
-                              {
-                                 "links": "Goring: kein physischer Verbrechertyp",
-                                 "rechts": "1913"
-                              },
-                              {
-                                 "links": "Sheldon: Somatotypen",
-                                 "rechts": "1949"
-                              }
-                           ],
-                           "typ": "zuordnung"
                         },
                         {
                            "akzeptiert": [
@@ -10437,6 +10123,18 @@
                            "id": "krim-s2-E7-w1-a4",
                            "musterloesung": "Nein, es ist universal, normal und sogar notwendig.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "fall": "Eine Politikerin verspricht: „In zehn Jahren gibt es in unserem Land gar kein Verbrechen mehr. Denn Verbrechen ist eine Krankheit der Gesellschaft.“",
+                           "frage": "Was würde Durkheim antworten?",
+                           "id": "krim-s2-E7-w1-a5",
+                           "kernpunkte": [
+                              "universal, in jeder Gesellschaft",
+                              "normal, nicht pathologisch",
+                              "unvermeidbar und notwendig für die soziale Ordnung"
+                           ],
+                           "musterloesung": "Durkheim würde widersprechen. Verbrechen kommt in jeder Gesellschaft vor, es ist universal. Deshalb ist es normal und nicht krankhaft (pathologisch). Es ist unvermeidbar und sogar notwendig für die soziale Ordnung, weil die Reaktion darauf die gemeinsamen Normen stärkt.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s2-E7-w1",
@@ -10507,6 +10205,29 @@
                            ],
                            "musterloesung": "Für Durkheim ist Verbrechen universal, normal und nicht pathologisch. Es ist notwendig, weil es kollektive Normen stärkt und Indikator und Motor sozialen Wandels ist.",
                            "typ": "offen"
+                        },
+                        {
+                           "fall": "Nach einem Überfall auf eine alte Frau kommen Hunderte zu einer Kundgebung. Auf den Schildern steht: „So etwas dulden wir hier nicht.“",
+                           "frage": "Welche Funktion von Kriminalität nach Durkheim zeigt sich hier?",
+                           "id": "krim-s2-E8-w1-a5",
+                           "kernpunkte": [
+                              "bestätigt und stärkt kollektive Normen",
+                              "Reaktion zeigt, welche Regeln gelten",
+                              "symbolischer Akt"
+                           ],
+                           "musterloesung": "Die Reaktion auf das Verbrechen bestätigt und stärkt die gemeinsamen (kollektiven) Normen. Die Menschen machen sich sichtbar klar, welche Regeln gelten. Das ist ein symbolischer Akt der Selbstbestätigung.",
+                           "typ": "fall"
+                        },
+                        {
+                           "fall": "In einem Land sind homosexuelle Beziehungen verboten. Immer mehr Menschen halten sich nicht daran und leben offen zusammen. Schließlich wird das Verbot abgeschafft.",
+                           "frage": "Welche Funktion von Normverstößen nach Durkheim zeigt sich hier?",
+                           "id": "krim-s2-E8-w1-a6",
+                           "kernpunkte": [
+                              "Indikator sozialen Wandels: zeigt veränderte Werte",
+                              "Motor sozialen Wandels: Norm wird geändert"
+                           ],
+                           "musterloesung": "Normverstöße sind Indikator und Motor sozialen Wandels. Die vielen Verstöße zeigen an, dass sich die Werte der Gesellschaft ändern (Indikator). Sie tragen auch dazu bei, dass die Norm geändert wird (Motor).",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s2-E8-w1",
@@ -10686,6 +10407,19 @@
                            ],
                            "text": "Anomie erklärt erhöhte Kriminalität in Zeiten raschen sozialen Wandels und moralischer {}; daraus entsteht später die {} (Merton).",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Ein Staat bricht zusammen. Fabriken schließen, viele ziehen weg, die alten Regeln gelten nicht mehr und neue gibt es noch nicht. Die Kriminalität steigt stark.",
+                           "frage": "Erkläre den Anstieg mit Durkheim.",
+                           "id": "krim-s2-E9-w1-a7",
+                           "kernpunkte": [
+                              "Anomie = Regellosigkeit",
+                              "rascher sozialer Wandel",
+                              "Normen verlieren ihre Kraft, moralische Desorientierung",
+                              "Ursache in der Gesellschaft"
+                           ],
+                           "musterloesung": "Durkheim nennt diesen Zustand Anomie, also Regellosigkeit. In Zeiten raschen sozialen Wandels verlieren die Normen ihre Kraft, und die Menschen sind moralisch desorientiert. Das erklärt die erhöhte Kriminalität. Die Ursache liegt in der Gesellschaft, nicht in einzelnen Tätern.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s2-E9-w1",
@@ -10866,7 +10600,6 @@
                            "id": "krim-s2-E11-w1-a3",
                            "kopf": [
                               "Vertreter",
-                              "Lebensdaten",
                               "Kernidee"
                            ],
                            "typ": "tabelle",
@@ -10876,15 +10609,10 @@
                                  "Quetelet",
                                  {
                                     "akzeptiert": [
-                                       "1796–1874",
-                                       "1796-1874"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
                                        "homme moyen",
                                        "konstante Kriminalitätsraten",
-                                       "Durchschnittsmensch"
+                                       "Durchschnittsmensch",
+                                       "konstante Raten"
                                     ]
                                  }
                               ],
@@ -10892,14 +10620,9 @@
                                  "Comte",
                                  {
                                     "akzeptiert": [
-                                       "1798–1857",
-                                       "1798-1857"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
-                                       "Mitbegründer der Soziologie",
+                                       "Gesellschaft folgt Gesetzen wie die Natur",
                                        "Gesellschaft folgt Gesetzen",
+                                       "Mitbegründer der Soziologie",
                                        "Soziologie"
                                     ]
                                  }
@@ -10908,14 +10631,9 @@
                                  "Tarde",
                                  {
                                     "akzeptiert": [
-                                       "1843–1904",
-                                       "1843-1904"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
                                        "Gesetze der Nachahmung",
-                                       "Nachahmung"
+                                       "Nachahmung",
+                                       "Lernen"
                                     ]
                                  }
                               ],
@@ -10923,14 +10641,9 @@
                                  "Lacassagne",
                                  {
                                     "akzeptiert": [
-                                       "1843–1924",
-                                       "1843-1924"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
                                        "soziales Milieu als Nährboden",
                                        "Milieu",
+                                       "soziales Milieu",
                                        "Nährboden"
                                     ]
                                  }
@@ -10939,15 +10652,11 @@
                                  "Durkheim",
                                  {
                                     "akzeptiert": [
-                                       "1858–1917",
-                                       "1858-1917"
-                                    ]
-                                 },
-                                 {
-                                    "akzeptiert": [
-                                       "makrosoziologische Perspektive",
+                                       "Verbrechen ist normal",
                                        "Anomie",
-                                       "Verbrechen ist normal"
+                                       "normal",
+                                       "Verbrechen ist normal und notwendig",
+                                       "Verbrechen ist funktional"
                                     ]
                                  }
                               ]
@@ -11508,11 +11217,11 @@
                         },
                         {
                            "elemente": [
-                              "Beccaria, „Dei delitti e delle pene“ 1764",
-                              "Lombroso, „L’uomo delinquente“ 1876",
-                              "Durkheim, „Der Selbstmord“ 1897",
-                              "Goring 1913",
-                              "Sheldon 1949"
+                              "Seneca",
+                              "die Carolina",
+                              "Beccaria",
+                              "Lombroso",
+                              "Sheldon"
                            ],
                            "frage": "Bringe in die zeitliche Reihenfolge.",
                            "id": "krim-s2-F5-w2-a3",
@@ -11803,6 +11512,187 @@
                         32
                      ],
                      "titel": "Zwei Menschenbilder"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Klassische oder Positivistische Schule?",
+                           "id": "krim-s2-F6-w2-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "leitet aus einem Menschenbild her, wie man strafen soll"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "untersucht die Ursachen von Verbrechen kaum"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "will alle durch die Strafdrohung abschrecken"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "vermisst Körper von Straftätern"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "sucht empirisch nach Ursachen im Täter"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "will den einzelnen Täter behandeln oder wegsperren"
+                              }
+                           ],
+                           "kategorien": [
+                              "Klassische Schule",
+                              "Positivistische Schule"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "Die Klassische Schule misst Körper, die Positivistische liest Gesetze.",
+                              "Beide arbeiten rein philosophisch.",
+                              "Beide arbeiten mit Kriminalstatistiken."
+                           ],
+                           "frage": "Was unterscheidet die Methode der Klassischen von der Positivistischen Schule?",
+                           "id": "krim-s2-F6-w2-a2",
+                           "richtig": [
+                              "Die Klassische Schule leitet philosophisch her, die Positivistische beobachtet und misst."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s2-F6-w2-a3",
+                           "luecken": [
+                              [
+                                 "philosophisch",
+                                 "nicht empirisch"
+                              ],
+                              [
+                                 "empirisch"
+                              ]
+                           ],
+                           "text": "Die Klassische Schule arbeitet {}, die Positivistische Schule {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Nenne drei Unterschiede zwischen der Klassischen und der Positivistischen Schule.",
+                           "id": "krim-s2-F6-w2-a4",
+                           "kernpunkte": [
+                              "Tat – Täter",
+                              "freier Wille – Determinismus",
+                              "Schuld/Tatschwere – Gefährlichkeit",
+                              "verhältnismäßige Strafe – Behandlung/Unschädlichmachung",
+                              "philosophisch – empirisch"
+                           ],
+                           "musterloesung": "1. Fokus: Die Klassische Schule schaut auf die Tat, die Positivistische auf den Täter. 2. Menschenbild: freier, rationaler Mensch (homo penalis) gegenüber einem biologisch bestimmten Menschen (homo criminalis). 3. Maßstab und Reaktion: verhältnismäßige Strafe nach Schuld und Tatschwere gegenüber Behandlung oder Unschädlichmachung nach Gefährlichkeit. Dazu kommt die Methode: philosophisch gegenüber empirisch.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s2-F6-w2",
+                     "merke": "Die **Klassische Schule** arbeitet **philosophisch**: Sie leitet ihre Forderungen aus einem Menschenbild ab und forscht **nicht empirisch**. Die **Positivistische Schule** arbeitet **empirisch**, also mit Beobachtung und Messung, allerdings mit großen methodischen Mängeln. Auch die Ziele sind verschieden: **Abschreckung aller** (Generalprävention) gegenüber **Behandlung oder Unschädlichmachung des Einzelnen**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        4,
+                        7
+                     ],
+                     "titel": "Hergeleitet oder beobachtet?"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s2-F6b",
+               "titel": "Ein Fall, drei Schulen",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Ein Jugendlicher hat eingebrochen. Welche Schule spricht?",
+                           "id": "krim-s2-F6b-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "„Er hat abgewogen, und der Gewinn war ihm das Risiko wert.“"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "„Die Strafe muss zur Schwere des Einbruchs passen.“"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "„Das steckt in ihm, er konnte gar nicht anders.“"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "„Entscheidend ist, wie gefährlich er ist.“"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "„Schaut euch an, in welchem Viertel er aufgewachsen ist.“"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "„Wir brauchen bessere Wohnungen und Schulen.“"
+                              }
+                           ],
+                           "kategorien": [
+                              "Klassische Schule",
+                              "Positivistische Schule",
+                              "Französische Schule"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "zur Klassischen Schule",
+                              "zur Positivistischen Schule",
+                              "zur absoluten Straftheorie von Kant"
+                           ],
+                           "frage": "„Wer weniger Einbrüche will, muss die Armut im Viertel bekämpfen.“ Zu welcher Schule passt der Satz?",
+                           "id": "krim-s2-F6b-w1-a2",
+                           "richtig": [
+                              "zur Französischen Schule"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "freier Wille",
+                              "Tatschwere als Maßstab"
+                           ],
+                           "frage": "Ein Gutachter sagt: „Dieser Mann ist von Natur aus gefährlich, er muss weggesperrt werden.“ Welche Annahmen der Positivistischen Schule stecken darin?",
+                           "id": "krim-s2-F6b-w1-a3",
+                           "richtig": [
+                              "Determinismus",
+                              "Gefährlichkeit als Maßstab",
+                              "Blick auf den Täter"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "fall": "Lea (19) stiehlt in einem Laden ein Handy. Sie hat keine Arbeit und lebt in einem armen Viertel. Vorher hat sie sich überlegt, dass man sie kaum erwischen wird.",
+                           "frage": "Wie erklären die drei Schulen den Diebstahl, und wie würden sie reagieren?",
+                           "id": "krim-s2-F6b-w1-a4",
+                           "kernpunkte": [
+                              "klassisch: rationale Entscheidung, verhältnismäßige Strafe",
+                              "positivistisch: Ursache im Täter, Behandlung/Unschädlichmachung",
+                              "französisch: Milieu und soziale Lage, gesellschaftliche Prävention"
+                           ],
+                           "musterloesung": "Klassische Schule: Lea hat frei und rational abgewogen. Darauf soll eine gesetzlich festgelegte, verhältnismäßige Strafe folgen, die abschreckt. Positivistische Schule: Die Ursache liegt in Leas Anlagen. Sie soll je nach Gefährlichkeit behandelt werden, bis hin zur Unschädlichmachung. Französische Schule: Armut, Arbeitslosigkeit und das Milieu sind die Ursache. Helfen soll Prävention durch gesellschaftliche Veränderungen.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s2-F6b-w1",
+                     "merke": "Denselben Fall erklären die Schulen verschieden. **Klassisch:** Die Tat war eine **freie, rationale Entscheidung**; die Antwort ist eine **verhältnismäßige Strafe**. **Positivistisch:** Die Ursache liegt **im Täter**; die Antwort ist **Behandlung** oder Unschädlichmachung. **Französisch:** Die Ursache liegt in **Milieu und Gesellschaft**; die Antwort ist **Prävention durch gesellschaftliche Veränderungen**.",
+                     "seiten": [
+                        40
+                     ],
+                     "titel": "Denselben Fall verschieden erklären"
                   }
                ]
             },
@@ -11924,6 +11814,274 @@
                         13
                      ],
                      "titel": "Vergeltung, Zweck, Abschreckung"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s2-F7b",
+               "titel": "Die Klassische Schule heute",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Sicherungsverwahrung wegen Gefährlichkeit",
+                              "Neurobiologie der Kriminalität"
+                           ],
+                           "frage": "Wo wirkt die Klassische Schule heute weiter?",
+                           "id": "krim-s2-F7b-w1-a1",
+                           "richtig": [
+                              "Unschuldsvermutung",
+                              "keine Strafe ohne Gesetz",
+                              "Verhältnismäßigkeit der Strafe",
+                              "Rational-Choice-Theorie"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "falsch": [
+                              "das größte Glück der größten Zahl (Bentham)",
+                              "der geborene Verbrecher (Lombroso)",
+                              "die volonté générale (Rousseau)"
+                           ],
+                           "frage": "Ein Angeklagter wird freigesprochen, weil sein Verhalten zur Tatzeit noch nicht verboten war. Welcher Gedanke der Klassischen Schule steckt dahinter?",
+                           "id": "krim-s2-F7b-w1-a2",
+                           "richtig": [
+                              "nullum crimen, nulla poena sine lege (Feuerbach)"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s2-F7b-w1-a3",
+                           "luecken": [
+                              [
+                                 "Gesetz"
+                              ],
+                              [
+                                 "Unschuldsvermutung"
+                              ]
+                           ],
+                           "text": "„Keine Strafe ohne {}“ und die {} zugunsten des Angeklagten gehen auf Gedanken der Klassischen Schule zurück.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Ein Minister schlägt vor: „Wir erhöhen die Strafe für Wohnungseinbruch. Dann überlegen sich alle zweimal, ob es sich lohnt.“",
+                           "frage": "Welche Gedanken der Klassischen Schule stecken in dem Vorschlag?",
+                           "id": "krim-s2-F7b-w1-a4",
+                           "kernpunkte": [
+                              "rationaler Mensch, Kosten-Nutzen-Abwägung",
+                              "Abschreckung aller, negative Generalprävention",
+                              "Rational Choice",
+                              "Grenze: Verhältnismäßigkeit"
+                           ],
+                           "musterloesung": "Der Minister sieht Menschen als rationale Wesen, die Kosten und Nutzen abwägen (homo penalis). Die höhere Strafdrohung soll alle abschrecken, das ist negative Generalprävention. Dieses Denken lebt heute in der Rational-Choice-Theorie weiter. Die Strafe muss aber verhältnismäßig bleiben.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s2-F7b-w1",
+                     "merke": "Einflüsse der **Klassischen Schule** heute: **Gesetzlichkeitsprinzip** („keine Strafe ohne Gesetz“, Art. 103 II GG, § 1 StGB), **Schuldprinzip** und **Verhältnismäßigkeit**, **Unschuldsvermutung**, keine Todesstrafe, **Abschreckung** (Generalprävention) und die **Rational-Choice-Theorie**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "Was von der Klassischen Schule geblieben ist"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s2-F7c",
+               "titel": "Die Positivistische Schule heute",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Geht das eher auf die Klassische oder auf die Positivistische Schule zurück?",
+                           "id": "krim-s2-F7c-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Unschuldsvermutung"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Verhältnismäßigkeit der Strafe"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "keine Strafe ohne Gesetz"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Sicherungsverwahrung wegen Gefährlichkeit"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Prognose des Rückfallrisikos"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Behandlung im Strafvollzug"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Erziehungsgedanke im Jugendstrafrecht"
+                              }
+                           ],
+                           "kategorien": [
+                              "Klassische Schule",
+                              "Positivistische Schule"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Abschaffung der Folter",
+                              "Öffentlichkeit der Verhandlung"
+                           ],
+                           "frage": "Wo zeigt sich heute noch der Blick der Positivistischen Schule auf den Täter?",
+                           "id": "krim-s2-F7c-w1-a2",
+                           "richtig": [
+                              "Sicherungsverwahrung",
+                              "Prognosen über die Gefährlichkeit",
+                              "Erziehungsgedanke im Jugendstrafrecht"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Sicherungsverwahrung",
+                              "Unterbringung",
+                              "Maßregeln",
+                              "Maßregeln der Besserung und Sicherung",
+                              "Prognose",
+                              "Prognosen",
+                              "Rückfallprognose",
+                              "Risikoinstrumente",
+                              "Behandlung im Vollzug",
+                              "Behandlung",
+                              "Therapie",
+                              "Resozialisierung",
+                              "Erziehungsgedanke",
+                              "Jugendstrafrecht",
+                              "biosoziale Kriminologie",
+                              "Neurobiologie",
+                              "Genetik"
+                           ],
+                           "frage": "Nenne eine heutige Regelung oder Praxis, die zum Denken der Positivistischen Schule passt.",
+                           "id": "krim-s2-F7c-w1-a3",
+                           "musterloesung": "Zum Beispiel Sicherungsverwahrung, Unterbringung, Rückfallprognosen, Behandlung im Vollzug oder der Erziehungsgedanke im Jugendstrafrecht.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "fall": "Ein Täter hat seine Strafe verbüßt. Er kommt trotzdem nicht frei, weil ein Gutachten ihn weiter für gefährlich hält.",
+                           "frage": "Welche Schule erkennst du in diesem Vorgehen? Begründe.",
+                           "id": "krim-s2-F7c-w1-a4",
+                           "kernpunkte": [
+                              "Positivistische Schule",
+                              "Gefährlichkeit statt Schuld",
+                              "Täter statt Tat",
+                              "klassisch: nur Strafe nach Tatschwere"
+                           ],
+                           "musterloesung": "Die Positivistische Schule. Entscheidend ist nicht mehr die Schuld oder die Schwere der Tat, denn die Strafe ist schon verbüßt. Es zählt die Gefährlichkeit des Täters, und die Allgemeinheit soll vor ihm geschützt werden. Nach der Klassischen Schule müsste die Strafe der Tat entsprechen und wäre dann zu Ende.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s2-F7c-w1",
+                     "merke": "Einflüsse der **Positivistischen Schule** heute: **Maßregeln der Besserung und Sicherung** (z. B. Sicherungsverwahrung, Unterbringung) nach **Gefährlichkeit**, **Erziehungsgedanke** im Jugendstrafrecht, **Prognosen** über das Rückfallrisiko, **Behandlung** im Vollzug und die **biosoziale Kriminologie** (Neurobiologie, Genetik). Den „geborenen Verbrecher“ vertritt man heute nicht mehr.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "Was von der Positivistischen Schule geblieben ist"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s2-F7d",
+               "titel": "Von den Schulen zu den Theorien",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Welche spätere Theorie knüpft an wen an?",
+                           "id": "krim-s2-F7d-w1-a1",
+                           "paare": [
+                              {
+                                 "links": "Bentham",
+                                 "rechts": "Rational-Choice-Theorie"
+                              },
+                              {
+                                 "links": "Lombroso",
+                                 "rechts": "biosoziale Kriminologie"
+                              },
+                              {
+                                 "links": "Tarde",
+                                 "rechts": "Lerntheorien"
+                              },
+                              {
+                                 "links": "Durkheim",
+                                 "rechts": "Anomietheorie"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "falsch": [
+                              "Lombroso",
+                              "Bentham",
+                              "Comte",
+                              "Feuerbach"
+                           ],
+                           "frage": "Eine Theorie erklärt Kriminalität damit, dass man sie im Umgang mit anderen lernt. An wen knüpft sie an?",
+                           "id": "krim-s2-F7d-w1-a2",
+                           "richtig": [
+                              "Tarde"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s2-F7d-w1-a3",
+                           "luecken": [
+                              [
+                                 "Merton",
+                                 "Robert Merton"
+                              ],
+                              [
+                                 "Rational-Choice",
+                                 "Rational Choice"
+                              ]
+                           ],
+                           "text": "{} entwickelte Durkheims Anomie-Begriff weiter. Benthams Kosten-Nutzen-Denken lebt in der {}-Theorie fort.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Durkheim",
+                              "Émile Durkheim",
+                              "Emile Durkheim"
+                           ],
+                           "frage": "An welchen Vertreter der Französischen Schule knüpft die Anomietheorie an?",
+                           "id": "krim-s2-F7d-w1-a4",
+                           "musterloesung": "An Émile Durkheim.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "krim-s2-F7d-w1",
+                     "merke": "Spätere Theorien knüpfen an die Schulen an. **Bentham** (Kosten und Nutzen) → **Rational Choice**. **Lombroso** (Biologie) → **biosoziale Ansätze**. **Tarde** (Nachahmung) → **Lerntheorien**. **Durkheim** → **Anomietheorie** (Merton), **Kontrolltheorien** und **Labeling Approach**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        3,
+                        5,
+                        6,
+                        7
+                     ],
+                     "titel": "Welche Theorie knüpft woran an?"
                   }
                ]
             },
@@ -12053,27 +12211,18 @@
                            "id": "krim-s2-F9-w1-a3",
                            "luecken": [
                               [
-                                 "1960"
+                                 "alter",
+                                 "alte",
+                                 "alten"
                               ],
                               [
-                                 "1970"
+                                 "neuer",
+                                 "neue",
+                                 "neuen"
                               ]
                            ],
-                           "text": "In Deutschland wird die Kriminologie in den {}ern institutionalisiert. In den {}ern bilden sich Lager zwischen „alter“ und „neuer“ Kriminologie.",
+                           "text": "In Deutschland bildeten sich Lager zwischen „{}“ (Mainstream) und „{}“ (kritischer, radikaler) Kriminologie.",
                            "typ": "lueckentext"
-                        },
-                        {
-                           "akzeptiert": [
-                              "1960er",
-                              "in den 1960ern",
-                              "1960er Jahre",
-                              "1960ern",
-                              "60er"
-                           ],
-                           "frage": "Wann wurde die Kriminologie in Deutschland institutionalisiert?",
-                           "id": "krim-s2-F9-w1-a4",
-                           "musterloesung": "In den 1960ern.",
-                           "typ": "kurzfrage"
                         },
                         {
                            "anzahlRichtig": 2,
@@ -12089,6 +12238,17 @@
                               "radikal"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "neue Kriminologie",
+                              "neue",
+                              "kritische Kriminologie"
+                           ],
+                           "frage": "Wie nennt man die kritische, radikale Richtung der deutschen Kriminologie, die sich vom „Mainstream“ abgrenzte?",
+                           "id": "krim-s2-F9-w1-a6",
+                           "musterloesung": "„Neue“ (kritische) Kriminologie.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s2-F9-w1",
@@ -12423,7 +12583,11 @@
                "id": "krim-s2-F-mix2",
                "mix": [
                   "krim-s2-F6",
+                  "krim-s2-F6b",
                   "krim-s2-F7",
+                  "krim-s2-F7b",
+                  "krim-s2-F7c",
+                  "krim-s2-F7d",
                   "krim-s2-F8",
                   "krim-s2-F9",
                   "krim-s2-F10"
