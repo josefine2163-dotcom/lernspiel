@@ -3,21 +3,22 @@
       "aufgaben": [
          {
             "ab": true,
-            "erklaerung": "Die Kurve ist auf den Folien nur als Grafik; die Beschreibung ist aus dem Folientext abgeleitet.",
             "frage": "Was ist die Age-Crime Kurve und wie verändert sich Delinquenz im Lebensverlauf?",
             "id": "krim-s6-ab1",
             "kernpunkte": [
                "Zusammenhang von Alter und Kriminalität",
-               "Anstieg im Jugendalter; Jugendliche und Heranwachsende überproportional (Anteil an den TV mehr als doppelt so hoch wie an der Bevölkerung)",
-               "deutlicher Rückgang beim Übergang ins Erwachsenenalter (Spontanbewährung, Ageing-out)",
+               "steiler Anstieg in der Jugend",
+               "Gipfel im späten Jugend- bzw. frühen Erwachsenenalter",
+               "danach Rückgang (Spontanbewährung, Ageing-out)",
+               "Muster seit langem stabil",
                "auch bei Intensivtäter:innen Abbruch die Regel, nur später"
             ],
-            "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt im Jugendalter an: Jugendliche und Heranwachsende sind unter den Tatverdächtigen deutlich überrepräsentiert (PKS 2024). Beim Übergang ins Erwachsenenalter geht sie deutlich zurück (Spontanbewährung); in CrimoC sinken die Täterprävalenzraten ab dem 15. Lebensjahr. Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
-            "pruefen": true,
+            "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt in der Jugend steil an, erreicht ihren Gipfel im späten Jugend- bzw. frühen Erwachsenenalter und fällt danach kontinuierlich ab (Spontanbewährung, Ageing-out). Dieses Muster ist seit über 100 Jahren stabil, nur die Höhe der Kurve ändert sich. Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
             "typ": "offen",
             "wissen": [
                "krim-s6-A7-w1",
-               "krim-s6-A3-w1"
+               "krim-s6-A3-w1",
+               "krim-s6-A7-w2"
             ]
          },
          {
@@ -54,21 +55,21 @@
          },
          {
             "ab": true,
-            "erklaerung": "Den langfristigen Verlauf seit 1987 zeigt die Folie nur als Grafik; aus dem Text ließen sich nur die genannten Punkte sicher entnehmen.",
             "frage": "Wie hat sich Jugendkriminalität im Hellfeld in Deutschland in den letzten Jahren/Jahrzehnten entwickelt?",
             "id": "krim-s6-ab4",
             "kernpunkte": [
-               "Gewaltkriminalität: 16–17-Jährige am stärksten belastet",
-               "Rückgang während Corona (kontaktreduzierende Maßnahmen)",
-               "Anstieg der Kinder- und Jugendgewalt nach der Pandemie",
-               "2025: bei Kindern nur noch leichter Zuwachs (geringer als im Vorjahr), bei Jugendlichen Rückgang"
+               "Anstieg bis etwa 2007/08, auch durch mehr Anzeigen",
+               "danach deutlicher Rückgang",
+               "Corona: weiterer Rückgang",
+               "nach der Pandemie Anstieg",
+               "2025: Jugendliche Rückgang, Kinder nur noch leichter Zuwachs"
             ],
-            "musterloesung": "Bei der Gewaltkriminalität (TVBZ 1987–2025) sind die 16–17-Jährigen am stärksten belastet. Während der Corona-Pandemie sank die Delinquenz weiter, weil kontaktreduzierende Maßnahmen Freizeitaktivitäten und das unbeaufsichtigte Ansammeln Jugendlicher im öffentlichen Raum sanktionierten. Nach der Pandemie stieg die Kinder- und Jugendgewalt an. 2025 wuchs sie bei Kindern nur noch leicht, weniger als im Vorjahr, bei Jugendlichen ging sie zurück.",
-            "pruefen": true,
+            "musterloesung": "Die registrierte Jugendgewalt stieg bis etwa 2007/08 an, unter anderem weil mehr angezeigt wurde (Verschiebung vom Dunkel- ins Hellfeld). Danach ging sie bis Mitte der 2010er Jahre deutlich zurück. Während der Corona-Pandemie sank die Delinquenz weiter, weil es weniger Freizeitaktivitäten und Treffen im öffentlichen Raum gab. Nach der Pandemie stieg die Kinder- und Jugendgewalt wieder an. 2025 nahm sie bei Kindern nur noch leicht zu, bei Jugendlichen ging sie zurück.",
             "typ": "offen",
             "wissen": [
                "krim-s6-A8-w1",
-               "krim-s6-A8-w2"
+               "krim-s6-A8-w2",
+               "krim-s6-A8-w3"
             ]
          },
          {
@@ -76,20 +77,24 @@
             "frage": "Welche Faktoren erhöhen die Wahrscheinlichkeit für Delinquenz im Jugendalter?",
             "id": "krim-s6-ab5",
             "kernpunkte": [
-               "Risikofaktoren: Merkmale von Person oder Umwelt, erhöhen statistisch die Wahrscheinlichkeit (Korrelation, keine Kausalität)",
-               "biologische, psychologische, soziale (+ situationale); distal und proximal",
-               "Kumulation: je mehr Risikofaktoren, je früher, häufiger, länger, vielfältiger, in mehr Kontexten",
-               "ACEs als zentraler Risikofaktor",
-               "Problemindikatoren: z. B. Sozialhilfe, Misshandlung, Trennung der Eltern, geringe Selbstkontrolle, geringe Supervision und Schulbindung, delinquente Freunde"
+               "biologisch, z. B. Geburtskomplikationen",
+               "psychologisch, z. B. geringe Selbstkontrolle",
+               "Familie, z. B. elterliche Gewalt, geringe Aufsicht, ACEs",
+               "Schule und Peers, z. B. geringe Schulbindung, delinquente Freunde",
+               "Sozialstruktur, z. B. Armut",
+               "Kumulation und früher Beginn",
+               "Schutzfaktoren schwächen ab; nur Korrelation"
             ],
-            "musterloesung": "Die Wahrscheinlichkeit erhöhen Risikofaktoren: Merkmale der Person oder Umwelt, die statistisch (nicht kausal) mit Delinquenz zusammenhängen. Sie sind biologisch, psychologisch, sozial oder situational und distal (indirekt) oder proximal (direkt). Sie wirken in Kombination, Schutzfaktoren können sie abschwächen. Langfristiges Problemverhalten wird umso wahrscheinlicher, je mehr Risikofaktoren vorliegen (multiplikativ), je früher, häufiger, länger und vielfältiger es auftritt und je mehr Kontexte betroffen sind. Ein zentraler Risikofaktor sind ACEs. Bei Mehrfach- und Intensivtätern finden sich gehäuft Problemindikatoren wie Arbeitslosigkeit/Sozialhilfe, schwere Züchtigung/Misshandlung, Trennung der Eltern, geringe Selbstkontrolle, geringe elterliche Supervision, geringe Schulbindung und viele delinquente Freunde.",
+            "musterloesung": "Die Wahrscheinlichkeit erhöhen Risikofaktoren. Sie hängen statistisch mit Delinquenz zusammen, sind aber keine sicheren Ursachen. Biologisch: z. B. Geburtskomplikationen, neurologische Beeinträchtigungen. Psychologisch: Impulsivität/geringe Selbstkontrolle, Aufmerksamkeitsprobleme. Familie: elterliche Gewalt, geringe Aufsicht, Konflikte und andere ACEs. Schule und Peers: geringe Schulbindung, Schulversagen, delinquente Freunde. Sozialstruktur: Armut, belastetes Wohnviertel. Distale Faktoren wirken indirekt, proximale direkt. Entscheidend ist die Kumulation: Je mehr Risikofaktoren und je früher, häufiger und vielfältiger Problemverhalten auftritt, desto wahrscheinlicher wird es langfristig. Schutzfaktoren, z. B. hohe elterliche Supervision, können das abschwächen.",
             "typ": "offen",
             "wissen": [
                "krim-s6-B4-w1",
                "krim-s6-B4-w2",
                "krim-s6-B5-w1",
                "krim-s6-B7-w2",
-               "krim-s6-E5-w1"
+               "krim-s6-E5-w1",
+               "krim-s6-B8-w1",
+               "krim-s6-B8-w2"
             ]
          },
          {
@@ -199,23 +204,22 @@
          },
          {
             "ab": true,
-            "erklaerung": "Elterliche Gewalt hat auf den Folien keine eigene Folie; die Antwort ist aus ACEs, MAO-A und der Intensivtäter-Tabelle zusammengesetzt, der Satz zum Lernen am Modell stammt aus Sitzung 4.",
             "frage": "Wie kann sich elterliche Gewalt auf das Kind und sein Verhalten/ seine Einstellungen im späteren Leben auswirken?",
             "id": "krim-s6-ab12",
             "kernpunkte": [
-               "elterliche Gewalt ist ein ACE und Problemindikator (bei Intensivtätern häufiger)",
-               "Mechanismen: emotionale Dysregulation, gestörte Bindungsmuster, beeinträchtigte Impulskontrolle, Stresssystem",
-               "Folgen: Aggression, Impulsivität, Substanzkonsum, Schulversagen, Delinquenz",
-               "MAO-A + frühe Misshandlung → doppelte Gewalttätigkeit bei Männern (Caspi 2002)",
-               "Lernen am Modell: Gewalt als Verhalten und Einstellung"
+               "höheres Risiko eigener Delinquenz",
+               "Lernen am Modell, gewaltlegitimierende Einstellungen (Kreislauf der Gewalt)",
+               "gestörte Bindung, weniger informelle Kontrolle",
+               "emotionale Dysregulation, Stress, geringe Impulskontrolle",
+               "spätere Folgen: Aggression, Substanzkonsum, Schulprobleme, eigene Gewalt"
             ],
-            "musterloesung": "Elterliche Gewalt (körperliche und emotionale Misshandlung, schwere Züchtigung, häusliche Gewalt gegen die Mutter) gehört zu den ACEs und ist bei Mehrfach- und Intensivtätern häufiger. Sie wirkt über emotionale Dysregulation, gestörte Bindungsmuster, beeinträchtigte Impulskontrolle und Veränderungen im Stresssystem. Mögliche Folgen sind Aggression und Impulsivität, Substanzkonsum, Schulversagen und Delinquenz bis zum Kontakt mit dem Jugendstrafrecht. Bei Männern mit der weniger aktiven MAO-A-Variante verdoppelt frühe Misshandlung die Gewalttätigkeit (Caspi et al. 2002). Zudem kann das Kind Gewalt als Verhaltensmuster und gewaltbefürwortende Einstellungen am Modell der Eltern lernen.",
-            "pruefen": true,
+            "musterloesung": "Jugendliche mit elterlicher Gewalterfahrung sind deutlich häufiger selbst delinquent; bei Intensivtäter:innen kommt schwere Züchtigung viel öfter vor. 1. Lernen am Modell: Das Kind lernt Gewalt als legitimes Mittel bei Konflikten und übernimmt gewaltlegitimierende Einstellungen („Kreislauf der Gewalt“). 2. Bindung: Die Bindung an die Eltern ist gestört, dadurch sinkt die informelle Kontrolle. 3. Psychisch und neurobiologisch: Stress, emotionale Dysregulation und geringe Impulskontrolle; mit der weniger aktiven MAO-A-Variante verdoppelt frühe Misshandlung bei Männern die Gewalttätigkeit (Caspi et al. 2002). Spätere Folgen sind Aggression, Substanzkonsum, Schulprobleme und eigene Gewalt in Partnerschaft oder Erziehung.",
             "typ": "offen",
             "wissen": [
                "krim-s6-E5-w2",
                "krim-s6-B7-w3",
-               "krim-s6-B3-w2"
+               "krim-s6-B3-w2",
+               "krim-s6-E7-w1"
             ]
          },
          {
@@ -690,6 +694,112 @@
             "wissen": [
                "krim-s6-C1-w1"
             ]
+         },
+         {
+            "falsch": [
+               "Sie hat ihren Gipfel im späten Jugend- bzw. frühen Erwachsenenalter.",
+               "Ihre Form ist seit über 100 Jahren stabil.",
+               "Der Rückgang geschieht meist ohne staatliches Eingreifen."
+            ],
+            "frage": "Welche Aussage zur Age-Crime-Kurve ist NICHT korrekt?",
+            "id": "krim-s6-pk21",
+            "richtig": [
+               "Bei Intensivtäter:innen gibt es keinen Rückgang mit dem Alter."
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s6-A7-w1",
+               "krim-s6-A7-w2"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "Nach Sampson & Laub hören Intensivtäter nie auf.",
+               "Moffitt erklärt Life-Course-Persister allein mit der Nachahmung von Peers."
+            ],
+            "frage": "Welche Aussagen zu Moffitt und zu Sampson & Laub sind korrekt?",
+            "id": "krim-s6-pk22",
+            "richtig": [
+               "Moffitt unterscheidet zwei Gruppen.",
+               "Nach Sampson & Laub können Heirat und Arbeit Wendepunkte sein.",
+               "Sampson & Laub erklären Stabilität mit der Akkumulation von Nachteilen."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s6-D7-w1"
+            ]
+         },
+         {
+            "fall": "Nadine (28) war seit ihrer Jugend oft im Gefängnis. Nach jeder Entlassung fand sie weder Arbeit noch Wohnung, verlor Freunde und wurde wieder straffällig.",
+            "frage": "Erkläre mit der Age-Graded Theory, warum Nadine delinquent bleibt. Was könnte das ändern?",
+            "id": "krim-s6-pk23",
+            "kernpunkte": [
+               "state dependence: Akkumulation von Nachteilen",
+               "Verlust von sozialem Kapital bzw. informeller Kontrolle",
+               "Marginalisierung",
+               "Wendepunkte wie Arbeit, Heirat, Umzug"
+            ],
+            "musterloesung": "Das ist state dependence: Jede Straftat und jede Haft bringt neue Nachteile, sie häufen sich an. Nadine verliert soziales Kapital und informelle Kontrolle, die Marginalisierung schreitet fort, und neue Straftaten werden wahrscheinlicher. Ändern könnten das Wendepunkte wie eine zufriedenstellende Arbeit, eine Partnerschaft oder ein Umzug, weil sie neues soziales Kapital schaffen.",
+            "typ": "fall",
+            "wissen": [
+               "krim-s6-D4-w1",
+               "krim-s6-D5-w1"
+            ]
+         },
+         {
+            "erklaerung": "Die Tabelle zeigt nur Zusammenhänge (Korrelationen), keine Ursachen.",
+            "falsch": [
+               "Intensivtäter haben häufiger eine geringe Selbstkontrolle als Mehrfachtäter.",
+               "Viele delinquente Freunde sind bei Intensivtätern häufiger als bei allen Jugendlichen.",
+               "Die Werte der Mehrfachtäter liegen zwischen den beiden anderen Gruppen."
+            ],
+            "frage": "Welche Aussage lässt sich aus der Tabelle NICHT ableiten?",
+            "id": "krim-s6-pk24",
+            "kontext": "Problembelastung in Prozent:\n| Merkmal | alle Jugendlichen | Mehrfachtäter | Intensivtäter |\n| geringe Selbstkontrolle | 24,3 | 53,2 | 78,3 |\n| viele delinquente Freunde | 10,8 | 32,6 | 58,0 |",
+            "richtig": [
+               "Geringe Selbstkontrolle ist die Ursache von Intensivtäterschaft."
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s6-E6-w1",
+               "krim-s6-B4-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "Kinder können Gewalt am Modell der Eltern lernen.",
+               "Sie kann die Bindung an die Eltern stören.",
+               "Sie erhöht das Risiko für eigene Delinquenz."
+            ],
+            "frage": "Welche Aussage zu elterlicher Gewalt ist NICHT korrekt?",
+            "id": "krim-s6-pk25",
+            "richtig": [
+               "Wer als Kind geschlagen wurde, wird zwangsläufig selbst gewalttätig."
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s6-E7-w1",
+               "krim-s6-E5-w2"
+            ]
+         },
+         {
+            "frage": "Nenne aus drei verschiedenen Bereichen je einen Risikofaktor für Jugenddelinquenz und erkläre, warum ein einzelner Faktor wenig aussagt.",
+            "id": "krim-s6-pk26",
+            "kernpunkte": [
+               "drei Risikofaktoren aus verschiedenen Bereichen",
+               "nur statistischer Zusammenhang",
+               "Kombination bzw. Kumulation",
+               "Schutzfaktoren"
+            ],
+            "musterloesung": "Zum Beispiel geringe Selbstkontrolle (psychologisch), geringe elterliche Aufsicht (Familie) und Armut (Sozialstruktur). Ein einzelner Faktor sagt wenig aus, weil Risikofaktoren nur statistisch mit Delinquenz zusammenhängen, meist in Kombination wirken und durch Schutzfaktoren abgeschwächt werden können. Erst die Kumulation erhöht das Risiko deutlich.",
+            "typ": "offen",
+            "wissen": [
+               "krim-s6-B8-w1",
+               "krim-s6-B8-w2",
+               "krim-s6-B5-w1"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -697,11 +807,12 @@
    },
    "quelle": [
       "Kriminologie/Vorlesungen Krimi 2627/6_KrimI_Alter_Life Course_WS26_27.pdf",
-      "Kriminologie/Arbeitsblatt 6.pdf"
+      "Kriminologie/Arbeitsblatt 6.pdf",
+      "Kriminologie/Lernzettel/Lernzettel_6_Alter_und_Life-Course_Criminology.pdf"
    ],
    "sprache": "de",
    "titel": "Kriminalität und Alter: Life-Course Criminology",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-17",
    "welten": [
       {
          "farbe": 30,
@@ -1026,6 +1137,49 @@
                            ],
                            "text": "Jugendliche und Heranwachsende sind unter den Tatverdächtigen {}, Kinder dagegen {}.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "erklaerung": "Entscheidend ist das Verhältnis: 9,8 zu 3,8 ist etwa das 2,6-Fache, 7,0 zu 2,9 etwa das 2,4-Fache. Dass Erwachsene die meisten Tatverdächtigen stellen, liegt an ihrem großen Anteil an der Bevölkerung.",
+                           "falsch": [
+                              "Kinder (bis 13)",
+                              "Heranwachsende (18–20)",
+                              "Erwachsene (über 20)"
+                           ],
+                           "frage": "Welche Altersgruppe ist laut Tabelle unter den Tatverdächtigen am stärksten überrepräsentiert?",
+                           "id": "krim-s6-A3-w1-a7",
+                           "kontext": "PKS 2024, Anteile in Prozent:\n| Altersgruppe | Bevölkerung | Tatverdächtige |\n| Kinder (bis 13) | 13,0 | 4,9 |\n| Jugendliche (14–17) | 3,8 | 9,8 |\n| Heranwachsende (18–20) | 2,9 | 7,0 |\n| Erwachsene (über 20) | 80,3 | 78,3 |",
+                           "richtig": [
+                              "Jugendliche (14–17)"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "4,9 % der Tatverdächtigen, aber 13,0 % der Bevölkerung.",
+                                 "richtig": true,
+                                 "text": "Kinder sind unter den Tatverdächtigen unterrepräsentiert."
+                              },
+                              {
+                                 "begruendung": "Die meisten sind Erwachsene (78,3 %). Jugendliche sind nur **überrepräsentiert**.",
+                                 "richtig": false,
+                                 "text": "Die meisten Tatverdächtigen sind Jugendliche."
+                              },
+                              {
+                                 "begruendung": "7,0 % gegenüber 2,9 %.",
+                                 "richtig": true,
+                                 "text": "Der Anteil der Heranwachsenden an den Tatverdächtigen ist mehr als doppelt so hoch wie ihr Anteil an der Bevölkerung."
+                              },
+                              {
+                                 "begruendung": "Ihr Anteil (78,3 %) liegt sogar etwas unter ihrem Bevölkerungsanteil (80,3 %).",
+                                 "richtig": false,
+                                 "text": "Erwachsene sind unter den Tatverdächtigen stark überrepräsentiert."
+                              }
+                           ],
+                           "frage": "Was lässt sich aus der Tabelle ablesen?",
+                           "id": "krim-s6-A3-w1-a8",
+                           "kontext": "PKS 2024, Anteile in Prozent:\n| Altersgruppe | Bevölkerung | Tatverdächtige |\n| Kinder (bis 13) | 13,0 | 4,9 |\n| Jugendliche (14–17) | 3,8 | 9,8 |\n| Heranwachsende (18–20) | 2,9 | 7,0 |\n| Erwachsene (über 20) | 80,3 | 78,3 |",
+                           "typ": "richtigfalsch"
                         }
                      ],
                      "id": "krim-s6-A3-w1",
@@ -1468,7 +1622,6 @@
                   {
                      "aufgaben": [
                         {
-                           "erklaerung": "Die Kurve ist auf den Folien nur als Grafik; der Verlauf ist aus den Take-Home-Messages (Spontanbewährung) und den Folien zu CrimoC und Sampson & Laub abgeleitet.",
                            "falsch": [
                               "gleichbleibend über das ganze Leben",
                               "stetiger Anstieg bis ins hohe Alter",
@@ -1480,7 +1633,6 @@
                               "Was zeigt die Age-Crime-Kurve?"
                            ],
                            "id": "krim-s6-A7-w1-a1",
-                           "pruefen": true,
                            "richtig": [
                               "Anstieg im Jugendalter, danach deutlicher Rückgang beim Übergang ins Erwachsenenalter"
                            ],
@@ -1527,17 +1679,17 @@
                            "typ": "lueckentext"
                         },
                         {
-                           "erklaerung": "Die Kurve selbst ist auf den Folien nur als Grafik zu sehen; die Beschreibung ist aus dem Text der Folien abgeleitet.",
                            "frage": "Was ist die Age-Crime-Kurve und wie verändert sich Delinquenz im Lebensverlauf?",
                            "id": "krim-s6-A7-w1-a4",
                            "kernpunkte": [
                               "Zusammenhang von Alter und Kriminalität",
-                              "Anstieg im Jugendalter, Jugendliche/Heranwachsende überproportional (TV-Anteil mehr als doppelt so hoch wie Bevölkerungsanteil)",
-                              "deutlicher Rückgang beim Übergang ins Erwachsenenalter (Spontanbewährung)",
-                              "auch Intensivtäter:innen brechen meist ab, aber später"
+                              "steiler Anstieg in der Jugend",
+                              "Gipfel im späten Jugend- bzw. frühen Erwachsenenalter",
+                              "danach Rückgang (Spontanbewährung, Ageing-out)",
+                              "Muster seit langem stabil",
+                              "auch bei Intensivtäter:innen Abbruch die Regel, nur später"
                            ],
-                           "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt im Jugendalter an; Jugendliche und Heranwachsende sind unter den Tatverdächtigen deutlich überrepräsentiert. Beim Übergang ins Erwachsenenalter geht Delinquenz deutlich zurück (Spontanbewährung). Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
-                           "pruefen": true,
+                           "musterloesung": "Die Age-Crime-Kurve beschreibt den Zusammenhang von Alter und Kriminalität. Delinquenz steigt in der Jugend steil an, erreicht ihren Gipfel im späten Jugend- bzw. frühen Erwachsenenalter und fällt danach kontinuierlich ab (Spontanbewährung, Ageing-out). Dieses Muster ist seit über 100 Jahren stabil, nur die Höhe der Kurve ändert sich. Auch bei Intensivtäter:innen ist der Abbruch die Regel, nur später und nach höherer Frequenz.",
                            "typ": "offen"
                         }
                      ],
@@ -1548,6 +1700,98 @@
                         51
                      ],
                      "titel": "Kriminalität im Altersverlauf"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "in der Kindheit vor der Pubertät",
+                              "im mittleren Erwachsenenalter",
+                              "im hohen Alter nach der Rente"
+                           ],
+                           "frage": "Wo liegt der Gipfel der Age-Crime-Kurve?",
+                           "id": "krim-s6-A7-w2-a1",
+                           "richtig": [
+                              "im späten Jugend- bzw. frühen Erwachsenenalter"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Nur die Höhe der Belastung variiert.",
+                                 "richtig": true,
+                                 "text": "Ihr Verlaufsmuster ist seit über 100 Jahren stabil."
+                              },
+                              {
+                                 "begruendung": "Gleich bleibt die **Form**, die Höhe variiert.",
+                                 "richtig": false,
+                                 "text": "Die Höhe der Kurve ist zu allen Zeiten gleich."
+                              },
+                              {
+                                 "begruendung": "Das entspricht dem Ageing-out.",
+                                 "richtig": true,
+                                 "text": "Nach dem Gipfel fällt die Belastung kontinuierlich ab."
+                              },
+                              {
+                                 "begruendung": "Der Rückgang geschieht meist **ohne** staatliche Intervention (Spontanbewährung).",
+                                 "richtig": false,
+                                 "text": "Die Belastung sinkt nur, wenn der Staat eingreift."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch? Zur Age-Crime-Kurve:",
+                           "id": "krim-s6-A7-w2-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "elemente": [
+                              "geringe Belastung in der Kindheit",
+                              "steiler Anstieg in der Jugend",
+                              "Gipfel im späten Jugend- bzw. frühen Erwachsenenalter",
+                              "kontinuierlicher Rückgang im Erwachsenenalter"
+                           ],
+                           "frage": "Bringe die Age-Crime-Kurve in die richtige Reihenfolge.",
+                           "id": "krim-s6-A7-w2-a3",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s6-A7-w2-a4",
+                           "luecken": [
+                              [
+                                 "Form",
+                                 "Gestalt",
+                                 "Verlaufsform"
+                              ],
+                              [
+                                 "Höhe",
+                                 "Stärke"
+                              ]
+                           ],
+                           "text": "Bei der Age-Crime-Kurve bleibt die {} seit über 100 Jahren stabil, nur die {} der Belastung ändert sich.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Eine Zeitung schreibt: „Die Jugend von heute ist kriminell wie nie. Früher war Kriminalität keine Frage des Alters.“",
+                           "frage": "Was sagt die Age-Crime-Kurve dazu?",
+                           "id": "krim-s6-A7-w2-a5",
+                           "kernpunkte": [
+                              "Muster seit über 100 Jahren stabil",
+                              "Jugend schon immer stärker belastet",
+                              "danach Rückgang",
+                              "nur die Höhe variiert"
+                           ],
+                           "musterloesung": "Die Aussage stimmt nicht. Das Muster der Age-Crime-Kurve ist seit über 100 Jahren stabil: Junge Menschen waren schon immer stärker belastet als ältere, und danach geht Delinquenz zurück. Verändern kann sich nur die Höhe der Belastung.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s6-A7-w2",
+                     "merke": "Die **Age-Crime-Kurve** steigt in der Jugend steil an, hat ihren **Gipfel im späten Jugend- bzw. frühen Erwachsenenalter** und fällt danach kontinuierlich ab. Dieses Muster ist **seit über 100 Jahren stabil**. Nur die **Höhe** der Kurve ändert sich.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        2
+                     ],
+                     "titel": "Gipfel und Stabilität der Kurve"
                   }
                ]
             },
@@ -1682,15 +1926,19 @@
                            "typ": "single"
                         },
                         {
-                           "frage": "Wie hat sich Jugendkriminalität im Hellfeld in Deutschland in den letzten Jahren entwickelt?",
+                           "fragen": [
+                              "Wie hat sich Jugendkriminalität im Hellfeld in Deutschland in den letzten Jahrzehnten entwickelt?",
+                              "Wie hat sich Jugendkriminalität im Hellfeld in Deutschland in den letzten Jahren entwickelt?"
+                           ],
                            "id": "krim-s6-A8-w2-a4",
                            "kernpunkte": [
-                              "Gewaltkriminalität: 16–17-Jährige am stärksten belastet",
-                              "Rückgang während Corona (kontaktreduzierende Maßnahmen)",
-                              "Anstieg nach der Pandemie",
-                              "2025: bei Kindern nur noch leichter Zuwachs (geringer als im Vorjahr), bei Jugendlichen Rückgang"
+                              "Anstieg bis etwa 2007/08, auch durch mehr Anzeigen",
+                              "danach deutlicher Rückgang",
+                              "Corona: weiterer Rückgang",
+                              "nach der Pandemie Anstieg",
+                              "2025: Jugendliche Rückgang, Kinder nur noch leichter Zuwachs"
                            ],
-                           "musterloesung": "Bei der Gewaltkriminalität sind die 16–17-Jährigen am stärksten belastet. Während der Corona-Pandemie sank die Delinquenz weiter, weil kontaktreduzierende Maßnahmen Freizeitaktivitäten und das Ansammeln Jugendlicher im öffentlichen Raum sanktionierten. Danach stieg die Kinder- und Jugendgewalt an. 2025 nahm sie bei Kindern nur noch leicht zu, weniger als im Vorjahr, bei Jugendlichen ging sie zurück.",
+                           "musterloesung": "Die registrierte Jugendgewalt stieg bis etwa 2007/08 an, unter anderem weil mehr angezeigt wurde (Verschiebung vom Dunkel- ins Hellfeld). Danach ging sie bis Mitte der 2010er Jahre deutlich zurück. Während der Corona-Pandemie sank die Delinquenz weiter, weil es weniger Freizeitaktivitäten und Treffen im öffentlichen Raum gab. Nach der Pandemie stieg die Kinder- und Jugendgewalt wieder an. 2025 nahm sie bei Kindern nur noch leicht zu, bei Jugendlichen ging sie zurück.",
                            "typ": "offen"
                         }
                      ],
@@ -1700,6 +1948,73 @@
                         14
                      ],
                      "titel": "Entwicklung 2025"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Das Alter der Strafmündigkeit wurde gesenkt.",
+                              "Die Zahl der Jugendlichen verdoppelte sich.",
+                              "Die Polizei zählte seitdem auch Ordnungswidrigkeiten."
+                           ],
+                           "frage": "Warum stieg die registrierte Jugendgewalt bis etwa 2007/08 unter anderem an?",
+                           "id": "krim-s6-A8-w3-a1",
+                           "richtig": [
+                              "Es wurde mehr angezeigt, darum wanderten Taten ins Hellfeld."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "elemente": [
+                              "Anstieg bis etwa 2007/08",
+                              "deutlicher Rückgang bis Mitte der 2010er Jahre",
+                              "weiterer Rückgang während Corona",
+                              "Anstieg nach der Pandemie"
+                           ],
+                           "frage": "Bringe die Entwicklung der registrierten Jugendgewalt in die zeitliche Reihenfolge.",
+                           "id": "krim-s6-A8-w3-a2",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "krim-s6-A8-w3-a3",
+                           "segmente": [
+                              {
+                                 "text": "Die registrierte Jugendgewalt stieg bis etwa 2007/08 an."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Ein Teil des Anstiegs kommt von der **höheren Anzeigebereitschaft** (Verschiebung vom Dunkel- ins Hellfeld).",
+                                 "text": "Der Anstieg beweist, dass Jugendliche tatsächlich immer gewalttätiger wurden."
+                              },
+                              {
+                                 "text": "Danach ging sie deutlich zurück."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "fall": "In einer Stadt steigt die Zahl der angezeigten Schulhofschlägereien stark. Eine Befragung zeigt aber, dass sich Jugendliche genauso oft schlagen wie vorher.",
+                           "frage": "Erkläre den Widerspruch.",
+                           "id": "krim-s6-A8-w3-a4",
+                           "kernpunkte": [
+                              "Befragung erfasst auch das Dunkelfeld",
+                              "höhere Anzeigebereitschaft",
+                              "Verschiebung vom Dunkel- ins Hellfeld",
+                              "keine tatsächliche Zunahme"
+                           ],
+                           "musterloesung": "Die Befragung erfasst auch das Dunkelfeld, dort hat sich nichts geändert. Gestiegen ist nur das Hellfeld, weil mehr angezeigt wird. Es handelt sich um eine Verschiebung vom Dunkel- ins Hellfeld und nicht um mehr Gewalt.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s6-A8-w3",
+                     "merke": "Die registrierte **Jugendgewalt stieg bis etwa 2007/08**, auch weil **mehr angezeigt** wurde (Verschiebung vom **Dunkel- ins Hellfeld**). Danach ging sie bis Mitte der 2010er Jahre deutlich zurück. **Diebstahl** unter Jugendlichen ist langfristig stark zurückgegangen.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        2,
+                        3
+                     ],
+                     "titel": "Langfristige Entwicklung"
                   }
                ]
             },
@@ -2141,18 +2456,16 @@
                            "typ": "lueckentext"
                         },
                         {
-                           "erklaerung": "Die Anwendung auf Leo (Gen ohne Missbrauch) ist aus dem Begriff Gen-Umwelt-Interaktion abgeleitet; die Folie nennt nur die Kombination.",
                            "fall": "Zwei Männer tragen beide die weniger aktive MAO-A-Variante. Max wurde als Kleinkind schwer misshandelt, Leo wuchs ohne solche Erfahrungen auf.",
                            "frage": "Was lässt sich nach Caspi et al. (2002) über ihr Gewaltrisiko sagen, und was nicht?",
                            "id": "krim-s6-B3-w2-a4",
                            "kernpunkte": [
-                              "Gen-Umwelt-Interaktion: erst Kombination von Gen und Missbrauch",
-                              "bei Max (Missbrauch + weniger aktive Variante) etwa verdoppelte Gewalttätigkeit",
-                              "bei Leo allein durch das Gen keine solche Erhöhung",
-                              "nur statistische Wahrscheinlichkeit, kein Determinismus"
+                              "Interaktion von Gen und Umwelt, nicht das Gen allein",
+                              "Max: deutlich erhöhtes Risiko durch frühe Misshandlung und weniger aktive Variante",
+                              "Leo: nicht im selben Maß",
+                              "nur Wahrscheinlichkeit, kein Determinismus"
                            ],
-                           "musterloesung": "Nach Caspi et al. (2002) wirkt nicht das Gen allein, sondern die Kombination: Frühkindlicher Missbrauch führt bei Männern mit der weniger aktiven MAO-A-Variante zu einer Verdopplung der Gewalttätigkeit. Für Max ist das Risiko daher deutlich erhöht, für Leo nicht im selben Maß. Das ist aber nur eine statistische Wahrscheinlichkeit; biologisch-deterministische Schlüsse („Max wird gewalttätig“) wären falsch.",
-                           "pruefen": true,
+                           "musterloesung": "Nach Caspi et al. (2002) zählt weder das Gen noch die Umwelt allein, sondern die Kombination: Frühkindlicher Missbrauch führt bei Männern mit der weniger aktiven MAO-A-Variante zu einer Verdopplung der Gewalttätigkeit. Für Max ist das Risiko daher deutlich erhöht, für Leo nicht im selben Maß. Das ist aber nur eine statistische Wahrscheinlichkeit; biologisch-deterministische Schlüsse („Max wird gewalttätig“) wären falsch.",
                            "typ": "fall"
                         }
                      ],
@@ -2309,6 +2622,226 @@
                ]
             },
             {
+               "id": "krim-s6-B8",
+               "titel": "Risikofaktoren nach Ebenen",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Biologischer oder psychologischer Risikofaktor?",
+                           "id": "krim-s6-B8-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Geburtskomplikationen"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "genetische Faktoren"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "neurologische Beeinträchtigungen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Impulsivität und geringe Selbstkontrolle"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "schwieriges Temperament"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "geringe soziale Kompetenz"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "verzerrte Informationsverarbeitung"
+                              }
+                           ],
+                           "kategorien": [
+                              "biologisch",
+                              "psychologisch"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "ausreisser": [
+                              "Geburtskomplikationen",
+                              "belastetes Wohnviertel",
+                              "delinquente Freunde"
+                           ],
+                           "frage": "Was ist KEIN psychologischer Risikofaktor?",
+                           "gehoert": [
+                              "geringe Selbstkontrolle",
+                              "schwieriges Temperament",
+                              "Aufmerksamkeitsprobleme",
+                              "geringe soziale Kompetenz"
+                           ],
+                           "id": "krim-s6-B8-w1-a2",
+                           "typ": "wasPasstNicht"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "geringe elterliche Aufsicht",
+                              "Armut der Familie",
+                              "delinquente Freunde"
+                           ],
+                           "frage": "Welche Risikofaktoren liegen in der Person selbst?",
+                           "id": "krim-s6-B8-w1-a3",
+                           "richtig": [
+                              "Impulsivität",
+                              "neurologische Beeinträchtigungen",
+                              "Aufmerksamkeitsprobleme",
+                              "schwieriges Temperament"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Impulsivität",
+                              "geringe Selbstkontrolle",
+                              "niedrige Selbstkontrolle",
+                              "schwieriges Temperament",
+                              "Aufmerksamkeitsprobleme",
+                              "Aufmerksamkeitsdefizite",
+                              "geringe soziale Kompetenz",
+                              "verzerrte Informationsverarbeitung",
+                              "kognitive Defizite"
+                           ],
+                           "frage": "Nenne einen psychologischen Risikofaktor für Jugenddelinquenz.",
+                           "id": "krim-s6-B8-w1-a4",
+                           "musterloesung": "Zum Beispiel Impulsivität bzw. geringe Selbstkontrolle, schwieriges Temperament, Aufmerksamkeitsprobleme oder geringe soziale Kompetenz.",
+                           "typ": "kurzfrage"
+                        }
+                     ],
+                     "id": "krim-s6-B8-w1",
+                     "merke": "**Biologische Risikofaktoren** für Jugenddelinquenz sind z. B. Schwangerschafts- und Geburtskomplikationen, genetische Faktoren, neurologische Beeinträchtigungen und Hyperaktivität. **Psychologische** sind z. B. schwieriges Temperament, **Impulsivität/geringe Selbstkontrolle**, Aufmerksamkeitsprobleme, verzerrte Informationsverarbeitung und geringe soziale Kompetenz.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "Risikofaktoren der Person"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Zu welchem Bereich gehört der Risikofaktor?",
+                           "id": "krim-s6-B8-w2-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "geringe elterliche Aufsicht"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Misshandlung durch die Eltern"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "psychische Erkrankung der Eltern"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "delinquente Freunde"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Schulversagen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Ablehnung durch Gleichaltrige"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Armut"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "belastetes Wohnviertel"
+                              }
+                           ],
+                           "kategorien": [
+                              "Familie",
+                              "Schule und Peers",
+                              "Sozialstruktur"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Ordne jedem Bereich einen Risikofaktor zu.",
+                           "id": "krim-s6-B8-w2-a2",
+                           "paare": [
+                              {
+                                 "links": "biologisch",
+                                 "rechts": "Geburtskomplikationen"
+                              },
+                              {
+                                 "links": "psychologisch",
+                                 "rechts": "Impulsivität"
+                              },
+                              {
+                                 "links": "Familie",
+                                 "rechts": "geringe elterliche Aufsicht"
+                              },
+                              {
+                                 "links": "Schule und Peers",
+                                 "rechts": "delinquente Freunde"
+                              },
+                              {
+                                 "links": "Sozialstruktur",
+                                 "rechts": "belastetes Wohnviertel"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s6-B8-w2-a3",
+                           "luecken": [
+                              [
+                                 "distaler",
+                                 "distal"
+                              ],
+                              [
+                                 "proximaler",
+                                 "proximal"
+                              ]
+                           ],
+                           "text": "Armut ist ein {} Risikofaktor, weil sie indirekt wirkt. Delinquente Freunde wirken direkt und sind darum ein {} Risikofaktor.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Emre (13) kann schlecht abwarten und rastet schnell aus. Seine Eltern streiten viel und wissen selten, wo er ist. In der Schule ist er schon zweimal sitzen geblieben. Die Familie lebt von wenig Geld in einem belasteten Viertel.",
+                           "frage": "Ordne Emres Risikofaktoren den Bereichen zu. Was folgt daraus für sein Risiko?",
+                           "id": "krim-s6-B8-w2-a4",
+                           "kernpunkte": [
+                              "psychologisch: geringe Selbstkontrolle/Impulsivität",
+                              "Familie: Konflikte, geringe Aufsicht",
+                              "Schule: Schulversagen",
+                              "Sozialstruktur: Armut, Wohnviertel",
+                              "Kumulation erhöht das Risiko",
+                              "nur Wahrscheinlichkeit, Schutzfaktoren möglich"
+                           ],
+                           "musterloesung": "Psychologisch: geringe Selbstkontrolle. Familie: Konflikte und geringe Aufsicht. Schule: Schulversagen. Sozialstruktur: Armut und belastetes Wohnviertel. Mehrere Risikofaktoren in mehreren Bereichen kumulieren, sein Risiko ist also erhöht. Das ist aber nur eine Wahrscheinlichkeit, und Schutzfaktoren können die Wirkung abschwächen.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s6-B8-w2",
+                     "merke": "**Soziale Risikofaktoren** für Jugenddelinquenz liegen in der **Familie** (Gewalt, Konflikte, geringe Aufsicht), bei **Schule und Peers** (geringe Schulbindung, Schulversagen, Ablehnung, **delinquente Freunde**) und in der **Sozialstruktur** (Armut, niedriges Bildungsniveau, belastete Wohnviertel).",
+                     "quelleNr": 2,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "Risikofaktoren der Umwelt"
+                  }
+               ]
+            },
+            {
                "id": "krim-s6-B5",
                "titel": "Kumulation von Risiken",
                "wissen": [
@@ -2391,7 +2924,6 @@
                   {
                      "aufgaben": [
                         {
-                           "erklaerung": "Die Folie nennt die Begriffe nur; die Erklärung ist die übliche Fachbedeutung und nicht wörtlich aus der Vorlesung.",
                            "frage": "Ordne die Begriffe zu.",
                            "id": "krim-s6-B5-w2-a1",
                            "paare": [
@@ -2404,38 +2936,59 @@
                                  "rechts": "gleiche Risikofaktoren führen zu unterschiedlichen Ergebnissen"
                               }
                            ],
-                           "pruefen": true,
                            "typ": "zuordnung"
                         },
                         {
                            "akzeptiert": [
                               "Multifinalität",
-                              "Multifinalitaet"
+                              "Multifinalitaet",
+                              "Multifinal"
                            ],
-                           "erklaerung": "Die Folie nennt den Begriff nur; die Erklärung ist die übliche Fachbedeutung.",
                            "frage": "Drei Geschwister wachsen mit denselben Risikofaktoren auf. Eines wird delinquent, das andere depressiv, das dritte bleibt unauffällig. Welcher Begriff beschreibt das?",
                            "id": "krim-s6-B5-w2-a2",
                            "musterloesung": "Multifinalität: gleiche Risikofaktoren, unterschiedliche Ergebnisse.",
-                           "pruefen": true,
                            "typ": "begriff"
                         },
                         {
-                           "erklaerung": "Die Folie nennt den Begriff nur; die Erklärung ist die übliche Fachbedeutung.",
                            "falsch": [
                               "Gleiche Risikofaktoren führen zu unterschiedlichen Ergebnissen.",
                               "Alle Risikofaktoren wirken gleich stark.",
                               "Risiko- und Schutzfaktoren gleichen sich aus.",
                               "Delinquenz hat immer nur eine Ursache."
                            ],
-                           "fragen": [
-                              "Was bedeutet Äquifinalität?"
-                           ],
+                           "frage": "Was bedeutet Äquifinalität?",
                            "id": "krim-s6-B5-w2-a3",
-                           "pruefen": true,
                            "richtig": [
                               "Unterschiedliche Ausgangsbedingungen können zum gleichen Ergebnis führen."
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "frage": "Äquifinalität oder Multifinalität?",
+                           "id": "krim-s6-B5-w2-a4",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Einer wurde misshandelt, einer ist sehr impulsiv, einer hat eine delinquente Clique: Alle drei werden straffällig."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Ganz verschiedene Kindheiten führen am Ende zu demselben Verhalten."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Zwei Kinder aus demselben belasteten Viertel: Eines wird straffällig, das andere Polizistin."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Nach denselben ACEs wird ein Kind aggressiv, ein anderes zieht sich zurück."
+                              }
+                           ],
+                           "kategorien": [
+                              "Äquifinalität",
+                              "Multifinalität"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "krim-s6-B5-w2",
@@ -2515,6 +3068,7 @@
                   "krim-s6-B2",
                   "krim-s6-B3",
                   "krim-s6-B4",
+                  "krim-s6-B8",
                   "krim-s6-B5",
                   "krim-s6-B6"
                ],
@@ -2578,22 +3132,6 @@
                            "id": "krim-s6-B7-w1-a3",
                            "musterloesung": "Adverse Childhood Experiences – belastende Kindheitserfahrungen.",
                            "typ": "begriff"
-                        },
-                        {
-                           "falsch": [
-                              "drei",
-                              "fünf",
-                              "sieben",
-                              "zwölf"
-                           ],
-                           "fragen": [
-                              "Wie viele Arten von ACEs werden erfasst?"
-                           ],
-                           "id": "krim-s6-B7-w1-a4",
-                           "richtig": [
-                              "zehn"
-                           ],
-                           "typ": "single"
                         },
                         {
                            "frage": "Ergänze die fehlenden ACEs.",
@@ -2823,6 +3361,7 @@
                "id": "krim-s6-B-mix2",
                "mix": [
                   "krim-s6-B4",
+                  "krim-s6-B8",
                   "krim-s6-B5",
                   "krim-s6-B6",
                   "krim-s6-B7"
@@ -3385,13 +3924,16 @@
                                  "Boston"
                               ],
                               [
-                                 "500"
+                                 "nicht-delinquenten",
+                                 "nicht delinquenten",
+                                 "nichtdelinquenten"
                               ],
                               [
-                                 "500"
+                                 "retrospektive",
+                                 "retrospektiv"
                               ]
                            ],
-                           "text": "Die Glueck-Studie startete in den 1940er Jahren in {} mit {} delinquenten und {} nicht-delinquenten männlichen Jugendlichen.",
+                           "text": "Die Glueck-Studie verglich in {} delinquente mit {} männlichen Jugendlichen. Sie blickte zurück, war also eine {} Mehrfaktorenuntersuchung.",
                            "typ": "lueckentext"
                         },
                         {
@@ -3559,7 +4101,6 @@
                            "typ": "zuordnung"
                         },
                         {
-                           "erklaerung": "Die Langformen stehen im Literaturtitel (Moffitt 1993), auf der Folie nur LCP und ALC.",
                            "frage": "Fülle die Lücken.",
                            "id": "krim-s6-D1-w1-a3",
                            "luecken": [
@@ -3575,8 +4116,7 @@
                                  "Dunedin"
                               ]
                            ],
-                           "pruefen": true,
-                           "text": "Moffitts Dual Taxonomy (1993) unterscheidet Life-Course-{} und Adolescence-{}. Sie beruht auf der {}-Studie.",
+                           "text": "Moffitts Dual Taxonomy unterscheidet Life-Course-{} und Adolescence-{}. Sie beruht auf der {}-Studie.",
                            "typ": "lueckentext"
                         },
                         {
@@ -3663,10 +4203,37 @@
                               }
                            ],
                            "typ": "fehler"
+                        },
+                        {
+                           "fall": "Dennis biss schon im Kindergarten andere Kinder. In der Grundschule störte er ständig und stahl, mit 15 beging er einen Raub, mit 30 schlägt er seine Partnerin. Er konnte sich nie gut kontrollieren.",
+                           "frage": "Ordne Dennis nach Moffitt ein und begründe.",
+                           "id": "krim-s6-D1-w2-a5",
+                           "kernpunkte": [
+                              "Life-Course-Persister",
+                              "Beginn in der frühen Kindheit",
+                              "über alle Lebensphasen, nur die Form ändert sich",
+                              "niedrige Selbstkontrolle",
+                              "neuropsychologische Defizite und ungünstige Umwelt"
+                           ],
+                           "musterloesung": "Dennis ist ein Life-Course-Persister. Sein antisoziales Verhalten beginnt schon in der frühen Kindheit und zieht sich durch alle Lebensphasen. Nur die Form ändert sich. Dazu passt seine niedrige Selbstkontrolle. Als Ursache nennt Moffitt neuropsychologische Defizite, die mit einer ungünstigen Umwelt zusammenwirken.",
+                           "typ": "fall"
+                        },
+                        {
+                           "falsch": [
+                              "das antisoziale Verhalten verschwindet nach der Jugend",
+                              "die Ursachen liegen plötzlich nur noch bei den Peers",
+                              "aus antisozialem wird dauerhaft angepasstes Verhalten"
+                           ],
+                           "frage": "Was ändert sich nach Moffitt bei Life-Course-Persistern im Laufe des Lebens?",
+                           "id": "krim-s6-D1-w2-a6",
+                           "richtig": [
+                              "nur die Form des antisozialen Verhaltens"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s6-D1-w2",
-                     "merke": "**Life-Course-Persister (LCP)** haben **neuropsychiatrische Defizite**, die mitunter **schon vor der Geburt** begründet sind, und **individuelle, unabänderliche Risikomerkmale** (**früher Beginn, niedriger IQ, niedrige Selbstkontrolle**). Durch **schädliche Interaktionen zwischen biologischen Faktoren und sozialer Umwelt** kann sich ein **verfestigter Verlauf** antisozialen Verhaltens entwickeln (Moffitt 1993).",
+                     "merke": "**Life-Course-Persister (LCP)** nach Moffitt haben **neuropsychologische Defizite**, die mitunter schon **vor der Geburt** begründet sind, und individuelle Risikomerkmale (**früher Beginn, niedriger IQ, niedrige Selbstkontrolle**). Durch schädliche **Interaktionen mit der sozialen Umwelt** verfestigt sich das antisoziale Verhalten. Es bleibt über das Leben stabil, nur die **Form ändert sich** (z. B. Beißen im Kindergarten, Raub als Jugendlicher).",
                      "seiten": [
                         35
                      ],
@@ -3788,19 +4355,17 @@
                            "id": "krim-s6-D2-w1-a2",
                            "luecken": [
                               [
-                                 "7",
-                                 "siebten"
-                              ],
-                              [
-                                 "70",
-                                 "siebzigsten"
+                                 "Glueck",
+                                 "Glueck & Glueck",
+                                 "Gluecks",
+                                 "Sheldon und Eleanor Glueck"
                               ],
                               [
                                  "Hellfeld",
                                  "Hellfelddaten"
                               ]
                            ],
-                           "text": "Die Studie von Sampson & Laub beobachtete als erste die gesamte registrierungsrelevante Lebensphase vom {}. bis zum {}. Lebensjahr, und zwar mit {}daten.",
+                           "text": "Sampson & Laub werteten die Daten von {} neu aus. Sie beobachteten als erste die gesamte registrierungsrelevante Lebensphase, und zwar mit {}daten wie polizeilichen Festnahmen.",
                            "typ": "lueckentext"
                         },
                         {
@@ -4276,13 +4841,176 @@
                ]
             },
             {
+               "id": "krim-s6-D7",
+               "titel": "Moffitt und Sampson & Laub im Vergleich",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Moffitt oder Sampson & Laub?",
+                           "id": "krim-s6-D7-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Es gibt genau zwei Tätergruppen."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Eine kleine Gruppe bleibt ein Leben lang antisozial."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Neuropsychologische Defizite erklären dauerhafte Delinquenz."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Viele Jugendliche werden in der Reifungslücke delinquent."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Auch Intensivtäter hören in der Regel auf."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Heirat oder gute Arbeit können ein Wendepunkt sein."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Nachteile häufen sich an und erschweren den Ausstieg."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Soziales Kapital und informelle Kontrolle sind entscheidend."
+                              }
+                           ],
+                           "kategorien": [
+                              "Moffitt",
+                              "Sampson & Laub"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Ergänze den Vergleich.",
+                           "id": "krim-s6-D7-w1-a2",
+                           "kopf": [
+                              "Frage",
+                              "Moffitt",
+                              "Sampson & Laub"
+                           ],
+                           "typ": "tabelle",
+                           "zeigen": 3,
+                           "zeilen": [
+                              [
+                                 "Warum bleibt jemand delinquent?",
+                                 {
+                                    "akzeptiert": [
+                                       "neuropsychologische Defizite",
+                                       "Defizite",
+                                       "neuropsychiatrische Defizite",
+                                       "niedrige Selbstkontrolle",
+                                       "individuelle Defizite"
+                                    ]
+                                 },
+                                 {
+                                    "akzeptiert": [
+                                       "Akkumulation von Nachteilen",
+                                       "state dependence",
+                                       "Anhäufung von Nachteilen",
+                                       "Nachteile"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "Warum hört jemand auf?",
+                                 {
+                                    "akzeptiert": [
+                                       "Ende der Reifungslücke",
+                                       "Reifungslücke endet",
+                                       "Reifung",
+                                       "Ageing-out",
+                                       "Erwachsenwerden"
+                                    ]
+                                 },
+                                 {
+                                    "akzeptiert": [
+                                       "Wendepunkte",
+                                       "turning points",
+                                       "Heirat",
+                                       "Arbeit",
+                                       "neues soziales Kapital"
+                                    ]
+                                 }
+                              ]
+                           ]
+                        },
+                        {
+                           "fall": "Ein Mann war von klein auf auffällig und bis 35 immer wieder im Gefängnis. Dann lernt er seine Frau kennen, findet eine feste Arbeit und wird nie wieder straffällig.",
+                           "frage": "Welche Theorie erklärt diesen Verlauf besser: Moffitts Dual Taxonomy oder die Age-Graded Theory von Sampson & Laub? Begründe.",
+                           "id": "krim-s6-D7-w1-a3",
+                           "kernpunkte": [
+                              "Age-Graded Theory passt besser",
+                              "Heirat und Arbeit als Wendepunkte",
+                              "neues soziales Kapital bzw. informelle Kontrolle",
+                              "nach Moffitt Life-Course-Persister, Ausstieg nicht erwartet"
+                           ],
+                           "musterloesung": "Besser passt die Age-Graded Theory. Heirat und Arbeit sind Wendepunkte, sie bringen neues soziales Kapital und mehr informelle Kontrolle. Damit erklärt sie, warum auch Intensivtäter später aussteigen. Nach Moffitt wäre der Mann wegen des frühen Beginns ein Life-Course-Persister und müsste dauerhaft antisozial bleiben. Den Ausstieg kann diese Einteilung schlecht erklären.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Vergleiche Moffitts Dual Taxonomy mit der Age-Graded Theory von Sampson & Laub.",
+                           "id": "krim-s6-D7-w1-a4",
+                           "kernpunkte": [
+                              "Moffitt: zwei Gruppen",
+                              "Sampson & Laub: mehr als zwei Verläufe, alle mit Rückgang",
+                              "Moffitt: frühe individuelle Defizite",
+                              "Sampson & Laub: informelle Kontrolle und soziales Kapital",
+                              "Stabilität: Akkumulation von Nachteilen",
+                              "Wandel: Wendepunkte"
+                           ],
+                           "musterloesung": "Beide beschreiben Delinquenz im Lebensverlauf. Moffitt unterscheidet zwei Gruppen: Adolescence-Limited, die nur in der Jugend delinquent sind, und Life-Course-Persister, die wegen früher neuropsychologischer Defizite im Zusammenspiel mit der Umwelt dauerhaft antisozial bleiben. Sampson & Laub fanden fünf Verlaufsgruppen, und in allen geht die Delinquenz mit dem Alter zurück. Sie erklären Stabilität mit der Akkumulation von Nachteilen (state dependence) und Wandel mit Wendepunkten wie Heirat oder Arbeit, die soziales Kapital und informelle Kontrolle verändern.",
+                           "typ": "offen"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s6-D7-w1-a5",
+                           "luecken": [
+                              [
+                                 "neuropsychologischen",
+                                 "neuropsychiatrischen",
+                                 "individuellen"
+                              ],
+                              [
+                                 "Kontrolle",
+                                 "Sozialkontrolle"
+                              ],
+                              [
+                                 "Kapital"
+                              ]
+                           ],
+                           "text": "Moffitt erklärt dauerhafte Delinquenz vor allem mit frühen {} Defiziten, Sampson & Laub mit schwacher informeller {} und wenig sozialem {}.",
+                           "typ": "lueckentext"
+                        }
+                     ],
+                     "id": "krim-s6-D7-w1",
+                     "merke": "**Moffitt:** zwei feste Gruppen. Die kleine Gruppe der Life-Course-Persister bleibt wegen **früher individueller Defizite** (im Zusammenspiel mit der Umwelt) dauerhaft antisozial. **Sampson & Laub:** mehr als zwei Verläufe, und **alle** gehen mit dem Alter zurück. Entscheidend sind **informelle Kontrolle und soziales Kapital**; **Wendepunkte** wie Heirat oder Arbeit ermöglichen auch Intensivtätern den Ausstieg.",
+                     "seiten": [
+                        35,
+                        39,
+                        40
+                     ],
+                     "titel": "Zwei Erklärungen im Vergleich"
+                  }
+               ]
+            },
+            {
                "id": "krim-s6-D-mix2",
                "mix": [
                   "krim-s6-D2",
                   "krim-s6-D3",
                   "krim-s6-D4",
                   "krim-s6-D5",
-                  "krim-s6-D6"
+                  "krim-s6-D6",
+                  "krim-s6-D7"
                ],
                "titel": "🔀 Gemischt: Age-Graded Theory"
             }
@@ -4761,68 +5489,6 @@
                   {
                      "aufgaben": [
                         {
-                           "falsch": [
-                              "mindestens 2",
-                              "mindestens 1",
-                              "mindestens 10",
-                              "mindestens 3"
-                           ],
-                           "fragen": [
-                              "Ab wie vielen festgelegten Taten gilt man nach der Hamburger Definition auch ohne Negativprognose als Intensivtäter?",
-                              "Wie viele festgelegte Taten reichen nach der Hamburger Definition ohne zusätzliche Einzelfallbewertung?"
-                           ],
-                           "id": "krim-s6-E4-w1-a1",
-                           "richtig": [
-                              "mindestens 5"
-                           ],
-                           "typ": "single"
-                        },
-                        {
-                           "frage": "Ergänze die Hamburger Intensivtäter-Definition (unter 25 Jahre).",
-                           "id": "krim-s6-E4-w1-a2",
-                           "kopf": [
-                              "Verdacht der Beteiligung an …",
-                              "zusätzlich nötig?"
-                           ],
-                           "typ": "tabelle",
-                           "zeigen": 2,
-                           "zeilen": [
-                              [
-                                 {
-                                    "akzeptiert": [
-                                       "mind. 2 festgelegten Taten in 12 Monaten",
-                                       "2",
-                                       "zwei",
-                                       "mindestens 2"
-                                    ]
-                                 },
-                                 "Negativprognose + Erklärung zum IT"
-                              ],
-                              [
-                                 {
-                                    "akzeptiert": [
-                                       "mind. 5 festgelegten Taten",
-                                       "5",
-                                       "fünf",
-                                       "mindestens 5"
-                                    ]
-                                 },
-                                 "keine Negativprognose"
-                              ],
-                              [
-                                 {
-                                    "akzeptiert": [
-                                       "1 besonders rohen, menschenverachtenden Gewalttat",
-                                       "1",
-                                       "einer",
-                                       "eine"
-                                    ]
-                                 },
-                                 "Negativprognose + Erklärung zum IT"
-                              ]
-                           ]
-                        },
-                        {
                            "aussagen": [
                               {
                                  "begruendung": "Ja.",
@@ -4843,10 +5509,68 @@
                            "frage": "Richtig oder falsch? Nach der Hamburger Definition …",
                            "id": "krim-s6-E4-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "falsch": [
+                              "Das Strafgesetzbuch gibt eine feste Definition für alle Länder vor.",
+                              "Es sind alle Personen, die mindestens einmal verurteilt wurden.",
+                              "Es sind alle Jugendlichen, die in Befragungen eine Straftat angeben."
+                           ],
+                           "fragen": [
+                              "Wie ist „Intensivtäter:in“ definiert?",
+                              "Welche Aussage zur Definition von Intensivtäter:innen stimmt?"
+                           ],
+                           "id": "krim-s6-E4-w1-a4",
+                           "richtig": [
+                              "Es gibt keine einheitliche Definition, jede Polizei legt sie anders fest."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Mehrfachtäter",
+                              "Mehrfachtäter:innen",
+                              "Mehrfachtäterinnen",
+                              "Mehrfachtaeter"
+                           ],
+                           "frage": "Welchen Begriff verwendet die Forschung meist statt des Polizeibegriffs „Intensivtäter“?",
+                           "id": "krim-s6-E4-w1-a5",
+                           "musterloesung": "Mehrfachtäter:innen. Ab wann jemand dazu zählt, legt jede Studie selbst fest.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "fall": "Stadt A meldet 3 % Intensivtäter unter ihren Tatverdächtigen, Stadt B meldet 8 %. Ein Politiker folgert, die Jugend in Stadt B sei viel krimineller.",
+                           "frage": "Warum ist dieser Schluss voreilig?",
+                           "id": "krim-s6-E4-w1-a6",
+                           "kernpunkte": [
+                              "keine einheitliche Definition",
+                              "jede Polizei legt eigene Kriterien fest",
+                              "Zahlen darum nicht ohne Weiteres vergleichbar"
+                           ],
+                           "musterloesung": "Es gibt keine einheitliche Definition von Intensivtäter:innen. Jede Polizei legt selbst fest, wie viele oder welche Taten nötig sind und ob eine Negativprognose dazugehört. Die Zahlen sind nur vergleichbar, wenn beide Städte dieselbe Definition benutzen.",
+                           "typ": "fall"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "krim-s6-E4-w1-a7",
+                           "segmente": [
+                              {
+                                 "text": "In Hamburg gelten Intensivtäter:innen als unter 25-Jährige mit mehreren festgelegten Taten."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Es gibt **keine einheitliche** Definition. Hamburg ist nur ein Beispiel.",
+                                 "text": "Diese Definition gilt bundesweit für alle Polizeien und Studien."
+                              },
+                              {
+                                 "text": "Oft gehört eine Negativprognose dazu."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "krim-s6-E4-w1",
-                     "merke": "**Beispiel-Definition aus Hamburg:** Intensivtäter:innen sind **unter 25 Jahre** und stehen im Verdacht der Beteiligung an **mind. 2 festgelegten Taten in den letzten 12 Monaten** (+ Negativprognose/Einzelfallbewertung + Erklärung zum IT) **oder an mind. 5 festgelegten Taten** (ohne zusätzliche Negativprognose) **oder als Täter an 1 besonders rohen, menschenverachtenden Gewalttat** (+ Negativprognose + Erklärung zum IT).",
+                     "merke": "Für „Intensivtäter:in“ gibt es **keine einheitliche Definition**, jede Polizei legt sie anders fest. Beispiel **Hamburg** (unter 25 Jahre, Verdacht): mindestens 2 festgelegte Taten in den letzten 12 Monaten **plus Negativprognose**, oder mindestens 5 festgelegte Taten, oder **eine besonders rohe Gewalttat** plus Negativprognose. Die Forschung spricht eher von **Mehrfachtäter:innen** und legt die Grenze je Studie fest.",
                      "seiten": [
                         46
                      ],
@@ -4906,12 +5630,70 @@
                               "vielfältiges Deliktsverhalten"
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "falsch": [
+                              "Die Gewaltdelikte verteilen sich gleichmäßig auf alle Jugendlichen.",
+                              "Die meisten Jugendlichen haben mehrere Gewaltdelikte begangen.",
+                              "Wer wenig delinquent ist, begeht insgesamt die meisten Gewaltdelikte."
+                           ],
+                           "frage": "Was zeigt die Tabelle?",
+                           "id": "krim-s6-E4-w2-a4",
+                           "kontext": "Befragung von Jugendlichen, Anteile in Prozent:\n| Gruppe | Anteil an allen Jugendlichen | Anteil an den Gewaltdelikten |\n| keine Delikte | 36,6 | 0 |\n| wenig delinquent | 51,0 | 22,0 |\n| Mehrfachtäter | 10,8 | 45,5 |\n| Intensivtäter | 1,7 | 32,5 |",
+                           "richtig": [
+                              "Eine sehr kleine Gruppe begeht rund ein Drittel der Gewaltdelikte."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "45,5 % und 32,5 % sind zusammen 78 %.",
+                                 "richtig": true,
+                                 "text": "Mehrfach- und Intensivtäter begehen zusammen mehr als drei Viertel der Gewaltdelikte."
+                              },
+                              {
+                                 "begruendung": "Es sind nur 10,8 %. Die größte Gruppe ist **wenig delinquent**.",
+                                 "richtig": false,
+                                 "text": "Die meisten Jugendlichen gehören zu den Mehrfachtätern."
+                              },
+                              {
+                                 "begruendung": "36,6 %.",
+                                 "richtig": true,
+                                 "text": "Mehr als ein Drittel der Jugendlichen gibt keine Delikte an."
+                              },
+                              {
+                                 "begruendung": "Sie sind mit 1,7 % die **kleinste** Gruppe.",
+                                 "richtig": false,
+                                 "text": "Intensivtäter sind die größte Gruppe."
+                              }
+                           ],
+                           "frage": "Was lässt sich aus der Tabelle ablesen?",
+                           "id": "krim-s6-E4-w2-a5",
+                           "kontext": "Befragung von Jugendlichen, Anteile in Prozent:\n| Gruppe | Anteil an allen Jugendlichen | Anteil an den Gewaltdelikten |\n| keine Delikte | 36,6 | 0 |\n| wenig delinquent | 51,0 | 22,0 |\n| Mehrfachtäter | 10,8 | 45,5 |\n| Intensivtäter | 1,7 | 32,5 |",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "akzeptiert": [
+                              "ungleich",
+                              "sehr ungleich",
+                              "ungleichmäßig",
+                              "konzentriert",
+                              "kleine Gruppe",
+                              "wenige begehen viel",
+                              "wenige"
+                           ],
+                           "frage": "Wie verteilen sich Gewaltdelikte auf die Jugendlichen?",
+                           "id": "krim-s6-E4-w2-a6",
+                           "musterloesung": "Sehr ungleich: Eine kleine Gruppe begeht den Großteil der Gewaltdelikte.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s6-E4-w2",
                      "merke": "**Intensivtäterschaft** ist eine **kleine Gruppe**, die den **Großteil der Delikte** begeht und sich durch **vielfältiges Deliktsverhalten** auszeichnet. Auch in der Latent-Class-Analyse begeht ein **kleiner Teil der Täter** den **Großteil der Gewaltdelikte**.",
                      "seiten": [
-                        47
+                        47,
+                        48
                      ],
                      "titel": "Wenige begehen viel"
                   }
@@ -4971,11 +5753,25 @@
                            ],
                            "musterloesung": "Bei Niklas liegen sechs Problemindikatoren vor (Trennung der Eltern, Sozialhilfe, schwere Züchtigung, geringe elterliche Supervision, geringe Schulbindung, viele delinquente Freunde). Mit der Zahl der Indikatoren steigt der Anteil der Mehrfach- und Intensivtäter deutlich, bei sechs und mehr auf fast die Hälfte; Risiken kumulieren multiplikativ. Sein Risiko ist daher deutlich erhöht. Es bleibt aber eine Wahrscheinlichkeit: Prognosen sind schwierig, und auch Intensivtäter brechen meist ab.",
                            "typ": "fall"
+                        },
+                        {
+                           "frage": "Beschreibe, was die Tabelle zeigt, und erkläre es mit dem Risikofaktorenansatz.",
+                           "id": "krim-s6-E5-w1-a4",
+                           "kernpunkte": [
+                              "je mehr Indikatoren, desto höher der Anteil",
+                              "von sehr klein bis fast zur Hälfte",
+                              "Kumulation von Risikofaktoren",
+                              "nur Wahrscheinlichkeit, kein Automatismus"
+                           ],
+                           "kontext": "Anteil der Mehrfach- und Intensivtäter nach Zahl der Problemindikatoren:\n| Zahl der Indikatoren | Anteil in Prozent |\n| 0 | 3,2 |\n| 1 | 5,7 |\n| 2 | 10,7 |\n| 3 | 17,1 |\n| 4 | 26,6 |\n| 5 | 34,7 |\n| 6 und mehr | 45,7 |",
+                           "musterloesung": "Je mehr Problemindikatoren vorliegen, desto höher ist der Anteil der Mehrfach- und Intensivtäter: von rund 3 % ohne Indikator bis fast zur Hälfte bei sechs und mehr. Das passt zur Kumulation: Risikofaktoren verstärken sich gegenseitig. Es ist aber nur ein statistischer Zusammenhang. Auch bei sechs und mehr Indikatoren gehört mehr als die Hälfte nicht zu dieser Gruppe.",
+                           "typ": "offen"
                         }
                      ],
                      "id": "krim-s6-E5-w1",
                      "merke": "Der **Anteil der Mehrfach- und Intensivtäter** steigt **deutlich** mit der **Zahl der Problemindikatoren**: ohne Indikator sehr klein, bei **6 und mehr** fast die Hälfte. Problemindikatoren sind z. B. **Arbeitslosigkeit/Sozialhilfe**, **Eltern ohne Schulabschluss**, **niedriges Bildungsniveau**, **schwere Züchtigung/Misshandlung** in Kindheit und Jugend, **Scheidung/Trennung der Eltern**, **geringe Selbstkontrolle**, **geringe elterliche Supervision**, **geringe Schulbindung** und **viele delinquente Freunde**.",
                      "seiten": [
+                        49,
                         50
                      ],
                      "titel": "Kumulierte Problembelastung"
@@ -5017,18 +5813,16 @@
                            "typ": "single"
                         },
                         {
-                           "erklaerung": "Die Folien behandeln elterliche Gewalt nicht auf einer eigenen Folie; die Antwort ist aus ACEs, MAO-A und der Intensivtäter-Tabelle zusammengesetzt, der Satz zum Lernen am Modell stammt aus Sitzung 4 (Lerntheorien).",
                            "frage": "Wie kann sich elterliche Gewalt auf das Kind und sein Verhalten/seine Einstellungen im späteren Leben auswirken?",
                            "id": "krim-s6-E5-w2-a3",
                            "kernpunkte": [
-                              "elterliche Gewalt/Misshandlung ist ein ACE und Problemindikator (bei Intensivtätern häufiger)",
-                              "psychosoziale Mechanismen: emotionale Dysregulation, gestörte Bindungsmuster, beeinträchtigte Impulskontrolle; neurobiologisch: Stresssystem",
-                              "Folgen: Aggression, Impulsivität, Substanzkonsum, Schulversagen, Delinquenz, Kontakt mit Jugendstrafrecht",
-                              "Gen-Umwelt-Interaktion: MAO-A + frühe Misshandlung → doppelte Gewalttätigkeit (Caspi 2002)",
-                              "Kumulation mit anderen Risikofaktoren erhöht Risiko; Lernen am Modell (Lerntheorien)"
+                              "höheres Risiko eigener Delinquenz",
+                              "Lernen am Modell, gewaltlegitimierende Einstellungen (Kreislauf der Gewalt)",
+                              "gestörte Bindung, weniger informelle Kontrolle",
+                              "emotionale Dysregulation, Stress, geringe Impulskontrolle",
+                              "spätere Folgen: Aggression, Substanzkonsum, Schulprobleme, eigene Gewalt"
                            ],
-                           "musterloesung": "Elterliche Gewalt (Misshandlung, schwere Züchtigung, häusliche Gewalt gegen die Mutter) ist ein ACE und ein Problemindikator, der bei Mehrfach- und Intensivtätern häufiger vorkommt. Sie wirkt über emotionale Dysregulation, gestörte Bindungsmuster und beeinträchtigte Impulskontrolle sowie über Veränderungen im Stresssystem. Folgen können Aggression und Impulsivität, Substanzkonsum als Bewältigung, Schulversagen und Delinquenz bis zum Kontakt mit dem Jugendstrafrecht sein. Bei Männern mit der weniger aktiven MAO-A-Variante verdoppelt frühe Misshandlung die Gewalttätigkeit (Caspi et al. 2002). Lerntheoretisch kann das Kind Gewalt als Verhaltensmuster und gewaltbefürwortende Einstellungen am Modell der Eltern lernen.",
-                           "pruefen": true,
+                           "musterloesung": "Jugendliche mit elterlicher Gewalterfahrung sind deutlich häufiger selbst delinquent; bei Intensivtäter:innen kommt schwere Züchtigung viel öfter vor. 1. Lernen am Modell: Das Kind lernt Gewalt als legitimes Mittel bei Konflikten und übernimmt gewaltlegitimierende Einstellungen („Kreislauf der Gewalt“). 2. Bindung: Die Bindung an die Eltern ist gestört, dadurch sinkt die informelle Kontrolle. 3. Psychisch und neurobiologisch: Stress, emotionale Dysregulation und geringe Impulskontrolle; mit der weniger aktiven MAO-A-Variante verdoppelt frühe Misshandlung bei Männern die Gewalttätigkeit (Caspi et al. 2002). Spätere Folgen sind Aggression, Substanzkonsum, Schulprobleme und eigene Gewalt in Partnerschaft oder Erziehung.",
                            "typ": "offen"
                         },
                         {
@@ -5060,7 +5854,7 @@
                         26,
                         36,
                         37,
-                        49
+                        50
                      ],
                      "titel": "Elterliche Gewalt und ihre Folgen"
                   },
@@ -5133,11 +5927,292 @@
                ]
             },
             {
+               "id": "krim-s6-E6",
+               "titel": "Merkmale von Mehrfach- und Intensivtäter:innen",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "viele delinquente Freunde",
+                              "geringe Schulbindung",
+                              "Arbeitslosigkeit/Sozialhilfe",
+                              "schwere Züchtigung in der Kindheit"
+                           ],
+                           "frage": "Welches Merkmal ist bei Intensivtätern laut Tabelle am weitesten verbreitet?",
+                           "id": "krim-s6-E6-w1-a1",
+                           "kontext": "Problembelastung in Prozent:\n| Merkmal | alle Jugendlichen | Mehrfachtäter | Intensivtäter |\n| Arbeitslosigkeit/Sozialhilfe | 13,0 | 15,5 | 13,0 |\n| schwere Züchtigung in der Kindheit | 19,9 | 30,8 | 39,1 |\n| geringe Selbstkontrolle | 24,3 | 53,2 | 78,3 |\n| geringe Schulbindung | 27,9 | 42,9 | 53,6 |\n| viele delinquente Freunde | 10,8 | 32,6 | 58,0 |",
+                           "richtig": [
+                              "geringe Selbstkontrolle"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "58,0 % gegenüber 10,8 %.",
+                                 "richtig": true,
+                                 "text": "Viele delinquente Freunde haben Intensivtäter mehr als fünfmal so oft wie Jugendliche insgesamt."
+                              },
+                              {
+                                 "begruendung": "Der Anteil ist **gleich hoch** (je 13,0 %).",
+                                 "richtig": false,
+                                 "text": "Arbeitslosigkeit oder Sozialhilfe ist bei Intensivtätern viel häufiger."
+                              },
+                              {
+                                 "begruendung": "24,3 %, 53,2 % und 78,3 %.",
+                                 "richtig": true,
+                                 "text": "Mehrfachtäter liegen bei der Selbstkontrolle zwischen allen Jugendlichen und den Intensivtätern."
+                              },
+                              {
+                                 "begruendung": "Sie zeigt nur einen **Zusammenhang**, keine Ursache.",
+                                 "richtig": false,
+                                 "text": "Die Tabelle beweist, dass schwere Züchtigung zu Intensivtäterschaft führt."
+                              }
+                           ],
+                           "frage": "Was lässt sich aus der Tabelle ablesen?",
+                           "id": "krim-s6-E6-w1-a2",
+                           "kontext": "Problembelastung in Prozent:\n| Merkmal | alle Jugendlichen | Mehrfachtäter | Intensivtäter |\n| Arbeitslosigkeit/Sozialhilfe | 13,0 | 15,5 | 13,0 |\n| schwere Züchtigung in der Kindheit | 19,9 | 30,8 | 39,1 |\n| geringe Selbstkontrolle | 24,3 | 53,2 | 78,3 |\n| geringe Schulbindung | 27,9 | 42,9 | 53,6 |\n| viele delinquente Freunde | 10,8 | 32,6 | 58,0 |",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Spezialisierung auf ein einziges Delikt",
+                              "hohe elterliche Supervision",
+                              "starke Schulbindung"
+                           ],
+                           "frage": "Welche Merkmale treten bei Intensivtäter:innen gehäuft auf?",
+                           "id": "krim-s6-E6-w1-a3",
+                           "richtig": [
+                              "geringe Selbstkontrolle",
+                              "viele delinquente Freunde",
+                              "geringe Schulbindung",
+                              "schwere Züchtigung/Misshandlung durch die Eltern"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "geringe Selbstkontrolle",
+                              "niedrige Selbstkontrolle",
+                              "Selbstkontrolle",
+                              "Impulsivität",
+                              "hohe Impulsivität",
+                              "mangelnde Selbstkontrolle"
+                           ],
+                           "frage": "Welches Merkmal der Person fällt bei Intensivtäter:innen besonders auf?",
+                           "id": "krim-s6-E6-w1-a4",
+                           "musterloesung": "Die geringe Selbstkontrolle (Impulsivität). Auch Moffitt nennt sie als Merkmal der Life-Course-Persister.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Was zeichnet Intensivtäter:innen laut Tabelle besonders aus? Beschreibe die zwei deutlichsten Merkmale und ein Merkmal ohne Unterschied.",
+                           "id": "krim-s6-E6-w1-a5",
+                           "kernpunkte": [
+                              "geringe Selbstkontrolle am häufigsten",
+                              "delinquente Freunde: größter Abstand zu allen Jugendlichen",
+                              "Arbeitslosigkeit/Sozialhilfe kein Unterschied"
+                           ],
+                           "kontext": "Problembelastung in Prozent:\n| Merkmal | alle Jugendlichen | Mehrfachtäter | Intensivtäter |\n| Arbeitslosigkeit/Sozialhilfe | 13,0 | 15,5 | 13,0 |\n| geringe Selbstkontrolle | 24,3 | 53,2 | 78,3 |\n| viele delinquente Freunde | 10,8 | 32,6 | 58,0 |",
+                           "musterloesung": "Besonders deutlich ist die geringe Selbstkontrolle, sie betrifft fast vier von fünf Intensivtätern. Ebenfalls auffällig sind viele delinquente Freunde: mehr als die Hälfte, unter allen Jugendlichen nur etwa jeder Zehnte. Arbeitslosigkeit oder Sozialhilfe kommt dagegen gleich häufig vor.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s6-E6-w1",
+                     "merke": "Intensivtäter:innen fallen vor allem durch **geringe Selbstkontrolle** auf, dazu kommen **viele delinquente Freunde**, **geringe Schulbindung** und **schwere Züchtigung/Misshandlung** durch die Eltern. **Arbeitslosigkeit oder Sozialhilfe** der Familie unterscheidet sie in dieser Befragung dagegen **nicht** von allen Jugendlichen.",
+                     "seiten": [
+                        50
+                     ],
+                     "titel": "Auffälligste Merkmale"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Die Eltern bestrafen jedes Fehlverhalten so hart wie möglich.",
+                              "Die Eltern lassen sich beim Jugendamt regelmäßig beraten.",
+                              "Die Eltern erlauben ihrem Kind alles, was es möchte."
+                           ],
+                           "frage": "Was bedeutet „elterliche Supervision“?",
+                           "id": "krim-s6-E6-w2-a1",
+                           "richtig": [
+                              "Die Eltern wissen, wo, mit wem und womit ihr Kind die Freizeit verbringt."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "elterliche Supervision",
+                              "Supervision",
+                              "hohe Supervision",
+                              "hohe elterliche Supervision",
+                              "elterliche Aufsicht",
+                              "Aufsicht der Eltern",
+                              "Supervision der Eltern"
+                           ],
+                           "frage": "Welcher Schutzfaktor im Elternhaus kann den Einfluss delinquenter Freunde ausgleichen?",
+                           "id": "krim-s6-E6-w2-a2",
+                           "musterloesung": "Hohe elterliche Supervision: Die Eltern wissen, was ihr Kind in der Freizeit tut und mit wem.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Der Freundeskreis hat im Jugendalter großen Einfluss.",
+                                 "richtig": true,
+                                 "text": "Delinquente Freunde gehören zu den stärksten Hinweisen auf Jugenddelinquenz."
+                              },
+                              {
+                                 "begruendung": "Wichtiger sind **Supervision und emotionale Zuwendung**.",
+                                 "richtig": false,
+                                 "text": "Der Erziehungsstil ist wichtiger als die elterliche Supervision."
+                              },
+                              {
+                                 "begruendung": "Sie kann den Effekt delinquenter Freunde ausgleichen.",
+                                 "richtig": true,
+                                 "text": "Elterliche Supervision kann als Schutzfaktor wirken."
+                              },
+                              {
+                                 "begruendung": "Es ist nur ein Risikofaktor, Schutzfaktoren können ihn ausgleichen.",
+                                 "richtig": false,
+                                 "text": "Wer delinquente Freunde hat, wird immer selbst straffällig."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch? Zu Freunden und Elternhaus:",
+                           "id": "krim-s6-E6-w2-a3",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "fall": "Mia und Ben (beide 15) haben dieselben Freunde, von denen viele klauen. Mias Eltern fragen nach, kennen ihre Freunde und wissen, wo sie ist. Bens Eltern wissen nichts davon. Ben klaut inzwischen mit, Mia nicht.",
+                           "frage": "Erkläre den Unterschied mit Risiko- und Schutzfaktoren.",
+                           "id": "krim-s6-E6-w2-a4",
+                           "kernpunkte": [
+                              "gemeinsamer Risikofaktor: delinquente Freunde",
+                              "Mia: hohe elterliche Supervision als Schutzfaktor",
+                              "Ben: geringe Supervision als weiterer Risikofaktor"
+                           ],
+                           "musterloesung": "Beide haben denselben Risikofaktor, nämlich delinquente Freunde. Bei Mia wirkt die hohe elterliche Supervision als Schutzfaktor und gleicht den Einfluss der Freunde aus. Bei Ben ist die Supervision gering, das ist ein weiterer Risikofaktor. Darum ist sein Risiko höher.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s6-E6-w2",
+                     "merke": "**Delinquente Freunde** sagen Jugenddelinquenz besonders gut voraus. Ein wichtiger **Schutzfaktor** ist hohe **elterliche Supervision**: Eltern wissen, wo, mit wem und womit ihr Kind die Freizeit verbringt. Sie kann den Einfluss der Freunde **ausgleichen** und zählt zusammen mit **emotionaler Zuwendung** mehr als der Erziehungsstil.",
+                     "seiten": [
+                        50
+                     ],
+                     "titel": "Freunde und elterliche Supervision"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s6-E7",
+               "titel": "Kreislauf der Gewalt",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Auf jede Gewalttat folgt automatisch eine härtere Strafe.",
+                              "Gewalt nimmt in jeder Gesellschaft regelmäßig zu und wieder ab.",
+                              "Opfer rächen sich sofort am Täter, der dann zurückschlägt."
+                           ],
+                           "frage": "Was ist mit dem „Kreislauf der Gewalt“ gemeint?",
+                           "id": "krim-s6-E7-w1-a1",
+                           "richtig": [
+                              "Kinder lernen Gewalt von ihren Eltern und wenden sie später selbst an."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Über welchen Weg wirkt die elterliche Gewalt hier?",
+                           "id": "krim-s6-E7-w1-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Das Kind findet Schläge bei Streit normal, weil der Vater es so macht."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Es übernimmt die Einstellung „Wer nicht hört, muss fühlen“."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Das Kind vertraut den Eltern nicht mehr, und ihre Meinung ist ihm egal."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Eltern erfahren nicht mehr, was es in der Freizeit tut."
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Das Kind steht ständig unter Stress und kann Gefühle schlecht regulieren."
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Es kann seine Impulse kaum kontrollieren."
+                              }
+                           ],
+                           "kategorien": [
+                              "Lernen am Modell",
+                              "gestörte Bindung",
+                              "psychisch/neurobiologisch"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s6-E7-w1-a3",
+                           "luecken": [
+                              [
+                                 "Modell",
+                                 "Vorbild"
+                              ],
+                              [
+                                 "Einstellungen",
+                                 "Einstellung"
+                              ],
+                              [
+                                 "Bindung",
+                                 "Bindungen"
+                              ]
+                           ],
+                           "text": "Durch Lernen am {} übernimmt das Kind gewaltlegitimierende {}. Gestörte {} an die Eltern schwächt die informelle Kontrolle.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Sami (17) wurde als Kind regelmäßig von seinem Vater geschlagen. Heute schlägt er bei Streit schnell zu und sagt: „Anders verstehen die Leute es nicht.“ Zu Hause ist er kaum noch.",
+                           "frage": "Erkläre Samis Verhalten mit zwei Wirkungen elterlicher Gewalt.",
+                           "id": "krim-s6-E7-w1-a4",
+                           "kernpunkte": [
+                              "Lernen am Modell",
+                              "gewaltlegitimierende Einstellungen",
+                              "gestörte Bindung, weniger informelle Kontrolle",
+                              "oder geringe Impulskontrolle bzw. emotionale Dysregulation"
+                           ],
+                           "musterloesung": "1. Lernen am Modell: Sami hat bei seinem Vater gelernt, dass Gewalt ein Mittel bei Konflikten ist, und gewaltlegitimierende Einstellungen übernommen. 2. Gestörte Bindung: Er ist kaum noch zu Hause, darum fehlt die informelle Kontrolle durch die Eltern. Auch eine geringe Impulskontrolle durch Stress in der Kindheit kann mitwirken.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s6-E7-w1",
+                     "merke": "**Kreislauf der Gewalt:** Wer als Kind elterliche Gewalt erlebt, lernt sie **am Modell** als legitimes Mittel bei Konflikten und übernimmt **gewaltlegitimierende Einstellungen**. Außerdem schwächt Gewalt die **Bindung** an die Eltern und damit die **informelle Kontrolle**. Das Risiko, selbst delinquent zu werden, ist deutlich erhöht. Es ist aber kein Automatismus.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        5
+                     ],
+                     "titel": "Kreislauf der Gewalt"
+                  }
+               ]
+            },
+            {
                "id": "krim-s6-E-mix2",
                "mix": [
                   "krim-s6-E2",
                   "krim-s6-E4",
-                  "krim-s6-E5"
+                  "krim-s6-E5",
+                  "krim-s6-E7",
+                  "krim-s6-E6"
                ],
                "titel": "🔀 Gemischt: Intensivtäter:innen"
             }

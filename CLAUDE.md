@@ -131,7 +131,7 @@ Für Rechenfächer (bisher nur „Statistik 2“, siehe `RECHEN_FAECHER`) gibt e
 ## Besonderheiten „Kriminologie“
 
 - **Aufbau der Klausur** (Vorlesung 4): 18 Multiple-Choice-Fragen (eine oder mehrere Antworten richtig, auch mit Verneinung) und etwa 5–6 offene Fragen mit vielen Punkten. Bei den offenen Fragen soll oft eine Theorie auf eine konkrete Situation angewendet werden. Solche Aufgaben bevorzugen.
-- **Skripte und Lernzettel** sind in Sitzung 3, 4 und 5 eingearbeitet (4 und 5 am 17.12.2026, auf Wunsch der Nutzerin **nur Wichtiges**). Sitzung 7 (17.12.2026) ist aus Folien, Arbeitsblatt und Mitschrift der Vorlesung entstanden. Bei 1, 2 und 6 fehlen sie noch; Lernzettel 1, 2 und 6 liegen in `Lernzettel/`. Achtung: `Skripte/5Vorlesung Krimi Skript.odt` enthält denselben Text wie die Mitschrift zu Vorlesung 7, die Mitschrift zu Sitzung 5 (2026) fehlt.
+- **Skripte und Lernzettel** sind in Sitzung 3, 4, 5 und 6 eingearbeitet (4, 5 und 6 am 17.12.2026, auf Wunsch der Nutzerin **nur Wichtiges**). Sitzung 7 (17.12.2026) ist aus Folien, Arbeitsblatt und Mitschrift der Vorlesung entstanden. Bei 1 und 2 fehlen sie noch; Lernzettel 1 und 2 liegen in `Lernzettel/`. Achtung: `Skripte/5Vorlesung Krimi Skript.odt` enthält denselben Text wie die Mitschrift zu Vorlesung 7, die Mitschrift zu Sitzung 5 (2026) fehlt.
 - **Keine Zahlen auswendig** (Hinweis in Vorlesung 7), aber Tabellen und Grafiken **lesen können**: Solche Aufgaben mit einer kleinen Tabelle in `kontext` stellen.
 
 ## Besonderheiten „Jugendkriminologie und Jugendkriminalrecht“ (JuJ)
