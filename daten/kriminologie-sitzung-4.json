@@ -580,6 +580,80 @@
                "krim-s4-D4-w1"
             ],
             "zeigen": 5
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "Die Makroebene betrachtet gesellschaftliche Strukturen.",
+               "Rational Choice gehört zur Mikroebene."
+            ],
+            "frage": "Welche Aussagen zu den Analyseebenen sind NICHT korrekt?",
+            "id": "krim-s4-pk19",
+            "richtig": [
+               "Die Mikroebene betrachtet soziale Gruppen und ihr Umfeld.",
+               "Biologische Ansätze gehören zur Makroebene.",
+               "Die Mesoebene betrachtet einzelne Personen und ihre Entwicklung."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s4-A1-w1",
+               "krim-s4-A1-w2"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 2,
+            "falsch": [
+               "Ohne Gelegenheit kommt es nicht zur Tat.",
+               "Die Ursache liegt in der frühen Erziehung."
+            ],
+            "frage": "Welche Aussagen zur General Theory of Crime sind NICHT korrekt?",
+            "id": "krim-s4-pk20",
+            "richtig": [
+               "Geringe Selbstkontrolle kann Kriminalität nicht erklären.",
+               "Lebenslang niedrige Selbstkontrolle ist empirisch gut belegt."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s4-D4-w1",
+               "krim-s4-D4-w2"
+            ]
+         },
+         {
+            "fall": "In einer Firma rechnen Verkäufer:innen seit Jahren Reisen ab, die es nie gab. Ein neuer Mitarbeiter lernt von der angesehenen Teamleiterin, wie das geht. Sie sagt: „Das macht hier jeder, das ist unser Bonus.“ Nach einem Monat macht er mit.",
+            "frage": "Erkläre das Verhalten des neuen Mitarbeiters mit Sutherland und nenne eine Schwäche der Theorie.",
+            "id": "krim-s4-pk21",
+            "kernpunkte": [
+               "Lernen in einer kleinen Gruppe",
+               "Technik und Definition pro Gesetzesverstoß",
+               "Intensität oder Häufigkeit der Kontakte",
+               "Gelegenheit",
+               "eine Schwäche, z. B. Ursprung bleibt offen oder Affekttaten"
+            ],
+            "musterloesung": "Der Mitarbeiter lernt in einer kleinen Gruppe die Technik des falschen Abrechnens und eine Definition pro Gesetzesverstoß („Das macht hier jeder“). Der Einfluss ist stark, weil er die Kolleg:innen täglich trifft und die Teamleiterin angesehen ist (Intensität). Überwiegen die Definitionen pro Rechtsbruch und gibt es eine Gelegenheit, kommt es zur Tat. Eine Schwäche ist, dass die Theorie nicht erklärt, wer das Verhalten zuerst gelernt hat.",
+            "typ": "fall",
+            "wissen": [
+               "krim-s4-C3-w2",
+               "krim-s4-C4-w2",
+               "krim-s4-C5-w1"
+            ]
+         },
+         {
+            "frage": "Vergleiche, wie Sutherland und Hirschi auf die Frage antworten, warum jemand kriminell wird oder nicht.",
+            "id": "krim-s4-pk22",
+            "kernpunkte": [
+               "Sutherland: Kriminalität wird gelernt, Definitionen pro",
+               "Hirschi: Warum konform? Bindungen",
+               "delinquente Freunde als Ursache oder als Scheinkorrelation"
+            ],
+            "musterloesung": "Sutherland fragt, wie Menschen kriminelles Verhalten lernen: durch Kontakte, in denen sie mehr Definitionen pro als kontra Gesetzesverstoß übernehmen. Hirschi fragt umgekehrt, warum die meisten Menschen konform bleiben: weil soziale Bindungen sie abhalten. Delinquente Freunde sind für Sutherland eine Ursache, für Hirschi nur Teil einer Scheinkorrelation.",
+            "typ": "offen",
+            "wissen": [
+               "krim-s4-C3-w1",
+               "krim-s4-D1-w1",
+               "krim-s4-D3-w2"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -587,11 +661,12 @@
    },
    "quelle": [
       "Kriminologie/Vorlesungen Krimi 2627/4_KRI_Klassische Theorien.pdf",
-      "Kriminologie/Arbeitsblatt 4.pdf"
+      "Kriminologie/Arbeitsblatt 4.pdf",
+      "Kriminologie/Lernzettel/Lernzettel_4_Klassische_Theorien.pdf"
    ],
    "sprache": "de",
    "titel": "Zeitlose Weisheiten? „Klassische“ Theorien",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-17",
    "welten": [
       {
          "farbe": 262,
@@ -944,6 +1019,23 @@
                            "frage": "Ordne die Adoptivsöhne nach ihrer Kriminalitätsrate, von der höchsten zur niedrigsten.",
                            "id": "krim-s4-A3-w2-a4",
                            "typ": "reihenfolge"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Lernen",
+                              "Sozialisation",
+                              "Umwelt",
+                              "Umwelteinflüsse",
+                              "Einfluss der Umwelt",
+                              "Erziehung",
+                              "Lernen im Elternhaus",
+                              "Sozialisation im Adoptivelternhaus",
+                              "Umwelteinfluss"
+                           ],
+                           "frage": "Die Kriminalitätsrate der Adoptivsöhne ist am höchsten, wenn zusätzlich zum biologischen Vater auch der Adoptivvater kriminell ist. Worauf deutet dieser zusätzliche Anstieg hin?",
+                           "id": "krim-s4-A3-w2-a5",
+                           "musterloesung": "Auf Lernen bzw. Sozialisation im Adoptivelternhaus, also auf Umwelteinflüsse und nicht nur auf Gene.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s4-A3-w2",
@@ -1075,6 +1167,24 @@
                               }
                            ],
                            "typ": "zuordnung"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "krim-s4-A4-w2-a4",
+                           "segmente": [
+                              {
+                                 "text": "Das Gehirn wird durch Umwelt und Erfahrungen geprägt."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Sie beeinflussen nur die **Wahrscheinlichkeit**: Der Zusammenhang ist **probabilistisch**, nicht deterministisch.",
+                                 "text": "Biologische Merkmale legen deshalb fest, ob jemand kriminell wird."
+                              },
+                              {
+                                 "text": "Erfahrungen können beeinflussen, ob Gene aktiviert werden."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "krim-s4-A4-w2",
@@ -1527,10 +1637,36 @@
                            ],
                            "musterloesung": "Erstens blendet die Theorie irrationale, psychologische und situative Faktoren aus: Affekte, unbewusste Konflikte, Sucht, Zwänge und Dominanzverhalten; selbst bei Wirtschaftskriminalität spielen Ehrgeiz, Statusdenken, Konkurrenzdruck oder Gruppenkonformität mit. Zweitens ist sie realitätsfern: Wer rational handelt, kalkuliert das Entdeckungsrisiko ein und sichert sich ab, taucht also selten in Justiz und Vollzug auf; Verurteilte haben oft gar nicht über Folgen nachgedacht. Das Menschenbild des homo oeconomicus übersieht Gefühle, Ideale und das Bedürfnis nach Anerkennung. Drittens sind empirisch nur geringe Abschreckungseffekte von Strafen belegt.",
                            "typ": "offen"
+                        },
+                        {
+                           "falsch": [
+                              "eine längere Verfahrensdauer",
+                              "ein strengeres Menschenbild",
+                              "mehr Medienberichte über Urteile"
+                           ],
+                           "frage": "Was wirkt nach der Forschung eher abschreckend als eine höhere Strafe?",
+                           "id": "krim-s4-B4-w2-a4",
+                           "richtig": [
+                              "eine höhere wahrgenommene Entdeckungswahrscheinlichkeit"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "fall": "Nach einer Einbruchsserie fordert ein Minister, die Höchststrafe für Einbruch zu verdoppeln.",
+                           "frage": "Wie lässt sich die Forderung mit der Rational-Choice-Theorie begründen, und was spricht dagegen?",
+                           "id": "krim-s4-B4-w2-a5",
+                           "kernpunkte": [
+                              "Nutzen-Kosten-Abwägung",
+                              "höhere Strafe erhöht die Kosten",
+                              "geringe Abschreckungseffekte",
+                              "Entdeckungswahrscheinlichkeit wichtiger als Strafhöhe"
+                           ],
+                           "musterloesung": "Nach Rational Choice wird eine Tat begangen, wenn der Nutzen die Kosten übersteigt. Eine höhere Strafe erhöht die Kosten und soll dadurch abschrecken. Dagegen spricht, dass Strafen empirisch nur wenig abschrecken und viele Täter:innen vor der Tat nicht an die Folgen denken. Wichtiger als die Strafhöhe ist die wahrgenommene Entdeckungswahrscheinlichkeit.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s4-B4-w2",
-                     "merke": "**Kritik 2:** **Realitätsferne**: „Rational-Choice-Kriminalität“ taucht **selten in Strafjustiz und Strafvollzug** auf, weil das Entdeckungsrisiko einkalkuliert und abgesichert wird (Delegation, juristische Hilfe). Verurteilte machten sich oft **keine Gedanken über Folgen**. Der homo oeconomicus blendet Gefühle, Ideale und das Verlangen nach Anerkennung aus. **Kritik 3:** Empirisch nur **geringe Abschreckungseffekte** durch Strafen (**negative Generalprävention**).",
+                     "merke": "**Kritik 2: Realitätsferne.** Wer das Risiko einkalkuliert, landet **selten vor Gericht**; Verurteilte dachten vor der Tat oft **nicht über Folgen** nach. Gefühle, Ideale und der Wunsch nach Anerkennung fehlen im homo oeconomicus. **Kritik 3: Empirie.** Strafen schrecken nur **wenig** ab (**negative Generalprävention**). Wichtiger als die **Strafhöhe** ist die **wahrgenommene Entdeckungswahrscheinlichkeit**.",
                      "seiten": [
                         18
                      ],
@@ -1758,6 +1894,33 @@
                            ],
                            "text": "Lerntheorien sehen Kriminalität als Ergebnis {} Sozialisation. Nach dem sozio-kognitiven Lernmodell entsteht Delinquenz durch {} von Entwicklungsrisiken.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Konditionierung oder kriminologische Lerntheorie?",
+                           "id": "krim-s4-C2-w1-a4",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "mechanisches Schema aus Reiz und Reaktion"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "gedankliche Verarbeitung und Bewertung"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Lernen in der eigenen sozialen Gruppe"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "automatische Reaktion auf ein Signal"
+                              }
+                           ],
+                           "kategorien": [
+                              "bloße Konditionierung",
+                              "kriminologische Lerntheorie"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "krim-s4-C2-w1",
@@ -1823,10 +1986,28 @@
                            ],
                            "text": "Nach Sutherland wird kriminelles Verhalten (1) {}, (2) in {} mit anderen und (3) in kleinen sozialen {}.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "krim-s4-C3-w1-a4",
+                           "segmente": [
+                              {
+                                 "text": "Nach Sutherland wird kriminelles Verhalten in kleinen Gruppen gelernt."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Nach Sutherland ist kriminelles Verhalten **nicht erblich**, sondern wie jedes andere Verhalten **erlernt**.",
+                                 "text": "Wer keine Anlage dazu geerbt hat, kann es nicht lernen."
+                              },
+                              {
+                                 "text": "Gelernt wird in Interaktion mit anderen."
+                              }
+                           ],
+                           "typ": "fehler"
                         }
                      ],
                      "id": "krim-s4-C3-w1",
-                     "merke": "**Theorie der differenziellen Assoziation (Sutherland, 1934):** Identität ist ein soziales Produkt. **(1)** Kriminelles Verhalten wird **erlernt**, **(2)** in **Interaktion mit anderen** (Kommunikationsprozesse), **(3)** in **kleinen sozialen Gruppen**.",
+                     "merke": "**Theorie der differenziellen Assoziation (Sutherland, 1934):** Kriminelles Verhalten ist **weder erblich noch Folge einer psychischen Störung**. **(1)** Es wird **erlernt**, **(2)** in **Interaktion mit anderen** (verbal und nonverbal), **(3)** vor allem in **kleinen, persönlichen Gruppen**.",
                      "seiten": [
                         24
                      ],
@@ -1905,10 +2086,62 @@
                            "id": "krim-s4-C3-w2-a3",
                            "musterloesung": "Definitionen (pro und kontra Gesetzesverstöße).",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Was bedeuten die vier Merkmale der Kontakte bei Sutherland? Ordne zu.",
+                           "id": "krim-s4-C3-w2-a4",
+                           "paare": [
+                              {
+                                 "links": "Häufigkeit",
+                                 "rechts": "wie oft der Kontakt stattfindet"
+                              },
+                              {
+                                 "links": "Dauer",
+                                 "rechts": "wie lange er anhält"
+                              },
+                              {
+                                 "links": "Priorität",
+                                 "rechts": "wie früh im Leben er stattfindet"
+                              },
+                              {
+                                 "links": "Intensität",
+                                 "rechts": "wie angesehen und emotional nah die Person ist"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "frage": "Welches Merkmal der Kontakte ist gemeint?",
+                           "id": "krim-s4-C3-w2-a5",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Er trifft die Clique fast jeden Tag."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Er gehört seit acht Jahren zur Gruppe."
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Schon als kleines Kind erlebte sie, wie der Onkel stahl."
+                              },
+                              {
+                                 "kategorie": 3,
+                                 "text": "Er bewundert den Anführer wie einen großen Bruder."
+                              }
+                           ],
+                           "kategorien": [
+                              "Häufigkeit",
+                              "Dauer",
+                              "Priorität",
+                              "Intensität"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "krim-s4-C3-w2",
-                     "merke": "**Lerninhalte:** **(4)** praktische **Fertigkeiten** („kriminelles Handwerkszeug“), **(5)** **Werte, Normen und Einstellungen**, **(6)** **Definitionen („Wahrheiten“) pro und kontra Gesetzesverstöße**, **(7)** **Häufigkeit, Dauer, Priorität und Intensität** der Kontakte sind von Relevanz.",
+                     "merke": "**Was gelernt wird:** **(4)** **Fertigkeiten** („kriminelles Handwerkszeug“), **(5)** **Motive, Werte und Einstellungen**, **(6)** **Definitionen pro und kontra Gesetzesverstöße**. **(7)** Kontakte wirken je nach **Häufigkeit**, **Dauer**, **Priorität** (wie **früh im Leben**) und **Intensität** (**Prestige** der Person, **emotionale Nähe**).",
                      "seiten": [
                         24
                      ],
@@ -2191,10 +2424,24 @@
                            ],
                            "musterloesung": "Gut erklärbar sind Delikte, die in Gruppen erlernt werden und Fertigkeiten sowie zustimmende Definitionen voraussetzen, etwa Drogenkonsum, Prostitution oder Waffenkauf. Weniger gut erklärbar sind spontane Affekttaten. Außerdem erklärt die Theorie nicht, wie abweichendes Verhalten ursprünglich entsteht.",
                            "typ": "offen"
+                        },
+                        {
+                           "akzeptiert": [
+                              "White-Collar-Kriminalität",
+                              "White Collar Crime",
+                              "White-Collar-Crime",
+                              "White Collar Kriminalität",
+                              "White Collar",
+                              "Weiße-Kragen-Kriminalität"
+                           ],
+                           "frage": "Welchen Begriff für Straftaten angesehener Berufstätiger in Unternehmen prägte Sutherland?",
+                           "id": "krim-s4-C5-w1-a5",
+                           "musterloesung": "White-Collar-Kriminalität.",
+                           "typ": "begriff"
                         }
                      ],
                      "id": "krim-s4-C5-w1",
-                     "merke": "**Kritik:** Nur bestimmte Delikte erklärbar, **nicht z. B. Affekttaten**; der **Ursprung** abweichenden Verhaltens wird nicht erklärt (**Tautologie**); **individuelle Unterschiede in der Lernfähigkeit** fehlen; Lernerfahrungen sind **schwer messbar**. **Beleg:** Die **Anzahl krimineller Freunde** ist ein **starker Prädiktor** (**Warr, 2001**), die **Kausalrichtung bleibt aber unklar**.",
+                     "merke": "**Gut erklärbar:** Delikte, die **Wissen, Techniken und Rechtfertigungen** aus einer Gruppe brauchen, z. B. **White-Collar-Kriminalität** (Begriff von Sutherland), Drogenhandel, Betrug. **Schlecht:** **Affekttaten**, Einzeltaten ohne Lernkontext. **Kritik:** Der **Ursprung** bleibt offen (**Tautologie**), Lernfähigkeit fehlt, schwer messbar. **Beleg:** Die Zahl krimineller Freunde ist ein **starker Prädiktor** (Warr, 2001), die **Kausalrichtung** ist unklar.",
                      "seiten": [
                         28
                      ],
@@ -2335,10 +2582,24 @@
                            "id": "krim-s4-C6-w2-a4",
                            "musterloesung": "Albert Bandura.",
                            "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s4-C6-w2-a5",
+                           "luecken": [
+                              [
+                                 "belohnt"
+                              ],
+                              [
+                                 "bestraft"
+                              ]
+                           ],
+                           "text": "Wurde das Vorbild im Bobo-Doll-Experiment {}, ahmten die Kinder es stärker nach. Wurde es {}, ahmten sie es weniger nach.",
+                           "typ": "lueckentext"
                         }
                      ],
                      "id": "krim-s4-C6-w2",
-                     "merke": "**Bandura (1960er)**: **Modell- bzw. Beobachtungslernen**. Im **Bobo-Doll-Experiment** zeigten Kinder **Aggression und Nachahmungseffekte**: Sie ahmten aggressives Verhalten nach, das sie bei einem Vorbild **beobachtet** hatten. Schluss: Verhalten wird **nicht nur durch eigene Belohnung**, sondern auch **durch Beobachtung** gelernt.",
+                     "merke": "**Bandura (1960er): Modell- bzw. Beobachtungslernen.** Im **Bobo-Doll-Experiment** ahmten Kinder einen Erwachsenen nach, der eine Puppe schlug. Wurde das Vorbild **belohnt**, ahmten sie **mehr** nach, wurde es **bestraft**, **weniger** (**stellvertretende Verstärkung**). Gelernt wird also auch **ohne eigene Belohnung**.",
                      "seiten": [
                         31
                      ],
@@ -2572,10 +2833,51 @@
                                  "Ehrenamt, Sportverein"
                               ]
                            ]
+                        },
+                        {
+                           "frage": "Welche Art von Bindung beschreibt das Element? Ordne zu.",
+                           "id": "krim-s4-D2-w1-a5",
+                           "paare": [
+                              {
+                                 "links": "Attachment",
+                                 "rechts": "emotional"
+                              },
+                              {
+                                 "links": "Commitment",
+                                 "rechts": "materiell"
+                              },
+                              {
+                                 "links": "Involvement",
+                                 "rechts": "zeitlich"
+                              },
+                              {
+                                 "links": "Belief",
+                                 "rechts": "moralisch"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Attachment",
+                              "Belief",
+                              "Commitment",
+                              "Involvement"
+                           ],
+                           "frage": "Welche Begriffe gehören NICHT zu Hirschis vier Elementen?",
+                           "id": "krim-s4-D2-w1-a6",
+                           "richtig": [
+                              "Morality",
+                              "Achievement",
+                              "Identity"
+                           ],
+                           "typ": "multi"
                         }
                      ],
                      "id": "krim-s4-D2-w1",
-                     "merke": "**Social Control Theory (Hirschi, 1969)** – vier Elemente sozialer Bindung: **Attachment** (Bindung an Familie, Freunde, Gemeinschaft), **Commitment** (Verpflichtung gegenüber Zukunft, Karriere, Erfolg, persönlichen Zielen), **Belief** (Überzeugungen: Ehrlichkeit, Werte, Normen, Moral, Fairness), **Involvement** (Einbindung in Aktivitäten: Schule, Ehrenamt, Religion, Sportvereine).",
+                     "merke": "**Vier Elemente sozialer Bindung (Hirschi, 1969):** **Attachment** = **emotional** (Familie, Freunde), **Commitment** = **materiell** (Ausbildung, Karriere: Man hat etwas zu verlieren), **Involvement** = **zeitlich** (Schule, Verein, Ehrenamt), **Belief** = **moralisch** (Glaube an Werte und Normen). Laut Vorlesung eine **sehr beliebte MC-Frage**; „Morality“ und „Achievement“ gehören nicht dazu.",
                      "seiten": [
                         36
                      ],
@@ -2643,6 +2945,20 @@
                               "Die Wirkrichtung ist unklar."
                            ],
                            "typ": "multi"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Bindungstheorie",
+                              "die Bindungstheorie",
+                              "Social Control Theory",
+                              "Hirschi",
+                              "Bindungstheorie von Hirschi",
+                              "Kontrolltheorie"
+                           ],
+                           "frage": "Eine Managerin hat Familie, Karriere, Ehrenamt und klare Werte und begeht trotzdem Steuerbetrug. Welche Theorie stellt dieser Fall infrage?",
+                           "id": "krim-s4-D3-w1-a4",
+                           "musterloesung": "Die Bindungstheorie, denn trotz starker Bindungen kommt es zur Straftat.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s4-D3-w1",
@@ -3172,11 +3488,332 @@
                ]
             },
             {
+               "id": "krim-s4-E4",
+               "titel": "Theorien anwenden: Radikalisierung online",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Welche Theorie passt zu welcher Beobachtung bei der Radikalisierung im Netz?",
+                           "id": "krim-s4-E4-w1-a1",
+                           "paare": [
+                              {
+                                 "links": "Sutherland",
+                                 "rechts": "Feindbilder und Definitionen pro Rechtsbruch werden in der Gruppe übernommen"
+                              },
+                              {
+                                 "links": "Akers",
+                                 "rechts": "Likes und Anerkennung verstärken extreme Beiträge"
+                              },
+                              {
+                                 "links": "Bandura",
+                                 "rechts": "Vorbilder aus Videos werden nachgeahmt"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "falsch": [
+                              "als Zeichen geringer Selbstkontrolle",
+                              "als Kosten der Tat",
+                              "als biologische Veranlagung"
+                           ],
+                           "frage": "Wie deutet die Social Learning Theory Likes für extreme Beiträge?",
+                           "id": "krim-s4-E4-w1-a2",
+                           "richtig": [
+                              "als Belohnung, die das Verhalten verstärkt"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s4-E4-w1-a3",
+                           "luecken": [
+                              [
+                                 "Definitionen"
+                              ],
+                              [
+                                 "Belohnung",
+                                 "Verstärkung",
+                                 "Verstärker"
+                              ]
+                           ],
+                           "text": "Durch häufige Kontakte in der Online-Gruppe lernt ein Jugendlicher {} pro Rechtsbruch. Anerkennung wirkt dabei als {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Der 16-jährige Nils findet in einer Chatgruppe Anschluss. Dort werden täglich Hassvideos geteilt, für scharfe Kommentare gibt es viel Lob. Bald schreibt er selbst so und bewundert einen Influencer der Szene.",
+                           "frage": "Erkläre die Entwicklung mit den Lerntheorien.",
+                           "id": "krim-s4-E4-w1-a4",
+                           "kernpunkte": [
+                              "Sutherland: Kontakte und Definitionen pro Rechtsbruch",
+                              "Akers: Verstärkung durch Lob",
+                              "Bandura: Nachahmung eines Vorbilds"
+                           ],
+                           "musterloesung": "Nach Sutherland lernt Nils durch häufige und intensive Kontakte in der Gruppe Einstellungen, Feindbilder und Definitionen pro Rechtsbruch. Nach Akers verstärkt das Lob sein Verhalten (differenzielle Verstärkung). Nach Bandura ahmt er ein Vorbild nach, hier den Influencer.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s4-E4-w1",
+                     "merke": "Radikalisierung über Social Media lässt sich als **Lernen** erklären. **Sutherland:** häufige, intensive Kontakte in der Online-Gruppe, Übernahme von **Feindbildern und Definitionen pro Rechtsbruch**. **Akers:** Likes und Anerkennung wirken als **Belohnung** (differenzielle Verstärkung). **Bandura:** **Nachahmung von Vorbildern**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        8
+                     ],
+                     "titel": "Wie Lerntheorien Radikalisierung erklären"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Schädelmerkmale untersuchen",
+                              "Kontakte zu Familie und Schule abbrechen"
+                           ],
+                           "frage": "Welche Maßnahmen gegen Radikalisierung lassen sich aus Lern- und Bindungstheorie ableiten?",
+                           "id": "krim-s4-E4-w2-a1",
+                           "richtig": [
+                              "Bindungen außerhalb der Szene stärken",
+                              "Aussteiger:innen von ihren Erfahrungen berichten lassen",
+                              "Medienkompetenz fördern",
+                              "Angehörige beraten"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "frage": "Auf welche Theorie stützt sich die Maßnahme vor allem?",
+                           "id": "krim-s4-E4-w2-a2",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Aussteiger:innen dienen als neue Vorbilder."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Jugendliche lernen Gegenargumente zu Feindbildern."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Der Kontakt zur Familie wird gestärkt."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Ein Sportverein bietet neuen Halt."
+                              }
+                           ],
+                           "kategorien": [
+                              "Lerntheorie",
+                              "Bindungstheorie"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "verlernbar",
+                              "kann verlernt werden",
+                              "Verhalten kann verlernt werden",
+                              "erlerntes Verhalten kann verlernt werden",
+                              "man kann es verlernen",
+                              "verlernen",
+                              "wieder verlernt werden"
+                           ],
+                           "frage": "Warum macht die Lerntheorie Hoffnung, dass ein Ausstieg aus der Szene gelingen kann?",
+                           "id": "krim-s4-E4-w2-a3",
+                           "musterloesung": "Weil erlerntes Verhalten auch wieder verlernt werden kann.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Ein Jugendlicher gerät über Social-Media-Gruppen in eine extremistische Szene. Analysiere das mit den Lerntheorien und nenne Ansatzpunkte für Prävention und Ausstieg.",
+                           "id": "krim-s4-E4-w2-a4",
+                           "kernpunkte": [
+                              "Definitionen pro Rechtsbruch durch Kontakte (Sutherland)",
+                              "Verstärkung durch Anerkennung (Akers)",
+                              "Nachahmung (Bandura)",
+                              "mindestens zwei Ansatzpunkte, z. B. Bindungen stärken, Ausstiegsprogramme, Medienkompetenz, Angehörigenberatung"
+                           ],
+                           "musterloesung": "Durch häufige und intensive Kontakte in der Gruppe übernimmt er Feindbilder und Definitionen pro Rechtsbruch (Sutherland). Likes und Anerkennung verstärken sein Verhalten (Akers), Vorbilder der Szene ahmt er nach (Bandura). Ansatzpunkte sind Bindungen außerhalb der Szene, Ausstiegsprogramme mit Aussteiger:innen als neuen Vorbildern, Medienkompetenz und Beratung für Angehörige.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s4-E4-w2",
+                     "merke": "Was gelernt wurde, kann **verlernt** werden. Ansatzpunkte: **Bindungen außerhalb** der Szene stärken, **Aussteigerprogramme** (neue Vorbilder und Gegen-Definitionen), **Medienkompetenz** fördern, **Angehörige beraten**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        8
+                     ],
+                     "titel": "Prävention und Ausstieg"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s4-E5",
+               "titel": "Theorien anwenden: Bindungen heute",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "enger Zusammenhalt im Dorf",
+                              "Mitarbeit im Verein"
+                           ],
+                           "frage": "Was kann Bindungen in modernen Gesellschaften schwächen?",
+                           "id": "krim-s4-E5-w1-a1",
+                           "richtig": [
+                              "Anonymität in der Stadt",
+                              "häufige Umzüge",
+                              "Individualisierung",
+                              "Digitalisierung der Kommunikation"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "elemente": [
+                              "Menschen ziehen oft um und leben anonymer",
+                              "Bindungen werden schwächer",
+                              "die informelle Kontrolle nimmt ab",
+                              "es entsteht mehr Raum für Delinquenz"
+                           ],
+                           "frage": "Bringe die Argumentation nach Hirschi in die richtige Reihenfolge.",
+                           "id": "krim-s4-E5-w1-a2",
+                           "typ": "reihenfolge"
+                        },
+                        {
+                           "falsch": [
+                              "Die Menschen werden automatisch konformer.",
+                              "Nur die Wirtschaftskriminalität sinkt.",
+                              "Es ändert sich nichts, weil die Anlage entscheidet."
+                           ],
+                           "frage": "Was folgt nach Hirschi, wenn soziale Bindungen schwächer werden?",
+                           "id": "krim-s4-E5-w1-a3",
+                           "richtig": [
+                              "Es bleibt mehr Raum für Delinquenz."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Sind Bindungen in modernen, pluralistischen Gesellschaften schwächer, und hat das Einfluss auf Delinquenz? Argumentiere mit Hirschi.",
+                           "id": "krim-s4-E5-w1-a4",
+                           "kernpunkte": [
+                              "Gründe für schwächere Bindungen, z. B. Anonymität, Umzüge, Digitalisierung, Individualisierung",
+                              "weniger informelle Kontrolle",
+                              "Hirschi: schwache Bindungen, mehr Raum für Delinquenz"
+                           ],
+                           "musterloesung": "Vieles spricht für schwächere Bindungen: Das Leben in der Stadt ist anonymer, Menschen ziehen häufiger um, Kommunikation wird digitaler, und die Einzelnen fühlen sich weniger für andere verantwortlich. Dadurch sinkt die informelle Kontrolle. Nach Hirschi halten gerade Bindungen von Straftaten ab, es entsteht also mehr Raum für Delinquenz. Man kann einwenden, dass sich Menschen ihre Gemeinschaften heute eher selbst wählen.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s4-E5-w1",
+                     "merke": "In modernen Gesellschaften können Bindungen **schwächer** sein: **Anonymität in der Stadt**, **häufige Umzüge**, **Digitalisierung**, **Individualisierung**. Folge: **weniger informelle Kontrolle**. Nach **Hirschi** bleibt dann **mehr Raum für Delinquenz**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        10
+                     ],
+                     "titel": "Schwächere Bindungen, mehr Delinquenz?"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s4-E6",
+               "titel": "Theorien anwenden: Social-Media-Verbot",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Setzt die Maßnahme bei der Gelegenheit oder bei der Selbstkontrolle an?",
+                           "id": "krim-s4-E6-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Altersgrenze ab 16 für Social Media"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Zeitlimit auf dem Handy"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Kinder üben früh, Impulse aufzuschieben."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Eltern fördern in den ersten Lebensjahren Fürsorge und klare Regeln."
+                              }
+                           ],
+                           "kategorien": [
+                              "Gelegenheit",
+                              "Selbstkontrolle"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s4-E6-w1-a2",
+                           "luecken": [
+                              [
+                                 "Gelegenheit",
+                                 "Opportunity"
+                              ],
+                              [
+                                 "Selbstkontrolle"
+                              ]
+                           ],
+                           "text": "Eine Altersgrenze für Social Media begrenzt nach der Selbstkontrolltheorie die {}, sie stärkt aber nicht die {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Tech-Unternehmen",
+                              "Anbieter",
+                              "die Anbieter",
+                              "Plattformen",
+                              "Plattformbetreiber",
+                              "Social-Media-Unternehmen",
+                              "Unternehmen",
+                              "Konzerne",
+                              "Tech-Konzerne",
+                              "die Plattformen"
+                           ],
+                           "frage": "Wer trägt nach der Vorlesung Mitverantwortung, obwohl die Selbstkontrolltheorie das nicht erklärt, wenn Feeds endlos weiterlaufen?",
+                           "id": "krim-s4-E6-w1-a3",
+                           "musterloesung": "Die Anbieter der Plattformen (Tech-Unternehmen).",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Immer wieder wird gefordert, Jugendlichen den Zugang zu Social Media zu beschränken. Ordne die Debatte mit der Selbstkontrolltheorie ein: Sollte man bei der Person oder bei der Gelegenheit ansetzen?",
+                           "id": "krim-s4-E6-w1-a4",
+                           "kernpunkte": [
+                              "geringe Selbstkontrolle und Gelegenheit",
+                              "Beschränkung begrenzt Gelegenheit",
+                              "Verdrängung möglich oder Verantwortung der Anbieter",
+                              "Förderung der Selbstkontrolle langfristig",
+                              "begründetes Fazit"
+                           ],
+                           "musterloesung": "Nach der Theorie entsteht problematisches Verhalten aus geringer Selbstkontrolle und Gelegenheit. Altersgrenzen oder Zeitlimits begrenzen die Gelegenheit und wirken schnell, können aber auf andere Plattformen verdrängen. Die Förderung der Selbstkontrolle wirkt langfristig. Die Theorie erklärt nicht, warum Anbieter ihre Plattformen so gestalten, dass Selbstkontrolle versagt. Sinnvoll ist deshalb eine Kombination.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s4-E6-w1",
+                     "merke": "Nach der **Selbstkontrolltheorie** entsteht problematisches Verhalten aus **geringer Selbstkontrolle + Gelegenheit**. **Altersgrenzen und Zeitlimits** begrenzen die **Gelegenheit**, **Erziehung** stärkt die **Selbstkontrolle**. **Blinder Fleck:** Die Theorie erklärt nicht, warum **Anbieter** ihre Plattformen so bauen, dass Selbstkontrolle versagt. Sinnvoll ist eine **Kombination**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        11
+                     ],
+                     "titel": "Bei der Person oder der Gelegenheit ansetzen?"
+                  }
+               ]
+            },
+            {
                "id": "krim-s4-E-mix1",
                "mix": [
                   "krim-s4-E1",
                   "krim-s4-E2",
-                  "krim-s4-E3"
+                  "krim-s4-E3",
+                  "krim-s4-E4",
+                  "krim-s4-E5",
+                  "krim-s4-E6"
                ],
                "titel": "🔀 Gemischt: Theorien im Vergleich"
             }

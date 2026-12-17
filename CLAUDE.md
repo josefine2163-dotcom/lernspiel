@@ -128,6 +128,11 @@ Diese Logik steckt in `spiel.js` und muss zum Katalog passen:
 
 Für Rechenfächer (bisher nur „Statistik 2“, siehe `RECHEN_FAECHER`) gibt es den Button „Extra-Übungsaufgaben“: auf der Startseite unter Arcade und in der Seitenleiste jeder Vorlesung des Fachs (`#/rechnen/<Fach>`, `#/rechnen/<Fach>/<thema>`, `…/mix`). Jedes Thema hat ein `schema` (aus den Folien) und `neu()`, das eine Aufgabe mit **zufälligen Zahlen** erzeugt: Text, optional Tabelle, `schritte` (Zahl: `wert`, `stellen`, `toleranz`; Auswahl: `optionen`, `loesung`) und je Schritt eine `erklaerung` (Rechenweg). Es zählt nicht für XP oder „Kann ich“; die Bilanz pro Thema liegt in `localStorage` `ls-rechnen` (pro Gerät). Neue Themen nur mit Formeln aus den Folien; nach Änderungen in der Konsole `(await import("./rechnen.js")).testeRechnen(400)` laufen lassen.
 
+## Besonderheiten „Kriminologie“
+
+- **Aufbau der Klausur** (Vorlesung 4): 18 Multiple-Choice-Fragen (eine oder mehrere Antworten richtig, auch mit Verneinung) und etwa 5–6 offene Fragen mit vielen Punkten. Bei den offenen Fragen soll oft eine Theorie auf eine konkrete Situation angewendet werden. Solche Aufgaben bevorzugen.
+- **Skripte und Lernzettel** sind in Sitzung 3 und 4 eingearbeitet (Sitzung 4 am 17.12.2026, auf Wunsch der Nutzerin **nur Wichtiges**). Bei 1, 2, 5 und 6 noch nicht.
+
 ## Besonderheiten „Jugendkriminologie und Jugendkriminalrecht“ (JuJ)
 
 Quellen sind die Folien, die Skripte (Mitschriften der Vorlesung) und die Lernzettel in `dokumente/JuJ/`. Die Lernzettel enthalten die Skripte schon; steht etwas nicht auf den Folien, ist der Lernzettel die Quelle. Am 16.12.2026 an die Klausurhinweise des Dozenten angepasst, das gilt auch für neue Sitzungen:
