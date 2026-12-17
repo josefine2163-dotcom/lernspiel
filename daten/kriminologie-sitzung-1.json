@@ -53,20 +53,19 @@
          },
          {
             "ab": true,
-            "erklaerung": "Die Folien nennen kein ausdrückliches Beispiel; das Beispiel stützt sich auf die Folien zu mala per se und mere prohibita.",
             "frage": "Sind soziale Normen allgemeingültige, feststehende Regeln, wie etwa Naturgesetze? Bitte nennen Sie ein Beispiel.",
             "id": "krim-s1-ab4",
             "kernpunkte": [
                "Nein, keine feststehenden Regeln wie Naturgesetze",
                "abhängig vom gesellschaftlichen Konsens über Moral und Schädlichkeit",
-               "auch die Sanktionierung hängt davon ab",
-               "Beispiel aus der Vorlesung: delicta mere prohibita (nur verboten, weil das Gesetz es so festlegt) im Gegensatz zu mala per se wie Raub"
+               "unterschiedlich je nach Zeit, Kultur und Gruppe",
+               "Beispiel: z. B. homosexuelle Handlungen (früher strafbar), Vergewaltigung in der Ehe (früher nicht als solche strafbar), Cannabis"
             ],
-            "musterloesung": "Nein. Soziale Normen und damit auch die Sanktionierung von Verstößen hängen vom gesellschaftlichen Konsens über Moral und die Schädlichkeit eines Verhaltens ab. Beispiel aus der Vorlesung: Neben den mala per se (z. B. Raub, intentionale Tötung) gibt es delicta mere prohibita, die nur strafbar sind, weil eine Gesellschaft sie verboten hat.",
-            "pruefen": true,
+            "musterloesung": "Nein. Soziale Normen und damit auch die Sanktionierung von Verstößen hängen vom gesellschaftlichen Konsens über Moral und die Schädlichkeit eines Verhaltens ab. Sie unterscheiden sich zwischen Kulturen, Gruppen und Zeiten und können sich ändern. Beispiel: Homosexuelle Handlungen waren in Deutschland früher strafbar (§ 175 StGB) und sind es heute nicht mehr. Umgekehrt ist Vergewaltigung in der Ehe erst seit 1997 als solche strafbar.",
             "typ": "offen",
             "wissen": [
-               "krim-s1-C2-w2"
+               "krim-s1-C2-w2",
+               "krim-s1-C2e-w1"
             ]
          },
          {
@@ -111,9 +110,9 @@
             "kernpunkte": [
                "Verhalten, das von bestehenden sozialen Normen abweicht",
                "widerspricht gesellschaftlichen Regeln, (informellen) Normen und Erwartungen",
-               "Beispiele: Selbstmord, Alkoholsucht, Prostitution, Schulschwänzen"
+               "Beispiele: z. B. Alkoholsucht, Schulschwänzen, Prostitution, Fremdgehen, Lügen"
             ],
-            "musterloesung": "Abweichendes Verhalten widerspricht gesellschaftlichen Regeln, (informellen) Normen und Erwartungen, die in der Gesellschaft oder einem Teilbereich gelten. Beispiele für abweichendes, aber nicht kriminelles Verhalten sind Selbstmord, Alkoholsucht, Prostitution und Schulschwänzen.",
+            "musterloesung": "Abweichendes Verhalten (Devianz) widerspricht gesellschaftlichen Regeln, (informellen) Normen und Erwartungen, die in der Gesellschaft oder einem Teilbereich gelten. Beispiele für abweichendes, aber nicht kriminelles Verhalten sind Suizidversuch, Alkoholsucht, Prostitution, Schulschwänzen, Fremdgehen oder Lügen.",
             "typ": "offen",
             "wissen": [
                "krim-s1-E1-w1",
@@ -508,6 +507,110 @@
                "krim-s1-D5-w3",
                "krim-s1-D5-w1"
             ]
+         },
+         {
+            "falsch": [
+               "Sie ist eine empirische Wissenschaft.",
+               "Sie ist interdisziplinär.",
+               "Sie untersucht auch die Reaktionen auf Verbrechen."
+            ],
+            "frage": "Welche Aussage zur Kriminologie ist NICHT korrekt?",
+            "id": "krim-s1-pk19",
+            "richtig": [
+               "Sie ist eine Hilfswissenschaft des Strafrechts."
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s1-A6-w1",
+               "krim-s1-A4-w1"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "Sie gelten in allen Kulturen gleich.",
+               "Sie beschreiben, wie sich die Mehrheit tatsächlich verhält."
+            ],
+            "frage": "Welche Aussagen zu sozialen Normen sind korrekt?",
+            "id": "krim-s1-pk20",
+            "richtig": [
+               "Sie können sich mit der Zeit verändern.",
+               "Sie hängen vom gesellschaftlichen Konsens ab.",
+               "Sie sagen, wie man sich verhalten soll."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s1-C2-w2",
+               "krim-s1-C2e-w1",
+               "krim-s1-C1-w2"
+            ]
+         },
+         {
+            "falsch": [
+               "Raub = malum per se",
+               "Steuerdelikt = mere prohibitum",
+               "Schulschwänzen = abweichend, aber keine Straftat"
+            ],
+            "frage": "Welche Zuordnung ist NICHT korrekt?",
+            "id": "krim-s1-pk21",
+            "richtig": [
+               "Schwarzfahren = malum per se"
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s1-D2-w3",
+               "krim-s1-E4-w2"
+            ]
+         },
+         {
+            "fall": "Ein Staat stellt das Trinken von Alkohol neu unter Strafe. Viele Menschen trinken trotzdem weiter, kaum jemand findet das schlimm.",
+            "frage": "Wie beurteilen der natürliche, der strafrechtliche und der soziologische Verbrechensbegriff das Trinken?",
+            "id": "krim-s1-pk22",
+            "kernpunkte": [
+               "natürlich: nicht in sich böse",
+               "strafrechtlich: strafbar, weil im Gesetz",
+               "soziologisch: kaum abweichend, weil akzeptiert"
+            ],
+            "musterloesung": "Natürlich: kein Verbrechen, weil Trinken nicht in sich böse ist. Es ist nur verboten (mere prohibitum). Strafrechtlich: strafbar, weil das Gesetz es so festlegt. Soziologisch: kaum abweichend, weil die meisten es weiter akzeptieren und es den Erwartungen nicht widerspricht.",
+            "typ": "fall",
+            "wissen": [
+               "krim-s1-D6-w1",
+               "krim-s1-D2-w3",
+               "krim-s1-E4c-w1"
+            ]
+         },
+         {
+            "falsch": [
+               "Ursachen von Jugendkriminalität untersuchen",
+               "Umfang und Entwicklung von Kriminalität beschreiben",
+               "Wirkungen von Strafen untersuchen"
+            ],
+            "frage": "Welche Aufgabe gehört NICHT zur Kriminologie?",
+            "id": "krim-s1-pk23",
+            "richtig": [
+               "die DNA-Spur eines Einbruchs auswerten"
+            ],
+            "typ": "single",
+            "wissen": [
+               "krim-s1-B2-w4",
+               "krim-s1-A5-w2"
+            ]
+         },
+         {
+            "frage": "Erkläre an einem Beispiel, was Kriminalisierung und Entkriminalisierung bedeuten.",
+            "id": "krim-s1-pk24",
+            "kernpunkte": [
+               "Kriminalisierung: neu strafbar",
+               "Entkriminalisierung: nicht mehr strafbar",
+               "passendes Beispiel",
+               "Grenze wird durch Gesetzgebung und Rechtsanwendung gezogen"
+            ],
+            "musterloesung": "Kriminalisierung heißt, dass ein Verhalten neu unter Strafe gestellt wird, z. B. die Vergewaltigung in der Ehe. Entkriminalisierung heißt, dass ein Verhalten nicht mehr bestraft wird, z. B. homosexuelle Handlungen. Die Grenze wird durch Gesetzgebung und Rechtsanwendung gezogen und ist nicht naturgegeben.",
+            "typ": "offen",
+            "wissen": [
+               "krim-s1-E4c-w2"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -515,11 +618,12 @@
    },
    "quelle": [
       "Kriminologie/Vorlesungen Krimi 2627/1_KrimI_Einführung_WS26_27.pdf",
-      "Kriminologie/Arbeitsblatt 1.pdf"
+      "Kriminologie/Arbeitsblatt 1.pdf",
+      "Kriminologie/Lernzettel/Lernzettel_1_Was_ist_Kriminologie.pdf"
    ],
    "sprache": "de",
    "titel": "Was ist Kriminologie? Kernkonzepte und Verbrechensbegriffe",
-   "verarbeitet": "2026-11-02",
+   "verarbeitet": "2026-12-17",
    "welten": [
       {
          "farbe": 262,
@@ -1334,25 +1438,6 @@
                            "typ": "beispiel"
                         },
                         {
-                           "frage": "Welches Jahr gehört zu welcher Definition?",
-                           "id": "krim-s1-A2-w6-a2",
-                           "paare": [
-                              {
-                                 "links": "Kaiser",
-                                 "rechts": "1997"
-                              },
-                              {
-                                 "links": "Kerner",
-                                 "rechts": "1991"
-                              },
-                              {
-                                 "links": "Sutherland & Cressey",
-                                 "rechts": "1978"
-                              }
-                           ],
-                           "typ": "zuordnung"
-                        },
-                        {
                            "frage": "Stelle die Kerngedanken der drei Definitionen von Kaiser, Kerner sowie Sutherland & Cressey gegenüber.",
                            "id": "krim-s1-A2-w6-a3",
                            "kernpunkte": [
@@ -1362,10 +1447,39 @@
                            ],
                            "musterloesung": "Kaiser beschreibt die Kriminologie als geordnete Gesamtheit des Erfahrungswissens. Kerner zählt Entstehungszusammenhänge, Erscheinungsformen, Vorbeugungs- und Bekämpfungsmöglichkeiten sowie Sanktions- und Behandlungsformen auf. Sutherland & Cressey sprechen von den Prozessen des Gesetzemachens, des Gesetzesbruchs und der Reaktion darauf.",
                            "typ": "offen"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 2,
+                           "falsch": [
+                              "die Auslegung der Strafgesetze",
+                              "die Spurensicherung am Tatort",
+                              "die Frage, welches Recht gerecht ist"
+                           ],
+                           "frage": "Welche Bestandteile kommen in allen drei Definitionen (Kaiser, Kerner, Sutherland & Cressey) vor?",
+                           "id": "krim-s1-A2-w6-a5",
+                           "richtig": [
+                              "das Verbrechen bzw. der Gesetzesbruch",
+                              "die Kontrolle bzw. die Reaktion darauf"
+                           ],
+                           "typ": "multi"
+                        },
+                        {
+                           "fall": "Eine Forscherin untersucht drei Dinge: warum ein Verhalten neu verboten wird, wer trotzdem dagegen verstößt und wie Polizei und Gerichte darauf reagieren.",
+                           "frage": "Zu welcher Definition der Kriminologie passt ihr Vorgehen am besten? Begründe.",
+                           "id": "krim-s1-A2-w6-a6",
+                           "kernpunkte": [
+                              "Sutherland & Cressey",
+                              "making laws = neues Verbot",
+                              "breaking laws = Verstöße",
+                              "reactions = Polizei und Gerichte"
+                           ],
+                           "musterloesung": "Am besten passt Sutherland & Cressey. Das neue Verbot ist „making laws“, die Verstöße sind „breaking laws“, und das Vorgehen von Polizei und Gerichten sind die „reactions to the breaking of laws“.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s1-A2-w6",
-                     "merke": "**Kaiser (1997):** Gesamtheit des Erfahrungswissens. **Kerner (1991):** Entstehungszusammenhänge, Erscheinungsformen, Vorbeugung, Bekämpfung, Sanktion. **Sutherland & Cressey (1978):** making laws, breaking laws, reactions.",
+                     "merke": "Die Definitionen haben **dieselben Bestandteile**: das Verbrechen bzw. den **Normbruch**, die Menschen, die ihn begehen, und die **Kontrolle bzw. Reaktion** darauf. **Kaiser:** Gesamtheit des Erfahrungswissens. **Kerner:** Entstehungszusammenhänge, Erscheinungsformen, Vorbeugung, Bekämpfung, Sanktion. **Sutherland & Cressey:** making laws, breaking laws, reactions.",
                      "seiten": [
                         14
                      ],
@@ -3447,6 +3561,30 @@
                            ],
                            "text": "Die Kriminaltechnik setzt {} Methoden zur Ermittlung von {} ein.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "falsch": [
+                              "Täterprofile sind die Hauptaufgabe der Kriminologie.",
+                              "Täterprofile gehören zur juristischen Dogmatik.",
+                              "Täterprofile gehören zur Ätiologie."
+                           ],
+                           "frage": "Eine Expertin im Fernsehen erstellt ein Täterprofil zu einem Mordfall und nennt sich „Kriminologin“. Was stimmt?",
+                           "id": "krim-s1-B2-w4-a5",
+                           "richtig": [
+                              "Täterprofile gehören zur Kriminalistik, nicht zur Kriminologie."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "fall": "Nach einer Einbruchserie wertet Aylin DNA-Spuren aus, um den Täter zu finden. Jonas untersucht anhand vieler Fälle, warum in manchen Stadtteilen öfter eingebrochen wird.",
+                           "frage": "Wer arbeitet kriminalistisch, wer kriminologisch? Begründe.",
+                           "id": "krim-s1-B2-w4-a6",
+                           "kernpunkte": [
+                              "Aylin: Kriminalistik, Kriminaltechnik, Einzelfall",
+                              "Jonas: Kriminologie, Gesetzmäßigkeiten und Ursachen"
+                           ],
+                           "musterloesung": "Aylin arbeitet kriminalistisch. DNA-Analyse ist Kriminaltechnik, und sie will einen einzelnen Fall aufklären. Jonas arbeitet kriminologisch, denn er sucht nach Gesetzmäßigkeiten und Ursachen.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s1-B2-w4",
@@ -4628,6 +4766,116 @@
                ]
             },
             {
+               "id": "krim-s1-C2e",
+               "titel": "Normen im Wandel",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "In welche Richtung hat sich die Norm in Deutschland verändert?",
+                           "id": "krim-s1-C2e-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Vergewaltigung in der Ehe"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Rauchen in Restaurants"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "körperliche Züchtigung von Kindern"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "homosexuelle Handlungen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Cannabisbesitz"
+                              }
+                           ],
+                           "kategorien": [
+                              "heute strenger als früher",
+                              "heute erlaubter als früher"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "Ein losgelassener Stein fällt überall auf der Erde nach unten.",
+                              "Menschen brauchen in jeder Gesellschaft Schlaf und Nahrung.",
+                              "Wasser gefriert bei Kälte, egal was die Menschen davon halten."
+                           ],
+                           "frage": "Welches Beispiel zeigt, dass soziale Normen keine Naturgesetze sind?",
+                           "id": "krim-s1-C2e-w1-a2",
+                           "richtig": [
+                              "Homosexuelle Handlungen waren in Deutschland früher strafbar, heute nicht mehr."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s1-C2e-w1-a3",
+                           "luecken": [
+                              [
+                                 "Kultur",
+                                 "Gesellschaft"
+                              ],
+                              [
+                                 "Naturgesetzen",
+                                 "Naturgesetze"
+                              ]
+                           ],
+                           "text": "Soziale Normen sind abhängig von Zeit, {} und Gruppe. Darum können sie sich im Gegensatz zu {} verändern.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Homosexualität",
+                              "homosexuelle Handlungen",
+                              "Vergewaltigung in der Ehe",
+                              "eheliche Vergewaltigung",
+                              "Cannabis",
+                              "Cannabisbesitz",
+                              "Cannabiskonsum",
+                              "Rauchen in Restaurants",
+                              "Rauchen",
+                              "Züchtigung von Kindern",
+                              "körperliche Züchtigung",
+                              "Schlagen von Kindern",
+                              "Kinder schlagen"
+                           ],
+                           "frage": "Nenne ein Beispiel dafür, dass sich eine Norm in Deutschland verändert hat.",
+                           "id": "krim-s1-C2e-w1-a4",
+                           "musterloesung": "Zum Beispiel: Homosexuelle Handlungen waren früher strafbar. Vergewaltigung in der Ehe wurde erst spät strafbar. Cannabisbesitz ist heute teilweise erlaubt. Kinder darf man nicht mehr schlagen.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Sind soziale Normen feststehende Regeln wie Naturgesetze? Begründe mit einem Beispiel.",
+                           "id": "krim-s1-C2e-w1-a5",
+                           "kernpunkte": [
+                              "nein, von Menschen gemacht",
+                              "abhängig vom gesellschaftlichen Konsens",
+                              "je nach Zeit, Kultur und Gruppe verschieden",
+                              "passendes Beispiel"
+                           ],
+                           "musterloesung": "Nein. Soziale Normen hängen vom gesellschaftlichen Konsens über Moral und Schädlichkeit eines Verhaltens ab. Sie unterscheiden sich zwischen Kulturen, Gruppen und Zeiten und können sich ändern. Homosexuelle Handlungen waren in Deutschland früher strafbar und sind es heute nicht mehr. Vergewaltigung in der Ehe wurde umgekehrt erst spät als solche strafbar.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s1-C2e-w1",
+                     "merke": "Soziale Normen sind **von Menschen gemacht** und hängen von **Zeit, Kultur und Gruppe** ab. Beispiele aus Deutschland: **Homosexuelle Handlungen** waren früher strafbar, heute nicht. **Vergewaltigung in der Ehe** war früher nicht als solche strafbar, heute schon. Auch **Cannabisbesitz** (teilweise erlaubt), das Rauchen in Restaurants und das **Schlagen von Kindern** werden heute anders bewertet.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "Beispiele für Normwandel"
+                  }
+               ]
+            },
+            {
                "id": "krim-s1-C2d",
                "titel": "Stufen der Normen",
                "wissen": [
@@ -4754,6 +5002,7 @@
                   "krim-s1-C2",
                   "krim-s1-C2b",
                   "krim-s1-C2c",
+                  "krim-s1-C2e",
                   "krim-s1-C2d"
                ],
                "titel": "Mix: Werte und Normen"
@@ -5035,10 +5284,39 @@
                            ],
                            "text": "Die Existenz sozialer Normen ist untrennbar verbunden mit Formen der sozialen {}, der Regulierung bzw. {} des Normverstoßes.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "In einem Verein nimmt ein Mitglied wiederholt Geld aus der Getränkekasse. Die anderen laden es nicht mehr ein, und der Vorstand schließt es aus. Eine Anzeige gibt es nicht.",
+                           "frage": "Wird hier trotzdem sozial kontrolliert? Begründe.",
+                           "id": "krim-s1-C3-w2-a4",
+                           "kernpunkte": [
+                              "ja, soziale Kontrolle",
+                              "Ausgrenzung bzw. Ausschluss als negative Sanktion",
+                              "Strafrecht ist nur eine Form der Regulierung"
+                           ],
+                           "musterloesung": "Ja. Soziale Kontrolle ist nicht auf das Strafrecht beschränkt. Die Gruppe reagiert mit negativen Sanktionen: Sie grenzt das Mitglied aus, und der Verein schließt es aus. Das Strafrecht wäre nur eine weitere Form der Regulierung, mit begrenzter Wirkungskraft.",
+                           "typ": "fall"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Verurteilung zu einer Geldstrafe",
+                              "Freiheitsstrafe"
+                           ],
+                           "frage": "Welche Reaktionen auf einen Normverstoß kommen OHNE Strafrecht aus?",
+                           "id": "krim-s1-C3-w2-a5",
+                           "richtig": [
+                              "Ausgrenzung aus der Gruppe",
+                              "Tadel durch Freunde",
+                              "Verwarnung im Betrieb",
+                              "Kündigung durch die Firma"
+                           ],
+                           "typ": "multi"
                         }
                      ],
                      "id": "krim-s1-C3-w2",
-                     "merke": "Soziale Normen sind untrennbar mit **sozialer Kontrolle** verbunden, also der Regulierung bzw. Sanktionierung des Normverstoßes. Das **Strafrecht ist nur eine Form** davon, mit begrenzter Wirkungskraft.",
+                     "merke": "Soziale Normen sind untrennbar mit **sozialer Kontrolle** verbunden, also der Regulierung bzw. Sanktionierung des Normverstoßes. Das **Strafrecht ist nur eine Form** davon, mit begrenzter Wirkungskraft. Das meiste Verhalten wird **informell** geregelt, z. B. durch das eigene Gewissen, durch Tadel oder durch **Ausgrenzung aus der Gruppe**, im Beruf auch durch Verwarnung oder Kündigung.",
                      "seiten": [
                         37
                      ],
@@ -5852,11 +6130,13 @@
                         },
                         {
                            "akzeptiert": [
-                              "Garofalo"
+                              "Garofalo",
+                              "Garofallo",
+                              "Raffaele Garofalo"
                            ],
-                           "frage": "Welcher Autor wird für die „Großen Fünf mala per se“ mit dem Jahr 1885 genannt?",
+                           "frage": "Von wem stammen die „Großen Fünf mala per se“?",
                            "id": "krim-s1-D2-w2-a4",
-                           "musterloesung": "Garofalo (1885).",
+                           "musterloesung": "Garofalo.",
                            "typ": "begriff"
                         },
                         {
@@ -5950,14 +6230,151 @@
                            ],
                            "text": "Mala per se gehören zum {} Verbrechensbegriff, mere prohibita zum {} Verbrechensbegriff.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Mala per se oder mere prohibita?",
+                           "id": "krim-s1-D2-w3-a5",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Mord"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Raub"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "schwere Körperverletzung"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Schwarzfahren"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Steuerdelikte"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Verstöße gegen das Betäubungsmittelgesetz"
+                              }
+                           ],
+                           "kategorien": [
+                              "mala per se",
+                              "mere prohibita"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "weil sie verboten sind",
+                              "nur weil sie verboten sind",
+                              "verboten",
+                              "Verbot",
+                              "weil das Gesetz sie verbietet",
+                              "gesetzliches Verbot"
+                           ],
+                           "frage": "Warum sind delicta mere prohibita überhaupt Unrecht?",
+                           "id": "krim-s1-D2-w3-a6",
+                           "musterloesung": "Nur weil sie verboten sind, nicht weil sie in sich schlecht wären.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s1-D2-w3",
-                     "merke": "**Mala per se** gehören zum natürlichen, **(delicta) mere prohibita** zum strafrechtlichen Verbrechensbegriff. Abweichendes Verhalten gehört zum soziologischen Begriff.",
+                     "merke": "**Mala per se** sind Taten, die **in sich schlecht** sind, z. B. Mord oder Raub. Sie gehören zum **natürlichen** Verbrechensbegriff. **(Delicta) mere prohibita** sind nur deshalb Unrecht, **weil sie verboten sind**, z. B. Steuerdelikte, Drogenbesitz oder Schwarzfahren. Sie gehören zum **strafrechtlichen** Verbrechensbegriff. Abweichendes Verhalten gehört zum soziologischen Begriff.",
                      "seiten": [
                         40
                      ],
                      "titel": "Mala per se und mere prohibita"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s1-D2d",
+               "titel": "Sind manche Taten immer böse?",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "die intentionale Tötung",
+                              "der Diebstahl geringer Werte",
+                              "die Alkoholsucht"
+                           ],
+                           "frage": "Welches Beispiel aus der Vorlesung spricht gegen die Annahme, dass mala per se überall und immer gleich bewertet werden?",
+                           "id": "krim-s1-D2d-w1-a1",
+                           "richtig": [
+                              "die Vergewaltigung in der Ehe"
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "aussagen": [
+                              {
+                                 "begruendung": "Das sind die mala per se.",
+                                 "richtig": true,
+                                 "text": "Er geht davon aus, dass manche Taten unabhängig vom Gesetz schlecht sind."
+                              },
+                              {
+                                 "begruendung": "**Vergewaltigung in der Ehe** galt lange nicht als Vergewaltigung.",
+                                 "richtig": false,
+                                 "text": "Alle „Großen Fünf“ wurden in Deutschland schon immer gleich bewertet."
+                              },
+                              {
+                                 "begruendung": "Die Bewertung hängt auch von Gesellschaft und Zeit ab.",
+                                 "richtig": true,
+                                 "text": "Ob es solche Taten in allen Kulturen gibt, ist umstritten."
+                              },
+                              {
+                                 "begruendung": "Er orientiert sich an **Moral und Ethik**.",
+                                 "richtig": false,
+                                 "text": "Er orientiert sich am Wortlaut des StGB."
+                              }
+                           ],
+                           "frage": "Richtig oder falsch? Zum natürlichen Verbrechensbegriff:",
+                           "id": "krim-s1-D2d-w1-a2",
+                           "typ": "richtigfalsch"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s1-D2d-w1-a3",
+                           "luecken": [
+                              [
+                                 "schlecht",
+                                 "böse"
+                              ],
+                              [
+                                 "Gesetz",
+                                 "Gesetzen",
+                                 "Recht"
+                              ]
+                           ],
+                           "text": "Der natürliche Verbrechensbegriff sieht manche Taten als in sich {} an, unabhängig von Zeit und {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "Pia sagt: „Vergewaltigung ist und war schon immer überall ein Verbrechen. Das braucht man nicht ins Gesetz zu schreiben.“",
+                           "frage": "Welchen Verbrechensbegriff vertritt Pia? Was lässt sich dagegen sagen?",
+                           "id": "krim-s1-D2d-w1-a4",
+                           "kernpunkte": [
+                              "natürlicher Verbrechensbegriff",
+                              "mala per se, unabhängig vom Gesetz",
+                              "Gegenbeispiel Vergewaltigung in der Ehe",
+                              "Bewertung hängt von Gesellschaft und Zeit ab"
+                           ],
+                           "musterloesung": "Pia vertritt den natürlichen Verbrechensbegriff: Die Tat ist für sie in sich schlecht (malum per se), unabhängig vom Gesetz. Dagegen spricht, dass Vergewaltigung in der Ehe in Deutschland lange nicht als solche strafbar war. Auch bei schweren Taten hängt die Bewertung also von Gesellschaft und Zeit ab.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s1-D2d-w1",
+                     "merke": "Der natürliche Verbrechensbegriff nimmt an, dass es Taten gibt, die **unabhängig von Zeit und Gesetz** in sich schlecht sind. **Kritik:** Selbst bei den „Großen Fünf“ ändert sich die Bewertung. **Vergewaltigung in der Ehe** galt in Deutschland lange nicht als Vergewaltigung. Was als böse gilt, hängt also auch von Gesellschaft und Zeit ab.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        4,
+                        5
+                     ],
+                     "titel": "Kritik am natürlichen Verbrechensbegriff"
                   }
                ]
             },
@@ -6309,6 +6726,37 @@
                                  }
                               ]
                            ]
+                        },
+                        {
+                           "frage": "Verbrechen oder Vergehen nach § 12 StGB?",
+                           "id": "krim-s1-D3-w5-a6",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Raub"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Totschlag"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "einfacher Diebstahl"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "einfache Körperverletzung"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Beleidigung"
+                              }
+                           ],
+                           "kategorien": [
+                              "Verbrechen",
+                              "Vergehen"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "krim-s1-D3-w5",
@@ -6399,6 +6847,7 @@
                   "krim-s1-D2",
                   "krim-s1-D2b",
                   "krim-s1-D2c",
+                  "krim-s1-D2d",
                   "krim-s1-D3",
                   "krim-s1-D3b",
                   "krim-s1-D3c",
@@ -8131,6 +8580,31 @@
                            ],
                            "musterloesung": "Devianz umfasst alle Verhaltensweisen, die von sozialen Normen abweichen. Delinquenz ist im deutschsprachigen Raum die strafrechtlich bewehrte Devianz. Kriminalität ist die offiziell registrierte und sanktionierte Delinquenz.",
                            "typ": "offen"
+                        },
+                        {
+                           "fall": "Finn (15) klaut im Supermarkt eine Cola. Niemand merkt es. Ein Jahr später klaut er wieder, wird angezeigt und vom Jugendgericht verurteilt.",
+                           "frage": "Wende die Begriffe Devianz, Delinquenz und Kriminalität auf beide Diebstähle an.",
+                           "id": "krim-s1-E4-w1-a6",
+                           "kernpunkte": [
+                              "beide: Devianz",
+                              "beide: Delinquenz, strafbares Verhalten eines Jugendlichen",
+                              "nur der zweite: Kriminalität, registriert und sanktioniert"
+                           ],
+                           "musterloesung": "Beide Diebstähle sind deviant, weil sie von sozialen Normen abweichen. Beide sind auch Delinquenz, denn es ist strafbares Verhalten eines Jugendlichen. Kriminalität im engen Sinn ist nur der zweite Diebstahl, weil er offiziell registriert und sanktioniert wurde.",
+                           "typ": "fall"
+                        },
+                        {
+                           "falsch": [
+                              "Delinquenz",
+                              "Kriminalität",
+                              "Crime"
+                           ],
+                           "frage": "Eine Schülerin schwänzt regelmäßig die Schule, begeht aber keine Straftaten. Welcher Begriff passt im deutschsprachigen Raum?",
+                           "id": "krim-s1-E4-w1-a7",
+                           "richtig": [
+                              "Devianz"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s1-E4-w1",
@@ -8224,13 +8698,223 @@
                         }
                      ],
                      "id": "krim-s1-E4-w2",
-                     "merke": "**Abweichend, aber nicht kriminell:** z. B. Alkoholsucht, Schulschwänzen, Prostitution, Selbstmord. **Kriminell und abweichend:** z. B. Raub. Offen lässt die Vorlesung die Frage, ob etwas **kriminell, aber nur abweichend oder nicht einmal abweichend** sein kann.",
+                     "merke": "**Abweichend, aber nicht kriminell:** z. B. Alkoholsucht, Schulschwänzen, Fremdgehen, Lügen. **Kriminell und abweichend:** z. B. Raub, Vergewaltigung. Es gibt auch den dritten Fall: **kriminell, aber kaum abweichend**, z. B. Schwarzfahren.",
                      "seiten": [
                         44,
                         45,
                         46
                      ],
                      "titel": "Abweichend, kriminell oder beides?"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s1-E4c",
+               "titel": "Kriminell, aber nicht abweichend?",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Wie ordnest du das Verhalten ein?",
+                           "id": "krim-s1-E4c-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Mord"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Raub"
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Wohnungseinbruch"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Fremdgehen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Lügen"
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "exzessiver Alkoholkonsum"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Schwarzfahren"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "illegales Downloaden"
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "„kleine“ Steuertricks"
+                              }
+                           ],
+                           "kategorien": [
+                              "kriminell und abweichend",
+                              "abweichend, aber nicht kriminell",
+                              "kriminell, aber kaum abweichend"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "falsch": [
+                              "Es ist nicht strafbar, wird aber von allen verurteilt.",
+                              "Es ist strafbar und wird überall als besonders böse angesehen.",
+                              "Es ist weder verboten noch entspricht es einer Norm."
+                           ],
+                           "frage": "Warum gilt Schwarzfahren als Beispiel für „kriminell, aber kaum abweichend“?",
+                           "id": "krim-s1-E4c-w1-a2",
+                           "richtig": [
+                              "Es ist strafbar, aber weit verbreitet und oft akzeptiert."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Schwarzfahren",
+                              "Schwarz fahren",
+                              "Fahren ohne Fahrschein",
+                              "illegales Downloaden",
+                              "illegale Downloads",
+                              "Raubkopieren",
+                              "Steuertricks",
+                              "kleine Steuertricks",
+                              "Steuerhinterziehung",
+                              "Cannabis",
+                              "Cannabisbesitz",
+                              "Cannabiskonsum"
+                           ],
+                           "frage": "Nenne ein Beispiel für ein Verhalten, das strafbar ist, aber kaum als abweichend gilt.",
+                           "id": "krim-s1-E4c-w1-a3",
+                           "musterloesung": "Zum Beispiel Schwarzfahren, illegales Downloaden oder „kleine“ Steuertricks.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "fall": "In Befragungen gibt ein großer Teil der Jugendlichen an, schon einmal schwarzgefahren zu sein. Eine Partei fordert, Schwarzfahren nicht mehr zu bestrafen.",
+                           "frage": "Erkläre die Forderung mit den Begriffen „kriminell“ und „abweichend“.",
+                           "id": "krim-s1-E4c-w1-a4",
+                           "kernpunkte": [
+                              "strafbar, also kriminell",
+                              "weit verbreitet und akzeptiert, also kaum abweichend",
+                              "Entkriminalisierung",
+                              "Grenze ist veränderbar"
+                           ],
+                           "musterloesung": "Schwarzfahren ist nach dem Gesetz kriminell. Weil es aber sehr viele tun und es oft akzeptiert wird, gilt es kaum noch als abweichend. Die Partei will deshalb die Grenze verschieben und das Verhalten entkriminalisieren. Das zeigt, dass die Grenze zwischen kriminell und nicht kriminell nicht naturgegeben ist.",
+                           "typ": "fall"
+                        },
+                        {
+                           "anzahlFalsch": 2,
+                           "anzahlRichtig": 3,
+                           "falsch": [
+                              "Schwarzfahren",
+                              "Wohnungseinbruch",
+                              "Raub"
+                           ],
+                           "frage": "Welche Verhaltensweisen sind abweichend, aber nicht strafbar?",
+                           "id": "krim-s1-E4c-w1-a5",
+                           "richtig": [
+                              "Fremdgehen",
+                              "Lügen gegenüber Freunden",
+                              "exzessiver Alkoholkonsum",
+                              "sich in der Schlange vordrängeln"
+                           ],
+                           "typ": "multi"
+                        }
+                     ],
+                     "id": "krim-s1-E4c-w1",
+                     "merke": "Manches ist **strafbar, gilt aber kaum als abweichend**, weil es **sehr viele tun** und es sozial oft akzeptiert wird: z. B. **Schwarzfahren**, illegales Downloaden, „kleine“ Steuertricks oder früher der **Cannabisbesitz**. An solchen Fällen entzündet sich die Debatte über eine **Entkriminalisierung**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "Kriminell, aber kaum abweichend"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Kriminalisierung oder Entkriminalisierung?",
+                           "id": "krim-s1-E4c-w2-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Vergewaltigung in der Ehe wird als solche strafbar."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Ein bisher erlaubtes Verhalten kommt neu ins StGB."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Homosexuelle Handlungen sind nicht mehr strafbar."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Der Besitz kleiner Mengen Cannabis wird erlaubt."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Aus einer Straftat wird eine Ordnungswidrigkeit."
+                              }
+                           ],
+                           "kategorien": [
+                              "Kriminalisierung",
+                              "Entkriminalisierung"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s1-E4c-w2-a2",
+                           "luecken": [
+                              [
+                                 "Gesetzgebung",
+                                 "Normsetzung",
+                                 "Gesetze"
+                              ],
+                              [
+                                 "Entkriminalisierung"
+                              ]
+                           ],
+                           "text": "Die Grenze zwischen abweichend und kriminell wird durch {} und Rechtsanwendung gezogen. Wird ein Verhalten nicht mehr bestraft, heißt das {}.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Entkriminalisierung",
+                              "Entkriminalisieren"
+                           ],
+                           "frage": "Wie heißt es, wenn ein bisher strafbares Verhalten nicht mehr bestraft wird?",
+                           "id": "krim-s1-E4c-w2-a3",
+                           "musterloesung": "Entkriminalisierung.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "fall": "Früher bestrafte der Staat homosexuelle Handlungen. Heute tut er das nicht mehr, obwohl das Verhalten gleich geblieben ist.",
+                           "frage": "Erkläre den Wandel mit dem interaktionistischen Verbrechensbegriff.",
+                           "id": "krim-s1-E4c-w2-a4",
+                           "kernpunkte": [
+                              "Kriminalität ist keine Eigenschaft der Tat",
+                              "soziale Definition durch Normsetzung und Normanwendung",
+                              "Verhalten gleich, Definition geändert",
+                              "Entkriminalisierung"
+                           ],
+                           "musterloesung": "Nach dem interaktionistischen Verbrechensbegriff ist Kriminalität keine Eigenschaft der Handlung. Sie entsteht durch soziale Definition, also durch Normsetzung und Normanwendung. Das Verhalten ist gleich geblieben, aber der Gesetzgeber hat seine Definition geändert. Es wurde entkriminalisiert.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s1-E4c-w2",
+                     "merke": "Die Grenze zwischen abweichend und kriminell ist **nicht naturgegeben**. Sie wird durch **Gesetzgebung und Rechtsanwendung** gezogen und kann sich verschieben: **Kriminalisierung** (neu strafbar, z. B. Vergewaltigung in der Ehe) oder **Entkriminalisierung** (nicht mehr strafbar, z. B. homosexuelle Handlungen). Genau das untersucht der **interaktionistische** Ansatz.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        7
+                     ],
+                     "titel": "Die Grenze verschiebt sich"
                   }
                ]
             },
@@ -8543,6 +9227,7 @@
                "mix": [
                   "krim-s1-E4",
                   "krim-s1-E4b",
+                  "krim-s1-E4c",
                   "krim-s1-E5",
                   "krim-s1-E5b",
                   "krim-s1-E5c",
