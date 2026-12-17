@@ -101,21 +101,21 @@
          },
          {
             "ab": true,
-            "erklaerung": "Die Folie nennt die Folgen der ökonomischen Dominanz; die Schwächung der anderen Institutionen ist nur allgemein beschrieben.",
             "frage": "Wie wirkt sich die Dominanz wirtschaftlicher Werte auf andere gesellschaftliche Institutionen aus (entsprechend der institutionelle Anomie-Theorie nach Messner & Rosenfeld)?",
             "id": "krim-s5-ab7",
             "kernpunkte": [
-               "Balance der Institutionen (Ökonomie, Politik, Gemeinwesen, Familie, Religion) gerät aus dem Gleichgewicht",
-               "andere Institutionen verlieren an Gewicht: Bindung und soziale Kontrolle werden schwächer, Werte/Normen schwächer vermittelt",
-               "Streben nach Profit mit allen Mitteln (marktförmiger Extremismus)",
-               "→ hohes Niveau profitorientierter, instrumenteller Kriminalität"
+               "Abwertung anderer Institutionen",
+               "Anpassung an die Wirtschaft",
+               "Durchdringung mit Marktlogik",
+               "weniger Wertevermittlung und Kontrolle",
+               "mehr profitorientierte Kriminalität"
             ],
-            "musterloesung": "Nach Messner & Rosenfeld (1994) hängt Kriminalität von der Balance der Institutionen Ökonomie, Politik, Gemeinwesen, Familie und Religion ab. Dominiert die Ökonomie, verlieren die anderen Institutionen an Gewicht: Die Bindung an sie und ihre soziale Kontrolle werden schwächer, sie vermitteln Werte und Normen weniger wirksam. Es setzt sich das Streben nach Profit mit allen Mitteln durch, was zu einem hohen Niveau profitorientierter, instrumenteller Kriminalität führt.",
-            "pruefen": true,
+            "musterloesung": "Andere Institutionen wie Familie, Schule und Politik werden abgewertet. Sie müssen sich an die Wirtschaft anpassen und werden von der Marktlogik durchdrungen. Dadurch verlieren sie ihre Kraft, Werte zu vermitteln und Verhalten zu kontrollieren. Profit mit allen Mitteln gilt als normal, und die profitorientierte, instrumentelle Kriminalität steigt.",
             "typ": "offen",
             "wissen": [
                "krim-s5-B5-w1",
-               "krim-s5-B5-w2"
+               "krim-s5-B5-w2",
+               "krim-s5-B5-w4"
             ]
          },
          {
@@ -614,6 +614,103 @@
             "wissen": [
                "krim-s5-D2-w2"
             ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "Kriminalität kann Normen bekräftigen.",
+               "Rascher Wandel kann zu Anomie führen."
+            ],
+            "frage": "Welche Aussagen zu Durkheim sind NICHT korrekt?",
+            "id": "krim-s5-pk21",
+            "richtig": [
+               "Kriminalität ist immer krankhaft.",
+               "Eine gesunde Gesellschaft kennt keine Kriminalität.",
+               "Anomie entsteht durch zu viele Regeln."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s5-A3-w1",
+               "krim-s5-A3-w2",
+               "krim-s5-A4-w1"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "Druck entsteht, wenn Ziele und Mittel auseinanderklaffen.",
+               "Bei der Rebellion werden Ziele und Mittel durch neue ersetzt."
+            ],
+            "frage": "Welche Aussagen zu Merton sind NICHT korrekt?",
+            "id": "krim-s5-pk22",
+            "richtig": [
+               "Innovation bedeutet, dass die Ziele aufgegeben werden.",
+               "Die Theorie erklärt vor allem Mord und Affekttaten.",
+               "Ritualismus führt zu besonders viel Kriminalität."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s5-B2-w1",
+               "krim-s5-B2-w2",
+               "krim-s5-B4-w1"
+            ]
+         },
+         {
+            "anzahlFalsch": 2,
+            "anzahlRichtig": 3,
+            "falsch": [
+               "Die Wirkung von Zero Tolerance ist eindeutig bewiesen.",
+               "Shaw & McKay fordern vor allem mehr Polizei."
+            ],
+            "frage": "Welche Aussagen zu Shaw & McKay und zu Broken Windows sind korrekt?",
+            "id": "krim-s5-pk23",
+            "richtig": [
+               "Die Kriminalität hängt bei Shaw & McKay am Ort, nicht an der Herkunft.",
+               "Nach Wilson & Kelling ist schon Unordnung ein Warnzeichen.",
+               "Beide Theorien betonen die informelle soziale Kontrolle."
+            ],
+            "typ": "multi",
+            "wissen": [
+               "krim-s5-C2-w1",
+               "krim-s5-D2-w2",
+               "krim-s5-D5-w1",
+               "krim-s5-D4-w2"
+            ]
+         },
+         {
+            "fall": "Kemal, Jana und Uwe wollten alle reich werden. Kemal verkauft inzwischen gefälschte Markenuhren. Jana hat den Traum aufgegeben, kommt aber jeden Tag überpünktlich ins Büro und befolgt jede Regel. Uwe lebt ohne Arbeit im Wald und will von all dem nichts mehr wissen.",
+            "frage": "Ordne jeder Person einen Anpassungstyp nach Merton zu und begründe kurz.",
+            "id": "krim-s5-pk24",
+            "kernpunkte": [
+               "Kemal: Innovation",
+               "Jana: Ritualismus",
+               "Uwe: Rückzug",
+               "Begründung mit Zielen und Mitteln"
+            ],
+            "musterloesung": "Kemal ist Innovator: Er hält am Ziel Reichtum fest, nutzt aber illegitime Mittel. Jana ist Ritualistin: Sie hat das Ziel aufgegeben, hält aber an den Mitteln und Regeln fest. Uwe steht für Rückzug: Er lehnt Ziele und Mittel ab, ohne sie zu ersetzen.",
+            "typ": "fall",
+            "wissen": [
+               "krim-s5-B2-w1"
+            ]
+         },
+         {
+            "fall": "In einem reichen Land zählt fast nur noch wirtschaftlicher Erfolg. Familien und Schulen verlieren an Einfluss. Betrug und Untreue nehmen zu, auch bei gut Verdienenden.",
+            "frage": "Welche Theorie erklärt das besser: Merton oder Messner & Rosenfeld? Begründe.",
+            "id": "krim-s5-pk25",
+            "kernpunkte": [
+               "Messner & Rosenfeld bzw. IAT",
+               "Dominanz der Ökonomie schwächt andere Institutionen",
+               "Merton erklärt vor allem die Unterschicht"
+            ],
+            "musterloesung": "Die Institutionelle Anomietheorie von Messner und Rosenfeld passt besser. Sie erklärt die Kriminalität mit der Dominanz der Ökonomie über Familie und Schule, die dadurch Werte und Kontrolle verlieren. Merton erklärt vor allem die Kriminalität der Unterschicht, der legitime Mittel fehlen. Gut Verdienende haben diese Mittel aber.",
+            "typ": "fall",
+            "wissen": [
+               "krim-s5-B5-w1",
+               "krim-s5-B5-w4",
+               "krim-s5-B4-w1"
+            ]
          }
       ],
       "bestehenProzent": 50,
@@ -621,11 +718,12 @@
    },
    "quelle": [
       "Kriminologie/Vorlesungen Krimi 2627/5_KrimI_Sozialstrukturelle Theorien_WS26_27.pdf",
-      "Kriminologie/Arbeitsblatt 5.pdf"
+      "Kriminologie/Arbeitsblatt 5.pdf",
+      "Kriminologie/Lernzettel/Lernzettel_5_Sozialstrukturelle_Theorien.pdf"
    ],
    "sprache": "de",
    "titel": "Der Einfluss der Gesellschaft: Sozialstrukturelle Theorien",
-   "verarbeitet": "2026-11-23",
+   "verarbeitet": "2026-12-17",
    "welten": [
       {
          "farbe": 220,
@@ -887,6 +985,67 @@
                         9
                      ],
                      "titel": "Gesellschaftlicher Hintergrund"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Sie entsteht nur durch den freien Willen des Einzelnen.",
+                              "Sie ist biologisch angeboren.",
+                              "Sie verschwindet, wenn eine einzelne Person sie ablehnt."
+                           ],
+                           "frage": "Was kennzeichnet eine soziale Tatsache nach Durkheim?",
+                           "id": "krim-s5-A2-w3-a1",
+                           "richtig": [
+                              "Sie übt äußeren Zwang auf den Einzelnen aus."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s5-A2-w3-a2",
+                           "luecken": [
+                              [
+                                 "Zwang",
+                                 "Druck"
+                              ],
+                              [
+                                 "Eigenleben"
+                              ]
+                           ],
+                           "text": "Eine soziale Tatsache übt auf den Einzelnen äußeren {} aus und hat ein {}, das nicht von einzelnen Personen abhängt.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "soziale Tatsache",
+                              "soziale Tatsachen",
+                              "sozialer Tatbestand",
+                              "soziale Tatbestände"
+                           ],
+                           "frage": "Wie nennt Durkheim Arten des Handelns, die von außen Zwang auf den Einzelnen ausüben und unabhängig von ihm bestehen?",
+                           "id": "krim-s5-A2-w3-a3",
+                           "musterloesung": "Soziale Tatsachen.",
+                           "typ": "begriff"
+                        },
+                        {
+                           "fall": "Niemand hat Timo befohlen, zur Beerdigung dunkle Kleidung zu tragen. Als er im bunten Hemd kommt, starren ihn alle an, und er schämt sich.",
+                           "frage": "Erkläre mit Durkheim, warum die Kleiderregel eine soziale Tatsache ist.",
+                           "id": "krim-s5-A2-w3-a4",
+                           "kernpunkte": [
+                              "äußerer Zwang",
+                              "unabhängig vom Einzelnen bzw. Eigenleben"
+                           ],
+                           "musterloesung": "Die Regel übt äußeren Zwang aus: Timo spürt ihn durch die Blicke der anderen. Sie hat ein Eigenleben, denn sie galt schon vorher und besteht unabhängig davon, ob Timo sie gut findet.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s5-A2-w3",
+                     "merke": "Eine **soziale Tatsache** (Durkheim) ist eine Art des Handelns, die auf den Einzelnen **äußeren Zwang** ausübt und ein **Eigenleben** hat, also unabhängig von einzelnen Personen besteht. Beispiel: Normen und Sitten, die es schon vor der Geburt gab.",
+                     "seiten": [
+                        8
+                     ],
+                     "titel": "Soziale Tatsache"
                   }
                ]
             },
@@ -997,10 +1156,51 @@
                            ],
                            "musterloesung": "Durkheim sieht Kriminalität als normales, funktionales Phänomen: Keine Gesellschaft ist ohne Kriminalität, sie ist Bestandteil jedes gesunden Gemeinwesens und nicht krankhaft. Notwendig ist sie, weil sie Funktionen erfüllt: Die kollektive Reaktion auf eine Tat bekräftigt die verletzte Norm und stärkt das kollektive Gewissen, das durch Erziehung weitergegeben wird. Zugleich ermöglicht Abweichung sozialen Wandel.",
                            "typ": "offen"
+                        },
+                        {
+                           "akzeptiert": [
+                              "sozialer Wandel",
+                              "Wandel",
+                              "Veränderung",
+                              "gesellschaftlicher Wandel",
+                              "Entwicklung",
+                              "Weiterentwicklung"
+                           ],
+                           "frage": "Was wäre nach Durkheim in einer Gesellschaft ganz ohne Kriminalität nicht mehr möglich?",
+                           "id": "krim-s5-A3-w2-a4",
+                           "musterloesung": "Sozialer Wandel, weil die Kontrolle zu streng wäre.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Welche Funktion der Kriminalität nach Durkheim zeigt das Beispiel?",
+                           "id": "krim-s5-A3-w2-a5",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Nach einem Überfall sind alle empört und rücken zusammen."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Ein Urteil macht klar, wo die Grenze liegt."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Ein verbotenes Verhalten wird später erlaubt, weil die Norm nicht mehr passt."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Regelbrüche zeigen, dass ein Gesetz veraltet ist."
+                              }
+                           ],
+                           "kategorien": [
+                              "Normbekräftigung",
+                              "sozialer Wandel"
+                           ],
+                           "typ": "beispiel"
                         }
                      ],
                      "id": "krim-s5-A3-w2",
-                     "merke": "Das **kollektive Gewissen** („**conscience collective**“) wird durch **Erziehung** in den Einzelnen hineingetragen. **Funktionen von Kriminalität:** **Normbekräftigung durch kollektive Reaktion** (die Reaktion auf die Tat bestätigt die Norm) und **sozialer Wandel**.",
+                     "merke": "**Funktionen von Kriminalität (Durkheim):** **(1) Normbekräftigung:** Empörung und Strafe machen die Grenzen sichtbar und stärken Zusammenhalt und **kollektives Gewissen** („conscience collective“, durch Erziehung vermittelt). **(2) Sozialer Wandel:** Abweichung zeigt, wo Normen nicht mehr passen. Eine Gesellschaft ganz **ohne** Kriminalität wäre so streng kontrolliert, dass **kein Wandel** möglich wäre.",
                      "seiten": [
                         11
                      ],
@@ -1058,10 +1258,38 @@
                               "in Zeiten raschen sozialen Wandels und moralischer Desorientierung"
                            ],
                            "typ": "single"
+                        },
+                        {
+                           "fall": "Ein Staat bricht zusammen. Die alten Gesetze gelten nicht mehr, neue haben sich noch nicht durchgesetzt. In den nächsten Jahren steigt die Kriminalität stark an.",
+                           "frage": "Erkläre den Anstieg mit Durkheim.",
+                           "id": "krim-s5-A4-w1-a4",
+                           "kernpunkte": [
+                              "Anomie = Regellosigkeit",
+                              "rascher sozialer Wandel",
+                              "schwache soziale Kontrolle oder Solidarität",
+                              "Kriminalität steigt über das normale Maß"
+                           ],
+                           "musterloesung": "Durch den raschen sozialen Wandel entsteht Anomie, ein Zustand der Regellosigkeit. Die alten Normen gelten nicht mehr, die neuen sind noch nicht verankert. Solidarität und soziale Kontrolle werden schwächer, deshalb steigt die Kriminalität über das normale Maß.",
+                           "typ": "fall"
+                        },
+                        {
+                           "ausreisser": [
+                              "lange Zeit stabiler Werte",
+                              "enge religiöse Gemeinschaft"
+                           ],
+                           "frage": "Welche Ereignisse können nach Durkheim Anomie auslösen? Was passt NICHT?",
+                           "gehoert": [
+                              "Wirtschaftskrise",
+                              "Krieg",
+                              "Zusammenbruch eines politischen Systems",
+                              "plötzlicher Wohlstand"
+                           ],
+                           "id": "krim-s5-A4-w1-a5",
+                           "typ": "wasPasstNicht"
                         }
                      ],
                      "id": "krim-s5-A4-w1",
-                     "merke": "**Anomie** = **Zustand der Regellosigkeit**: schwache oder fehlende soziale Ordnung und verbindliche Werte und Normen, **Verlust sozialer Solidarität**, **Schwächung sozialer Kontrolle**, **soziale Desintegration** in einer arbeitsteiligen Gesellschaft. Sie erklärt **erhöhte Kriminalität in Zeiten raschen sozialen Wandels** und moralischer Desorientierung.",
+                     "merke": "**Anomie (Durkheim)** = **Zustand der Regellosigkeit**: verbindliche Werte und Normen sind schwach, **Solidarität** und **soziale Kontrolle** gehen verloren, die Gesellschaft **desintegriert**. Typisch bei **raschem sozialem Wandel**, z. B. Industrialisierung, Wirtschaftskrisen, Kriege oder Systemumbrüche wie die Wiedervereinigung. Dann steigt die Kriminalität.",
                      "seiten": [
                         11
                      ],
@@ -1478,10 +1706,10 @@
                            "kernpunkte": [
                               "Innovation",
                               "Ritualismus",
-                              "RÃ¼ckzug",
+                              "Rückzug",
                               "Rebellion"
                            ],
-                           "musterloesung": "Innovation, Ritualismus, RÃ¼ckzug und Rebellion.",
+                           "musterloesung": "Innovation, Ritualismus, Rückzug und Rebellion.",
                            "typ": "offen"
                         }
                      ],
@@ -1669,6 +1897,18 @@
                            "frage": "Richtig oder falsch?",
                            "id": "krim-s5-B4-w1-a3",
                            "typ": "richtigfalsch"
+                        },
+                        {
+                           "fall": "Die Vorstandsfrau eines Konzerns verdient Millionen und hinterzieht trotzdem Steuern.",
+                           "frage": "Warum bringt der Fall Mertons Anomietheorie in Schwierigkeiten?",
+                           "id": "krim-s5-B4-w1-a4",
+                           "kernpunkte": [
+                              "Merton: fehlende legitime Mittel, Unterschicht",
+                              "hier sind legitime Mittel vorhanden",
+                              "White-Collar-Kriminalität bzw. Oberschicht nicht erklärt"
+                           ],
+                           "musterloesung": "Merton erklärt Kriminalität damit, dass legitime Mittel fehlen, vor allem in der Unterschicht. Die Vorstandsfrau hat aber alle legitimen Mittel. White-Collar-Kriminalität der Oberschicht kann die Theorie deshalb kaum erklären.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s5-B4-w1",
@@ -1739,13 +1979,10 @@
                                  "Rosenfeld"
                               ],
                               [
-                                 "1994"
-                              ],
-                              [
                                  "Dream"
                               ]
                            ],
-                           "text": "Die Institutionelle Anomietheorie stammt von Messner und {} ({}) aus dem Buch „Crime and the American {}“.",
+                           "text": "Die Institutionelle Anomietheorie stammt von Messner und {} aus dem Buch „Crime and the American {}“.",
                            "typ": "lueckentext"
                         },
                         {
@@ -1831,17 +2068,16 @@
                            "typ": "beispiel"
                         },
                         {
-                           "erklaerung": "Die Folie nennt die Folgen der ökonomischen Dominanz; wie genau die anderen Institutionen geschwächt werden, wird nur allgemein (Bindung, soziale Kontrolle) beschrieben.",
                            "frage": "Wie wirkt sich die Dominanz wirtschaftlicher Werte auf andere gesellschaftliche Institutionen aus (institutionelle Anomietheorie nach Messner & Rosenfeld)?",
                            "id": "krim-s5-B5-w2-a3",
                            "kernpunkte": [
-                              "Imbalance: Ökonomie dominiert Familie, Politik, Gemeinwesen, Religion",
-                              "Bindung an die anderen Institutionen und ihre soziale Kontrolle werden geschwächt; Werte und Normen werden schwächer vermittelt",
-                              "Streben nach Profit mit allen Mitteln, marktförmige Einstellungen",
-                              "→ hohes Niveau profitorientierter, instrumenteller Kriminalität"
+                              "Abwertung anderer Institutionen",
+                              "Anpassung an die Wirtschaft",
+                              "Durchdringung mit Marktlogik",
+                              "weniger Wertevermittlung und Kontrolle",
+                              "mehr profitorientierte Kriminalität"
                            ],
-                           "musterloesung": "Dominieren wirtschaftliche Werte, gerät die Balance der Institutionen aus dem Gleichgewicht: Familie, Politik, Gemeinwesen und Religion verlieren an Gewicht. Damit werden die Bindung an diese Institutionen und die von ihnen ausgehende soziale Kontrolle schwächer, und sie vermitteln Werte und Normen weniger wirksam. Es setzt sich das Streben nach Profit mit allen Mitteln durch; die Folge ist ein hohes Niveau profitorientierter, instrumenteller Kriminalität.",
-                           "pruefen": true,
+                           "musterloesung": "Andere Institutionen wie Familie, Schule und Politik werden abgewertet. Sie müssen sich an die Wirtschaft anpassen und werden von der Marktlogik durchdrungen. Dadurch verlieren sie ihre Kraft, Werte zu vermitteln und Verhalten zu kontrollieren. Profit mit allen Mitteln gilt als normal, und die profitorientierte, instrumentelle Kriminalität steigt.",
                            "typ": "offen"
                         }
                      ],
@@ -1904,6 +2140,231 @@
                         25
                      ],
                      "titel": "Marktförmiger Extremismus"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Abwertung, Anpassung oder Durchdringung?",
+                           "id": "krim-s5-B5-w4-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Hausarbeit und Erziehung gelten als weniger wert als ein Job."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Ehrenamt wird belächelt, weil es kein Geld bringt."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Familie plant ihr Leben nach den Schichten im Betrieb."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Schule richtet ihre Fächer am Arbeitsmarkt aus."
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "In der Schule zählt nur noch, wer besser ist als die anderen."
+                              },
+                              {
+                                 "kategorie": 2,
+                                 "text": "Auch in der Familie geht es um Leistung und Effizienz."
+                              }
+                           ],
+                           "kategorien": [
+                              "Abwertung",
+                              "Anpassung",
+                              "Durchdringung"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Ordne den Wirkungen der ökonomischen Dominanz zu.",
+                           "id": "krim-s5-B5-w4-a2",
+                           "paare": [
+                              {
+                                 "links": "Abwertung",
+                                 "rechts": "Nicht-ökonomische Rollen zählen weniger"
+                              },
+                              {
+                                 "links": "Anpassung",
+                                 "rechts": "Andere Institutionen richten sich nach der Wirtschaft"
+                              },
+                              {
+                                 "links": "Durchdringung",
+                                 "rechts": "Konkurrenzdenken dringt in andere Bereiche ein"
+                              }
+                           ],
+                           "typ": "zuordnung"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s5-B5-w4-a3",
+                           "luecken": [
+                              [
+                                 "anpassen"
+                              ],
+                              [
+                                 "Marktlogik",
+                                 "Logik des Marktes",
+                                 "Wirtschaftslogik"
+                              ]
+                           ],
+                           "text": "Dominiert die Ökonomie, werden andere Institutionen abgewertet, müssen sich {} und werden von der {} durchdrungen.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "fall": "In einer Stadt wirbt die Schule nur noch mit Rankings, Eltern haben wegen langer Arbeitszeiten kaum Zeit für ihre Kinder, und Vereine schließen, weil sie „nichts einbringen“. Betrugsdelikte nehmen zu.",
+                           "frage": "Erkläre die Entwicklung mit der Institutionellen Anomietheorie.",
+                           "id": "krim-s5-B5-w4-a4",
+                           "kernpunkte": [
+                              "Dominanz der Ökonomie",
+                              "Abwertung, Anpassung oder Durchdringung am Beispiel",
+                              "weniger Kontrolle und Wertevermittlung",
+                              "mehr profitorientierte Kriminalität"
+                           ],
+                           "musterloesung": "Die Ökonomie dominiert die anderen Institutionen. Vereine werden abgewertet, Familien passen sich den Arbeitszeiten an, und die Schule wird von Konkurrenzdenken durchdrungen. Dadurch vermitteln sie weniger Werte und kontrollieren weniger. Erfolg mit allen Mitteln wird normal, darum steigt die profitorientierte Kriminalität.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s5-B5-w4",
+                     "merke": "Dominiert die **Ökonomie**, geschieht mit Familie, Schule und Politik dreierlei: **Abwertung** (z. B. Erziehung zählt weniger), **Anpassung** (z. B. Familie richtet sich nach Arbeitszeiten) und **Durchdringung** (Marktlogik wie Konkurrenz dringt ein). Sie verlieren ihre **Kontroll- und Sozialisationskraft**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        4
+                     ],
+                     "titel": "Drei Wirkungen der Ökonomie"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s5-B6",
+               "titel": "Zwei Anomiebegriffe im Vergleich",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Durkheim oder Merton?",
+                           "id": "krim-s5-B6-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Anomie ist Regellosigkeit bei raschem Wandel."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Kriminalität ist normal und erfüllt Funktionen."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Ziele und legitime Mittel klaffen auseinander."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Druck führt zu fünf Arten der Anpassung."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Anomie kann dauerhaft bestehen."
+                              }
+                           ],
+                           "kategorien": [
+                              "Durkheim",
+                              "Merton"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "frage": "Ergänze den Vergleich.",
+                           "id": "krim-s5-B6-w1-a2",
+                           "kopf": [
+                              "Merkmal",
+                              "Durkheim",
+                              "Merton"
+                           ],
+                           "typ": "tabelle",
+                           "zeigen": 2,
+                           "zeilen": [
+                              [
+                                 "Ursache der Anomie",
+                                 {
+                                    "akzeptiert": [
+                                       "rascher sozialer Wandel",
+                                       "sozialer Wandel",
+                                       "rascher Wandel",
+                                       "Wandel"
+                                    ]
+                                 },
+                                 {
+                                    "akzeptiert": [
+                                       "Diskrepanz von Zielen und Mitteln",
+                                       "Ziele und Mittel klaffen auseinander",
+                                       "Diskrepanz",
+                                       "Ziele und Mittel",
+                                       "Auseinanderklaffen von Zielen und Mitteln"
+                                    ]
+                                 }
+                              ],
+                              [
+                                 "Kern der Anomie",
+                                 {
+                                    "akzeptiert": [
+                                       "Regellosigkeit",
+                                       "Normlosigkeit",
+                                       "fehlende Normen",
+                                       "fehlende Regeln"
+                                    ]
+                                 },
+                                 "Ziele zählen mehr als Normen"
+                              ],
+                              [
+                                 "Beispiel",
+                                 "Wirtschaftskrise",
+                                 "American Dream"
+                              ]
+                           ]
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s5-B6-w1-a3",
+                           "luecken": [
+                              [
+                                 "Regellosigkeit",
+                                 "Normlosigkeit"
+                              ],
+                              [
+                                 "Ziele"
+                              ],
+                              [
+                                 "Mittel",
+                                 "Wege"
+                              ]
+                           ],
+                           "text": "Für Durkheim ist Anomie ein Zustand der {}. Für Merton entsteht sie, wenn kulturelle {} und legitime {} auseinanderklaffen.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Vergleiche den Anomiebegriff bei Durkheim und Merton.",
+                           "id": "krim-s5-B6-w1-a4",
+                           "kernpunkte": [
+                              "Gemeinsamkeit: gesellschaftliche Struktur",
+                              "Durkheim: Regellosigkeit durch raschen Wandel",
+                              "Merton: Ziele und Mittel klaffen auseinander",
+                              "Merton: dauerhaft oder vor allem Unterschicht"
+                           ],
+                           "musterloesung": "Beide suchen die Ursache der Kriminalität in der Struktur der Gesellschaft. Für Durkheim ist Anomie ein Zustand der Regellosigkeit, der bei raschem sozialem Wandel entsteht. Für Merton entsteht Anomie, wenn kulturelle Ziele und legitime Mittel auseinanderklaffen. Sie kann dauerhaft sein, und der Druck trifft vor allem die Unterschicht.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s5-B6-w1",
+                     "merke": "**Durkheim:** Anomie = **Regellosigkeit** bei **raschem sozialem Wandel**, Normen verlieren ihre Kraft. **Merton:** Anomie = **Ziele und legitime Mittel klaffen auseinander**. Sie kann **chronisch** sein (USA), und der Druck trifft vor allem die **Unterschicht**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        2,
+                        3
+                     ],
+                     "titel": "Durkheim und Merton im Vergleich"
                   }
                ]
             },
@@ -1914,7 +2375,8 @@
                   "krim-s5-B2",
                   "krim-s5-B3",
                   "krim-s5-B4",
-                  "krim-s5-B5"
+                  "krim-s5-B5",
+                  "krim-s5-B6"
                ],
                "titel": "🔀 Gemischt: Anomietheorien"
             }
@@ -2108,6 +2570,18 @@
                            ],
                            "musterloesung": "Shaw und McKay fanden die höchsten Delinquenzraten in den Übergangszonen nahe dem Stadtzentrum und geringere Raten in den äußeren Zonen. Das Muster blieb über Jahrzehnte stabil, obwohl dort nacheinander verschiedene Einwanderergruppen lebten, und Gruppen, die in Randbereiche zogen, wurden weniger kriminell. Die Ursache liegt also im Ort: Soziale Desorganisation (Armut, hohe Mobilität, schwache soziale Kontrolle) bleibt bestehen, und durch kulturelle Transmission geben ältere Gangmitglieder delinquente Traditionen an jüngere weiter.",
                            "typ": "offen"
+                        },
+                        {
+                           "fall": "In einem Viertel am Hauptbahnhof ist die Kriminalität seit 40 Jahren hoch, obwohl dort nacheinander ganz verschiedene Gruppen lebten. Eine Partei sagt: „Das liegt an den Ausländern.“",
+                           "frage": "Widerlege die Aussage mit Shaw & McKay.",
+                           "id": "krim-s5-C2-w1-a4",
+                           "kernpunkte": [
+                              "Raten bleiben trotz Bewohnerwechsel hoch",
+                              "Raten sinken nach dem Wegzug",
+                              "Ort bzw. soziale Desorganisation statt Herkunft"
+                           ],
+                           "musterloesung": "Shaw und McKay fanden, dass die Kriminalität in Übergangszonen hoch bleibt, auch wenn die Bewohnergruppen wechseln. Ziehen dieselben Gruppen in Randgebiete, sinken ihre Raten. Kriminalität hängt also am Ort und seinen Bedingungen, nicht an der Herkunft.",
+                           "typ": "fall"
                         }
                      ],
                      "id": "krim-s5-C2-w1",
@@ -2289,6 +2763,20 @@
                            ],
                            "text": "Delinquente Traditionen bestehen aus Werten, {} und Sanktionen. Transmission bedeutet das {} einer Kultur.",
                            "typ": "lueckentext"
+                        },
+                        {
+                           "akzeptiert": [
+                              "Sutherland",
+                              "differenzielle Assoziation",
+                              "Theorie der differenziellen Assoziation",
+                              "differentielle Assoziation",
+                              "die von Sutherland",
+                              "Sutherlands Theorie"
+                           ],
+                           "frage": "An welche Lerntheorie aus der letzten Sitzung erinnert die kulturelle Transmission?",
+                           "id": "krim-s5-C3-w2-a5",
+                           "musterloesung": "An Sutherlands Theorie der differenziellen Assoziation: Delinquenz wird in der Gruppe gelernt.",
+                           "typ": "kurzfrage"
                         }
                      ],
                      "id": "krim-s5-C3-w2",
@@ -2359,6 +2847,19 @@
                            ],
                            "musterloesung": "Wenn Kriminalität aus sozialer Desorganisation des Viertels entsteht, muss Prävention am Viertel ansetzen. Das Chicago Area Project versuchte, den Gemeinschaftssinn und damit die informelle soziale Kontrolle zu stärken: Bewohner sollten sich an Belangen des Viertels beteiligen, Familien, Schulen, Kirchen und Nachbarschaftsorganisationen wurden gestärkt und vernetzt, die Kontrolle über Kinder sollte steigen, natürliche Führungspersonen übernahmen Verantwortung (community empowerment), und es gab Freizeitprogramme. Die Wirksamkeit ist allerdings ungeklärt.",
                            "typ": "offen"
+                        },
+                        {
+                           "falsch": [
+                              "Zero Tolerance",
+                              "längere Haftstrafen",
+                              "Einzeltherapie für Jugendliche"
+                           ],
+                           "frage": "Welcher heutige Ansatz folgt derselben Idee wie das Chicago Area Project?",
+                           "id": "krim-s5-C4-w1-a4",
+                           "richtig": [
+                              "Quartiersmanagement"
+                           ],
+                           "typ": "single"
                         }
                      ],
                      "id": "krim-s5-C4-w1",
@@ -2805,6 +3306,171 @@
                         44
                      ],
                      "titel": "Positiv und negativ"
+                  },
+                  {
+                     "aufgaben": [
+                        {
+                           "falsch": [
+                              "Die Kriminalität stieg in New York an.",
+                              "Die Polizei hatte in New York weniger Personal.",
+                              "In New York gab es gar keine Zero-Tolerance-Strategie."
+                           ],
+                           "frage": "Was spricht dagegen, dass Zero Tolerance den Rückgang in New York verursacht hat?",
+                           "id": "krim-s5-D4-w2-a1",
+                           "richtig": [
+                              "Die Kriminalität sank auch in Städten ohne diese Strategie."
+                           ],
+                           "typ": "single"
+                        },
+                        {
+                           "falsch": [
+                              "Morde sind für die Statistik unwichtig.",
+                              "Die Strategie wurde nur in Europa angewendet.",
+                              "Kleine Vergehen gibt es in Großstädten nicht."
+                           ],
+                           "frage": "Welcher Einwand passt am besten?",
+                           "id": "krim-s5-D4-w2-a2",
+                           "richtig": [
+                              "Der Rückgang kann andere Ursachen haben, denn es gab ihn auch anderswo."
+                           ],
+                           "typ": "zitat",
+                           "zitat": "Seit wir jede Kleinigkeit bestrafen, gibt es weniger Morde. Damit ist bewiesen, dass unsere Strategie wirkt."
+                        },
+                        {
+                           "frage": "Finde den Fehler.",
+                           "id": "krim-s5-D4-w2-a3",
+                           "segmente": [
+                              {
+                                 "text": "In New York ging die Gewaltkriminalität zurück."
+                              },
+                              {
+                                 "fehler": true,
+                                 "korrektur": "Die Ursache ist **fraglich**, denn die Kriminalität sank auch in Städten **ohne** Zero Tolerance.",
+                                 "text": "Das beweist, dass Zero Tolerance wirkt."
+                              },
+                              {
+                                 "text": "Zugleich nahmen Beschwerden über die Polizei zu."
+                              }
+                           ],
+                           "typ": "fehler"
+                        },
+                        {
+                           "fall": "Ein Bürgermeister will nach New Yorker Vorbild jede kleine Regelverletzung streng verfolgen.",
+                           "frage": "Nenne die Theorie dahinter und nimm kritisch Stellung.",
+                           "id": "krim-s5-D4-w2-a4",
+                           "kernpunkte": [
+                              "Broken-Windows-Theorie",
+                              "Rückgang auch in Städten ohne Zero Tolerance",
+                              "Polizeigewalt oder Diskriminierung"
+                           ],
+                           "musterloesung": "Dahinter steht die Broken-Windows-Theorie: Schon kleine Unordnung führt zu mehr Furcht, weniger Kontrolle und mehr Kriminalität. In New York sank die Gewaltkriminalität, aber auch in Städten ohne diese Strategie. Die Wirkung ist also fraglich. Zudem nahmen Übergriffe und Diskriminierung durch die Polizei zu.",
+                           "typ": "fall"
+                        }
+                     ],
+                     "id": "krim-s5-D4-w2",
+                     "merke": "Ob **Zero Tolerance** den Rückgang in New York **verursacht** hat, ist **fraglich**: Die Kriminalität sank **auch in Städten ohne** diese Strategie. Dass zwei Dinge gleichzeitig passieren, beweist noch keine **Ursache**.",
+                     "quelleNr": 2,
+                     "seiten": [
+                        8
+                     ],
+                     "titel": "Wirkte Zero Tolerance wirklich?"
+                  }
+               ]
+            },
+            {
+               "id": "krim-s5-D5",
+               "titel": "Zwei Wege für ein Problemviertel",
+               "wissen": [
+                  {
+                     "aufgaben": [
+                        {
+                           "frage": "Zu welcher Theorie passt das?",
+                           "id": "krim-s5-D5-w1-a1",
+                           "items": [
+                              {
+                                 "kategorie": 0,
+                                 "text": "Armut und hohe Fluktuation schwächen die Nachbarschaft."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Schulen, Familien und Vereine werden vernetzt."
+                              },
+                              {
+                                 "kategorie": 0,
+                                 "text": "Delinquente Traditionen werden an Jüngere weitergegeben."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Graffiti und Müll signalisieren fehlende Kontrolle."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Die Polizei verfolgt auch kleinste Verstöße."
+                              },
+                              {
+                                 "kategorie": 1,
+                                 "text": "Kaputte Scheiben werden sofort repariert."
+                              }
+                           ],
+                           "kategorien": [
+                              "soziale Desorganisation",
+                              "Broken Windows"
+                           ],
+                           "typ": "beispiel"
+                        },
+                        {
+                           "akzeptiert": [
+                              "informelle soziale Kontrolle",
+                              "informelle Kontrolle",
+                              "informelle Sozialkontrolle",
+                              "soziale Kontrolle",
+                              "Sozialkontrolle",
+                              "Kontrolle"
+                           ],
+                           "frage": "Was ist nach beiden Theorien in Problemvierteln zu schwach?",
+                           "id": "krim-s5-D5-w1-a2",
+                           "musterloesung": "Die informelle soziale Kontrolle.",
+                           "typ": "kurzfrage"
+                        },
+                        {
+                           "frage": "Fülle die Lücken.",
+                           "id": "krim-s5-D5-w1-a3",
+                           "luecken": [
+                              [
+                                 "Gemeinschaft",
+                                 "Nachbarschaft"
+                              ],
+                              [
+                                 "Unordnung",
+                                 "Verwahrlosung",
+                                 "Incivilities"
+                              ]
+                           ],
+                           "text": "Shaw & McKay wollen die {} im Viertel stärken. Wilson & Kelling wollen sichtbare {} früh bekämpfen.",
+                           "typ": "lueckentext"
+                        },
+                        {
+                           "frage": "Vergleiche die Theorie der sozialen Desorganisation mit der Broken-Windows-Theorie.",
+                           "id": "krim-s5-D5-w1-a4",
+                           "kernpunkte": [
+                              "gemeinsam: Viertel und informelle Kontrolle",
+                              "Desorganisation: Armut, Fluktuation",
+                              "Broken Windows: sichtbare Unordnung",
+                              "Lösungen: Gemeinschaft stärken bzw. Polizei und Zero Tolerance"
+                           ],
+                           "musterloesung": "Beide erklären Kriminalität mit dem Viertel und mit zu schwacher informeller Kontrolle. Bei Shaw und McKay liegt die Ursache in Armut, Fluktuation und schwacher Nachbarschaft. Die Lösung ist, die Gemeinschaft zu stärken. Bei Wilson und Kelling ist sichtbare Unordnung der Auslöser. Die Lösung ist, Unordnung früh zu bekämpfen, oft mit Polizei und Zero Tolerance.",
+                           "typ": "offen"
+                        }
+                     ],
+                     "id": "krim-s5-D5-w1",
+                     "merke": "Beide Theorien schauen auf das **Viertel** und fehlende **informelle Kontrolle**. **Shaw & McKay** setzen bei **Armut, Fluktuation und Gemeinschaft** an (Chicago Area Project). **Wilson & Kelling** setzen bei **sichtbarer Unordnung** an, und zwar stark mit der **Polizei** (Zero Tolerance).",
+                     "quelleNr": 2,
+                     "seiten": [
+                        6,
+                        7,
+                        8
+                     ],
+                     "titel": "Desorganisation und Broken Windows im Vergleich"
                   }
                ]
             },
@@ -2814,7 +3480,8 @@
                   "krim-s5-D1",
                   "krim-s5-D2",
                   "krim-s5-D3",
-                  "krim-s5-D4"
+                  "krim-s5-D4",
+                  "krim-s5-D5"
                ],
                "titel": "🔀 Gemischt: Broken Windows"
             }
