@@ -627,6 +627,10 @@ dialog.melde-dlg { text-align: left; width: min(520px, calc(100vw - 32px)); }
 .rechen-text { margin: 0; font-size: 1.08rem; line-height: 1.5; }
 .rechen-tabelle { width: auto; min-width: 260px; }
 .rechen-tabelle td, .rechen-tabelle th { text-align: right; font-variant-numeric: tabular-nums; }
+.rechen-tabelle caption { text-align: left; color: var(--muted); font-size: .9rem; padding-bottom: .35rem; }
+.rechen-tabelle.breit { font-size: .82rem; }
+.rechen-tabelle.breit th, .rechen-tabelle.breit td { padding: .3rem .4rem; }
+.rechen-tabelle.breit th:first-child, .rechen-tabelle.breit td:first-child { position: sticky; left: 0; background: var(--fl2); font-weight: 700; }
 .rechen-schema { background: var(--fl2); border-radius: 12px; padding: .5rem .9rem; }
 .rechen-schema summary { cursor: pointer; font-weight: 700; }
 .rechen-schema ol { margin: .5rem 0 .2rem; padding-left: 1.3rem; line-height: 1.5; }
